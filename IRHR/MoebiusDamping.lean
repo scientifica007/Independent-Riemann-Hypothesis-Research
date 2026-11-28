@@ -138,13 +138,18 @@ theorem shifted_ratio_positive_implies_moebius_direction {s : ℂ} {d : ℝ}
     rw [← moebius_projection_prefix]
     apply Finset.sum_congr rfl
     intro i _
-    dsimp [a, b, moebiusProjectionTerm]
-    rw [dirichlet_weight_real_shift (Nat.succ_pos i) s d]
+    change (riemannZeta s * ((ArithmeticFunction.moebius (i + 1) : ℂ) *
+      dirichletWeight s (i + 1))).re * (((i + 1 : ℕ) : ℝ) ^ (-d)) =
+      (riemannZeta s * ((ArithmeticFunction.moebius (i + 1) : ℂ) *
+        dirichletWeight (s + (d : ℂ)) (i + 1))).re
+    rw [dirichlet_weight_real_shift (n := i + 1) (by omega) s d]
     have hm : riemannZeta s * ((ArithmeticFunction.moebius (i + 1) : ℂ) *
         (dirichletWeight s (i + 1) * ((((i + 1 : ℕ) : ℝ) ^ (-d) : ℝ) : ℂ))) =
         (riemannZeta s * ((ArithmeticFunction.moebius (i + 1) : ℂ) *
           dirichletWeight s (i + 1))) * ((((i + 1 : ℕ) : ℝ) ^ (-d) : ℝ) : ℂ) := by ring
-    rw [hm, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im, mul_zero, sub_zero]
+    have hre (z : ℂ) (t : ℝ) : (z * (t : ℂ)).re = z.re * t := by
+      simp only [Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im, mul_zero, sub_zero]
+    rw [hm, hre]
   have ht : Tendsto (fun N : ℕ =>
       riemannZeta s * finiteMoebius N (dirichletWeight (s + (d : ℂ)))) atTop
       (𝓝 (riemannZeta s / riemannZeta (s + (d : ℂ)))) := by

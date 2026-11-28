@@ -111,3 +111,6 @@ Part B accepted at ab0dc04d3fc58b07f46ebca23cea1ef0111ef70b, [run 46196936635](h
 | shifted_ratio_positive_implies_moebius_direction | positive_damped_sum_has_positive_prefix, moebius_projection_prefix, dirichlet_weight_real_shift, finite_moebius_tendsto_reciprocal; d≥0 and Re(s+d)>1 and positive ratio |
 
 The shift criterion is conditional; no edge establishes the universal directional hypothesis. The proof uses nonvanishing only in the classical half-plane Re(s+d)>1. Complete proof-term extraction remains outstanding.
+
+## FV-010-03 failure and FV-010-04 correction
+[Run 46197706644](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46197706644) failed at the last Part C declaration; six prerequisites printed clean reports, without separate acceptance. The correction changes proof elaboration only: explicit summand shape, existing complex associativity identity, local real-scalar projection identity. The proposed named dependency map above remains valid and pending; no new global theorem or mathematical assumption.

@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED; FV-010-03 pending | FV-010-01; FV-010-02; Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED; FV-010-03 failed; FV-010-04 pending | FV-010-01; FV-010-02; FV-010-04; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -203,3 +203,13 @@ Study 010 Part B: seven declarations concerning residual disk geometry, positive
 
 ## FV-010-03 — submitted
 Study 010 Part C: seven declarations for decreasing nonnegative weights preserving nonpositive partial sums, the positive damped-sum test, Möbius projection and real shifts, absolute-convergence reciprocal, and the shifted-ratio sufficient condition. 80 of 87 accepted; strict CI pending. No assertion of Möbius series convergence in the critical strip. Universal positivity of shifted ratios or other directional mechanism remains OPEN.
+
+## FV-010-03 — FAIL — 2026-11-28
+- Exact commit: 3c58b9e182f46da970c660bca5c00fdaa9ca5602; [run 46197706644](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46197706644), job 141142582109.
+- Strict build stopped in MoebiusDamping.lean line 147. The preceding dsimp unfolded complex products and projections into real/imaginary coordinates; the subsequent rewrite by the complex associativity identity hm could no longer match the target. The raw goal explicitly showed the expanded coordinate expression.
+- Six new declarations printed only propext, Classical.choice, Quot.sound. The final shifted_ratio_positive_implies_moebius_direction printed sorryAx due to the elaboration failure. Final allowlist not reached. All seven remain unaccepted; 80 prior declarations remain accepted.
+- Technical proof-script failure, not a counterexample to the mathematical argument; no explicit placeholder was introduced.
+
+## FV-010-04 — corrective submission
+- Replace broad dsimp with an explicitly typed change preserving the complex product under the real projection. Instantiate the shift identity at n=i+1. Keep the existing ring identity hm and use a local lemma for real scalar multiplication under the real projection, avoiding ambiguous rewrites within nested products.
+- Preserve all seven theorem statements, assumptions, imports, pinned dependencies, warnings-as-errors and the 87-declaration gate. 80 accepted; seven pending. No downstream mathematics submitted before acceptance.

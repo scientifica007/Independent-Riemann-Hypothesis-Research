@@ -1,5 +1,5 @@
 # Study 010 — Attainability of the corrected Möbius certificate (Parts A–C)
-Date: 2026-11-28. Status: Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-010-03 pending.
+Date: 2026-11-28. Status: Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-010-03 failed, FV-010-04 pending.
 
 ## Question and motivation
 Study 009 closes the analytic approximation bound at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations accepted. The remaining route requires a strict corrected residual certificate. Can increasing the approximation cutoff N rescue any fixed Möbius cutoff M? Distinguish error control from inverse construction; do not assume the inverse series converges in the critical strip.
@@ -81,3 +81,6 @@ Formal declarations in IRHR/MoebiusDamping.lean:
 - shifted_ratio_positive_implies_moebius_direction
 
 Pinned pre-cutoff Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b sources: [LSeries/Dirichlet](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/NumberTheory/LSeries/Dirichlet.lean), [LSeries/Basic](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/NumberTheory/LSeries/Basic.lean), [Pow/Complex](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean), [Pow/Real](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean). Classical partial summation and reciprocal identity; no new dependency version or post-cutoff material.
+
+## Part C verification incident and correction (FV-010-04)
+[Run 46197706644](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46197706644) failed at the final shifted-ratio theorem: broad definitional simplification expanded complex multiplication before the complex associativity rewrite. The six preceding declarations produced clean reports but were not accepted separately. The correction preserves the complex expression by an explicit change and uses the local identity Re(z t)=Re(z)t for real t. Statements, mathematical argument and audit gate unchanged. See the register for exact evidence.
