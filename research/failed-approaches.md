@@ -35,3 +35,5 @@ Classification: explicit mathematical counterexample (PAPER-PROVED, FV-010-05 pe
 FV-010-05 failed on two formal elaboration steps, not on the mathematical counterexample. See [register.md](register.md), [run 46198896964](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198896964). F-009 remains PAPER-PROVED; FV-010-06 correction pending.
 
 FV-010-06/07 both failed on real-power coercion elaboration; F-009 remains PAPER-PROVED and FV-010-08 pending. See register for detailed logs.
+
+FV-010-08 produced eight clean reports but failed strict lint; FV-010-09 removes only unnecessary tactic sequencing. F-009 remains PAPER-PROVED until the full gate passes.

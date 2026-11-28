@@ -120,7 +120,8 @@ theorem moebius_three_real_negative :
       Complex.ofReal ((n : ℝ) ^ (-(2 / 3 : ℝ))) := by
     rw [← hcast]
     exact real_dirichlet_weight (2 / 3 : ℝ) n
-  rw [hw 1, hw 2, hw 3] <;> simp
+  rw [hw 1, hw 2, hw 3]
+  simp
 
 theorem shift_ratio_test_not_necessary :
     ∃ s : ℂ, 1 / 2 < s.re ∧ s.re < 1 ∧ riemannZeta s ≠ 0 ∧

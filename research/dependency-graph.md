@@ -136,3 +136,5 @@ No RH or unproved inverse-series convergence is a premise. This is a mathematica
 FV-010-07 preflight refinement: local cast equality via Complex.ofReal_div and specialized weight rewrite; no change to project theorem dependencies. FV-010-06 outcome not yet audited.
 
 FV-010-06/07 both failed on coercion/power elaboration in the witness proof, while the first six Part D declarations printed clean reports. FV-010-08 uses Complex.ofReal with an explicitly real argument and the existing real_dirichlet_weight theorem. Proposed direct named dependencies remain unchanged and pending.
+
+FV-010-08: all eight proposed reports clean, strict lint rejected the final rewrite sequence. FV-010-09 changes only tactic sequencing. No changes to the named dependency map; acceptance pending.

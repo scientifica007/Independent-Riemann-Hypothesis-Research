@@ -1,5 +1,5 @@
 # Study 010 — Attainability of the corrected Möbius certificate (Parts A–D)
-Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 failed, FV-010-06/07 failed, FV-010-08 pending.
+Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 failed, FV-010-06/07 failed, FV-010-08 strict lint failed, FV-010-09 pending.
 
 ## Question and motivation
 Study 009 closes the analytic approximation bound at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations accepted. The remaining route requires a strict corrected residual certificate. Can increasing the approximation cutoff N rescue any fixed Möbius cutoff M? Distinguish error control from inverse construction; do not assume the inverse series converges in the critical strip.
@@ -119,3 +119,6 @@ Use a proved cast identity rather than relying on definitional equality of real 
 
 ## FV-010-06/07 incidents and FV-010-08 correction
 Both runs failed on HPow ℂ ℝ synthesis, not the limit bound (now clean). See [FV-010-06](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199304267) and [FV-010-07](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199354589). Six new declarations printed clean reports, without separate acceptance. The explicit Complex.ofReal function fixes the real argument type before applying the embedding. The witness and all hypotheses remain unchanged. See register for evidence.
+
+## FV-010-08 lint incident and FV-010-09 correction
+[Run 46199774523](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199774523) printed eight clean axiom reports; the only Lean error was unnecessarySeqFocus on the final rewrite/simplification sequence. Replace the unnecessary operator with separate sequential tactics. Do not disable lint or warnings-as-errors. The batch remains unaccepted until the complete strict build and 95-declaration audit succeed.

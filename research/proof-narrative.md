@@ -67,3 +67,6 @@ FV-010-07 makes that bridge a proved equality, rather than assuming definitional
 
 ## Part D technical clarification (FV-010-08)
 A type ascription to ℂ is not the same as explicitly applying the embedding from ℝ to ℂ during elaboration of overloaded arithmetic. The former propagated a complex expected type into a real-power expression in FV-010-06/07. The revised proof uses Complex.ofReal with its real argument fixed by the function signature, then the previously clean real_dirichlet_weight lemma. This is a technical correction, not new mathematics.
+
+## FV-010-09 technical clarification
+The real-power coercion correction succeeded in FV-010-08: all eight new reports are free of sorryAx. The sole remaining error is an unnecessary tactic sequence-focus operator, rejected by the strict lint policy. Remove it rather than disabling the policy. Full formal acceptance remains pending.

@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 failed; FV-010-06/07 failed; FV-010-08 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-08; Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 failed; FV-010-06/07 failed; FV-010-08 strict lint failed; FV-010-09 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -245,3 +245,12 @@ Eight declarations for real-axis zeta bounds and an explicit counterexample to n
 
 ## FV-010-08 — corrective submission
 Use the explicit function Complex.ofReal on a real-power argument, rather than an outer type ascription to ℂ which propagates an unwanted expected type into the power expression. Keep the proved fraction cast hcast and specialize the already clean real_dirichlet_weight theorem directly with exact. Simplify only after rewriting the three terms. All eight theorem statements and 95-declaration audit unchanged. No downstream research until acceptance.
+
+## FV-010-08 — FAIL (strict lint only)
+- Exact commit: 4d4a35fe4e709415eb48a6d587d2165dbf314f39; [run 46199774523](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199774523), job 141149133316.
+- Raw log reviewed: sole Lean error at ShiftRatioObstruction.lean:123:24, unnecessarySeqFocus linter: "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice".
+- All eight new declarations printed exactly the permitted dependencies propext, Classical.choice, Quot.sound; no sorryAx in these reports. The proof elaboration errors from FV-010-05/06/07 are absent. However strict build returned exit code 1 and final 95-declaration gate was not reached. The eight declarations remain pending; 87 previously accepted.
+- Classification: strict style-lint rejection, not mathematical or proof-elaboration failure.
+
+## FV-010-09 — corrective submission
+Replace the unnecessary sequence-focus operator with two sequential tactic lines (rw followed by simp). Keep warningAsError and unnecessarySeqFocus enabled. No theorem statement, premise, dependency pin, expected audit declaration or permitted axiom changed. 87 of 95 accepted; full strict CI pending.
