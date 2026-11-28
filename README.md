@@ -2,7 +2,7 @@
 
 Started 2026-11-28. Objective: independently investigate the Riemann hypothesis, without consulting the Alpöge–Claude proof or its derivatives.
 
-**Current status: RH not proved by this project.** Study 001's six formal declarations passed CI and axiom audit at b02592ef. Study 002 passed CI and axiom audit at ebcefd24. Study 003 passed CI and axiom audit at 699c040c. Study 004 passed CI and axiom audit at b4387593. Study 005 passed CI and axiom audit at dcdc815e. Study 006: five bridge declarations accepted at 6f596c1e; full Euler estimate remains open in Lean. Study 007: unit-cell error bound accepted at 6bf0e2f2. Study 008: FV-008-01 failed on a theorem namespace error; FV-008-02 correction pending strict CI and axiom audit. 39 of 47 submitted declarations formally accepted; analytic limit identification remains open.
+**Current status: RH not proved by this project.** Study 001's six formal declarations passed CI and axiom audit at b02592ef. Study 002 passed CI and axiom audit at ebcefd24. Study 003 passed CI and axiom audit at 699c040c. Study 004 passed CI and axiom audit at b4387593. Study 005 passed CI and axiom audit at dcdc815e. Study 006: five bridge declarations accepted at 6f596c1e; full Euler estimate remains open in Lean. Study 007: unit-cell error bound accepted at 6bf0e2f2. Study 008: FV-008-02 passed strict CI and axiom audit at 58c12c34. Study 009 Part A: six declarations submitted (local uniform convergence); 47 of 53 declarations formally accepted. Analytic limit identification remains open.
 
 - [Research charter](research/charter.md)
 - [Research register](research/register.md)
@@ -14,6 +14,7 @@ Started 2026-11-28. Objective: independently investigate the Riemann hypothesis,
 - [Study 006](studies/006-euler-approximation.md)
 - [Study 007](studies/007-euler-cell-error.md)
 - [Study 008](studies/008-euler-convergence.md)
+- [Study 009](studies/009-euler-limit-identification.md)
 - [Lean sources](IRHR/Foundations.lean)
 - [CI](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions)
 

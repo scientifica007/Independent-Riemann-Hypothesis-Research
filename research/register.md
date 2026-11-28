@@ -10,7 +10,8 @@
 | IRHR-005 | Exact finite Möbius convolution and truncation boundary decomposition | FORMAL-VERIFIED | FV-005-02 |
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
-| IRHR-008 | Finite Euler error budget and pointwise convergence | PAPER-PROVED; FV-008-01 failed; correction pending verification | Study 008; IRHR/EulerConvergence.lean |
+| IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
+| IRHR-009 | Analytic identification of the Euler limit, Part A | PAPER-PROVED; formal pending | FV-009-01; Study 009 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -113,3 +114,12 @@ Eight new declarations in IRHR/EulerConvergence.lean. Exact increment, finite bu
 - Replace the incorrect qualified reference with _root_.tendsto_rpow_neg_atTop. Its hypotheses and conclusion match the required real-power limit exactly. All eight statements, the existing imports and the strict CI gate are unchanged.
 - No Study 009 dependency is accepted or submitted before a successful strict build and audit of all 47 declarations. Full analytic identification remains OPEN.
 - Documentation and source repair are committed sequentially; only the final source-repair commit is the FV-008-02 candidate. Intermediate documentation-only workflow runs are not acceptance evidence. Final CI result pending.
+
+## FV-008-02 — PASS — 2026-11-28
+- Exact commit: 58c12c347b7839878ad8681dfc44376e75b34742
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46190913149 ; job 141121246075; success.
+- Reviewed raw log: exact checkout, strict build completed successfully and final allowlist passed. All 47 distinct declarations reported only propext, Classical.choice, Quot.sound; no disallowed dependencies. Eight new declarations accepted after statement audit: exact increment, finite telescoping bound, nonnegative vanishing budget, Cauchy convergence and existence of a limit with the bound; no equality to zeta asserted. No independent second kernel check.
+- The three preceding documentation-only runs 46190904313, 46190907376, 46190910034 had failure conclusions and did not contain the source repair; not acceptance evidence. Their individual logs were not separately audited.
+
+## FV-009-01 — submitted
+Study 009 Part A: six declarations for the domain, chosen limit, uniqueness, uniform majorant, uniform and locally uniform convergence. CI pending; 47 accepted of 53 submitted. Holomorphicity and identification with zeta remain OPEN. One atomic commit for code, documentation, module import and strict gate expansion.
