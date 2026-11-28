@@ -11,7 +11,7 @@
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
-| IRHR-009 | Analytic identification of the Euler limit | Parts A and B FORMAL-VERIFIED; Part C PAPER-PROVED; CI pending | FV-009-01; FV-009-03; FV-009-04; Study 009 |
+| IRHR-009 | Analytic identification of the Euler limit | Parts A and B FORMAL-VERIFIED; Part C PAPER-PROVED; FV-009-04 failed; FV-009-05 pending | FV-009-01; FV-009-03; FV-009-05; Study 009 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -150,3 +150,15 @@ Study 009 Part B: five new declarations for holomorphicity of the finite sum, co
 
 ## FV-009-04 — submitted
 Study 009 Part C: five new declarations for reindexing finite sums, convergence to zeta for Re(s)>1, vanishing correction, corrected approximation convergence and equality of the chosen limit with zeta there. 58 of 63 submitted declarations accepted; strict CI pending. Connected-domain identity and full Euler estimate remain OPEN. No RH hypothesis.
+
+## FV-009-04 — FAIL — 2026-11-28
+- Exact mathematical commit: f723377ec435c31dc28d476887d55f3bfc86708d; [run 46193610950](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46193610950), job 141129734488.
+- The documentation-only charter v0.2 commit b90941c604acfada1776adc69535db6c50abc7d1 also failed at [run 46194120162](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46194120162), job 141131343824. Both raw logs were reviewed; they exhibit the same two errors in unchanged mathematical code. Neither run is acceptance evidence.
+- EulerRightHalfPlane.lean line 22: a general rewrite using Finset.sum_range_succ matched the range (N+1) on the left, not the range (N+1+1) on the right, leaving the successor goal unsolved.
+- Line 38: simplification left HasSum of the explicit inverse-power function on one side and HasSum (dirichletWeight s) on the other; expose the lambda definition explicitly.
+- euler_correction_tendsto_zero printed only permitted logical dependencies. Four other new declarations printed sorryAx due to the two direct elaboration failures and their downstream dependencies. Strict build failed before the final allowlist. No explicit placeholder or mathematical counterexample; all five remain unaccepted, 58 previously accepted.
+
+## FV-009-05 — corrective submission under charter v0.2
+- Use the already accepted finite_zeta_succ and the induction hypothesis, followed by the symmetric, explicitly instantiated Finset.sum_range_succ w (N+1). This fixes the direction and index rather than rewriting an unspecified occurrence.
+- Explicitly change the HasSum goal to the lambda n ↦ (n:ℂ)^(-s), then normalize both sides by Complex.cpow_neg and one_div. No change to convergence hypotheses or mathematical content.
+- Preserve all five statements, dependency pins, strict build and 63-declaration audit. Update the relevant discovery records in the same atomic commit, without rewriting the retrospective snapshot. No new mathematical route or rejected mathematical approach is asserted. Pending CI; connected-domain identity is still OPEN.

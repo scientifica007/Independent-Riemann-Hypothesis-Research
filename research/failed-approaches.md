@@ -15,3 +15,6 @@ The authoritative CI incident log remains [register.md](register.md). At the sna
 
 ## Future entry template
 ID, date, question, precise attempted statement/method, assumptions, actual evidence, counterexample or obstruction (if available), mathematical/technical/numerical classification, scope, decision, salvageable ideas, evidence links. Distinguish REJECTED, INCONCLUSIVE, OPEN, and repaired technical incident. Do not fabricate past failed attempts.
+
+## Technical follow-up — FV-009-05 (2026-11-28)
+Both Part C failure logs are now audited in [register.md](register.md): two elaboration/rewrite failures, not a mathematical obstruction. The documentation-only rerun reproduces the same errors. No new F-series mathematical rejection is warranted. Corrective submission FV-009-05 remains pending.

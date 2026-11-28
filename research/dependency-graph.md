@@ -42,3 +42,16 @@ Dotted edge = motivation rather than necessity. OPEN nodes are obligations, not 
 
 ## Maintenance
 For new essential declarations record exact names, source locations, hypotheses, local prerequisites and imported facts. Mark proposed or failed dependencies, and distinguish a sufficient criterion from an established conclusion. Periodically audit statement fidelity, actual proof-term dependencies and circularity separately from imports and axiom reports. Before any final proof, construct a minimal backward dependency closure from Mathlib's RiemannHypothesis and verify each edge; leave exploratory results available but outside that closure. No complete mechanically extracted theorem-level graph exists yet.
+
+## FV-009-05 — current dependency clarification (2026-11-28)
+This supplements the retrospective map; the following are direct named references in the submitted source, not a complete extracted proof-term graph.
+
+| Declaration (Part C, pending) | Direct project references | Principal imported tools / assumptions |
+|---|---|---|
+| finite_zeta_eq_range | finite_zeta_succ | Finset.sum_range_succ; w(0)=0 |
+| finite_zeta_tendsto_riemannZeta | finite_zeta_eq_range | zeta_eq_tsum_one_div_nat_cpow, Complex.summable_one_div_nat_cpow, Complex.cpow_neg, HasSum.tendsto_sum_nat; Re(s)>1 |
+| euler_correction_tendsto_zero | none among previous project theorems (uses eulerCorrection definition) | real-power limit, norm of positive-base complex power, norm convergence; Re(s)>1 |
+| corrected_approx_tendsto_riemannZeta_right | finite_zeta_tendsto_riemannZeta, euler_correction_tendsto_zero | addition of limits |
+| euler_limit_eq_zeta_right | euler_limit_unique, corrected_approx_tendsto_riemannZeta_right | uniqueness on D; Re(s)>1 |
+
+Both FV-009-04 runs (including documentation-only run 46194120162) failed; the corrective FV-009-05 is pending. The correction-limit report was clean but is not separately accepted. The later identity theorem still needs connectedness of D, holomorphicity of both functions, and an agreement set with an interior accumulation point; these are proposed obligations, not completed edges.

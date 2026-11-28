@@ -1,5 +1,5 @@
 # Study 009 — Analytic identification of the Euler limit (Parts A–C)
-Date: 2026-11-28. Status: Parts A and B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-009-04 pending.
+Date: 2026-11-28. Status: Parts A and B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-009-04 failed, FV-009-05 pending.
 
 ## Question and dependency
 Construct a single function L on D = {s : ℂ | Re(s)>0 and s≠1}, identify its local uniform limit property and prepare the analytic continuation argument. Dependency: Study 008, formally accepted at 58c12c347b7839878ad8681dfc44376e75b34742 (run 46190913149). No RH hypothesis or full Euler estimate for zeta is used.
@@ -74,3 +74,6 @@ Submitted declarations in IRHR/EulerRightHalfPlane.lean:
 Sources: exact pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b, [RiemannZeta](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/NumberTheory/LSeries/RiemannZeta.lean), [PSeriesComplex](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/PSeriesComplex.lean), [InfiniteSum/NatInt](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean), [Pow/Asymptotics](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean), [Normed/Group/Continuity](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Normed/Group/Continuity.lean). Only classical pre-cutoff tools consulted.
 
 Remaining: prove D is connected (or preconnected), use holomorphic identity theorem to extend the equality throughout D, then transfer the verified budget to ζ. The full estimate remains OPEN in Lean; no nonvanishing or RH claim.
+
+## Part C verification incident and correction (FV-009-05)
+Both [mathematical run 46193610950](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46193610950) and [documentation-only run 46194120162](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46194120162) failed on the same reindexing rewrite and HasSum lambda mismatch. The first fix uses the explicitly indexed sum_range_succ in reverse after the induction hypothesis; the second exposes the definition of dirichletWeight before simplifying. Mathematical argument, hypotheses, formal statements and strict gate unchanged. See the register for exact commits, jobs and dependency reports. Part C remains unaccepted. The pointwise convergence route remains mathematically justified at paper level; no new mathematical obstruction was found.

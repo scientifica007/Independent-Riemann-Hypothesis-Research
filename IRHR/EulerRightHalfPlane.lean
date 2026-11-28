@@ -20,7 +20,8 @@ theorem finite_zeta_eq_range (N : ℕ) (w : ℕ → ℂ) (h0 : w 0 = 0) :
       omega
     simp [finiteZeta, he, h0]
   | succ N ih =>
-    rw [finite_zeta_succ, ih, Finset.sum_range_succ]
+    rw [finite_zeta_succ, ih]
+    exact (Finset.sum_range_succ w (N + 1)).symm
 
 theorem finite_zeta_tendsto_riemannZeta {s : ℂ} (hs : 1 < s.re) :
     Tendsto (fun N : ℕ => finiteZeta N (dirichletWeight s)) atTop (𝓝 (riemannZeta s)) := by
@@ -35,7 +36,8 @@ theorem finite_zeta_tendsto_riemannZeta {s : ℂ} (hs : 1 < s.re) :
     rw [zeta_eq_tsum_one_div_nat_cpow hs]
     exact (Complex.summable_one_div_nat_cpow.mpr hs).hasSum
   have hw : HasSum (dirichletWeight s) (riemannZeta s) := by
-    simpa only [dirichletWeight, Complex.cpow_neg, one_div] using hsum
+    change HasSum (fun n : ℕ => (n : ℂ) ^ (-s)) (riemannZeta s)
+    simpa only [Complex.cpow_neg, one_div] using hsum
   have h := hw.tendsto_sum_nat.comp (tendsto_add_atTop_nat 1)
   exact h.congr (fun N => (finite_zeta_eq_range N (dirichletWeight s) h0).symm)
 
