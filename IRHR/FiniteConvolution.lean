@@ -21,6 +21,9 @@ theorem moebius_divisor_cancellation (n : ℕ) :
       (ArithmeticFunction.moebius : ArithmeticFunction ℂ)) = 1 :=
     ArithmeticFunction.coe_zeta_mul_coe_moebius
   have he := congrArg (fun f : ArithmeticFunction ℂ => f n) h
+  change ((ArithmeticFunction.zeta : ArithmeticFunction ℂ) *
+    (ArithmeticFunction.moebius : ArithmeticFunction ℂ)) n =
+      (1 : ArithmeticFunction ℂ) n at he
   rw [ArithmeticFunction.coe_zeta_mul_apply, ArithmeticFunction.one_apply] at he
   exact he
 
@@ -85,7 +88,8 @@ theorem finite_product_grouped (N M : ℕ) (w : ℕ → ℂ)
       ring
     _ = ∑ p ∈ rectangle N M, (ArithmeticFunction.moebius p.2 : ℂ) * w (p.1 * p.2) := by
       unfold rectangle
-      rw [Finset.sum_product]
+      exact (Finset.sum_product (Finset.Icc 1 N) (Finset.Icc 1 M)
+        (fun p : ℕ × ℕ => (ArithmeticFunction.moebius p.2 : ℂ) * w (p.1 * p.2))).symm
     _ = ∑ n ∈ Finset.Icc 1 (N * M),
           ∑ p ∈ (rectangle N M).filter (fun p => p.1 * p.2 = n),
             (ArithmeticFunction.moebius p.2 : ℂ) * w (p.1 * p.2) := by

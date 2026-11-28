@@ -23,3 +23,6 @@ No such bound is asserted here, and the Euler approximation/error is not yet for
 
 ## Formal gate
 Seven declarations in IRHR/FiniteConvolution.lean; CI and axiom audit pending. Exact finite identity is the claimed formal target, not any infinite limit or analytic bound.
+
+## Verification incident
+FV-005-01 failed on two tactic rewrites (see research/register.md). FV-005-02 corrects proof scripts only; no statement has been weakened. Acceptance remains pending.

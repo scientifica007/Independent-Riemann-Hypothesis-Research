@@ -46,5 +46,14 @@ Verification evidence is recorded below. A pending study cannot be used as a ver
 - Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46185510559 ; success.
 - All 23 declarations report only propext, Classical.choice, Quot.sound. Strict build and allowlist passed. Reviewed seven new statements: pointwise sufficient criterion and sharp boundary example; no uniform residual estimate or RH proof. No independent second kernel check.
 
-## FV-005-01 — submitted
-Seven new declarations in IRHR/FiniteConvolution.lean. CI and audit pending. Finite identity only, no analytic continuation/error bound established.
+## FV-005-01 — FAIL — 2026-11-28
+- Commit: 906d16ad0e57b1f07c1f7308a820900e6224bc69
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46185905630 ; job 141105620435.
+- Two direct elaboration/tactic failures: line 24 rewriting inside an unapplied lambda in moebius_divisor_cancellation; line 88 rewriting a product sum in finite_product_grouped.
+- cut_coefficient_high and dirichlet_weight_mul reported only allowed axioms; the other five reports contained sorryAx as a consequence of the failed declarations. Full batch not accepted. Previously accepted 23 declarations unaffected.
+- No explicit proof placeholder was added. No mathematical counterexample found.
+
+## FV-005-02 — submitted
+- Explicitly expose pointwise equality with change before rewriting the convolution identity.
+- Apply the pinned Finset.sum_product theorem directly with both index sets and summand, in the reverse direction; avoid fragile rewrite matching.
+- All theorem statements, hypotheses, library versions and axiom gate unchanged. CI pending.
