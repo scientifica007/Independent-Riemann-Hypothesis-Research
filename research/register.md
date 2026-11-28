@@ -8,7 +8,8 @@
 | IRHR-003 | Exact RH equivalent to right half-strip nonvanishing | FORMAL-VERIFIED | FV-003-01 |
 | IRHR-004 | Quantitative approximate-inverse nonvanishing certificates and sharp threshold obstruction | FORMAL-VERIFIED | FV-004-01 |
 | IRHR-005 | Exact finite Möbius convolution and truncation boundary decomposition | FORMAL-VERIFIED | FV-005-02 |
-| IRHR-006 | Euler approximation and corrected residual | PAPER-PROVED; partial formalization submitted | Study 006; IRHR/EulerApproximation.lean |
+| IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
+| IRHR-007 | Unit-cell quadrature and zeta cell error bound | PAPER-PROVED; formal pending | Study 007; IRHR/EulerCellError.lean |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -74,3 +75,11 @@ Five new declarations in IRHR/EulerApproximation.lean. Analytic Euler error boun
 
 ## FV-006-02 — submitted
 - Open the Topology notation scope explicitly. No theorem statements, proof obligations, mathematical dependencies or audit conditions weakened. CI pending. The full Euler error estimate remains unformalized, regardless of whether this repair passes.
+
+## FV-006-02 — PASS — 2026-11-28
+- Exact commit: 6f596c1e8767b212c8879fc98c3eda159d5f0b98
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46188128111 ; job 141112540107; success.
+- All 35 declarations report only propext, Classical.choice, Quot.sound. Strict build and allowlist passed. Reviewed five new declarations. The certificate is conditional on an error bound; the full analytic estimate is not yet verified. No independent second kernel check.
+
+## FV-007-01 — submitted
+Four new declarations in IRHR/EulerCellError.lean, including the actual unit-cell estimate. CI and audit pending. Finite approximation increments and identification of the analytic limit remain OPEN.

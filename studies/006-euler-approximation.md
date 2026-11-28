@@ -27,3 +27,6 @@ Five declarations submitted: integral of x^{-s} on a positive interval; exact co
 
 ## Research bottleneck
 Even granting the classical bound E_N, no inequality across the entire half-strip has been established. Increasing N shrinks E_N at fixed s, but does not independently control the corrected boundary residual or the mollifier norm. Next: close the analytic formalization and then assess how the choices of N and M affect the corrected residual. No global bound, no RH proof, no independent second kernel check claimed.
+
+## Verification update
+FV-006-02 passed at 6f596c1e8767b212c8879fc98c3eda159d5f0b98: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46188128111. Five bridge declarations accepted, all standard axioms only. Full Euler error estimate remains OPEN in Lean. Study 007 addresses the unit-cell estimate.
