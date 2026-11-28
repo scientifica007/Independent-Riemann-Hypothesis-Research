@@ -10,7 +10,7 @@ Let P(z)=(4z-1)(4z-3). Then P(1-z)=(3-4z)(1-4z)=P(z). P(0)=3, hence P is not ide
 This is an obstruction to a general inference, not a counterexample to RH. The polynomial does not satisfy all the analytic and arithmetic constraints of the Riemann xi function.
 
 ## Formal evidence
-IRHR/Foundations.lean: target_iff_mathlib, polynomial_reflection, polynomial_nonzero, polynomial_left_zero, polynomial_right_zero, symmetry_insufficient. CI and axiom audit pending.
+IRHR/Foundations.lean: target_iff_mathlib, polynomial_reflection, polynomial_nonzero, polynomial_left_zero, polynomial_right_zero, symmetry_insufficient. CI and axiom audit passed at b02592ef546d62136dda6f89239e2a836ef2fab0: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46184637238. All six printed only propext, Classical.choice, Quot.sound.
 
 ## Next question
 Audit the functional equation and completed zeta function in the pinned library. Seek additional analytic or arithmetic constraints that exclude the obstruction; do not assume that symmetry itself implies RH.

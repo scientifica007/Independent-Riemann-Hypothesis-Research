@@ -2,12 +2,12 @@
 
 | ID | Statement / task | Status | Evidence |
 |---|---|---|---|
-| IRHR-000 | Research charter and Lean baseline | DRAFT | Source committed; initial CI not yet observed |
-| IRHR-001 | Reflection symmetry alone does not force critical-strip zeros to lie on the critical line, even for a nonzero polynomial | PAPER-PROVED; formal pending | Study 001; IRHR/Foundations.lean |
-| IRHR-002 | Audit target equivalence, functional equation and analytic restrictions in pinned Mathlib | OPEN | Next independent batch after initial CI |
+| IRHR-000 | Research charter and Lean baseline | CI-PASS | FV-001-03 |
+| IRHR-001 | Reflection symmetry alone does not force critical-strip zeros to lie on the critical line, even for a nonzero polynomial | FORMAL-VERIFIED (stated six declarations only) | FV-001-03; Study 001 |
+| IRHR-002 | Audit target equivalence, functional equation and analytic restrictions in pinned Mathlib | PAPER-PROVED; formal pending | Study 002; IRHR/AnalyticBaseline.lean |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
-Verification evidence: no CI pass or axiom audit recorded at initialization. Record exact commit, run URL, and conclusions on follow-up.
+Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
 
 ## CI incident FV-001-01 — 2026-11-28
 - Commit: b8d0938ce30b04ac5d07fda48da31d1174a86f24
@@ -21,3 +21,12 @@ Verification evidence: no CI pass or axiom audit recorded at initialization. Rec
 - Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46184380969
 - Environment and all nine pinned packages resolved; 6641 Mathlib cache files downloaded successfully. Strict build failed in polynomial_left_zero (unsolved goal after simp normalized 1/4 to 4⁻¹); dependent symmetry_insufficient consequently contained sorryAx. Four other declarations printed only allowlisted axioms, but batch acceptance remains pending. No explicit placeholder was added.
 - FV-001-03 remediation: unfold counterexamplePolynomial and rewrite directly with the already-proved h and zero_mul. Statement, dependencies and verification gate unchanged. Await exact new CI result before advancing.
+
+## FV-001-03 — PASS — 2026-11-28
+- Exact commit: b02592ef546d62136dda6f89239e2a836ef2fab0
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46184637238 ; job 141101676254; conclusion success.
+- Strict build and separate axiom report passed. All six declarations (target_iff_mathlib, polynomial_reflection, polynomial_nonzero, polynomial_left_zero, polynomial_right_zero, symmetry_insufficient) report exactly propext, Classical.choice, Quot.sound. No sorryAx. Statement review: the target is an alias, not a proof of RH; the counterexample proves reflection alone insufficient, not failure of RH. Entirety and real coefficients are elementary paper observations, not separately formalized here.
+- Accepted scope: those six statements only. Dependency: pinned Mathlib v4.19.0 and Lean 4.19.0. No independent second kernel check performed.
+
+## FV-002-01 — submitted
+Five new declarations in IRHR/AnalyticBaseline.lean. CI and axiom audit pending. Study 002 establishes a classical half-strip reduction, not yet the converse to the full target. No RH proof claimed.
