@@ -1,5 +1,5 @@
 # Study 004 — Quantitative nonvanishing certificates
-Date: 2026-11-28. Status: PAPER-PROVED; CI pending. Elementary estimates; no novelty claim.
+Date: 2026-11-28. Status: FORMAL-VERIFIED at b4387593b2a4fb952cd1abb3f2595498e242bd2a. Elementary estimates; no novelty claim.
 
 ## Problem
 Study 003 established the exact target equivalence at 699c040c15fc0cade88086bf114a9c6b877b960a, run 46185175400. We now investigate a constructive sufficient mechanism for nonvanishing rather than another equivalent reformulation. The variables z, a, m are complex numbers. Interpret z as ζ(s), a as an explicit approximant, and m as an independently constructed approximate inverse (mollifier).
@@ -23,4 +23,4 @@ For Re(s)>1 the absolutely convergent Dirichlet series ζ(s)=Σ n^(-s) and the c
 Next batch: formalize the finite Dirichlet convolution cancellation with a truncated Möbius inverse, isolate the uncancelled boundary terms, then examine a rigorous ζ approximation valid in the half-strip (e.g. Euler summation) and assess the residual/error budget. The choice of mollifier must be independent of ζ(s)≠0. No claims that the strict inequality is achievable across the full half-strip.
 
 ## Verification
-IRHR/NonvanishingCertificate.lean: seven declarations, strict build and axiom reports pending. Only elementary norm properties and previously pinned mathematical environment used; no post-cutoff proof or derivatives consulted.
+IRHR/NonvanishingCertificate.lean: seven declarations, strict build and axiom audit passed at https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46185510559. Only elementary norm properties and previously pinned mathematical environment used; no post-cutoff proof or derivatives consulted.

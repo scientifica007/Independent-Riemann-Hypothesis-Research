@@ -6,7 +6,8 @@
 | IRHR-001 | Reflection symmetry alone does not force critical-strip zeros to lie on the critical line, even for a nonzero polynomial | FORMAL-VERIFIED (stated six declarations only) | FV-001-03; Study 001 |
 | IRHR-002 | Audit target equivalence, functional equation and analytic restrictions in pinned Mathlib | FORMAL-VERIFIED | FV-002-01 |
 | IRHR-003 | Exact RH equivalent to right half-strip nonvanishing | FORMAL-VERIFIED | FV-003-01 |
-| IRHR-004 | Quantitative approximate-inverse nonvanishing certificates and sharp threshold obstruction | PAPER-PROVED; formal pending | Study 004; IRHR/NonvanishingCertificate.lean |
+| IRHR-004 | Quantitative approximate-inverse nonvanishing certificates and sharp threshold obstruction | FORMAL-VERIFIED | FV-004-01 |
+| IRHR-005 | Exact finite Möbius convolution and truncation boundary decomposition | PAPER-PROVED; formal pending | Study 005; IRHR/FiniteConvolution.lean |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -40,5 +41,10 @@ Verification evidence is recorded below. A pending study cannot be used as a ver
 - Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46185175400 ; success.
 - All sixteen declarations report only propext, Classical.choice, Quot.sound; strict build and allowlist passed. Reviewed five new declarations, including treatment of totalized Gamma and zeta pole conventions. Exact target equivalence established, no proof of either side. No independent second kernel check.
 
-## FV-004-01 — submitted
-Seven new declarations in IRHR/NonvanishingCertificate.lean. CI and audit pending. No global residual bound established; no RH proof claimed.
+## FV-004-01 — PASS — 2026-11-28
+- Exact commit: b4387593b2a4fb952cd1abb3f2595498e242bd2a
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46185510559 ; success.
+- All 23 declarations report only propext, Classical.choice, Quot.sound. Strict build and allowlist passed. Reviewed seven new statements: pointwise sufficient criterion and sharp boundary example; no uniform residual estimate or RH proof. No independent second kernel check.
+
+## FV-005-01 — submitted
+Seven new declarations in IRHR/FiniteConvolution.lean. CI and audit pending. Finite identity only, no analytic continuation/error bound established.

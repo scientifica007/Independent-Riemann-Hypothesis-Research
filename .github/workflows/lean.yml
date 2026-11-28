@@ -31,6 +31,7 @@ jobs:
           lake env lean -DwarningAsError=true IRHR/AnalyticBaseline.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/ExactTarget.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/NonvanishingCertificate.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/FiniteConvolution.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -43,7 +44,10 @@ jobs:
                       "target_iff_strip", "target_iff_right_zero_free",
                       "inverse_residual_nonzero", "residual_lower_bound", "residual_approx_bound",
                       "approx_inverse_lower_bound", "zeta_nonzero_of_certificate",
-                      "zero_saturates_exact_inverse", "strict_threshold_necessary"}
+                      "zero_saturates_exact_inverse", "strict_threshold_necessary",
+                      "moebius_divisor_cancellation", "cut_coefficient_low", "cut_coefficient_high",
+                      "finite_product_grouped", "finite_product_residual", "dirichlet_weight_mul",
+                      "finite_dirichlet_residual"}
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name in expected:
               m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)
