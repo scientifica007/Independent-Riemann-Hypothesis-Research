@@ -22,3 +22,6 @@ PAPER-PROVED; FV-010-01 pending. For fixed m, C_N=|1-A_N m|+E_N|m| bounds the tr
 
 ## I-010 — direction versus magnitude (2026-11-28)
 PAPER-PROVED; FV-010-02 pending. The disk |1-w|<1 corresponds to |w|²<2 Re(w), whereas its union under inverse positive rescalings is precisely Re(w)>0. Positive scaling removes magnitude obstruction but cannot alter the sign of the real projection. Generic witness w=3 distinguishes the two regions. The resulting directional Möbius target is sufficient for RH but not known equivalent or universally true. Elementary geometry, novelty unassessed. [Study 010](../studies/010-certificate-attainability.md).
+
+## I-011 — a sign-preserving transform of the partial sums
+PAPER-PROVED; FV-010-03 pending. Nonnegative decreasing weights preserve nonpositivity of every prefix (Abel summation). For Möbius projections the power weight n^(-d) corresponds to a real argument shift. Positivity of Re(ζ(s)/ζ(s+d)) when Re(s+d)>1 forces a positive unshifted prefix. This gives an analytic test of the directional obstruction without assuming unshifted inverse convergence. It is one-way and conditional; positivity of the ratio already implies nonvanishing. Classical tools, novelty unassessed. [Study 010](../studies/010-certificate-attainability.md).

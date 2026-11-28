@@ -97,3 +97,17 @@ Part A accepted at f1a24167d6ef2bb58fecf1105ed55764d2b3d95b, [run 46196373236](h
 | target_of_moebius_positive_direction | target_iff_right_zero_free; universal directional hypothesis OPEN |
 
 The sufficient implication to Target only needs positive real projection; neither the scaled certificate equivalence nor the geometric counterexample is necessary in that proof. These are explanatory and constructive-certificate branches, not claims of a complete RH proof.
+
+## FV-010-02 acceptance and FV-010-03 candidate
+Part B accepted at ab0dc04d3fc58b07f46ebca23cea1ef0111ef70b, [run 46196936635](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46196936635). Direct named project prerequisites of Part C (pending):
+| Declaration | Direct named references / imported tools |
+|---|---|
+| weighted_prefix_le_last | finite sum successor; antitone weights and nonpositive prefixes |
+| weighted_prefix_nonpos | weighted_prefix_le_last; nonnegative weights |
+| positive_damped_sum_has_positive_prefix | weighted_prefix_nonpos; limit preserves nonpositivity |
+| moebius_projection_prefix | finite_zeta_succ; real-part additivity |
+| dirichlet_weight_real_shift | Complex.cpow_add, Complex.ofReal_cpow; n≥1 |
+| finite_moebius_tendsto_reciprocal | finite_zeta_eq_range, zeta_nonzero_closed_right; pinned ArithmeticFunction.LSeriesSummable_moebius_iff, LSeries_zeta_mul_Lseries_moebius, LSeries_zeta_eq_riemannZeta; Re(s)>1 only |
+| shifted_ratio_positive_implies_moebius_direction | positive_damped_sum_has_positive_prefix, moebius_projection_prefix, dirichlet_weight_real_shift, finite_moebius_tendsto_reciprocal; d≥0 and Re(s+d)>1 and positive ratio |
+
+The shift criterion is conditional; no edge establishes the universal directional hypothesis. The proof uses nonvanishing only in the classical half-plane Re(s+d)>1. Complete proof-term extraction remains outstanding.

@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Part A FORMAL-VERIFIED; Part B PAPER-PROVED; FV-010-02 pending | FV-010-01; Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED; FV-010-03 pending | FV-010-01; FV-010-02; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -196,3 +196,10 @@ Six declarations for generic certificate-score convergence and equivalence, exac
 
 ## FV-010-02 — submitted
 Study 010 Part B: seven declarations concerning residual disk geometry, positive real scaling, a generic strictness counterexample, scaled Euler certificate feasibility and a sufficient directional RH criterion. 73 of 80 declarations accepted; strict CI pending. Universal positive-direction property of Möbius partial sums remains OPEN. No RH or novelty claim.
+
+## FV-010-02 — PASS — 2026-11-28
+- Exact commit: ab0dc04d3fc58b07f46ebca23cea1ef0111ef70b; [run 46196936635](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46196936635), job 141140178551.
+- Reviewed raw log: exact checkout, strict build success, final allowlist success. All 80 distinct reports match the expected set, no unexpected logical axioms. Seven Part B statements audited and accepted. No universal directional assertion established; no independent second kernel check.
+
+## FV-010-03 — submitted
+Study 010 Part C: seven declarations for decreasing nonnegative weights preserving nonpositive partial sums, the positive damped-sum test, Möbius projection and real shifts, absolute-convergence reciprocal, and the shifted-ratio sufficient condition. 80 of 87 accepted; strict CI pending. No assertion of Möbius series convergence in the critical strip. Universal positivity of shifted ratios or other directional mechanism remains OPEN.

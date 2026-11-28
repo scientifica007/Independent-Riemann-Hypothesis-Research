@@ -12,3 +12,4 @@ import IRHR.EulerRightHalfPlane
 import IRHR.EulerIdentification
 import IRHR.CertificateAttainability
 import IRHR.ResidualGeometry
+import IRHR.MoebiusDamping

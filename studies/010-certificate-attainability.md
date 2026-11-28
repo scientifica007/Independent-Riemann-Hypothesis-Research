@@ -1,5 +1,5 @@
-# Study 010 — Attainability of the corrected Möbius certificate (Parts A–B)
-Date: 2026-11-28. Status: Part A FORMAL-VERIFIED; Part B PAPER-PROVED, FV-010-02 pending.
+# Study 010 — Attainability of the corrected Möbius certificate (Parts A–C)
+Date: 2026-11-28. Status: Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-010-03 pending.
 
 ## Question and motivation
 Study 009 closes the analytic approximation bound at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations accepted. The remaining route requires a strict corrected residual certificate. Can increasing the approximation cutoff N rescue any fixed Möbius cutoff M? Distinguish error control from inverse construction; do not assume the inverse series converges in the critical strip.
@@ -56,3 +56,28 @@ Formal declarations in IRHR/ResidualGeometry.lean:
 - target_of_moebius_positive_direction
 
 Sources: accepted IRHR results and pinned pre-cutoff Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b, [Complex/Basic](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Data/Complex/Basic.lean), [Complex/Norm](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Data/Complex/Norm.lean). Elementary algebra; originality unassessed. Next: investigate the real projections Re(ζ(s)M_M(s)), especially restrictions on their signs across M. Consider positive combinations or arithmetic cancellation only with explicit hypotheses; no assumption of reciprocal convergence.
+
+## FV-010-02 acceptance
+Exact commit ab0dc04d3fc58b07f46ebca23cea1ef0111ef70b; [run 46196936635](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46196936635). All 80 declarations passed strict CI and logical audit. Part B FORMAL-VERIFIED.
+
+## Part C — Abel damping and a shifted-ratio sign test (FV-010-03)
+Status: PAPER-PROVED; formal submission pending.
+
+For real sequences a_i,b_i indexed from zero, put S_k=Σ_{i<k} a_i. Suppose S_k≤0 for every k and b_i is nonnegative and nonincreasing. Discrete summation by parts gives
+Σ_{i=0}^n a_i b_i = b_n S_{n+1} + Σ_{i=0}^{n-1} (b_i-b_{i+1}) S_{i+1} ≤ b_n S_{n+1} ≤0.
+The formal proof establishes the first inequality by induction rather than introducing the entire identity. If the weighted sums converge to v>0, the assumption that all S_k≤0 is contradicted, so some positive-length prefix has positive sum. Only convergence of the weighted sums is required.
+
+Apply to a_i=Re(ζ(s) μ(i+1)(i+1)^(-s)), b_i=(i+1)^(-d) with d≥0. The prefix is P_M(s)=Re(ζ(s)M_M(s)). Since positive real bases satisfy n^(-(s+d))=n^(-s)n^(-d), the weighted prefix is Re(ζ(s)M_M(s+d)). For Re(s+d)>1, the classical absolute-convergence identity gives M_M(s+d)→1/ζ(s+d). Hence the weighted prefix tends to Re(ζ(s)/ζ(s+d)). Consequently if d≥0, Re(s+d)>1 and Re(ζ(s)/ζ(s+d))>0, there exists M≥1 with P_M(s)>0. The unshifted series is never presumed convergent.
+
+This is a one-way sufficient condition for directional feasibility, not a necessary condition, not a proof that every point has a suitable shift, and not an independent nonvanishing proof based on the ratio alone (its positivity itself implies ζ(s)≠0). The motivation is to relate the sign obstruction to a family of absolutely convergent transforms, a potential way to exploit arithmetic and analytic structure. In particular the pole at 1 and possible zeros along a horizontal ray prevent simply taking d→0 in the absolute-convergence argument. Investigate the limits of this route before relying on it; analytic continuation of a transform is not convergence of its series. No numerical experiment or originality claim.
+
+Formal declarations in IRHR/MoebiusDamping.lean:
+- weighted_prefix_le_last
+- weighted_prefix_nonpos
+- positive_damped_sum_has_positive_prefix
+- moebius_projection_prefix
+- dirichlet_weight_real_shift
+- finite_moebius_tendsto_reciprocal
+- shifted_ratio_positive_implies_moebius_direction
+
+Pinned pre-cutoff Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b sources: [LSeries/Dirichlet](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/NumberTheory/LSeries/Dirichlet.lean), [LSeries/Basic](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/NumberTheory/LSeries/Basic.lean), [Pow/Complex](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean), [Pow/Real](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean). Classical partial summation and reciprocal identity; no new dependency version or post-cutoff material.
