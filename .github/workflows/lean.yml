@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -16,9 +16,12 @@ jobs:
           if grep -nE '\b(sorry|admit|axiom)\b' IRHR.lean IRHR/*.lean; then
             exit 1
           fi
-      - uses: leanprover/lean-action@v1
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:
           use-mathlib-cache: true
+          build: false
+          test: false
+          lint: false
       - name: Strict build and print axiom dependencies
         shell: bash
         run: |

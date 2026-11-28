@@ -14,7 +14,6 @@ Started 2026-11-28. Objective: independently investigate the Riemann hypothesis,
 
 Install elan, then use the pinned Lean/mathlib v4.19.0 environment:
 ```sh
-lake update
 lake exe cache get
 lake build
 lake env lean -DwarningAsError=true IRHR/Foundations.lean
