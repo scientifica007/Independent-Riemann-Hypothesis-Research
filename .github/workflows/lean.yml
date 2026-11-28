@@ -43,6 +43,7 @@ jobs:
           lake env lean -DwarningAsError=true IRHR/ResidualGeometry.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/MoebiusDamping.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/ShiftRatioObstruction.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/InverseScoreOptimality.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -72,7 +73,8 @@ jobs:
                       "euler_certificate_score_limit", "euler_certificate_score_iff", "moebius_certificate_score_eq", "verified_corrected_moebius_certificate", "fixed_moebius_certificate_iff", "target_of_moebius_exact_residual",
                       "residual_square_identity", "residual_disk_iff", "positive_scaled_residual_iff", "positive_scale_exists_iff", "unscaled_magnitude_obstruction", "scaled_euler_certificate_iff", "target_of_moebius_positive_direction",
                       "weighted_prefix_le_last", "weighted_prefix_nonpos", "positive_damped_sum_has_positive_prefix", "moebius_projection_prefix", "dirichlet_weight_real_shift", "finite_moebius_tendsto_reciprocal", "shifted_ratio_positive_implies_moebius_direction",
-                      "real_dirichlet_weight", "finite_zeta_real_coordinates", "riemann_zeta_real_right_positive", "riemann_zeta_real_half_strip_negative_re", "real_half_strip_shift_ratio_negative", "rpow_neg_two_thirds_lower", "moebius_three_real_negative", "shift_ratio_test_not_necessary"}
+                      "real_dirichlet_weight", "finite_zeta_real_coordinates", "riemann_zeta_real_right_positive", "riemann_zeta_real_half_strip_negative_re", "real_half_strip_shift_ratio_negative", "rpow_neg_two_thirds_lower", "moebius_three_real_negative", "shift_ratio_test_not_necessary",
+                      "inverse_score_at_reciprocal", "inverse_score_large_error", "inverse_score_small_error_optimal", "inverse_score_exists_iff", "adaptive_euler_disk_iff"}
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name in expected:
               m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)

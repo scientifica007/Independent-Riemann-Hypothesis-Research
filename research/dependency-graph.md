@@ -142,3 +142,11 @@ FV-010-08: all eight proposed reports clean, strict lint rejected the final rewr
 ## FV-010-09 acceptance
 Exact verified commit 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e; [run 46200177488](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46200177488), job 141150374788. Strict build and explicit warningAsError audit passed. Independent log parsing matched 95 expected names to 95 unique names (190 reports including build and explicit audit), with zero missing, unexpected or disallowed reports. All eight new statements reviewed against Study 010 Part D; direct named project references inspected, with no RH or critical-strip inverse convergence premise. Pinned Lean 4.19.0 and Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b unchanged. Runner emitted an actions/checkout Node.js 20 deprecation notice, not a Lean warning. Complete proof-term dependency extraction is not claimed.
 The eight named source dependencies in the Part D table are now accepted; no new mathematical premise or dependency edge was introduced by the lint correction.
+
+## FV-011-01 candidate (named source references, not extracted proof-term graph)
+- inverse_score_at_reciprocal: norm_inv, inverse cancellation.
+- inverse_score_large_error: residual_lower_bound.
+- inverse_score_small_error_optimal: residual_lower_bound, nonnegative scalar multiplication of inequalities.
+- inverse_score_exists_iff: inverse_score_large_error, inverse_score_at_reciprocal.
+- adaptive_euler_disk_iff: inverse_score_exists_iff, euler_budget_nonneg, euler_certificate_score_iff, inverse_residual_nonzero.
+All new edges pending strict CI and statement audit. No RH assumption; nonvanishing is a hypothesis only for the reverse implication of the equivalence.

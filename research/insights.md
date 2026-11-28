@@ -30,3 +30,6 @@ PAPER-PROVED; FV-010-03 pending. Nonnegative decreasing weights preserve nonposi
 FORMAL-VERIFIED, FV-010-09. The Euler bound at N=1 gives Re ζ(x)≤2-1/(1-x)<0 on (1/2,1), whereas ζ(x+d)≥1 is real when x+d>1. Thus all admissible shifted ratios have negative real part. At x=2/3, M=3, the Möbius sum is negative by rational cube comparisons, so the directional criterion succeeds. The shifted-ratio test is genuinely insufficient as a universal mechanism. The result follows from classical estimates; novelty unassessed. [Study 010 Part D](../studies/010-certificate-attainability.md).
 
 I-012 acceptance: [FV-010-09](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46200177488), exact commit 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e. The real-axis obstruction and the explicit witness are formally accepted; novelty unassessed.
+
+## I-013 — exact unrestricted inverse-score optimization
+PAPER-PROVED, FV-011-01 pending. For e>=0 the best possible score at a!=0 is min(1,e/|a|), with m=0 or m=1/a attaining the two regimes. At a=0 the minimum is 1. Hence strict feasibility is exactly exclusion of zero from the known error disk. This is a diagnostic consequence of elementary inequalities, not a novelty or RH claim.

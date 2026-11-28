@@ -13,6 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Part A PAPER-PROVED; FV-011-01 pending | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -258,3 +259,6 @@ Replace the unnecessary sequence-focus operator with two sequential tactic lines
 ## FV-010-09 — FORMAL-VERIFIED — 2026-11-29 (Algeria)
 Exact verified commit 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e; [run 46200177488](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46200177488), job 141150374788. Strict build and explicit warningAsError audit passed. Independent log parsing matched 95 expected names to 95 unique names (190 reports including build and explicit audit), with zero missing, unexpected or disallowed reports. All eight new statements reviewed against Study 010 Part D; direct named project references inspected, with no RH or critical-strip inverse convergence premise. Pinned Lean 4.19.0 and Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b unchanged. Runner emitted an actions/checkout Node.js 20 deprecation notice, not a Lean warning. Complete proof-term dependency extraction is not claimed.
 95/95 declarations accepted; Part D and F-009 formally established. RH and the universal unshifted Möbius directional condition remain OPEN.
+
+## FV-011-01 — submission (2026-11-29)
+Five candidate declarations in InverseScoreOptimality.lean: inverse_score_at_reciprocal, inverse_score_large_error, inverse_score_small_error_optimal, inverse_score_exists_iff, adaptive_euler_disk_iff. Strict gate expanded to 100 names, all 95 accepted names retained. No dependency pin or allowlist change. 95 accepted, five pending. RH remains OPEN. [Study 011](../studies/011-inverse-score-optimality.md).
