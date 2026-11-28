@@ -64,3 +64,6 @@ Part C accepted at c03b7926343e75d3cd9d5856554183b6d4a8d43c, [run 46198166647](h
 A lower bound on all sufficiently late real partial sums yields a lower bound on their limit; in the pinned library this is ge_of_tendsto. For the witness x=2/3, the real fraction cast and the complex fraction are propositionally equal by Complex.ofReal_div; the rewrite pattern requires an explicit bridge. The corrected proof uses the real-cast form of the three weights, leaving the rational cube comparison intact. See the register. No new mathematical result accepted yet.
 
 FV-010-07 makes that bridge a proved equality, rather than assuming definitional equality. No mathematical statement changed.
+
+## Part D technical clarification (FV-010-08)
+A type ascription to ℂ is not the same as explicitly applying the embedding from ℝ to ℂ during elaboration of overloaded arithmetic. The former propagated a complex expected type into a real-power expression in FV-010-06/07. The revised proof uses Complex.ofReal with its real argument fixed by the function signature, then the previously clean real_dirichlet_weight lemma. This is a technical correction, not new mathematics.

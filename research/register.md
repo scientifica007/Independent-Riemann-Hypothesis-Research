@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 failed; FV-010-07 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-07; Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 failed; FV-010-06/07 failed; FV-010-08 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-08; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -236,3 +236,12 @@ Eight declarations for real-axis zeta bounds and an explicit counterexample to n
 - FV-010-06 commit 6d6b8590bbda9b4b207ccfe54736e0cbb016a582, [run 46199304267](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199304267), was in progress at last observation; no outcome claimed.
 - Preflight review identified an unnecessary reliance on definitional equality of real-cast division and complex division. Replace that change with a proved equality hcast using Complex.ofReal_div, and specialize the real weight lemma via an explicit local hw at the complex fraction.
 - This is a proof-script refinement, not an observed additional CI failure. Preserve all eight statements and all 95 expected declarations. FV-010-07 pending.
+
+## FV-010-06 and FV-010-07 — FAIL
+- FV-010-06 exact commit 6d6b8590bbda9b4b207ccfe54736e0cbb016a582, [run 46199304267](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199304267), job 141147682164: line 119 and 120, HPow ℂ ℝ synthesis failures in the explicitly cast real-power terms of the finite Möbius witness.
+- FV-010-07 exact commit a668afd41d1356ea10d83ac2760ec2d7e455b789, [run 46199354589](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199354589), job 141147844982: line 120, HPow ℂ ℝ synthesis failure in local hw, with subsequent unsolved goals at lines 120 and 103. The explicit fraction identity hcast itself succeeded.
+- Both raw logs reviewed. Both corrected the limit lower-bound proof: six of eight new reports contain only allowed axioms, including real_half_strip_shift_ratio_negative. moebius_three_real_negative and its dependent shift_ratio_test_not_necessary printed sorryAx due to error recovery. Strict build failed; final allowlist not reached. All eight remain pending; 87 previously accepted.
+- Classification: technical elaboration of overloaded power/coercion, not a mathematical counterexample.
+
+## FV-010-08 — corrective submission
+Use the explicit function Complex.ofReal on a real-power argument, rather than an outer type ascription to ℂ which propagates an unwanted expected type into the power expression. Keep the proved fraction cast hcast and specialize the already clean real_dirichlet_weight theorem directly with exact. Simplify only after rewriting the three terms. All eight theorem statements and 95-declaration audit unchanged. No downstream research until acceptance.

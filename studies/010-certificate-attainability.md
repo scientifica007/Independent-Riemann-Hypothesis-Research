@@ -1,5 +1,5 @@
 # Study 010 — Attainability of the corrected Möbius certificate (Parts A–D)
-Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 failed, FV-010-07 pending.
+Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 failed, FV-010-06/07 failed, FV-010-08 pending.
 
 ## Question and motivation
 Study 009 closes the analytic approximation bound at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations accepted. The remaining route requires a strict corrected residual certificate. Can increasing the approximation cutoff N rescue any fixed Möbius cutoff M? Distinguish error control from inverse construction; do not assume the inverse series converges in the critical strip.
@@ -116,3 +116,6 @@ Sources: accepted Euler estimate and finite zeta convergence; exact pinned class
 
 ### FV-010-07 preflight refinement
 Use a proved cast identity rather than relying on definitional equality of real and complex division. FV-010-06 was still running at the last observation; no failure inferred. All statements unchanged.
+
+## FV-010-06/07 incidents and FV-010-08 correction
+Both runs failed on HPow ℂ ℝ synthesis, not the limit bound (now clean). See [FV-010-06](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199304267) and [FV-010-07](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199354589). Six new declarations printed clean reports, without separate acceptance. The explicit Complex.ofReal function fixes the real argument type before applying the embedding. The witness and all hypotheses remain unchanged. See register for evidence.
