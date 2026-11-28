@@ -11,7 +11,7 @@
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
-| IRHR-009 | Analytic identification of the Euler limit, Part A | PAPER-PROVED; formal pending | FV-009-01; Study 009 |
+| IRHR-009 | Analytic identification of the Euler limit | Part A FORMAL-VERIFIED; Part B PAPER-PROVED; CI pending | FV-009-01; FV-009-02; Study 009 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -123,3 +123,11 @@ Eight new declarations in IRHR/EulerConvergence.lean. Exact increment, finite bu
 
 ## FV-009-01 — submitted
 Study 009 Part A: six declarations for the domain, chosen limit, uniqueness, uniform majorant, uniform and locally uniform convergence. CI pending; 47 accepted of 53 submitted. Holomorphicity and identification with zeta remain OPEN. One atomic commit for code, documentation, module import and strict gate expansion.
+
+## FV-009-01 — PASS — 2026-11-28
+- Exact commit: 9b99b4f3d2e0b218566b311bfb5a9df4dc1baf00
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46192266329 ; job 141125533324; success.
+- Raw log reviewed: exact checkout, strict build success and final allowlist success. All 53 distinct declarations reported only propext, Classical.choice, Quot.sound. Six new declarations accepted after statement review. Uniform convergence is on bounded subsets separated from Re(s)=0, with local uniform convergence throughout D; no assertion of global uniform convergence or equality to zeta. No independent second kernel check.
+
+## FV-009-02 — submitted
+Study 009 Part B: five new declarations for holomorphicity of the finite sum, correction, corrected approximation and its limit. Eventual holomorphicity for N≥1 suffices for the locally uniform limit theorem. 53 of 58 submitted declarations accepted; CI pending. Agreement with zeta on Re(s)>1 and the connected-domain identity remain OPEN. No RH assumption.

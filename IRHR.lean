@@ -7,3 +7,4 @@ import IRHR.EulerApproximation
 import IRHR.EulerCellError
 import IRHR.EulerConvergence
 import IRHR.EulerLimit
+import IRHR.EulerHolomorphic

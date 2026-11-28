@@ -1,5 +1,5 @@
-# Study 009 — Analytic identification of the Euler limit (Part A)
-Date: 2026-11-28. Status: PAPER-PROVED; FV-009-01 submitted, formal verification pending.
+# Study 009 — Analytic identification of the Euler limit (Parts A and B)
+Date: 2026-11-28. Status: Part A FORMAL-VERIFIED; Part B PAPER-PROVED, FV-009-02 pending.
 
 ## Question and dependency
 Construct a single function L on D = {s : ℂ | Re(s)>0 and s≠1}, identify its local uniform limit property and prepare the analytic continuation argument. Dependency: Study 008, formally accepted at 58c12c347b7839878ad8681dfc44376e75b34742 (run 46190913149). No RH hypothesis or full Euler estimate for zeta is used.
@@ -22,10 +22,31 @@ For any x in D take δ=Re(x)/2 and R=|x|+1. The open neighborhood t = D ∩ {Re(
 - euler_uniform_budget
 - corrected_approx_uniform_on
 - corrected_approx_locally_uniform
-Six declarations submitted in IRHR/EulerLimit.lean, not yet accepted.
+Six declarations in IRHR/EulerLimit.lean accepted by FV-009-01.
 
 ## Sources and independence
 Pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b: [Pow/Asymptotics](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean), [Pow/Real](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean), [MetricSpace/Pseudo/Basic](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Topology/MetricSpace/Pseudo/Basic.lean), [Topology/Order/OrderClosed](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Topology/Order/OrderClosed.lean). These are classical limit and continuity tools, pre-cutoff. No claimed modern proof or derivatives consulted.
 
 ## Remaining work
 After acceptance, prove differentiability of A_N for N≥1 on D and use the pinned locally uniform limit theorem (eventual differentiability suffices), establish agreement with zeta for Re(s)>1, and apply the identity theorem on connected D. The equality L=ζ and the full Euler estimate remain OPEN in Lean. Neither RH nor a new nonvanishing bound is claimed.
+
+## FV-009-01 acceptance
+Exact commit 9b99b4f3d2e0b218566b311bfb5a9df4dc1baf00; [run 46192266329](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46192266329). All 53 declarations passed strict build and the logical allowlist. Part A is FORMAL-VERIFIED.
+
+## Part B — Holomorphicity (FV-009-02)
+Status: PAPER-PROVED; submitted for CI.
+
+For n≥1, the map s ↦ n^{-s} = exp(-s log n) is entire, hence the finite sum Z_N is entire (also for the empty sum). For N≥1, s ↦ N^{1-s} is entire and s ↦ s-1 is entire and nonzero at every s≠1. Their quotient is holomorphic away from 1. Therefore A_N is holomorphic on D for every N≥1.
+
+By Part A, A_N converges locally uniformly to L on the open set D. The sequence is eventually holomorphic there because N≥1 eventually at atTop. The classical locally uniform limit theorem for holomorphic functions implies L is holomorphic on D.
+
+Submitted declarations in IRHR/EulerHolomorphic.lean:
+- dirichlet_weight_differentiable
+- finite_zeta_differentiable
+- euler_correction_differentiable_at
+- corrected_approx_holomorphic
+- euler_limit_holomorphic
+
+Sources (exact pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b): [Pow/Deriv](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean) (const_cpow differentiation), [FDeriv/Add](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Calculus/FDeriv/Add.lean) (finite sum), [Complex/LocallyUniformLimit](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Complex/LocallyUniformLimit.lean) (TendstoLocallyUniformlyOn.differentiableOn). Only classical pre-cutoff material consulted.
+
+Remaining: prove agreement with the ordinary Dirichlet series for Re(s)>1 and apply the identity theorem on D after establishing connectedness. Equality L=ζ and the full Euler estimate still OPEN in Lean. No claim at s=1 or Re(s)≤0.
