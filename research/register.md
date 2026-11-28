@@ -5,7 +5,8 @@
 | IRHR-000 | Research charter and Lean baseline | CI-PASS | FV-001-03 |
 | IRHR-001 | Reflection symmetry alone does not force critical-strip zeros to lie on the critical line, even for a nonzero polynomial | FORMAL-VERIFIED (stated six declarations only) | FV-001-03; Study 001 |
 | IRHR-002 | Audit target equivalence, functional equation and analytic restrictions in pinned Mathlib | FORMAL-VERIFIED | FV-002-01 |
-| IRHR-003 | Exact RH equivalent to right half-strip nonvanishing | PAPER-PROVED; formal pending | Study 003; IRHR/ExactTarget.lean |
+| IRHR-003 | Exact RH equivalent to right half-strip nonvanishing | FORMAL-VERIFIED | FV-003-01 |
+| IRHR-004 | Quantitative approximate-inverse nonvanishing certificates and sharp threshold obstruction | PAPER-PROVED; formal pending | Study 004; IRHR/NonvanishingCertificate.lean |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -34,5 +35,10 @@ Verification evidence is recorded below. A pending study cannot be used as a ver
 - Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46184893963 ; job 141102483453; success.
 - All eleven declarations report only propext, Classical.choice, Quot.sound; strict build and allowlist passed. Reviewed five new statements: two classical imported facts, reflection of strip zeros, half-strip equivalence, and target implies strip. No proof of RH or converse to full target asserted. Dependencies from pinned pre-cutoff Mathlib. No independent second kernel check.
 
-## FV-003-01 — submitted
-Five new declarations: gamma_factor_nonzero, nontrivial_zero_in_strip, strip_implies_target, target_iff_strip, target_iff_right_zero_free. CI and audit pending.
+## FV-003-01 — PASS — 2026-11-28
+- Exact commit: 699c040c15fc0cade88086bf114a9c6b877b960a
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46185175400 ; success.
+- All sixteen declarations report only propext, Classical.choice, Quot.sound; strict build and allowlist passed. Reviewed five new declarations, including treatment of totalized Gamma and zeta pole conventions. Exact target equivalence established, no proof of either side. No independent second kernel check.
+
+## FV-004-01 — submitted
+Seven new declarations in IRHR/NonvanishingCertificate.lean. CI and audit pending. No global residual bound established; no RH proof claimed.

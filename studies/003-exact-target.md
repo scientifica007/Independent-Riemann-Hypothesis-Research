@@ -1,5 +1,5 @@
 # Study 003 — Exact target equivalence
-Date: 2026-11-28. Status: PAPER-PROVED; CI pending. Classical reduction, no novelty claim.
+Date: 2026-11-28. Status: FORMAL-VERIFIED at 699c040c15fc0cade88086bf114a9c6b877b960a. Classical reduction, no novelty claim.
 
 ## Dependencies
 Study 002 verified at ebcefd24f7498d742c6ea0e9d8b3b6068b9d7a69, run 46184893963. Pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b:
@@ -17,4 +17,4 @@ Suppose ζ(s)=0 and s is not a strictly negative even integer. Since ζ(0)=-1/2,
 By 003B, StripRH implies Target. The reverse implication and StripRH ↔ RightStripZeroFree are verified in Study 002. Thus Target ↔ RightStripZeroFree. This is a classical equivalence, not a proof that either side holds.
 
 ## Research gate
-IRHR/ExactTarget.lean contains five declarations and the axiom report. Await CI and audit. Once accepted, investigate specific nonvanishing mechanisms within 1/2<Re(s)<1, with explicit counterexamples to insufficient conditions. Avoid indefinite reformulations with no route to a new estimate.
+IRHR/ExactTarget.lean contains five declarations and the axiom report. CI and audit passed at https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46185175400. Once accepted, investigate specific nonvanishing mechanisms within 1/2<Re(s)<1, with explicit counterexamples to insufficient conditions. Avoid indefinite reformulations with no route to a new estimate.
