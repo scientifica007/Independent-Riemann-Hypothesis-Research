@@ -2,7 +2,7 @@
 
 Started 2026-11-28. Objective: independently investigate the Riemann hypothesis, without consulting the Alpöge–Claude proof or its derivatives.
 
-**Current status: RH not proved by this project.** Study 001's six formal declarations passed CI and axiom audit at b02592ef. Study 002 passed CI and axiom audit at ebcefd24. Study 003 passed CI and axiom audit at 699c040c. Study 004 passed CI and axiom audit at b4387593. Study 005 passed CI and axiom audit at dcdc815e. Study 006: five bridge declarations accepted at 6f596c1e; full Euler estimate remains open in Lean. Study 007: unit-cell error bound accepted at 6bf0e2f2. Study 008: finite budget and pointwise convergence submitted; CI pending.
+**Current status: RH not proved by this project.** Study 001's six formal declarations passed CI and axiom audit at b02592ef. Study 002 passed CI and axiom audit at ebcefd24. Study 003 passed CI and axiom audit at 699c040c. Study 004 passed CI and axiom audit at b4387593. Study 005 passed CI and axiom audit at dcdc815e. Study 006: five bridge declarations accepted at 6f596c1e; full Euler estimate remains open in Lean. Study 007: unit-cell error bound accepted at 6bf0e2f2. Study 008: FV-008-01 failed on a theorem namespace error; FV-008-02 correction pending strict CI and axiom audit. 39 of 47 submitted declarations formally accepted; analytic limit identification remains open.
 
 - [Research charter](research/charter.md)
 - [Research register](research/register.md)
