@@ -24,3 +24,6 @@ Both Part C failure logs are now audited in [register.md](register.md): two elab
 
 ## F-007 — fixed-multiplier rescue by approximation alone (2026-11-28)
 Classification: mathematical insufficiency, PAPER-PROVED in Study 010 Part A, pending FV-010-01. If |1-ζ(s)m|≥1, the verified approximation bound and residual_approx_bound imply C_N(s,m)≥1 for all N≥1. Thus increasing N alone cannot rescue that fixed m; a new multiplier or certificate is needed. No claim that any particular s in the critical strip lacks a suitable M, no counterexample to RH, and no rejection of the entire Möbius route. See [Study 010](../studies/010-certificate-attainability.md).
+
+## F-008 — magnitude alone or positive scaling of a wrong direction (2026-11-28)
+PAPER-PROVED; pending FV-010-02. Generic w=3 shows that positive real part does not alone imply the unscaled disk condition. If Re(w)≤0, no positive scale can satisfy the disk condition; this follows from positive_scaled_residual_iff and positive_scale_exists_iff. These are elementary geometric limitations, not counterexamples involving zeta or the actual Möbius family. No mathematical rejection of the scaled route. [Study 010](../studies/010-certificate-attainability.md).

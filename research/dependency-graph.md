@@ -83,3 +83,17 @@ All Part D proposed edges now have accepted statements at c252af2831af8af8f24375
 | target_of_moebius_exact_residual | target_iff_right_zero_free, inverse_residual_nonzero; universal residual hypothesis OPEN |
 
 No equivalence of the universal Möbius residual hypothesis with RH has been proved. The final sufficient implication uses the exact residual directly; the finite-certificate branch is useful for validation and feasibility analysis but is not an essential dependency of that implication.
+
+## FV-010-01 acceptance and FV-010-02 candidate
+Part A accepted at f1a24167d6ef2bb58fecf1105ed55764d2b3d95b, [run 46196373236](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46196373236). Direct named project dependencies of Part B (pending, not a complete proof-term graph):
+| Declaration | Direct project prerequisites / tools |
+|---|---|
+| residual_square_identity | Complex.sq_norm, normSq_apply; ring |
+| residual_disk_iff | residual_square_identity; square inequality |
+| positive_scaled_residual_iff | residual_disk_iff; normSq_mul, normSq_ofReal; a>0 |
+| positive_scale_exists_iff | positive_scaled_residual_iff; normSq_pos |
+| unscaled_magnitude_obstruction | residual_disk_iff, positive_scale_exists_iff |
+| scaled_euler_certificate_iff | euler_certificate_score_iff, positive_scale_exists_iff |
+| target_of_moebius_positive_direction | target_iff_right_zero_free; universal directional hypothesis OPEN |
+
+The sufficient implication to Target only needs positive real projection; neither the scaled certificate equivalence nor the geometric counterexample is necessary in that proof. These are explanatory and constructive-certificate branches, not claims of a complete RH proof.

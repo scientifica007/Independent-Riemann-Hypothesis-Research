@@ -19,3 +19,6 @@ Status: Part C formally verified at f0c53a6873456da87c67ed80ddcdecde940e30fd, [r
 
 ## I-009 — separate approximation from inverse quality (2026-11-28)
 PAPER-PROVED; FV-010-01 pending. For fixed m, C_N=|1-A_N m|+E_N|m| bounds the true residual from above for N≥1 and tends to that residual. Thus some C_N<1 iff the true residual is <1. This shows why shrinking E_N alone cannot rescue an unsuitable fixed Möbius sum. The insight follows from accepted classical estimates, not a claim of novelty. No universal existence of M, and no convergence assertion for m varying with N. [Study 010](../studies/010-certificate-attainability.md).
+
+## I-010 — direction versus magnitude (2026-11-28)
+PAPER-PROVED; FV-010-02 pending. The disk |1-w|<1 corresponds to |w|²<2 Re(w), whereas its union under inverse positive rescalings is precisely Re(w)>0. Positive scaling removes magnitude obstruction but cannot alter the sign of the real projection. Generic witness w=3 distinguishes the two regions. The resulting directional Möbius target is sufficient for RH but not known equivalent or universally true. Elementary geometry, novelty unassessed. [Study 010](../studies/010-certificate-attainability.md).

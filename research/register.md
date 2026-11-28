@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability of corrected Möbius certificates at fixed M | PAPER-PROVED; FV-010-01 pending | Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Part A FORMAL-VERIFIED; Part B PAPER-PROVED; FV-010-02 pending | FV-010-01; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -189,3 +189,10 @@ Study 009 Part D: four new declarations for preconnectedness of D, holomorphicit
 
 ## FV-010-01 — submitted
 Six declarations for generic certificate-score convergence and equivalence, exact Möbius specialization, discharge of the analytical error premise, fixed-M feasibility and sufficient RH target. 67 of 73 declarations accepted; strict CI pending. Universal existence of a suitable M in the right half-strip OPEN; no RH or novelty claim.
+
+## FV-010-01 — PASS — 2026-11-28
+- Exact commit: f1a24167d6ef2bb58fecf1105ed55764d2b3d95b; [run 46196373236](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46196373236), job 141138366525.
+- Reviewed raw log and exact checkout: strict build success, final allowlist success; all 73 distinct reports match the expected declaration set, no unexpected logical axioms. All six Part A statements audited and accepted. Fixed-multiplier certificate feasibility is verified, not the universal existence of a Möbius multiplier. No independent second kernel check.
+
+## FV-010-02 — submitted
+Study 010 Part B: seven declarations concerning residual disk geometry, positive real scaling, a generic strictness counterexample, scaled Euler certificate feasibility and a sufficient directional RH criterion. 73 of 80 declarations accepted; strict CI pending. Universal positive-direction property of Möbius partial sums remains OPEN. No RH or novelty claim.
