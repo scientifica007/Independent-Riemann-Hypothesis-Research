@@ -10,7 +10,7 @@
 | IRHR-005 | Exact finite Möbius convolution and truncation boundary decomposition | FORMAL-VERIFIED | FV-005-02 |
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
-| IRHR-008 | Finite Euler error budget and pointwise convergence | PAPER-PROVED; formal pending | Study 008; IRHR/EulerConvergence.lean |
+| IRHR-008 | Finite Euler error budget and pointwise convergence | PAPER-PROVED; FV-008-01 failed; correction pending verification | Study 008; IRHR/EulerConvergence.lean |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -100,3 +100,16 @@ Four new declarations in IRHR/EulerCellError.lean, including the actual unit-cel
 
 ## FV-008-01 — submitted
 Eight new declarations in IRHR/EulerConvergence.lean. Exact increment, finite budget and pointwise Cauchy limit with error; CI pending. Analytic identification with zeta is a separate outstanding obligation.
+
+## FV-008-01 — FAIL — 2026-11-28
+- Exact commit: 16dc44698ebdd7e536ff58af6c8e80f596e83e03
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46189915537 ; job 141118127682; conclusion failure.
+- Strict build failed in EulerConvergence.lean line 73: unknown constant 'Real.tendsto_rpow_neg_atTop'; the budget limit goal remained unsolved.
+- Five new declarations (finite_zeta_succ, corrected_step_identity, corrected_step_bound, corrected_finite_budget, euler_budget_nonneg) printed only allowed dependencies. The three remaining declarations (euler_budget_tendsto_zero, corrected_approx_cauchy, corrected_approx_limit_with_budget) reported sorryAx as a consequence of the elaboration error. The final allowlist gate was not reached. All eight remain unaccepted; 39 previously verified declarations remain accepted.
+- No explicit proof placeholder was introduced; no mathematical counterexample was observed.
+
+## FV-008-02 — corrective submission — 2026-11-28
+- Verified the exact upstream Mathlib source at c44e0c8ee63ca166450922a373c7409c5d26b00b: [Pow/Asymptotics.lean, lines 39–42](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean#L39-L42). The theorem tendsto_rpow_neg_atTop is in the root namespace, not Real.
+- Replace the incorrect qualified reference with _root_.tendsto_rpow_neg_atTop. Its hypotheses and conclusion match the required real-power limit exactly. All eight statements, the existing imports and the strict CI gate are unchanged.
+- No Study 009 dependency is accepted or submitted before a successful strict build and audit of all 47 declarations. Full analytic identification remains OPEN.
+- Documentation and source repair are committed sequentially; only the final source-repair commit is the FV-008-02 candidate. Intermediate documentation-only workflow runs are not acceptance evidence. Final CI result pending.
