@@ -43,7 +43,7 @@ theorem riemann_zeta_real_right_positive {x : ℝ} (hx : 1 < x) :
       (fun N => (finite_zeta_real_coordinates x N).1.symm)
   have him : (riemannZeta (x : ℂ)).im = 0 := tendsto_nhds_unique hi hzero
   have hre : 1 ≤ (riemannZeta (x : ℂ)).re := by
-    apply le_of_tendsto hr
+    apply ge_of_tendsto hr
     filter_upwards [eventually_ge_atTop (1 : ℕ)] with N hN
     exact (finite_zeta_real_coordinates x N).2 hN
   refine ⟨(riemannZeta (x : ℂ)).re, hre, ?_⟩
@@ -113,6 +113,15 @@ theorem moebius_three_real_negative :
   rw [he]
   simp [Finset.sum_insert, hmu2, hmu3, real_dirichlet_weight,
     Complex.ofReal_sub, sub_eq_add_neg, add_assoc]
+  change dirichletWeight ((2 / 3 : ℝ) : ℂ) 1 +
+      (-dirichletWeight ((2 / 3 : ℝ) : ℂ) 2 +
+        -dirichletWeight ((2 / 3 : ℝ) : ℂ) 3) =
+      1 + (-(((2 : ℝ) ^ (-(2 / 3 : ℝ))) : ℂ) +
+        -(((3 : ℝ) ^ (-(2 / 3 : ℝ))) : ℂ))
+  rw [real_dirichlet_weight (2 / 3 : ℝ) 1,
+    real_dirichlet_weight (2 / 3 : ℝ) 2,
+    real_dirichlet_weight (2 / 3 : ℝ) 3]
+  simp only [Nat.cast_one, Nat.cast_ofNat, Real.one_rpow, Complex.ofReal_one]
 
 theorem shift_ratio_test_not_necessary :
     ∃ s : ℂ, 1 / 2 < s.re ∧ s.re < 1 ∧ riemannZeta s ≠ 0 ∧

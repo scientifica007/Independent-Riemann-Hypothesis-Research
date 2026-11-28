@@ -1,5 +1,5 @@
 # Study 010 — Attainability of the corrected Möbius certificate (Parts A–D)
-Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 pending.
+Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 failed, FV-010-06 pending.
 
 ## Question and motivation
 Study 009 closes the analytic approximation bound at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations accepted. The remaining route requires a strict corrected residual certificate. Can increasing the approximation cutoff N rescue any fixed Möbius cutoff M? Distinguish error control from inverse construction; do not assume the inverse series converges in the critical strip.
@@ -110,3 +110,6 @@ Formal declarations in IRHR/ShiftRatioObstruction.lean:
 - shift_ratio_test_not_necessary
 
 Sources: accepted Euler estimate and finite zeta convergence; exact pinned classical Mathlib [Pow/Real](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean), [Complex/Norm](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Data/Complex/Norm.lean), [Complex/Basic](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Data/Complex/Basic.lean). No post-cutoff proof consulted.
+
+## Part D verification incident and correction (FV-010-06)
+[Run 46198896964](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198896964) failed on the orientation of the limit inequality and the normalization of the cast of 2/3 during the three-term Möbius calculation. Four declarations had clean reports but none of the eight is accepted separately. The revised proof uses the lower-bound limit lemma and explicitly restores the real cast before rewriting the three weights. No mathematical claim or witness changed. See register for exact evidence.

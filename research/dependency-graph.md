@@ -129,3 +129,6 @@ Part C accepted at c03b7926343e75d3cd9d5856554183b6d4a8d43c, [run 46198166647](h
 | shift_ratio_test_not_necessary | real_half_strip_shift_ratio_negative, riemann_zeta_real_half_strip_negative_re, moebius_three_real_negative |
 
 No RH or unproved inverse-series convergence is a premise. This is a mathematical limitation of a sufficient test; full proof-term dependency extraction remains outstanding.
+
+## FV-010-05 failure and FV-010-06 correction
+[Run 46198896964](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198896964) failed on two proof-script steps in Part D. The lower-bound limit argument now explicitly uses ge_of_tendsto; the three-term sum proof restores the real cast of 2/3 before using real_dirichlet_weight. All direct project references and proposed edges above remain unchanged and pending.

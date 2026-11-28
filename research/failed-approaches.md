@@ -30,3 +30,6 @@ PAPER-PROVED; pending FV-010-02. Generic w=3 shows that positive real part does 
 
 ## F-009 — universal coverage by positive horizontally shifted ratios
 Classification: explicit mathematical counterexample (PAPER-PROVED, FV-010-05 pending). For every real x∈(1/2,1), Re ζ(x)<0, while ζ(x+d)≥1 is real for x+d>1, so Re(ζ(x)/ζ(x+d))<0. At x=2/3, M=3, the directional criterion succeeds because both Re ζ(x) and the real Möbius sum are negative. Thus the Part C sufficient condition is not necessary for directional feasibility and cannot be universal. This rejects that strategy under the original shift domain, not RH or all weighted tests. [Study 010 Part D](../studies/010-certificate-attainability.md).
+
+## Technical follow-up on F-009
+FV-010-05 failed on two formal elaboration steps, not on the mathematical counterexample. See [register.md](register.md), [run 46198896964](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198896964). F-009 remains PAPER-PROVED; FV-010-06 correction pending.

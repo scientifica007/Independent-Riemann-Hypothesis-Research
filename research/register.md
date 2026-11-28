@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-05; Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 failed; FV-010-06 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-06; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -220,3 +220,14 @@ Study 010 Part C: seven declarations for decreasing nonnegative weights preservi
 
 ## FV-010-05 — submitted
 Eight declarations for real-axis zeta bounds and an explicit counterexample to necessity of the shifted-ratio sign test for Möbius directional feasibility. 87 of 95 declarations accepted; strict CI pending. The universal shifted-ratio test is rejected by a paper-proved real-axis obstruction, subject to formal acceptance. The broader directional condition and RH remain OPEN.
+
+## FV-010-05 — FAIL — 2026-11-28
+- Exact commit: 54a75e0b1d10c1d8613fb2cc4798d78ec656cd81; [run 46198896964](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198896964), job 141146343995.
+- Strict build failed in ShiftRatioObstruction.lean: line 46 used le_of_tendsto for the lower-bound goal 1≤Re ζ(x); its conclusion is an upper bound. Line 103 left a goal with dirichletWeight (2/3) after simp normalized the cast of the real fraction into complex division, preventing the real_dirichlet_weight rewrite.
+- Four of eight new declarations printed clean dependency reports (real_dirichlet_weight, finite_zeta_real_coordinates, riemann_zeta_real_half_strip_negative_re, rpow_neg_two_thirds_lower). The two directly failed declarations and their two dependent declarations printed sorryAx. Final allowlist not reached. All eight remain unaccepted; 87 prior declarations remain accepted.
+- Technical elaboration failures, no mathematical counterexample to the Part D argument.
+
+## FV-010-06 — corrective submission
+- Use ge_of_tendsto for the lower bound, checked against exact pinned [OrderClosed.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Topology/Order/OrderClosed.lean).
+- Restore the explicit real-to-complex cast in the finite three-term calculation using change, then rewrite each dirichletWeight separately and simplify the natural casts and 1^r. The actual witness s=2/3, M=3 and all strict inequalities remain unchanged.
+- No statement, assumption, import, dependency pin or audit change. 87 accepted, eight pending; no dependent research submitted before acceptance.
