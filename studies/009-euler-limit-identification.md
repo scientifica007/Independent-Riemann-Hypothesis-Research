@@ -1,5 +1,5 @@
-# Study 009 — Analytic identification of the Euler limit (Parts A and B)
-Date: 2026-11-28. Status: Part A FORMAL-VERIFIED; Part B PAPER-PROVED, FV-009-02 failed, FV-009-03 pending.
+# Study 009 — Analytic identification of the Euler limit (Parts A–C)
+Date: 2026-11-28. Status: Parts A and B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-009-04 pending.
 
 ## Question and dependency
 Construct a single function L on D = {s : ℂ | Re(s)>0 and s≠1}, identify its local uniform limit property and prepare the analytic continuation argument. Dependency: Study 008, formally accepted at 58c12c347b7839878ad8681dfc44376e75b34742 (run 46190913149). No RH hypothesis or full Euler estimate for zeta is used.
@@ -53,3 +53,24 @@ Remaining: prove agreement with the ordinary Dirichlet series for Re(s)>1 and ap
 
 ## FV-009-02 incident and FV-009-03 correction
 Commit fe9d1c3c638df89a6f58218bfe4402a6f6c6e063; [run 46192697956](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46192697956) failed on two uses of differentiableAt_const without its required explicit constant argument. Both occur in euler_correction_differentiable_at; the next two declarations inherit the failure. The repair uses a typed local proof of differentiability of the constant function 1, passed to both subtraction proofs. See pinned [FDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Calculus/FDeriv/Basic.lean) and [FDeriv/Add.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Calculus/FDeriv/Add.lean). Statements and verification gate unchanged. Part B awaits FV-009-03; no analytic identification submitted.
+
+## FV-009-03 acceptance
+Exact commit d37cae139f3fc5bf37dfc9e046ea9e943e2e7aeb; [run 46193016549](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46193016549). All 58 declarations passed strict build and logical allowlist. Part B is FORMAL-VERIFIED.
+
+## Part C — Identification on the absolute-convergence half-plane (FV-009-04)
+Status: PAPER-PROVED; submitted for CI.
+
+Let Re(s)>1. By the classical Dirichlet series identity, ζ(s)=Σ_{n≥1} n^{-s}; this series is absolutely convergent. Mathlib uses a series over natural numbers including zero with term 1/(n:ℂ)^s, whose n=0 term is zero in the totalized convention (s≠0). Our finite sums over Icc 1 N agree with sums over range (N+1) whenever the zero term is zero, by induction using finite_zeta_succ. Consequently Z_N(s) tends to ζ(s).
+
+For N≥1 the norm of the correction numerator N^{1-s} is N^{1-Re(s)}, which tends to zero since Re(s)>1. The denominator s-1 is fixed and nonzero, so the correction tends to zero. Therefore A_N(s)→ζ(s). Uniqueness of the pointwise limit on D gives L(s)=ζ(s) when Re(s)>1.
+
+Submitted declarations in IRHR/EulerRightHalfPlane.lean:
+- finite_zeta_eq_range
+- finite_zeta_tendsto_riemannZeta
+- euler_correction_tendsto_zero
+- corrected_approx_tendsto_riemannZeta_right
+- euler_limit_eq_zeta_right
+
+Sources: exact pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b, [RiemannZeta](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/NumberTheory/LSeries/RiemannZeta.lean), [PSeriesComplex](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/PSeriesComplex.lean), [InfiniteSum/NatInt](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean), [Pow/Asymptotics](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean), [Normed/Group/Continuity](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Normed/Group/Continuity.lean). Only classical pre-cutoff tools consulted.
+
+Remaining: prove D is connected (or preconnected), use holomorphic identity theorem to extend the equality throughout D, then transfer the verified budget to ζ. The full estimate remains OPEN in Lean; no nonvanishing or RH claim.

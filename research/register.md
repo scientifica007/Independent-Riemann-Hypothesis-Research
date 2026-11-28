@@ -11,7 +11,7 @@
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
-| IRHR-009 | Analytic identification of the Euler limit | Part A FORMAL-VERIFIED; Part B PAPER-PROVED; FV-009-02 failed; FV-009-03 pending | FV-009-01; FV-009-03; Study 009 |
+| IRHR-009 | Analytic identification of the Euler limit | Parts A and B FORMAL-VERIFIED; Part C PAPER-PROVED; CI pending | FV-009-01; FV-009-03; FV-009-04; Study 009 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -142,3 +142,11 @@ Study 009 Part B: five new declarations for holomorphicity of the finite sum, co
 ## FV-009-03 — corrective submission
 - Pinned [Mathlib FDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Calculus/FDeriv/Basic.lean) defines differentiableAt_const with explicit constant c. Supply (1 : ℂ) through a typed local proof hconst, then use hconst.sub and differentiableAt_id.sub hconst.
 - All theorem statements, imports, dependency pins, warnings-as-errors and 58-declaration allowlist gate unchanged. No downstream identification proof submitted before acceptance. CI pending.
+
+## FV-009-03 — PASS — 2026-11-28
+- Exact commit: d37cae139f3fc5bf37dfc9e046ea9e943e2e7aeb
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46193016549 ; job 141127888184; success.
+- Raw log reviewed: exact checkout, strict build success, final allowlist success. All 58 distinct declarations reported only propext, Classical.choice, Quot.sound. Five new declarations accepted after statement audit; L is holomorphic on D, not yet identified with zeta. No independent second kernel check.
+
+## FV-009-04 — submitted
+Study 009 Part C: five new declarations for reindexing finite sums, convergence to zeta for Re(s)>1, vanishing correction, corrected approximation convergence and equality of the chosen limit with zeta there. 58 of 63 submitted declarations accepted; strict CI pending. Connected-domain identity and full Euler estimate remain OPEN. No RH hypothesis.
