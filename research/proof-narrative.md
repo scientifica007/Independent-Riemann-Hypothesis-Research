@@ -80,3 +80,6 @@ Optimize over all multipliers instead of restricting immediately to Möbius sums
 
 Study 011 Part A accepted: Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.
 No proof of global nonvanishing follows from pointwise completeness.
+
+## Study 011 Part B — finite sieve as an arithmetic mechanism
+Delete multiples of p by matching each pk in the larger sum with k in the smaller one. The correction must also be transformed; its new coefficient is the retained density. The two error budgets match exactly after scaling, but adding their absolute values loses correlation. The next mathematical task is to exploit that correlation rather than assume the sieve makes zeta nonzero. FV-011-02 pending.

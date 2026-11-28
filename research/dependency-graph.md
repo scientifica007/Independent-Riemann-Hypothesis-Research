@@ -153,3 +153,14 @@ All new edges pending strict CI and statement audit. No RH assumption; nonvanish
 
 FV-011-01 accepted: Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.
 The five named source edges above are accepted; not a full extracted dependency graph.
+
+## FV-011-02 proposed named source dependencies
+- dilation_sum: finite sum reindexing and multiplicativity.
+- dilation_sieved_sum: dilation_sum and partition by divisibility.
+- dirichlet_weight_norm: norm of complex power of positive real.
+- dilation_error_budget: dirichlet_weight_norm and Real.mul_rpow.
+- dilation_euler_correction: positive-base power laws.
+- sieve_approx_identity: dilation_euler_correction, dilation_sieved_sum, dirichlet_weight_mul.
+- sieve_approx_error: riemann_zeta_euler_error_bound, dilation_error_budget.
+- finite_euler_factor_nonzero: dirichlet_weight_norm, Real.rpow_lt_one_of_one_lt_of_neg.
+Candidate edges, not extracted full proof terms. No assumption of RH or infinite Euler-product convergence.

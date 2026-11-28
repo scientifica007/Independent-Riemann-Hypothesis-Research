@@ -1,5 +1,5 @@
-# Study 011 — Foundational limits of approximate-inverse certificates (Part A)
-Date: 2026-11-29 (Algeria). Status: FORMAL-VERIFIED (FV-011-01).
+# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–B)
+Date: 2026-11-29 (Algeria). Status: Part A FORMAL-VERIFIED (FV-011-01); Part B PAPER-PROVED, FV-011-02 pending.
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -28,3 +28,28 @@ Named source dependencies: residual_lower_bound, euler_budget_nonneg, euler_cert
 
 ## Acceptance
 Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.
+
+## Part B — Finite dilation sieve and explicit error (FV-011-02)
+Status: PAPER-PROVED; strict CI pending. Part A accepted at cece0818f68f6c88464e3445ecda74661113efa8 (run 46201393402).
+
+### Question
+Can multiplicative structure give an arithmetic representation different from merely choosing a multiplier for a fixed disk? Start with one prime p (the identity actually holds for any integer p>=2). For a completely multiplicative weight w, the multiples of p up to pN are precisely pk for 1<=k<=N. Consequently
+S_(pN)(w)-w(p) S_N(w)=sum_{1<=n<=pN,p not dividing n} w(n).
+This is finite, exact, and independent of analytic continuation or series convergence.
+
+### Corrected sieve
+Put w_s(n)=n^(-s), C_N=N^(1-s)/(s-1), A_N=S_N+C_N. For p>=1, C_(pN)=p w_s(p) C_N by the power law for positive natural bases (the formal identity also holds at N=0 using the library convention). For N>=1 and s!=1, define B_(p,N)=A_(pN)-w_s(p) A_N. Then
+B_(p,N)=sum_{1<=n<=pN,p not dividing n} n^(-s)+(p-1)p^(-s) C_N.
+Equivalently its correction is (1-1/p) C_(pN): the exact density of retained residue classes. For prime p the multiplier 1-p^(-s) is the finite inverse Euler factor, the local Möbius polynomial (mu(1)=1, mu(p)=-1). No claim of an infinite Euler product inside the strip.
+
+### Explicit error
+Write sigma=Re(s)>0. The exact magnitude identity |p^(-s)|=p^(-sigma) gives |w_s(p)| E_N=E_(pN). The two verified Euler approximation bounds and the triangle inequality yield
+|(1-p^(-s)) zeta(s)-B_(p,N)(s)| <= 2 E_(pN)(s).
+For p>=2, |p^(-s)|<1, so the factor is nonzero. In particular |B_(p,N)|>2 E_(pN) is a sound nonvanishing test, by the triangle inequality and the zero contradiction. The formal batch checks the displayed error bound and factor nonvanishing; the immediate test is a consequence, not an additional audited declaration.
+
+### Critical assessment
+At the same largest cutoff pN, the ordinary scaled disk centered at (1-p^(-s)) A_(pN) has radius |1-p^(-s)| E_(pN)<2E_(pN). Thus the new radius alone is not a proven improvement; centers differ, so radius comparison does not establish containment or relative success. The benefit is the exact arithmetic sieve representation, permitting direct control of retained residue classes or correlated errors. Do not mistake a finite factor or an alternate enclosure for a proof of global nonvanishing. Next examine the cancellation in the difference of quadrature errors rather than adding their absolute values; a direct blockwise estimate or a rigorously tighter enclosure would be evidence of actual improvement. For multiple distinct primes, inclusion-exclusion gives a formalization target, not a checked theorem in this batch.
+
+### Formal declarations
+IRHR/DilationSieve.lean: dilation_sum, dilation_sieved_sum, dirichlet_weight_norm, dilation_error_budget, dilation_euler_correction, sieve_approx_identity, sieve_approx_error, finite_euler_factor_nonzero.
+Direct named project references: dirichlet_weight_mul, riemann_zeta_euler_error_bound, and the preceding new lemmas. Pinned Mathlib Finset sum_bij (additive form of prod_bij in Group/Finset/Defs), Complex.natCast_mul_natCast_cpow, cpow_add, cpow_one (Pow/Complex), Real.mul_rpow and rpow_lt_one_of_one_lt_of_neg (Pow/Real), and Lean 4.19 Nat.eq_of_mul_eq_mul_left and Nat.le_of_mul_le_mul_left inspected. No excluded source consulted; no novelty claim or complete proof-term extraction.
