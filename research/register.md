@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 failed; FV-010-06/07 failed; FV-010-08 strict lint failed; FV-010-09 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -254,3 +254,7 @@ Use the explicit function Complex.ofReal on a real-power argument, rather than a
 
 ## FV-010-09 — corrective submission
 Replace the unnecessary sequence-focus operator with two sequential tactic lines (rw followed by simp). Keep warningAsError and unnecessarySeqFocus enabled. No theorem statement, premise, dependency pin, expected audit declaration or permitted axiom changed. 87 of 95 accepted; full strict CI pending.
+
+## FV-010-09 — FORMAL-VERIFIED — 2026-11-29 (Algeria)
+Exact verified commit 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e; [run 46200177488](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46200177488), job 141150374788. Strict build and explicit warningAsError audit passed. Independent log parsing matched 95 expected names to 95 unique names (190 reports including build and explicit audit), with zero missing, unexpected or disallowed reports. All eight new statements reviewed against Study 010 Part D; direct named project references inspected, with no RH or critical-strip inverse convergence premise. Pinned Lean 4.19.0 and Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b unchanged. Runner emitted an actions/checkout Node.js 20 deprecation notice, not a Lean warning. Complete proof-term dependency extraction is not claimed.
+95/95 declarations accepted; Part D and F-009 formally established. RH and the universal unshifted Möbius directional condition remain OPEN.

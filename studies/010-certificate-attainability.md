@@ -1,5 +1,5 @@
 # Study 010 — Attainability of the corrected Möbius certificate (Parts A–D)
-Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 failed, FV-010-06/07 failed, FV-010-08 strict lint failed, FV-010-09 pending.
+Date: 2026-11-28. Status: Parts A–D FORMAL-VERIFIED (FV-010-09).
 
 ## Question and motivation
 Study 009 closes the analytic approximation bound at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations accepted. The remaining route requires a strict corrected residual certificate. Can increasing the approximation cutoff N rescue any fixed Möbius cutoff M? Distinguish error control from inverse construction; do not assume the inverse series converges in the critical strip.
@@ -89,7 +89,7 @@ Pinned pre-cutoff Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b sources: [LSe
 Exact commit c03b7926343e75d3cd9d5856554183b6d4a8d43c; [run 46198166647](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198166647). All 87 expected reports passed strict CI and logical audit; Part C FORMAL-VERIFIED.
 
 ## Part D — A real-axis obstruction to the shifted-ratio test (FV-010-05)
-Status: PAPER-PROVED; formal submission pending.
+Status: FORMAL-VERIFIED (FV-010-09).
 
 Question: does the Part C sufficient condition cover every point of the open right critical half-strip? Test the real interval 1/2<x<1 before attempting a general analytic positivity argument.
 
@@ -122,3 +122,7 @@ Both runs failed on HPow ℂ ℝ synthesis, not the limit bound (now clean). See
 
 ## FV-010-08 lint incident and FV-010-09 correction
 [Run 46199774523](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199774523) printed eight clean axiom reports; the only Lean error was unnecessarySeqFocus on the final rewrite/simplification sequence. Replace the unnecessary operator with separate sequential tactics. Do not disable lint or warnings-as-errors. The batch remains unaccepted until the complete strict build and 95-declaration audit succeed.
+
+## FV-010-09 acceptance
+Exact verified commit 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e; [run 46200177488](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46200177488), job 141150374788. Strict build and explicit warningAsError audit passed. Independent log parsing matched 95 expected names to 95 unique names (190 reports including build and explicit audit), with zero missing, unexpected or disallowed reports. All eight new statements reviewed against Study 010 Part D; direct named project references inspected, with no RH or critical-strip inverse convergence premise. Pinned Lean 4.19.0 and Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b unchanged. Runner emitted an actions/checkout Node.js 20 deprecation notice, not a Lean warning. Complete proof-term dependency extraction is not claimed.
+All 95 declarations accepted. Part D is FORMAL-VERIFIED. No universal directional condition or RH proof obtained.
