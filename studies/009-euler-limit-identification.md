@@ -1,5 +1,5 @@
-# Study 009 — Analytic identification of the Euler limit (Parts A–C)
-Date: 2026-11-28. Status: Parts A and B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-009-04 failed, FV-009-05 pending.
+# Study 009 — Analytic identification of the Euler limit (Parts A–D)
+Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-009-06 pending.
 
 ## Question and dependency
 Construct a single function L on D = {s : ℂ | Re(s)>0 and s≠1}, identify its local uniform limit property and prepare the analytic continuation argument. Dependency: Study 008, formally accepted at 58c12c347b7839878ad8681dfc44376e75b34742 (run 46190913149). No RH hypothesis or full Euler estimate for zeta is used.
@@ -77,3 +77,25 @@ Remaining: prove D is connected (or preconnected), use holomorphic identity theo
 
 ## Part C verification incident and correction (FV-009-05)
 Both [mathematical run 46193610950](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46193610950) and [documentation-only run 46194120162](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46194120162) failed on the same reindexing rewrite and HasSum lambda mismatch. The first fix uses the explicitly indexed sum_range_succ in reverse after the induction hypothesis; the second exposes the definition of dirichletWeight before simplifying. Mathematical argument, hypotheses, formal statements and strict gate unchanged. See the register for exact commits, jobs and dependency reports. Part C remains unaccepted. The pointwise convergence route remains mathematically justified at paper level; no new mathematical obstruction was found.
+
+## FV-009-05 acceptance
+Exact commit f0c53a6873456da87c67ed80ddcdecde940e30fd; [run 46194560378](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46194560378). Strict build and all 63 declaration reports passed the allowlist. Part C FORMAL-VERIFIED.
+
+## Part D — Connected domain, identity and quantitative error (FV-009-06)
+Status: PAPER-PROVED; formal submission pending.
+
+D={Re(s)>0, s≠1} is not convex: the segment joining 1/2 and 2 contains the excluded point. Use four convex pieces: R={Re(s)>1}, U={Re(s)>0, Im(s)>0}, B={Re(s)>0, Im(s)<0}, L={0<Re(s)<1}. They are inverse images/intersections of real intervals under real-linear coordinate projections. Their union is exactly D: any point not in the four pieces would have real part 1 and imaginary part 0. The intersections R∩U, (R∪U)∩B, ((R∪U)∪B)∩L are witnessed by 2+i, 2-i, 1/2+i respectively. Successive unions of intersecting preconnected sets give preconnectedness of D. D is nonempty (2 belongs), hence connected as well.
+
+The pinned classical differentiability theorem for riemannZeta away from 1 gives holomorphicity on D. Part B proves L holomorphic there. Since D is open both are analytic on a neighborhood of each point. Part C gives equality on the open half-plane Re(s)>1, in particular a neighborhood of 2. The analytic identity theorem on preconnected D yields L(s)=ζ(s) for all s in D. Substituting this equality into the error bound from Part A yields
+|ζ(s)-A_N(s)| ≤ |s|/Re(s) · N^{-Re(s)}   (Re(s)>0, s≠1, N≥1).
+No assertion at the pole or the boundary Re(s)=0. This is a classical estimate; no novelty claim.
+
+Submitted declarations in IRHR/EulerIdentification.lean:
+- euler_domain_preconnected
+- riemann_zeta_holomorphic_on_euler_domain
+- euler_limit_eq_zeta
+- riemann_zeta_euler_error_bound
+
+Pinned sources (c44e0c8ee63ca166450922a373c7409c5d26b00b): [Convex/Basic](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Convex/Basic.lean), [Convex/Topology](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Convex/Topology.lean), [Connected/Basic](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Topology/Connected/Basic.lean), [Complex/Module](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Data/Complex/Module.lean), [Analytic/Uniqueness](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Analytic/Uniqueness.lean), [Complex/CauchyIntegral](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Complex/CauchyIntegral.lean), RiemannZeta (cited above). Only classical pre-cutoff tools consulted.
+
+Next after acceptance: discharge the conditional analytic error hypothesis in corrected_moebius_certificate, then investigate whether the residual criterion can actually be attained; the arithmetic obstacle is not solved by this estimate.

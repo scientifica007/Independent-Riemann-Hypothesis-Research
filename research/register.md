@@ -11,7 +11,7 @@
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
-| IRHR-009 | Analytic identification of the Euler limit | Parts A and B FORMAL-VERIFIED; Part C PAPER-PROVED; FV-009-04 failed; FV-009-05 pending | FV-009-01; FV-009-03; FV-009-05; Study 009 |
+| IRHR-009 | Analytic identification of the Euler limit | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-009-06 pending | FV-009-01; FV-009-03; FV-009-05; FV-009-06; Study 009 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -162,3 +162,11 @@ Study 009 Part C: five new declarations for reindexing finite sums, convergence 
 - Use the already accepted finite_zeta_succ and the induction hypothesis, followed by the symmetric, explicitly instantiated Finset.sum_range_succ w (N+1). This fixes the direction and index rather than rewriting an unspecified occurrence.
 - Explicitly change the HasSum goal to the lambda n ↦ (n:ℂ)^(-s), then normalize both sides by Complex.cpow_neg and one_div. No change to convergence hypotheses or mathematical content.
 - Preserve all five statements, dependency pins, strict build and 63-declaration audit. Update the relevant discovery records in the same atomic commit, without rewriting the retrospective snapshot. No new mathematical route or rejected mathematical approach is asserted. Pending CI; connected-domain identity is still OPEN.
+
+## FV-009-05 — PASS — 2026-11-28
+- Exact commit: f0c53a6873456da87c67ed80ddcdecde940e30fd
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46194560378; job 141132716966; success.
+- Reviewed raw log: matching checkout, strict build success, final allowlist success, 63 distinct declaration reports with only propext, Classical.choice, Quot.sound. All five Part C statements accepted after statement review. Agreement is only on Re(s)>1 at this milestone; no independent second kernel check.
+
+## FV-009-06 — submitted
+Study 009 Part D: four new declarations for preconnectedness of D, holomorphicity of zeta on D, identification L=ζ throughout D and the full Euler error estimate. 63 of 67 declarations accepted. The new proofs and associated records are submitted atomically; CI pending. The bound does not assert nonvanishing. No RH assumption or new mathematical dependency revision.

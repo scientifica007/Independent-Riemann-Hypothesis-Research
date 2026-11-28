@@ -55,3 +55,15 @@ This supplements the retrospective map; the following are direct named reference
 | euler_limit_eq_zeta_right | euler_limit_unique, corrected_approx_tendsto_riemannZeta_right | uniqueness on D; Re(s)>1 |
 
 Both FV-009-04 runs (including documentation-only run 46194120162) failed; the corrective FV-009-05 is pending. The correction-limit report was clean but is not separately accepted. The later identity theorem still needs connectedness of D, holomorphicity of both functions, and an agreement set with an interior accumulation point; these are proposed obligations, not completed edges.
+
+## FV-009-05 acceptance and FV-009-06 proposed bridge (2026-11-28)
+Part C is FORMAL-VERIFIED at f0c53a6873456da87c67ed80ddcdecde940e30fd, [run 46194560378](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46194560378). The table above remains the snapshot of direct named references, not a kernel-extracted closure. Part D is submitted, not accepted.
+
+| Declaration | Direct named project prerequisites | Principal imported results and scope |
+|---|---|---|
+| euler_domain_preconnected | eulerDomain definition | Convex.linear_preimage, Convex.inter, Convex.isPreconnected, IsPreconnected.union'; explicit four-piece cover |
+| riemann_zeta_holomorphic_on_euler_domain | eulerDomain definition | differentiableAt_riemannZeta; s≠1 |
+| euler_limit_eq_zeta | euler_domain_open, euler_domain_preconnected, euler_limit_holomorphic, riemann_zeta_holomorphic_on_euler_domain, euler_limit_eq_zeta_right | DifferentiableOn.analyticOnNhd, AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq; equality near 2 |
+| riemann_zeta_euler_error_bound | euler_limit_eq_zeta, euler_limit_spec | Re(s)>0, s≠1, N≥1; substitution |
+
+The four submitted declarations would close the analytic estimate, not the strict residual obligation. No reverse edge from RH or nonvanishing to these declarations is used in the source. Complete proof-term extraction remains outstanding.

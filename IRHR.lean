@@ -9,3 +9,4 @@ import IRHR.EulerConvergence
 import IRHR.EulerLimit
 import IRHR.EulerHolomorphic
 import IRHR.EulerRightHalfPlane
+import IRHR.EulerIdentification

@@ -13,3 +13,6 @@ Initial retrospective selection, 2026-11-28. An insight is a useful organizing o
 
 ## Future entry template
 ID/date/study; insight expressed precisely; motivating question; derivation/evidence; verification status; provenance (classical, independent derivation, heuristic, numerical, unknown); limitations and possible next use. Review novelty separately and never present a conjecture as a theorem.
+
+## I-008 — identifying a limit through a known open anchor (2026-11-28)
+Status: Part C formally verified at f0c53a6873456da87c67ed80ddcdecde940e30fd, [run 46194560378](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46194560378); extension by identity theorem pending FV-009-06. The correction need not vanish in the critical strip to identify the limit there. It vanishes in Re(s)>1, so equality in that open region is sufficient when both functions are holomorphic on the connected common domain. This is a classical analytic continuation mechanism, not an original claim. It separates identification from arithmetic nonvanishing.

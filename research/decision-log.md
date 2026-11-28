@@ -21,3 +21,6 @@ Status vocabulary: ACTIVE, REVISED, ABANDONED, PROVISIONAL. Verification status 
 - Exact commit/run or document link; verification status; supersedes (if any).
 
 Record only defensible reasons and evidence. Unknown historical motives remain unknown.
+
+## D-008 — ACTIVE — use a convex cover for the punctured half-plane (2026-11-28, FV-009-06)
+Question: how to justify connectedness for the identity theorem without assuming a domain is connected simply because it is open? Direct convexity fails because deleting 1 removes points from line segments. Considered using a general theorem about complements of a singleton in a real vector space of dimension greater than one, but the theorem inspected concerns the entire space, not its intersection with the right half-plane. Chose the explicit four-piece cover, whose intersections and union are directly checkable. This supplies a pedagogical geometric argument and avoids dimension/rank obligations. Evidence: Part D of [Study 009](../studies/009-euler-limit-identification.md), formal candidate pending. Reconsider implementation if CI reveals a simpler applicable pinned lemma; no change to the mathematical goal.
