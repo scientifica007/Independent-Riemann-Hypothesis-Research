@@ -1,5 +1,5 @@
 # Study 005 — Finite Dirichlet convolution and the truncation boundary
-Date: 2026-11-28. Status: PAPER-PROVED; CI pending. Classical identities, no novelty claim.
+Date: 2026-11-28. Status: FORMAL-VERIFIED at dcdc815ece7ec7e7e0b53687cc7318eab0f5e58e. Classical identities, no novelty claim.
 
 ## Scope and provenance
 Study 004 accepted at b4387593b2a4fb952cd1abb3f2595498e242bd2a, run 46185510559. Use only the pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b, notably [ArithmeticFunction.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/NumberTheory/ArithmeticFunction.lean), [Divisors.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/NumberTheory/Divisors.lean) and [Pow/Complex.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean). No post-cutoff proof or derivative consulted.
@@ -22,7 +22,7 @@ The preceding equality alone does not estimate ζ(s), because Z_N(s) is not a co
 No such bound is asserted here, and the Euler approximation/error is not yet formalized in this batch. The two terms within the absolute value may cancel; treating them separately by absolute values may lose the needed information. Next: establish a rigorous corrected approximation and error bound, then test the actual residual, including parameter dependence. A finite grid cannot prove RH.
 
 ## Formal gate
-Seven declarations in IRHR/FiniteConvolution.lean; CI and axiom audit pending. Exact finite identity is the claimed formal target, not any infinite limit or analytic bound.
+Seven declarations in IRHR/FiniteConvolution.lean; CI and axiom audit passed: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46186201492. Exact finite identity is the claimed formal target, not any infinite limit or analytic bound.
 
 ## Verification incident
-FV-005-01 failed on two tactic rewrites (see research/register.md). FV-005-02 corrects proof scripts only; no statement has been weakened. Acceptance remains pending.
+FV-005-01 failed on two tactic rewrites (see research/register.md). FV-005-02 corrects proof scripts only; no statement has been weakened. FV-005-02 passed; the seven finite identities are accepted.

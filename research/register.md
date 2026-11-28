@@ -7,7 +7,8 @@
 | IRHR-002 | Audit target equivalence, functional equation and analytic restrictions in pinned Mathlib | FORMAL-VERIFIED | FV-002-01 |
 | IRHR-003 | Exact RH equivalent to right half-strip nonvanishing | FORMAL-VERIFIED | FV-003-01 |
 | IRHR-004 | Quantitative approximate-inverse nonvanishing certificates and sharp threshold obstruction | FORMAL-VERIFIED | FV-004-01 |
-| IRHR-005 | Exact finite Möbius convolution and truncation boundary decomposition | PAPER-PROVED; formal pending | Study 005; IRHR/FiniteConvolution.lean |
+| IRHR-005 | Exact finite Möbius convolution and truncation boundary decomposition | FORMAL-VERIFIED | FV-005-02 |
+| IRHR-006 | Euler approximation and corrected residual | PAPER-PROVED; partial formalization submitted | Study 006; IRHR/EulerApproximation.lean |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -57,3 +58,11 @@ Verification evidence is recorded below. A pending study cannot be used as a ver
 - Explicitly expose pointwise equality with change before rewriting the convolution identity.
 - Apply the pinned Finset.sum_product theorem directly with both index sets and summand, in the reverse direction; avoid fragile rewrite matching.
 - All theorem statements, hypotheses, library versions and axiom gate unchanged. CI pending.
+
+## FV-005-02 — PASS — 2026-11-28
+- Exact commit: dcdc815ece7ec7e7e0b53687cc7318eab0f5e58e
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46186201492 ; job 141106546525; success.
+- All 30 declarations report only propext, Classical.choice, Quot.sound; strict build and allowlist passed. Statement audit: exact finite product and cancellation identities, not an infinite convergence or nonvanishing claim. No independent second kernel check.
+
+## FV-006-01 — submitted
+Five new declarations in IRHR/EulerApproximation.lean. Analytic Euler error bound supplied as paper proof only; cell norm estimate, holomorphic limit identification, and final instantiation remain OPEN in Lean. Conditional certificate assumes a proved error bound. CI pending.
