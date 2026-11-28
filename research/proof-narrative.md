@@ -77,3 +77,6 @@ The mathematical argument remained unchanged through the technical repairs. The 
 
 ## Study 011 Part A — foundational review
 Optimize over all multipliers instead of restricting immediately to Möbius sums. The triangle inequality supplies a lower bound, attained by zero when the disk includes zero and by the reciprocal of the approximation when the disk excludes zero. This clarifies that changing a multiplier alone cannot beat the existing enclosure. The open question is how to derive a stronger independent estimate that covers the whole right half-strip. FV-011-01 pending.
+
+Study 011 Part A accepted: Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.
+No proof of global nonvanishing follows from pointwise completeness.

@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Part A PAPER-PROVED; FV-011-01 pending | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Part A FORMAL-VERIFIED; FV-011-01 accepted | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -262,3 +262,7 @@ Exact verified commit 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e; [run 46200177488
 
 ## FV-011-01 — submission (2026-11-29)
 Five candidate declarations in InverseScoreOptimality.lean: inverse_score_at_reciprocal, inverse_score_large_error, inverse_score_small_error_optimal, inverse_score_exists_iff, adaptive_euler_disk_iff. Strict gate expanded to 100 names, all 95 accepted names retained. No dependency pin or allowlist change. 95 accepted, five pending. RH remains OPEN. [Study 011](../studies/011-inverse-score-optimality.md).
+
+## FV-011-01 — FORMAL-VERIFIED — 2026-11-29 (Algeria)
+Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.
+100/100 declarations accepted. Study 011 Part A and the fixed-disk obstruction F-010 accepted (the minimum formula follows from the checked bounds and explicit attaining witnesses; no separate min declaration claimed). RH remains OPEN.

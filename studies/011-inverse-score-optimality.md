@@ -1,5 +1,5 @@
 # Study 011 — Foundational limits of approximate-inverse certificates (Part A)
-Date: 2026-11-29 (Algeria). Status: PAPER-PROVED; FV-011-01 submitted, strict CI pending.
+Date: 2026-11-29 (Algeria). Status: FORMAL-VERIFIED (FV-011-01).
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -25,3 +25,6 @@ IRHR/InverseScoreOptimality.lean:
 - adaptive_euler_disk_iff
 
 Named source dependencies: residual_lower_bound, euler_budget_nonneg, euler_certificate_score_iff, inverse_residual_nonzero; elementary ordered-field and norm identities. Pinned Mathlib norm_inv inspected in Mathlib/Analysis/Normed/Field/Basic.lean at c44e0c8ee63ca166450922a373c7409c5d26b00b. Other standard lemma names are candidates pending strict CI. No post-cutoff mathematical source or proof consulted. No novelty claim. Complete proof-term extraction not performed.
+
+## Acceptance
+Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.

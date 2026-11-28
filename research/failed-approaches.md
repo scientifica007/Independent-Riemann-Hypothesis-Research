@@ -43,4 +43,6 @@ Exact verified commit 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e; [run 46200177488
 The original universal shift strategy is mathematically rejected. This does not reject RH or the unshifted directional criterion.
 
 ## F-010 — provisional limitation of multiplier optimization at a fixed error disk
-PAPER-PROVED; FV-011-01 pending. If the available enclosure contains zero, no complex multiplier can make the existing norm-triangle certificate strict. This excludes improving feasibility by multiplier choice alone, not sharper error bounds or arithmetic structure. See Study 011.
+FORMAL-VERIFIED; FV-011-01. If the available enclosure contains zero, no complex multiplier can make the existing norm-triangle certificate strict. This excludes improving feasibility by multiplier choice alone, not sharper error bounds or arithmetic structure. See Study 011.
+
+F-010 acceptance: Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.

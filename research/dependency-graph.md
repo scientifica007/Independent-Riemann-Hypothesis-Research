@@ -150,3 +150,6 @@ The eight named source dependencies in the Part D table are now accepted; no new
 - inverse_score_exists_iff: inverse_score_large_error, inverse_score_at_reciprocal.
 - adaptive_euler_disk_iff: inverse_score_exists_iff, euler_budget_nonneg, euler_certificate_score_iff, inverse_residual_nonzero.
 All new edges pending strict CI and statement audit. No RH assumption; nonvanishing is a hypothesis only for the reverse implication of the equivalence.
+
+FV-011-01 accepted: Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.
+The five named source edges above are accepted; not a full extracted dependency graph.
