@@ -83,3 +83,11 @@ Five new declarations in IRHR/EulerApproximation.lean. Analytic Euler error boun
 
 ## FV-007-01 — submitted
 Four new declarations in IRHR/EulerCellError.lean, including the actual unit-cell estimate. CI and audit pending. Finite approximation increments and identification of the analytic limit remain OPEN.
+
+## FV-007-01 — FAIL — 2026-11-28
+- Exact commit: b3a297a1f10f731092a226c64c8353344ac27ec7
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46188769861 ; job 141114551553.
+- Strict build failed at EulerCellError.lean line 97 solely on linter.unnecessarySeqFocus: an unnecessary <;> combinator. All four declarations printed only propext, Classical.choice, Quot.sound; no sorryAx in their reports. The separate final audit step did not complete. Batch not accepted; 35 previous declarations remain accepted.
+
+## FV-007-02 — submitted
+- Replace the unnecessary <;> with ordinary sequential tactics (field_simp followed by ring). Keep all theorem statements, warnings-as-errors, linter and axiom gate unchanged. CI pending. Full Euler error estimate remains OPEN in Lean.

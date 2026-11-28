@@ -94,7 +94,7 @@ theorem zeta_cell_error {s : ℂ} (hs : 0 < s.re) {a b : ℝ}
   have halg : ‖s‖ * ((b ^ (-s.re) - a ^ (-s.re)) / (-s.re)) =
       ‖s‖ / s.re * (a ^ (-s.re) - b ^ (-s.re)) := by
     field_simp [hs.ne']
-    <;> ring
+    ring
   rw [halg] at h
   exact h
 
