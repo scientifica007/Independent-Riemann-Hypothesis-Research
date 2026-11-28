@@ -24,7 +24,8 @@ theorem polynomial_left_zero :
   have h : 4 * (⟨1 / 4, 0⟩ : ℂ) - 1 = 0 := by
     apply Complex.ext <;>
       norm_num [Complex.mul_re, Complex.mul_im, Complex.sub_re, Complex.sub_im]
-  simp [counterexamplePolynomial, h]
+  unfold counterexamplePolynomial
+  rw [h, zero_mul]
 
 theorem polynomial_right_zero :
     counterexamplePolynomial (⟨3 / 4, 0⟩ : ℂ) = 0 := by
