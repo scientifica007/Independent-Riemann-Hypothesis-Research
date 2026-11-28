@@ -11,7 +11,7 @@
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
-| IRHR-009 | Analytic identification of the Euler limit | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-009-06 pending | FV-009-01; FV-009-03; FV-009-05; FV-009-06; Study 009 |
+| IRHR-009 | Analytic identification of the Euler limit | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-009-06 failed; FV-009-07 pending | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -170,3 +170,14 @@ Study 009 Part C: five new declarations for reindexing finite sums, convergence 
 
 ## FV-009-06 — submitted
 Study 009 Part D: four new declarations for preconnectedness of D, holomorphicity of zeta on D, identification L=ζ throughout D and the full Euler error estimate. 63 of 67 declarations accepted. The new proofs and associated records are submitted atomically; CI pending. The bound does not assert nonvanishing. No RH assumption or new mathematical dependency revision.
+
+## FV-009-06 — FAIL — 2026-11-28
+- Exact commit: ed04ca3f83bdded4036e57c95506a8787bb602cd; [run 46195178208](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195178208), job 141134645087.
+- Strict build failed in EulerIdentification.lean line 107: field notation .mono on IsOpen.mem_nhds returns filter-set membership, not an explicitly typed Eventually proposition. Line 109: the line-leading dotted identity theorem invocation was parsed as an invalid dotted identifier (Complex.eqOn_of_preconnected_of_eventuallyEq); the equality goal remained unsolved.
+- euler_domain_preconnected and riemann_zeta_holomorphic_on_euler_domain printed only propext, Classical.choice, Quot.sound. euler_limit_eq_zeta and riemann_zeta_euler_error_bound printed sorryAx due to elaboration failures. Final allowlist not reached. All four remain unaccepted; 63 prior declarations remain accepted.
+- No mathematical counterexample or explicit proof placeholder; the convex-cover proof itself produced a clean dependency report.
+
+## FV-009-07 — corrective submission
+- Give the neighborhood condition a typed Eventually proof hnear, apply Eventually.mono to obtain eventual equality, and invoke AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq explicitly with typed analytic hypotheses hL and hZ and typed EqOn conclusion.
+- Reviewed exact pinned Mathlib sources: [Order/Filter/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Order/Filter/Basic.lean), [Analysis/Analytic/Uniqueness.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Analytic/Uniqueness.lean), [Analysis/Complex/CauchyIntegral.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Complex/CauchyIntegral.lean).
+- No statement, hypothesis, import, dependency pin or strict verification gate change. 63 of 67 accepted; all four Part D declarations await CI. No downstream certificate submitted before acceptance.

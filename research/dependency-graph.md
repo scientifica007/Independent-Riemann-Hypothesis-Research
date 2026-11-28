@@ -67,3 +67,6 @@ Part C is FORMAL-VERIFIED at f0c53a6873456da87c67ed80ddcdecde940e30fd, [run 4619
 | riemann_zeta_euler_error_bound | euler_limit_eq_zeta, euler_limit_spec | Re(s)>0, s≠1, N≥1; substitution |
 
 The four submitted declarations would close the analytic estimate, not the strict residual obligation. No reverse edge from RH or nonvanishing to these declarations is used in the source. Complete proof-term extraction remains outstanding.
+
+## FV-009-06 failure and FV-009-07 correction
+The proposed Part D edges above remain pending. [Run 46195178208](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195178208) failed on the identity theorem invocation and its neighborhood premise; the two geometric/holomorphic prerequisites printed clean reports but were not accepted separately. FV-009-07 makes the same named dependency explicit as AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq, using Eventually.mono on a typed predicate. No mathematical dependency is removed or added; the full estimate remains unaccepted.

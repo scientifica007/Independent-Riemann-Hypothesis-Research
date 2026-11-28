@@ -18,3 +18,6 @@ ID, date, question, precise attempted statement/method, assumptions, actual evid
 
 ## Technical follow-up — FV-009-05 (2026-11-28)
 Both Part C failure logs are now audited in [register.md](register.md): two elaboration/rewrite failures, not a mathematical obstruction. The documentation-only rerun reproduces the same errors. No new F-series mathematical rejection is warranted. Corrective submission FV-009-05 remains pending.
+
+## Technical follow-up — FV-009-06 / FV-009-07
+[Run 46195178208](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195178208) failed on elaboration of the neighborhood condition and identity theorem invocation. This is documented in [register.md](register.md), not classified as a new mathematical obstruction. The geometric cover produced a clean dependency report. Corrective FV-009-07 pending.

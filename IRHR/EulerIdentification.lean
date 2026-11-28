@@ -103,11 +103,16 @@ theorem euler_limit_eq_zeta {s : ℂ} (hs : 0 < s.re) (h1 : s ≠ 1) :
   have hmem : (2 : ℂ) ∈ {z : ℂ | 1 < z.re} := by
     change 1 < (2 : ℂ).re
     norm_num
+  have hnear : ∀ᶠ z : ℂ in 𝓝 (2 : ℂ), 1 < z.re :=
+    hopen.mem_nhds hmem
   have heq : eulerLimit =ᶠ[𝓝 (2 : ℂ)] riemannZeta :=
-    (hopen.mem_nhds hmem).mono (fun z hz => euler_limit_eq_zeta_right hz)
-  have h := (euler_limit_holomorphic.analyticOnNhd euler_domain_open)
-    .eqOn_of_preconnected_of_eventuallyEq
-      (riemann_zeta_holomorphic_on_euler_domain.analyticOnNhd euler_domain_open)
+    hnear.mono (fun z hz => euler_limit_eq_zeta_right hz)
+  have hL : AnalyticOnNhd ℂ eulerLimit eulerDomain :=
+    euler_limit_holomorphic.analyticOnNhd euler_domain_open
+  have hZ : AnalyticOnNhd ℂ riemannZeta eulerDomain :=
+    riemann_zeta_holomorphic_on_euler_domain.analyticOnNhd euler_domain_open
+  have h : EqOn eulerLimit riemannZeta eulerDomain :=
+    AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq hL hZ
       euler_domain_preconnected h2 heq
   exact h (show s ∈ eulerDomain from ⟨hs, h1⟩)
 
