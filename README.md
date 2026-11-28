@@ -6,6 +6,11 @@ Started 2026-11-28. Objective: independently investigate the Riemann hypothesis,
 
 - [Research charter](research/charter.md)
 - [Research register](research/register.md)
+- [Research decisions](research/decision-log.md)
+- [Mathematical dependency map](research/dependency-graph.md)
+- [Failed approaches and obstructions](research/failed-approaches.md)
+- [Mathematical insights](research/insights.md)
+- [Living proof narrative](research/proof-narrative.md)
 - [Study 001](studies/001-symmetry-obstruction.md)
 - [Study 002](studies/002-half-strip-reduction.md)
 - [Study 003](studies/003-exact-target.md)

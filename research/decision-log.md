@@ -1,0 +1,23 @@
+# Decision log — IRHR
+Adopted 2026-11-28. Initial entries below are retrospective reconstructions from the charter, study documents and verification register, not verbatim contemporaneous records.
+
+Status vocabulary: ACTIVE, REVISED, ABANDONED, PROVISIONAL. Verification status is separate and is governed by [register.md](register.md). Do not rewrite historical rationale silently.
+
+| ID | Decision | Rationale and alternatives | Evidence / reconsideration condition |
+|---|---|---|---|
+| D-001 | ACTIVE — independent, formal-first investigation | Use pre-cutoff classical mathematics and pinned Lean/Mathlib; avoid the claimed modern proof and derivatives. A paper-only approach would leave gaps harder to audit. | [Charter](charter.md); any new source requires provenance review. |
+| D-002 | ACTIVE — reduce RH to nonvanishing in the right critical half-strip | Reflection alone is insufficient; exact equivalence is a useful target, not a solution. | [001](../studies/001-symmetry-obstruction.md), [003](../studies/003-exact-target.md); revisit if a better constructive target emerges. |
+| D-003 | PROVISIONAL — explore approximate inverse certificates | A strict residual bound supplies a sufficient nonvanishing condition with an explicit error budget. Exact inversion would be circular if assumed in the target domain. | [004](../studies/004-nonvanishing-certificates.md); reconsider if bounds are unachievable or equivalent to unproved RH estimates. |
+| D-004 | PROVISIONAL — use a truncated Möbius inverse | Finite convolution gives exact low-index cancellation and isolates the arithmetic boundary. Other mollifiers remain possible. | [005](../studies/005-finite-convolution.md); evaluate corrected residual before committing to this route. |
+| D-005 | ACTIVE — Euler-corrected zeta approximation | Ordinary Dirichlet partial sums do not converge throughout the target strip. A correction plus a quantified remainder avoids an invalid use of absolute convergence. | [006](../studies/006-euler-approximation.md); stronger approximations may later be useful. |
+| D-006 | ACTIVE — split analytic proof into auditable stages | Unit-cell estimates, telescoping budgets, convergence, holomorphicity and identification are distinct obligations. A pointwise limit alone does not identify zeta. | [007](../studies/007-euler-cell-error.md), [008](../studies/008-euler-convergence.md), [009](../studies/009-euler-limit-identification.md). |
+| D-007 | ACTIVE — make understandability and discovery provenance explicit | Owner approved the three levels of understanding (logical, methodological, exploratory) and the five complementary records. Keep four prospective outputs separate. | [Charter v0.2](charter.md). Revisit documentation overhead if it obstructs substantive work, without weakening scientific integrity. |
+
+## Future entry template
+- ID, date, relevant study/batch, status, author/decision source.
+- Question and decision; alternative(s) considered and why.
+- Mathematical rationale, evidence, assumptions and unresolved risk.
+- Consequences, dependencies, conditions to reconsider.
+- Exact commit/run or document link; verification status; supersedes (if any).
+
+Record only defensible reasons and evidence. Unknown historical motives remain unknown.

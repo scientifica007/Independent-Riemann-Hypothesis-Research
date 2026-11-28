@@ -1,0 +1,44 @@
+# Dependency map — IRHR
+Initial retrospective map, 2026-11-28, based on project files at f723377ec435c31dc28d476887d55f3bfc86708d. This is a curated mathematical map, not a mechanically extracted complete Lean proof-term dependency graph. Edges below represent conceptual prerequisites unless explicitly labeled otherwise. The authoritative acceptance evidence is [register.md](register.md). Module imports alone do not establish logical dependency or absence of circularity.
+
+## Main mathematical route
+
+```mermaid
+flowchart TD
+  S1["001: symmetry obstruction"] -. motivates .-> S3["003: exact half-strip equivalence"]
+  S2["002: reflection and strip reduction"] --> S3
+  S4["004: strict residual certificate"] --> Cert["006: conditional corrected certificate"]
+  S5["005: finite Möbius boundary identity"] --> Cert
+  S6["006: cell integral and limit budget"] --> S8["008: telescoping budget and pointwise limit"]
+  S7["007: unit-cell error"] --> S8
+  S8 --> A["009 A: locally uniform limit"]
+  A --> B["009 B: holomorphic limit"]
+  A --> C["009 C: agreement on Re(s)>1"]
+  B --> ID["OPEN: connected-domain identity"]
+  C --> ID
+  ID --> E["OPEN: full Euler error for zeta"]
+  Cert --> G["OPEN: strict corrected residual for every point"]
+  E --> G
+  G --> RH["OPEN: RH via exact equivalence"]
+  S3 --> RH
+```
+
+Dotted edge = motivation rather than necessity. OPEN nodes are obligations, not established results. The graph is not a proof of RH.
+
+## Key declaration relationships
+| Declaration / milestone | Mathematical prerequisites | Scope |
+|---|---|---|
+| target_iff_right_zero_free | target_iff_strip; strip_iff_right_zero_free | Accepted equivalence, neither side established |
+| zeta_nonzero_of_certificate | inverse_residual_nonzero; residual_approx_bound | Conditional |
+| finite_dirichlet_residual | finite_product_residual; dirichlet_weight_mul | Finite identity |
+| corrected_moebius_certificate | corrected_product; zeta_nonzero_of_certificate | Assumes valid approximation error bound and strict certificate |
+| zeta_cell_error | unit_cell_quadrature_bound; zeta_power_derivative; zeta_power_derivative_norm; real power integral | Accepted local estimate |
+| corrected_approx_limit_with_budget | finite budget; Cauchy convergence; completeness; limit_error_of_finite_budget | Accepted pointwise limit, not zeta identification |
+| corrected_approx_locally_uniform | euler_limit_spec; euler_uniform_budget; uniform convergence on bounded subsets away from Re(s)=0 | Accepted on D |
+| euler_limit_holomorphic | corrected_approx_holomorphic; corrected_approx_locally_uniform; pinned locally uniform limit theorem | Accepted on D |
+| euler_limit_eq_zeta_right | corrected_approx_tendsto_riemannZeta_right; euler_limit_unique | Part C candidate; run 46193610950 failed at snapshot; not accepted |
+| Full error estimate | analytic identification throughout D plus euler_limit_spec | OPEN in Lean at snapshot |
+| RH | verified target equivalence plus an unconditional proof of right-strip nonvanishing | OPEN |
+
+## Maintenance
+For new essential declarations record exact names, source locations, hypotheses, local prerequisites and imported facts. Mark proposed or failed dependencies, and distinguish a sufficient criterion from an established conclusion. Periodically audit statement fidelity, actual proof-term dependencies and circularity separately from imports and axiom reports. Before any final proof, construct a minimal backward dependency closure from Mathlib's RiemannHypothesis and verify each edge; leave exploratory results available but outside that closure. No complete mechanically extracted theorem-level graph exists yet.

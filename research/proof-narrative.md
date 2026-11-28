@@ -1,0 +1,29 @@
+# Proof narrative — IRHR
+A living pedagogical and methodological account. Initial reconstruction: 2026-11-28. **No RH proof has been obtained by this project.** This is not a finished paper or a mechanically verified narrative. Formal acceptance is tracked in [register.md](register.md).
+
+## The problem and the first distinction
+The desired conclusion concerns all nontrivial zeros of zeta, not merely a sampled set of points. Study 001 exhibits a polynomial with reflection symmetry and off-line zeros: symmetry alone does not force zeros onto the critical line. Studies 002 and 003 exploit the actual zeta functional equation and known analytic facts to establish the exact right-half-strip nonvanishing target. This clarifies what must be proved without asserting it.
+
+## A sufficient mechanism
+For complex z and m, if |1-zm|<1 then z cannot vanish. A geometric interpretation is an open disk centered at 1 excluding the origin. This elementary mechanism supplies a quantitative research objective: construct an approximate inverse without presupposing nonvanishing. Study 004 also demonstrates that approximation error is amplified by the inverse norm. Explain the distinction between a certificate and the existence of a certificate at every point.
+
+## Arithmetic cancellation
+In the absolute-convergence half-plane, the classical Möbius inverse motivates a finite substitute. Study 005 keeps all manipulations finite. Grouping pairs (a,b) with ab=n gives coefficients C_{N,M}(n), which cancel for 1<n≤min(N,M). The remainder B_{N,M}(s) occupies the truncation boundary. For N=M=2 the product equals 1-4^{-s}; perfect finite cancellation is not automatic.
+
+## An analytic difficulty and its repair
+The ordinary zeta series cannot serve unchanged in the critical strip. Introduce A_N(s)=Σ_{n=1}^N n^{-s}+N^{1-s}/(s-1). Study 006 provides a classical paper estimate and a formally accepted conditional certificate. Study 007 proves the one-cell quadrature bound by controlling the integral of the derivative; Study 008 telescopes the error differences and proves existence of a pointwise limit L(s) with a quantified error. It is essential not to equate L and zeta prematurely.
+
+## Why analytic continuation is necessary
+Study 009 Parts A/B establish local uniform convergence and holomorphicity of L on the punctured right half-plane. Part C seeks agreement with the classical Dirichlet series on Re(s)>1. At the initial documentation snapshot its latest CI run failed, and the precise failure is left to the active formalization conversation. The connected-domain identity and full formal Euler estimate remain open. The classical paper argument is recorded, but a formal bridge cannot be replaced by an assumption.
+
+## The unresolved mathematical question
+Even after identifying L(s)=ζ(s), the route needs a rigorous proof that for every s with 1/2<Re(s)<1 there are positive N,M for which
+```
+|B_{N,M}(s) + (N^{1-s}/(s-1)) M_M(s)| + E_N(s)|M_M(s)| < 1.
+```
+This is a sufficient condition, not an established property. There is no evidence here that the simple truncated inverse achieves it throughout the domain. A serious next phase should test the route's limitations, seek genuinely new estimates or counterexamples, and compare alternatives without circularity. A finite numerical grid cannot certify the entire unbounded strip.
+
+## Reading and synthesis protocol
+For each major step give an accessible intuition, a precise statement with quantified hypotheses, a conventional argument, a link to its Lean declaration and exact acceptance evidence, and an explicit account of what it does not prove. Cross-link decisions and failures where they illuminate the route. Keep a readable main narrative and place technical details in studies. Mark any simplification that changes assumptions or omits a proof. If a final proof emerges, reorganize by logical dependency (not merely chronology) while preserving the historical account separately. If not, synthesize verified partial results, unresolved questions and lessons learned.
+
+Prospective outputs: conventional paper; formal proof; history of discovery; pedagogical exposition. None is represented as completed by this document.

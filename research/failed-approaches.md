@@ -1,0 +1,17 @@
+# Failed approaches and obstructions — IRHR
+Initial retrospective inventory, 2026-11-28. This register concerns mathematical sufficiency and research routes. Technical verification failures are documented separately in [research/register.md](register.md). An unsuccessful tactic is not a mathematical counterexample.
+
+| ID | Attempt or possible inference | Evidence and outcome | Status / lesson |
+|---|---|---|---|
+| F-001 | Derive RH from reflection symmetry alone | P(z)=(4z-1)(4z-3) is symmetric under z↦1-z and has zeros at 1/4 and 3/4. [Study 001](../studies/001-symmetry-obstruction.md). | REJECTED as a sufficient condition. Not a counterexample to RH. |
+| F-002 | Replace the strict residual criterion by ≤1 | z=0, a=m=1 attains the boundary; [Study 004](../studies/004-nonvanishing-certificates.md). | REJECTED in general. Strict inequality matters. |
+| F-003 | Use small absolute error without controlling inverse amplification | z=0, a=ε, m=1/ε gives am=1 but weighted error 1 for every ε>0. [Study 004](../studies/004-nonvanishing-certificates.md). | REJECTED as a general inference. Example is a paper-level specialization of the verified exact-inverse identity. |
+| F-004 | Transfer absolute-convergence convolution directly into the critical strip | The ordinary zeta Dirichlet series does not converge there; the cancellation identity for finite sums has a nonzero boundary in general (N=M=2 gives 1-4^{-s}). [Study 005](../studies/005-finite-convolution.md). | Invalid transfer; truncated Möbius route itself remains OPEN. |
+| F-005 | Infer holomorphicity or equality to zeta merely from pointwise convergence | [Study 008](../studies/008-euler-convergence.md) proves a pointwise limit; local uniform convergence and an identity argument are separate obligations. | INSUFFICIENT reasoning, not a claim that the chosen limit differs from zeta. |
+| F-006 | Control corrected residual by discarding every complex phase | [Study 005](../studies/005-finite-convolution.md) notes possible cancellation between the boundary and correction. | PROVISIONAL RISK, not a proved impossibility. Test before rejecting. |
+
+## Technical incidents
+The authoritative CI incident log remains [register.md](register.md). At the snapshot, the most recent Part C run [46193610950](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46193610950) has a failure conclusion; its detailed cause is not audited in this methodological update. Do not attribute mathematical falsity to it.
+
+## Future entry template
+ID, date, question, precise attempted statement/method, assumptions, actual evidence, counterexample or obstruction (if available), mathematical/technical/numerical classification, scope, decision, salvageable ideas, evidence links. Distinguish REJECTED, INCONCLUSIVE, OPEN, and repaired technical incident. Do not fabricate past failed attempts.
