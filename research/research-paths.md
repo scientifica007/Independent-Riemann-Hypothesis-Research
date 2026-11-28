@@ -1,0 +1,40 @@
+# Research path register — IRHR
+Adopted 2026-11-29 under [charter v0.3](charter.md).
+
+Purpose: track research mechanisms, not merely theorem counts. Initial entries are a retrospective synthesis of the linked studies and decisions at parent commit 0d0e46631e6fee75a25bce99161a6f62a542a604; not a contemporaneous reconstruction of hidden reasoning. The [verification register](register.md) is authoritative for formal acceptance; refresh pending statuses from exact CI and audits before relying on them.
+
+## Path dispositions (separate from theorem verification)
+- EXPLORING: concrete test in progress or proposed.
+- RETAINED: established tool or local implication, not a global solution.
+- LIMITED: an established obstruction rules out a specified capability; retain valid portions.
+- OBSTRUCTED: stated route or universal claim refuted within explicit assumptions; no claim about all related methods.
+- SUSPENDED: pragmatic pause or insufficient evidence, mathematical viability unresolved.
+- CANDIDATE: not yet studied sufficiently.
+- COMPLETED: stated local objective achieved; this does not imply RH.
+
+## Initial atlas
+| ID / parent | Mechanism and intended bridge | Evidence and scope | Disposition / next discriminating test or reopening condition |
+|---|---|---|---|
+| RP-001 / — | Reflection symmetry alone forces all zeros onto the critical line | Study 001, FV-001-03: symmetric polynomial with off-line zeros; does not concern actual zeta zeros | OBSTRUCTED as a symmetry-only implication; reopen only with additional independent properties of zeta |
+| RP-002 / — | Exact right half-strip reduction | Studies 002–003, FV-003-01: exact equivalence to RH; neither side proved | COMPLETED local objective; retained as target |
+| RP-003 / RP-002 | Corrected Euler approximation with explicit error | Studies 006–009, FV-009-07: full estimate on Re(s)>0, s≠1; no uniform zero-free conclusion | RETAINED; improve only with independent error or magnitude control |
+| RP-004 / RP-002, RP-003 | Finite Möbius inverse residual or positive real scaling | Studies 004–005, 010 A–B, FV-010-01/02: sufficient criteria and direction/size separation; universal positive projection remains OPEN | EXPLORING or suspend if no independent arithmetic control; test a concrete universal directional mechanism without assuming critical-strip inverse convergence |
+| RP-005 / RP-004 | Universal positive horizontally shifted ratio, shifted into Re(s)>1 | Study 010 C–D, F-009, FV-010-09: real interval refutes universal coverage; x=2/3 also refutes necessity for directional criterion | OBSTRUCTED for original universal shift test; retain conditional implication; reopen with genuinely different transform/weight |
+| RP-006 / RP-003, RP-004 | Improve fixed-error-disk norm-triangle score by changing unrestricted multiplier | Study 011 A, F-010, FV-011-01: exact optimal score; strict certificate iff disk excludes zero | LIMITED: multiplier choice cannot rescue disk containing zero; reopen with additional independent information, not another optimization of same score |
+| RP-007 / RP-003 | Finite multiplicative sieve and independent arithmetic error | Study 011 B, FV-011-02: exact sieved representation and error bound; no infinite Euler product or global coverage | EXPLORING: seek actual cancellation/stronger independent estimate and compare with ordinary disk |
+| RP-008 / RP-007 | Translated-disk correlated sieve certificate at equal maximum cutoff | Study 011 C, F-011: paper proof of dominance by ordinary disk; consult FV-011-03 exact CI and audit for current acceptance | EXPLORING pending acceptance of obstruction; if accepted classify LIMITED for these certificates only; do not infer runtime dominance or reject all sieves |
+| RP-009 / RP-007 | Direct blockwise derivative-weight kernel, coarse minus fine | Study 011 C proposed next test; no checked kernel or improved bound at snapshot | CANDIDATE: after prerequisites accepted derive kernel, test cancellation and compare certificates with baseline; stop on scoped obstruction |
+| RP-010 / RP-003 | Endpoint corrections to ordinary Euler enclosure | Study 011 C alternative; no checked improvement at snapshot | CANDIDATE: compare rigorous enclosure with baseline, using independent information; no presupposition of global separation |
+
+Evidence links: [studies](../README.md), [failed approaches](failed-approaches.md), [decisions](decision-log.md), [formal register](register.md). RP IDs do not imply logical dependency edges; see [dependency map](dependency-graph.md).
+
+## Entry and review template
+For each new path or revision record:
+- Stable RP ID; date; parent(s); exact mechanism, hypotheses and intended bridge to the target.
+- What is actually new relative to the accepted baseline? Is the intended claim sufficient, necessary, equivalent or merely heuristic?
+- Supporting evidence; opposing evidence; smallest useful counterexample or discriminating test; alternatives; source provenance.
+- Mathematical status of each consequential result, exact commit and CI/audit links; distinguish a technical failure from a mathematical obstruction.
+- Disposition, rationale and scope; salvageable results; next concrete test or explicit suspension/reopening conditions.
+- Resource judgment when relevant (qualitative, not a fabricated probability of success).
+
+Record revisions with dates and links rather than erasing history. No need to repeat unrelated entries in every batch. A decision to stop work is not necessarily a theorem; a theorem of impossibility requires exact quantified hypotheses and formal acceptance. No claim of novelty, completeness of the atlas or proof of RH follows from this register.

@@ -4,7 +4,8 @@ Started 2026-11-28. Objective: independently investigate the Riemann hypothesis,
 
 **Current status: RH not proved by this project.** Study 001's six formal declarations passed CI and axiom audit at b02592ef. Study 002 passed CI and axiom audit at ebcefd24. Study 003 passed CI and axiom audit at 699c040c. Study 004 passed CI and axiom audit at b4387593. Study 005 passed CI and axiom audit at dcdc815e. Study 006: five bridge declarations accepted at 6f596c1e; full Euler estimate accepted in Study 009. Study 007: unit-cell error bound accepted at 6bf0e2f2. Study 008: FV-008-02 passed strict CI and axiom audit at 58c12c34. Study 009 Part A: six declarations accepted at 9b99b4f3; Part B accepted at d37cae13 (holomorphicity); Part C accepted at f0c53a68 (agreement on Re(s)>1); Part D accepted at c252af28 (identity and full Euler estimate). Study 010 Part A accepted at f1a24167; Part B accepted at ab0dc04d (positive scaling); Part C accepted at c03b7926; Part D (real-axis obstruction): FV-010-05 failed on two technical proof steps; FV-010-06/07 failed on power coercion; FV-010-08 produced eight clean axiom reports but failed strict lint; FV-010-09 passed strict CI and statement/axiom review at 9fff1f5b. All 95 declarations formally accepted; Study 010 Parts A–D FORMAL-VERIFIED. Universal Möbius directional condition remains OPEN. Study 011 Part A: exact optimization of the unrestricted inverse score; 108 declarations accepted; Study 011 Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C correlated error and dominance obstruction, FV-011-03 pending (108 of 116 accepted).
 
-- [Research charter](research/charter.md)
+- [Research charter v0.3](research/charter.md)
+- [Research path register and obstruction atlas](research/research-paths.md)
 - [Research register](research/register.md)
 - [Research decisions](research/decision-log.md)
 - [Mathematical dependency map](research/dependency-graph.md)
