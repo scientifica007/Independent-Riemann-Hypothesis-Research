@@ -9,7 +9,8 @@
 | IRHR-004 | Quantitative approximate-inverse nonvanishing certificates and sharp threshold obstruction | FORMAL-VERIFIED | FV-004-01 |
 | IRHR-005 | Exact finite Möbius convolution and truncation boundary decomposition | FORMAL-VERIFIED | FV-005-02 |
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
-| IRHR-007 | Unit-cell quadrature and zeta cell error bound | PAPER-PROVED; formal pending | Study 007; IRHR/EulerCellError.lean |
+| IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
+| IRHR-008 | Finite Euler error budget and pointwise convergence | PAPER-PROVED; formal pending | Study 008; IRHR/EulerConvergence.lean |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -91,3 +92,11 @@ Four new declarations in IRHR/EulerCellError.lean, including the actual unit-cel
 
 ## FV-007-02 — submitted
 - Replace the unnecessary <;> with ordinary sequential tactics (field_simp followed by ring). Keep all theorem statements, warnings-as-errors, linter and axiom gate unchanged. CI pending. Full Euler error estimate remains OPEN in Lean.
+
+## FV-007-02 — PASS — 2026-11-28
+- Exact commit: 6bf0e2f28bf21244499ed2be0e47ce25dc9912c4
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46189370216 ; job 141116419775; success.
+- All 39 declarations report only propext, Classical.choice, Quot.sound. Strict build and allowlist passed. Four new declarations accepted, including actual unit-cell bound. Full Euler estimate for zeta remains OPEN in Lean. No independent second kernel check.
+
+## FV-008-01 — submitted
+Eight new declarations in IRHR/EulerConvergence.lean. Exact increment, finite budget and pointwise Cauchy limit with error; CI pending. Analytic identification with zeta is a separate outstanding obligation.

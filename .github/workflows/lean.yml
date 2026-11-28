@@ -34,6 +34,7 @@ jobs:
           lake env lean -DwarningAsError=true IRHR/FiniteConvolution.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/EulerApproximation.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/EulerCellError.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/EulerConvergence.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -52,7 +53,10 @@ jobs:
                       "finite_dirichlet_residual", "euler_cell_integral", "corrected_product",
                       "telescoping_budget", "limit_error_of_finite_budget", "corrected_moebius_certificate",
                       "unit_cell_quadrature_bound", "zeta_power_derivative",
-                      "zeta_power_derivative_norm", "zeta_cell_error"}
+                      "zeta_power_derivative_norm", "zeta_cell_error", "finite_zeta_succ",
+                      "corrected_step_identity", "corrected_step_bound", "corrected_finite_budget",
+                      "euler_budget_nonneg", "euler_budget_tendsto_zero", "corrected_approx_cauchy",
+                      "corrected_approx_limit_with_budget"}
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name in expected:
               m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)
