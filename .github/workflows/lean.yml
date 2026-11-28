@@ -1,0 +1,43 @@
+name: Lean verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject proof placeholders and new axioms
+        run: |
+          if grep -nE '\b(sorry|admit|axiom)\b' IRHR.lean IRHR/*.lean; then
+            exit 1
+          fi
+      - uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: true
+      - name: Strict build and print axiom dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake build
+          lake env lean -DwarningAsError=true IRHR/Foundations.lean | tee axiom-report.txt
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          s = Path("axiom-report.txt").read_text()
+          expected = {"target_iff_mathlib", "polynomial_reflection", "polynomial_nonzero",
+                      "polynomial_left_zero", "polynomial_right_zero", "symmetry_insufficient"}
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          for name in expected:
+              m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)
+              if not m:
+                  raise SystemExit("Missing axiom report: " + name)
+              deps = {x.strip() for x in (m.group(1) or "").split(",") if x.strip()}
+              if deps - allowed:
+                  raise SystemExit("Unexpected axioms for " + name + ": " + str(deps - allowed))
+          print("All expected declarations passed the axiom allowlist.")
+          PY
