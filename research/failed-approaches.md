@@ -21,3 +21,6 @@ Both Part C failure logs are now audited in [register.md](register.md): two elab
 
 ## Technical follow-up — FV-009-06 / FV-009-07
 [Run 46195178208](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195178208) failed on elaboration of the neighborhood condition and identity theorem invocation. This is documented in [register.md](register.md), not classified as a new mathematical obstruction. The geometric cover produced a clean dependency report. Corrective FV-009-07 pending.
+
+## F-007 — fixed-multiplier rescue by approximation alone (2026-11-28)
+Classification: mathematical insufficiency, PAPER-PROVED in Study 010 Part A, pending FV-010-01. If |1-ζ(s)m|≥1, the verified approximation bound and residual_approx_bound imply C_N(s,m)≥1 for all N≥1. Thus increasing N alone cannot rescue that fixed m; a new multiplier or certificate is needed. No claim that any particular s in the critical strip lacks a suitable M, no counterexample to RH, and no rejection of the entire Möbius route. See [Study 010](../studies/010-certificate-attainability.md).

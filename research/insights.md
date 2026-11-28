@@ -16,3 +16,6 @@ ID/date/study; insight expressed precisely; motivating question; derivation/evid
 
 ## I-008 — identifying a limit through a known open anchor (2026-11-28)
 Status: Part C formally verified at f0c53a6873456da87c67ed80ddcdecde940e30fd, [run 46194560378](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46194560378); extension by identity theorem pending FV-009-06. The correction need not vanish in the critical strip to identify the limit there. It vanishes in Re(s)>1, so equality in that open region is sufficient when both functions are holomorphic on the connected common domain. This is a classical analytic continuation mechanism, not an original claim. It separates identification from arithmetic nonvanishing.
+
+## I-009 — separate approximation from inverse quality (2026-11-28)
+PAPER-PROVED; FV-010-01 pending. For fixed m, C_N=|1-A_N m|+E_N|m| bounds the true residual from above for N≥1 and tends to that residual. Thus some C_N<1 iff the true residual is <1. This shows why shrinking E_N alone cannot rescue an unsuitable fixed Möbius sum. The insight follows from accepted classical estimates, not a claim of novelty. No universal existence of M, and no convergence assertion for m varying with N. [Study 010](../studies/010-certificate-attainability.md).

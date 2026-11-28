@@ -1,5 +1,5 @@
 # Study 006 — Euler-corrected approximation and error budget
-Date: 2026-11-28. Status: PAPER-PROVED analytic estimate; formalization partial and CI pending. No novelty claim.
+Date: 2026-11-28. Status: FORMAL-VERIFIED (analytic estimate completed in Study 009; see acceptance update). No novelty claim.
 
 ## Dependencies
 Study 005 accepted at dcdc815ece7ec7e7e0b53687cc7318eab0f5e58e, run 46186201492. Pinned pre-announcement Mathlib, in particular [Integrals.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Integrals.lean) for integral_cpow. No Alpöge–Claude proof or derivative consulted.
@@ -30,3 +30,6 @@ Even granting the classical bound E_N, no inequality across the entire half-stri
 
 ## Verification update
 FV-006-02 passed at 6f596c1e8767b212c8879fc98c3eda159d5f0b98: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46188128111. Five bridge declarations accepted, all standard axioms only. Full Euler error estimate remains OPEN in Lean. Study 007 addresses the unit-cell estimate.
+
+## FV-009-07 acceptance — 2026-11-28
+Exact commit c252af2831af8af8f2437565ff2f7ac4ffc13315; [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations passed strict build and axiom audit. Part D is FORMAL-VERIFIED, including riemann_zeta_euler_error_bound. This closes Study 009 and the analytic error obligation of Study 006. No nonvanishing is inferred. See [Study 010](010-certificate-attainability.md) for certificate feasibility.

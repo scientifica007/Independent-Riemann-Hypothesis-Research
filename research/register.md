@@ -8,10 +8,11 @@
 | IRHR-003 | Exact RH equivalent to right half-strip nonvanishing | FORMAL-VERIFIED | FV-003-01 |
 | IRHR-004 | Quantitative approximate-inverse nonvanishing certificates and sharp threshold obstruction | FORMAL-VERIFIED | FV-004-01 |
 | IRHR-005 | Exact finite Möbius convolution and truncation boundary decomposition | FORMAL-VERIFIED | FV-005-02 |
-| IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
+| IRHR-006 | Euler approximation and corrected residual | FORMAL-VERIFIED (analytic bound closed in Study 009) | FV-006-02; FV-009-07; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
-| IRHR-009 | Analytic identification of the Euler limit | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-009-06 failed; FV-009-07 pending | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
+| IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
+| IRHR-010 | Attainability of corrected Möbius certificates at fixed M | PAPER-PROVED; FV-010-01 pending | Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -181,3 +182,10 @@ Study 009 Part D: four new declarations for preconnectedness of D, holomorphicit
 - Give the neighborhood condition a typed Eventually proof hnear, apply Eventually.mono to obtain eventual equality, and invoke AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq explicitly with typed analytic hypotheses hL and hZ and typed EqOn conclusion.
 - Reviewed exact pinned Mathlib sources: [Order/Filter/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Order/Filter/Basic.lean), [Analysis/Analytic/Uniqueness.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Analytic/Uniqueness.lean), [Analysis/Complex/CauchyIntegral.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Complex/CauchyIntegral.lean).
 - No statement, hypothesis, import, dependency pin or strict verification gate change. 63 of 67 accepted; all four Part D declarations await CI. No downstream certificate submitted before acceptance.
+
+## FV-009-07 — PASS — 2026-11-28
+- Exact commit: c252af2831af8af8f2437565ff2f7ac4ffc13315; [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), job 141135920625; success.
+- Reviewed raw log: matching checkout, strict build success, final allowlist success. All 67 distinct reports contain only permitted logical dependencies. All four Part D statements audited and accepted, including the full classical Euler bound on Re(s)>0, s≠1, N≥1. Study 009 complete; Study 006 analytic obligation closed. No second independent kernel check.
+
+## FV-010-01 — submitted
+Six declarations for generic certificate-score convergence and equivalence, exact Möbius specialization, discharge of the analytical error premise, fixed-M feasibility and sufficient RH target. 67 of 73 declarations accepted; strict CI pending. Universal existence of a suitable M in the right half-strip OPEN; no RH or novelty claim.

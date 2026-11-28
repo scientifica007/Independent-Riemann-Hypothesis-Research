@@ -1,5 +1,5 @@
 # Study 009 — Analytic identification of the Euler limit (Parts A–D)
-Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-009-06 failed, FV-009-07 pending.
+Date: 2026-11-28. Status: Parts A–D FORMAL-VERIFIED at FV-009-07.
 
 ## Question and dependency
 Construct a single function L on D = {s : ℂ | Re(s)>0 and s≠1}, identify its local uniform limit property and prepare the analytic continuation argument. Dependency: Study 008, formally accepted at 58c12c347b7839878ad8681dfc44376e75b34742 (run 46190913149). No RH hypothesis or full Euler estimate for zeta is used.
@@ -102,3 +102,6 @@ Next after acceptance: discharge the conditional analytic error hypothesis in co
 
 ## Part D verification incident and correction (FV-009-07)
 Exact failed commit ed04ca3f83bdded4036e57c95506a8787bb602cd, [run 46195178208](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195178208). The convex cover and zeta differentiability declarations printed clean reports, but the identity theorem proof failed on filter-membership field notation and a line-leading dotted identifier. The revised proof explicitly separates the neighborhood predicate, eventual equality, the two analytic hypotheses, and the EqOn conclusion. All mathematical statements and the classical argument are unchanged. The technical incident is recorded in the register; full Part D acceptance remains pending.
+
+## FV-009-07 acceptance — 2026-11-28
+Exact commit c252af2831af8af8f2437565ff2f7ac4ffc13315; [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations passed strict build and axiom audit. Part D is FORMAL-VERIFIED, including riemann_zeta_euler_error_bound. This closes Study 009 and the analytic error obligation of Study 006. No nonvanishing is inferred. See [Study 010](010-certificate-attainability.md) for certificate feasibility.

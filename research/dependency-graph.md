@@ -70,3 +70,16 @@ The four submitted declarations would close the analytic estimate, not the stric
 
 ## FV-009-06 failure and FV-009-07 correction
 The proposed Part D edges above remain pending. [Run 46195178208](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195178208) failed on the identity theorem invocation and its neighborhood premise; the two geometric/holomorphic prerequisites printed clean reports but were not accepted separately. FV-009-07 makes the same named dependency explicit as AnalyticOnNhd.eqOn_of_preconnected_of_eventuallyEq, using Eventually.mono on a typed predicate. No mathematical dependency is removed or added; the full estimate remains unaccepted.
+
+## FV-009-07 acceptance and Study 010 Part A (2026-11-28)
+All Part D proposed edges now have accepted statements at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543). Full Euler estimate is verified; the universal strict residual obligation is still open. New direct named source references (not a complete extracted dependency graph):
+| Declaration (pending FV-010-01) | Direct named prerequisites |
+|---|---|
+| euler_certificate_score_limit | euler_limit_spec, euler_limit_eq_zeta, euler_budget_tendsto_zero; continuity of operations |
+| euler_certificate_score_iff | riemann_zeta_euler_error_bound, residual_approx_bound, euler_certificate_score_limit |
+| moebius_certificate_score_eq | corrected_product |
+| verified_corrected_moebius_certificate | corrected_moebius_certificate, riemann_zeta_euler_error_bound |
+| fixed_moebius_certificate_iff | moebius_certificate_score_eq, euler_certificate_score_iff |
+| target_of_moebius_exact_residual | target_iff_right_zero_free, inverse_residual_nonzero; universal residual hypothesis OPEN |
+
+No equivalence of the universal Möbius residual hypothesis with RH has been proved. The final sufficient implication uses the exact residual directly; the finite-certificate branch is useful for validation and feasibility analysis but is not an essential dependency of that implication.

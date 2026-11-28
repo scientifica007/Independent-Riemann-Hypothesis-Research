@@ -39,6 +39,7 @@ jobs:
           lake env lean -DwarningAsError=true IRHR/EulerHolomorphic.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/EulerRightHalfPlane.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/EulerIdentification.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/CertificateAttainability.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -64,7 +65,8 @@ jobs:
                       "euler_domain_open", "euler_limit_spec", "euler_limit_unique", "euler_uniform_budget", "corrected_approx_uniform_on", "corrected_approx_locally_uniform",
                       "dirichlet_weight_differentiable", "finite_zeta_differentiable", "euler_correction_differentiable_at", "corrected_approx_holomorphic", "euler_limit_holomorphic",
                       "finite_zeta_eq_range", "finite_zeta_tendsto_riemannZeta", "euler_correction_tendsto_zero", "corrected_approx_tendsto_riemannZeta_right", "euler_limit_eq_zeta_right",
-                      "euler_domain_preconnected", "riemann_zeta_holomorphic_on_euler_domain", "euler_limit_eq_zeta", "riemann_zeta_euler_error_bound"}
+                      "euler_domain_preconnected", "riemann_zeta_holomorphic_on_euler_domain", "euler_limit_eq_zeta", "riemann_zeta_euler_error_bound",
+                      "euler_certificate_score_limit", "euler_certificate_score_iff", "moebius_certificate_score_eq", "verified_corrected_moebius_certificate", "fixed_moebius_certificate_iff", "target_of_moebius_exact_residual"}
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name in expected:
               m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)
