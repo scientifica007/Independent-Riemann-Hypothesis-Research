@@ -167,3 +167,13 @@ Candidate edges, not extracted full proof terms. No assumption of RH or infinite
 
 FV-011-02 accepted: Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46202420881](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46202420881), job 141157396570. Strict build and explicit audit passed. Raw log parsed against expected names: 216 reports, 108 unique expected names, no missing, unexpected or disallowed reports. Eight new statements and named source references reviewed against Part B. No RH or critical-strip Euler-product convergence premise. Node.js checkout deprecation notice is infrastructure-only. Full proof-term dependency extraction not performed.
 All eight named source edges above accepted, not a full proof-term graph.
+
+## FV-011-03 proposed named source dependencies
+- shifted_disk_error, shifted_disk_certificate_dominated: complex algebra, norm triangle inequalities and ordered real inequalities.
+- dilation_increment_budget: corrected_finite_budget, N<=pN.
+- sieve_correlated_error: shifted_disk_error, riemann_zeta_euler_error_bound.
+- sieve_correlated_budget_le: dilation_increment_budget, dilation_error_budget.
+- sieve_correlated_budget_le_old: sieve_correlated_budget_le, euler_budget_nonneg, norm_sub_le.
+- sieve_correlated_certificate_dominated: shifted_disk_certificate_dominated.
+- sieve_original_certificate_dominated: sieve_correlated_certificate_dominated, sieve_correlated_budget_le_old.
+Candidate edges, not a full extracted proof-term graph. No RH assumption.

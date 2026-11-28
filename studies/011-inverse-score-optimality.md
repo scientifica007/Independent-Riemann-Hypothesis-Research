@@ -1,5 +1,5 @@
-# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–B)
-Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02).
+# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–C)
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C PAPER-PROVED, FV-011-03 pending.
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -56,3 +56,32 @@ Direct named project references: dirichlet_weight_mul, riemann_zeta_euler_error_
 
 ## Part B acceptance
 Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46202420881](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46202420881), job 141157396570. Strict build and explicit audit passed. Raw log parsed against expected names: 216 reports, 108 unique expected names, no missing, unexpected or disallowed reports. Eight new statements and named source references reviewed against Part B. No RH or critical-strip Euler-product convergence premise. Node.js checkout deprecation notice is infrastructure-only. Full proof-term dependency extraction not performed.
+
+## Part C — Correlated errors and a dominance obstruction (FV-011-03)
+Status: PAPER-PROVED; strict CI pending. Part B accepted at 832c635b8f956e05784556e38fa3c1714ea5f864 (run 46202420881).
+
+### Question
+Can the correlation of the two corrected Euler errors in the finite sieve improve the estimate and produce a stronger certificate at the same largest cutoff? Use the accepted cell-budget telescoping bound (Study 008) before developing new integration lemmas. Distinguish a smaller error radius from a stronger nonvanishing test.
+
+### Correlation identity and bound
+Write w=p^(-s), a=A_N, b=A_(pN), e=E_(pN), D=b-a and R_K=zeta-A_K. Then R_N=R_(pN)+D exactly. The sieve error is
+(1-w)zeta-B = (1-w)R_(pN)-wD.
+Consequently its norm is at most H=|1-w|e+|w||D|. This is an explicit computable expression in the same approximations (rigorous numerical evaluation is a separate task).
+
+The accepted corrected_finite_budget gives |D|<=E_N-E_(pN) for p>=1, N>=1, Re(s)>0, s!=1. Since |w|E_N=e, we obtain
+H <= (|1-w|+1-|w|)e <= 2e,
+using |1-w|<=1+|w|. This improves or preserves the Part B radius; it is strictly smaller than 2e whenever e>0 and the triangle inequality for 1-w is strict (for example real s>0, s!=1, p>=2, since 0<w<1). The final coefficient is a consequence of the checked bound, not a separate strictness declaration.
+
+### Dominance theorem at the same cutoff
+The new radius is not sufficient to outperform the original Euler disk, even though it is no larger than the old sieve radius. In fact, for arbitrary a,b,w in C and real e, if
+|1-w|e+|w||b-a| < |b-wa|,
+then e<|b|. Proof: b-wa=(1-w)b+w(b-a). If |b|<=e, the triangle inequality gives |b-wa|<=|1-w|e+|w||b-a|, contradiction.
+Geometrically, for e>=0 the disk centered at (1-w)b with radius |1-w|e is contained in the disk centered at B=b-wa with radius H: their center displacement is |w||D|. The first disk is the exact affine image of the ordinary Euler enclosure. Thus if the latter shifted disk excludes zero, the former does too; the algebraic theorem does not require division by 1-w.
+In particular, the original Part B test |B|>2e and the correlated test |B|>H both imply |A_(pN)|>E_(pN). The intermediate coefficient bound is also dominated, by transitivity. This is a theorem about these specific certificates, not a rejection of the sieve representation or of other possible correlated estimates. Equal largest cutoff means equal maximum index, not a benchmark of runtime or number of operations.
+
+### Consequence and next concrete obligation
+The finite increment budget alone gives a smaller radius by retaining correlation but no stronger certificate at equal cutoff. Record this negative result (F-011); do not spend time optimizing the same translated-disk estimate. A genuinely independent blockwise estimate must use more information than the single large-cutoff disk and deterministic center translation. Candidate for Part D: derive the exact derivative-weight kernel of each right-endpoint quadrature cell, rescale the coarse cells by p and subtract the fine-cell kernel on each block of length p. Investigate cancellation and compare the resulting enclosure with the ordinary disk. The kernel identity and any further error estimate are OPEN here, not used as dependencies. Also consider improving the ordinary Euler enclosure by endpoint corrections as an alternative baseline.
+
+### Formal declarations
+IRHR/CorrelatedSieve.lean: shifted_disk_error, shifted_disk_certificate_dominated, dilation_increment_budget, sieve_correlated_error, sieve_correlated_budget_le, sieve_correlated_budget_le_old, sieve_correlated_certificate_dominated, sieve_original_certificate_dominated.
+Named source references: corrected_finite_budget, riemann_zeta_euler_error_bound, dilation_error_budget, euler_budget_nonneg; elementary complex algebra and norm inequalities. No RH assumption, no infinite Euler product, no new mathematical library or excluded source. Full proof-term dependency extraction and novelty review not performed.

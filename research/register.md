@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; FV-011-02 accepted | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-011-03 pending | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -273,3 +273,6 @@ Study 011 Part B: finite multiplicative dilation sieve, exact corrected identity
 ## FV-011-02 — FORMAL-VERIFIED — 2026-11-29 (Algeria)
 Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46202420881](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46202420881), job 141157396570. Strict build and explicit audit passed. Raw log parsed against expected names: 216 reports, 108 unique expected names, no missing, unexpected or disallowed reports. Eight new statements and named source references reviewed against Part B. No RH or critical-strip Euler-product convergence premise. Node.js checkout deprecation notice is infrastructure-only. Full proof-term dependency extraction not performed.
 108/108 accepted. RH remains OPEN.
+
+## FV-011-03 — submission
+Study 011 Part C: correlated error via finite cell budgets, and dominance obstruction at equal maximum cutoff. Eight new declarations: shifted_disk_error, shifted_disk_certificate_dominated, dilation_increment_budget, sieve_correlated_error, sieve_correlated_budget_le, sieve_correlated_budget_le_old, sieve_correlated_certificate_dominated, sieve_original_certificate_dominated. All 108 accepted declarations retained; gate expanded to 116. Pins, strict lint and allowlist unchanged. Strict CI pending. RH OPEN.
