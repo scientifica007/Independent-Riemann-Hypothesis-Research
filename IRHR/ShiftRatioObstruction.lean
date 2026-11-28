@@ -113,15 +113,14 @@ theorem moebius_three_real_negative :
   rw [he]
   simp [Finset.sum_insert, hmu2, hmu3, real_dirichlet_weight,
     Complex.ofReal_sub, sub_eq_add_neg, add_assoc]
-  change dirichletWeight ((2 / 3 : ℝ) : ℂ) 1 +
-      (-dirichletWeight ((2 / 3 : ℝ) : ℂ) 2 +
-        -dirichletWeight ((2 / 3 : ℝ) : ℂ) 3) =
-      1 + (-(((2 : ℝ) ^ (-(2 / 3 : ℝ))) : ℂ) +
-        -(((3 : ℝ) ^ (-(2 / 3 : ℝ))) : ℂ))
-  rw [real_dirichlet_weight (2 / 3 : ℝ) 1,
-    real_dirichlet_weight (2 / 3 : ℝ) 2,
-    real_dirichlet_weight (2 / 3 : ℝ) 3]
-  simp only [Nat.cast_one, Nat.cast_ofNat, Real.one_rpow, Complex.ofReal_one]
+  have hcast : ((2 / 3 : ℝ) : ℂ) = (2 / 3 : ℂ) := by
+    rw [Complex.ofReal_div]
+    norm_num
+  have hw (n : ℕ) : dirichletWeight (2 / 3 : ℂ) n =
+      (((n : ℝ) ^ (-(2 / 3 : ℝ))) : ℂ) := by
+    rw [← hcast, real_dirichlet_weight]
+  rw [hw 1, hw 2, hw 3]
+  simp
 
 theorem shift_ratio_test_not_necessary :
     ∃ s : ℂ, 1 / 2 < s.re ∧ s.re < 1 ∧ riemannZeta s ≠ 0 ∧

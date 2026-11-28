@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 failed; FV-010-06 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-06; Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 failed; FV-010-07 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-07; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -231,3 +231,8 @@ Eight declarations for real-axis zeta bounds and an explicit counterexample to n
 - Use ge_of_tendsto for the lower bound, checked against exact pinned [OrderClosed.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Topology/Order/OrderClosed.lean).
 - Restore the explicit real-to-complex cast in the finite three-term calculation using change, then rewrite each dirichletWeight separately and simplify the natural casts and 1^r. The actual witness s=2/3, M=3 and all strict inequalities remain unchanged.
 - No statement, assumption, import, dependency pin or audit change. 87 accepted, eight pending; no dependent research submitted before acceptance.
+
+## FV-010-07 — preflight refinement of FV-010-06
+- FV-010-06 commit 6d6b8590bbda9b4b207ccfe54736e0cbb016a582, [run 46199304267](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46199304267), was in progress at last observation; no outcome claimed.
+- Preflight review identified an unnecessary reliance on definitional equality of real-cast division and complex division. Replace that change with a proved equality hcast using Complex.ofReal_div, and specialize the real weight lemma via an explicit local hw at the complex fraction.
+- This is a proof-script refinement, not an observed additional CI failure. Preserve all eight statements and all 95 expected declarations. FV-010-07 pending.

@@ -1,5 +1,5 @@
 # Study 010 — Attainability of the corrected Möbius certificate (Parts A–D)
-Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 failed, FV-010-06 pending.
+Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 failed, FV-010-07 pending.
 
 ## Question and motivation
 Study 009 closes the analytic approximation bound at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations accepted. The remaining route requires a strict corrected residual certificate. Can increasing the approximation cutoff N rescue any fixed Möbius cutoff M? Distinguish error control from inverse construction; do not assume the inverse series converges in the critical strip.
@@ -113,3 +113,6 @@ Sources: accepted Euler estimate and finite zeta convergence; exact pinned class
 
 ## Part D verification incident and correction (FV-010-06)
 [Run 46198896964](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198896964) failed on the orientation of the limit inequality and the normalization of the cast of 2/3 during the three-term Möbius calculation. Four declarations had clean reports but none of the eight is accepted separately. The revised proof uses the lower-bound limit lemma and explicitly restores the real cast before rewriting the three weights. No mathematical claim or witness changed. See register for exact evidence.
+
+### FV-010-07 preflight refinement
+Use a proved cast identity rather than relying on definitional equality of real and complex division. FV-010-06 was still running at the last observation; no failure inferred. All statements unchanged.

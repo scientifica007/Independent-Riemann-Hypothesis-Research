@@ -132,3 +132,5 @@ No RH or unproved inverse-series convergence is a premise. This is a mathematica
 
 ## FV-010-05 failure and FV-010-06 correction
 [Run 46198896964](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198896964) failed on two proof-script steps in Part D. The lower-bound limit argument now explicitly uses ge_of_tendsto; the three-term sum proof restores the real cast of 2/3 before using real_dirichlet_weight. All direct project references and proposed edges above remain unchanged and pending.
+
+FV-010-07 preflight refinement: local cast equality via Complex.ofReal_div and specialized weight rewrite; no change to project theorem dependencies. FV-010-06 outcome not yet audited.
