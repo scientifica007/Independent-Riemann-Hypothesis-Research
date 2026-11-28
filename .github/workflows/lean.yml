@@ -29,6 +29,7 @@ jobs:
           lake build
           lake env lean -DwarningAsError=true IRHR/Foundations.lean | tee axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/AnalyticBaseline.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/ExactTarget.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -36,7 +37,9 @@ jobs:
           expected = {"target_iff_mathlib", "polynomial_reflection", "polynomial_nonzero",
                       "polynomial_left_zero", "polynomial_right_zero", "symmetry_insufficient",
                       "completed_zeta_reflection", "zeta_nonzero_closed_right", "zeta_strip_zero_reflect",
-                      "strip_iff_right_zero_free", "target_implies_strip"}
+                      "strip_iff_right_zero_free", "target_implies_strip",
+                      "gamma_factor_nonzero", "nontrivial_zero_in_strip", "strip_implies_target",
+                      "target_iff_strip", "target_iff_right_zero_free"}
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name in expected:
               m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)

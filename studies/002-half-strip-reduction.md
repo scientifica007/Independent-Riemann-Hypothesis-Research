@@ -1,5 +1,5 @@
 # Study 002 — Classical analytic constraints and a half-strip reduction
-Date: 2026-11-28. Status: PAPER-PROVED; formal verification pending. No novelty claimed.
+Date: 2026-11-28. Status: FORMAL-VERIFIED at ebcefd24f7498d742c6ea0e9d8b3b6068b9d7a69. No novelty claimed.
 
 ## Dependencies and provenance
 Pinned Mathlib v4.19.0 commit c44e0c8ee63ca166450922a373c7409c5d26b00b, specifically:
@@ -24,4 +24,4 @@ Mathlib's exact RH implies S: a point in the open strip is neither a negative ev
 Close the precise target equivalence by auditing the left half-plane. Then investigate independent sufficient conditions for R, with counterexamples and formal verification at each significant step.
 
 ## Formal status
-IRHR/AnalyticBaseline.lean has five declarations; CI and axiom audit pending. No proof of RH or original mathematical advance is claimed.
+IRHR/AnalyticBaseline.lean has five declarations; CI and axiom audit passed: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46184893963. All eleven reports contain only the standard allowed axioms. No proof of RH or original mathematical advance is claimed.

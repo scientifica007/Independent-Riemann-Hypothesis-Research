@@ -4,7 +4,8 @@
 |---|---|---|---|
 | IRHR-000 | Research charter and Lean baseline | CI-PASS | FV-001-03 |
 | IRHR-001 | Reflection symmetry alone does not force critical-strip zeros to lie on the critical line, even for a nonzero polynomial | FORMAL-VERIFIED (stated six declarations only) | FV-001-03; Study 001 |
-| IRHR-002 | Audit target equivalence, functional equation and analytic restrictions in pinned Mathlib | PAPER-PROVED; formal pending | Study 002; IRHR/AnalyticBaseline.lean |
+| IRHR-002 | Audit target equivalence, functional equation and analytic restrictions in pinned Mathlib | FORMAL-VERIFIED | FV-002-01 |
+| IRHR-003 | Exact RH equivalent to right half-strip nonvanishing | PAPER-PROVED; formal pending | Study 003; IRHR/ExactTarget.lean |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -28,5 +29,10 @@ Verification evidence is recorded below. A pending study cannot be used as a ver
 - Strict build and separate axiom report passed. All six declarations (target_iff_mathlib, polynomial_reflection, polynomial_nonzero, polynomial_left_zero, polynomial_right_zero, symmetry_insufficient) report exactly propext, Classical.choice, Quot.sound. No sorryAx. Statement review: the target is an alias, not a proof of RH; the counterexample proves reflection alone insufficient, not failure of RH. Entirety and real coefficients are elementary paper observations, not separately formalized here.
 - Accepted scope: those six statements only. Dependency: pinned Mathlib v4.19.0 and Lean 4.19.0. No independent second kernel check performed.
 
-## FV-002-01 — submitted
-Five new declarations in IRHR/AnalyticBaseline.lean. CI and axiom audit pending. Study 002 establishes a classical half-strip reduction, not yet the converse to the full target. No RH proof claimed.
+## FV-002-01 — PASS — 2026-11-28
+- Exact commit: ebcefd24f7498d742c6ea0e9d8b3b6068b9d7a69
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46184893963 ; job 141102483453; success.
+- All eleven declarations report only propext, Classical.choice, Quot.sound; strict build and allowlist passed. Reviewed five new statements: two classical imported facts, reflection of strip zeros, half-strip equivalence, and target implies strip. No proof of RH or converse to full target asserted. Dependencies from pinned pre-cutoff Mathlib. No independent second kernel check.
+
+## FV-003-01 — submitted
+Five new declarations: gamma_factor_nonzero, nontrivial_zero_in_strip, strip_implies_target, target_iff_strip, target_iff_right_zero_free. CI and audit pending.
