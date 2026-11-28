@@ -164,3 +164,6 @@ The five named source edges above are accepted; not a full extracted dependency 
 - sieve_approx_error: riemann_zeta_euler_error_bound, dilation_error_budget.
 - finite_euler_factor_nonzero: dirichlet_weight_norm, Real.rpow_lt_one_of_one_lt_of_neg.
 Candidate edges, not extracted full proof terms. No assumption of RH or infinite Euler-product convergence.
+
+FV-011-02 accepted: Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46202420881](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46202420881), job 141157396570. Strict build and explicit audit passed. Raw log parsed against expected names: 216 reports, 108 unique expected names, no missing, unexpected or disallowed reports. Eight new statements and named source references reviewed against Part B. No RH or critical-strip Euler-product convergence premise. Node.js checkout deprecation notice is infrastructure-only. Full proof-term dependency extraction not performed.
+All eight named source edges above accepted, not a full proof-term graph.

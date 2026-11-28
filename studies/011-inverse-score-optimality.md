@@ -1,5 +1,5 @@
 # Study 011 — Foundational limits of approximate-inverse certificates (Parts A–B)
-Date: 2026-11-29 (Algeria). Status: Part A FORMAL-VERIFIED (FV-011-01); Part B PAPER-PROVED, FV-011-02 pending.
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02).
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -30,7 +30,7 @@ Named source dependencies: residual_lower_bound, euler_budget_nonneg, euler_cert
 Exact commit cece0818f68f6c88464e3445ecda74661113efa8; [run 46201393402](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46201393402), job 141154155832. Raw log inspected: strict build and explicit audit passed; 200 reports, 100 distinct expected declarations, no missing, unexpected or disallowed axiom reports. All five statements and named source dependencies reviewed. Nonvanishing is used only in the reverse direction of adaptive_euler_disk_iff, not as an unconditional premise for RH. The Node.js checkout deprecation notice is infrastructure-only. Complete proof-term dependency extraction remains outstanding.
 
 ## Part B — Finite dilation sieve and explicit error (FV-011-02)
-Status: PAPER-PROVED; strict CI pending. Part A accepted at cece0818f68f6c88464e3445ecda74661113efa8 (run 46201393402).
+Status: FORMAL-VERIFIED (FV-011-02). Part A accepted at cece0818f68f6c88464e3445ecda74661113efa8 (run 46201393402).
 
 ### Question
 Can multiplicative structure give an arithmetic representation different from merely choosing a multiplier for a fixed disk? Start with one prime p (the identity actually holds for any integer p>=2). For a completely multiplicative weight w, the multiples of p up to pN are precisely pk for 1<=k<=N. Consequently
@@ -53,3 +53,6 @@ At the same largest cutoff pN, the ordinary scaled disk centered at (1-p^(-s)) A
 ### Formal declarations
 IRHR/DilationSieve.lean: dilation_sum, dilation_sieved_sum, dirichlet_weight_norm, dilation_error_budget, dilation_euler_correction, sieve_approx_identity, sieve_approx_error, finite_euler_factor_nonzero.
 Direct named project references: dirichlet_weight_mul, riemann_zeta_euler_error_bound, and the preceding new lemmas. Pinned Mathlib Finset sum_bij (additive form of prod_bij in Group/Finset/Defs), Complex.natCast_mul_natCast_cpow, cpow_add, cpow_one (Pow/Complex), Real.mul_rpow and rpow_lt_one_of_one_lt_of_neg (Pow/Real), and Lean 4.19 Nat.eq_of_mul_eq_mul_left and Nat.le_of_mul_le_mul_left inspected. No excluded source consulted; no novelty claim or complete proof-term extraction.
+
+## Part B acceptance
+Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46202420881](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46202420881), job 141157396570. Strict build and explicit audit passed. Raw log parsed against expected names: 216 reports, 108 unique expected names, no missing, unexpected or disallowed reports. Eight new statements and named source references reviewed against Part B. No RH or critical-strip Euler-product convergence premise. Node.js checkout deprecation notice is infrastructure-only. Full proof-term dependency extraction not performed.

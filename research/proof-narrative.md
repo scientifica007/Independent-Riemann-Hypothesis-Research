@@ -83,3 +83,5 @@ No proof of global nonvanishing follows from pointwise completeness.
 
 ## Study 011 Part B — finite sieve as an arithmetic mechanism
 Delete multiples of p by matching each pk in the larger sum with k in the smaller one. The correction must also be transformed; its new coefficient is the retained density. The two error budgets match exactly after scaling, but adding their absolute values loses correlation. The next mathematical task is to exploit that correlation rather than assume the sieve makes zeta nonzero. FV-011-02 pending.
+
+Part B accepted: Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46202420881](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46202420881), job 141157396570. Strict build and explicit audit passed. Raw log parsed against expected names: 216 reports, 108 unique expected names, no missing, unexpected or disallowed reports. Eight new statements and named source references reviewed against Part B. No RH or critical-strip Euler-product convergence premise. Node.js checkout deprecation notice is infrastructure-only. Full proof-term dependency extraction not performed.
