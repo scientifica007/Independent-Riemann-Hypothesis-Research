@@ -70,7 +70,7 @@ theorem euler_budget_nonneg (N : ℕ) {s : ℂ} (hs : 0 < s.re) :
 
 theorem euler_budget_tendsto_zero {s : ℂ} (hs : 0 < s.re) :
     Tendsto (fun N : ℕ => eulerErrorBound N s) atTop (𝓝 0) := by
-  have h := (Real.tendsto_rpow_neg_atTop hs).comp
+  have h := (_root_.tendsto_rpow_neg_atTop hs).comp
     (tendsto_natCast_atTop_atTop : Tendsto (fun n : ℕ => (n : ℝ)) atTop atTop)
   simpa only [Function.comp_def, eulerErrorBound, mul_zero] using
     (tendsto_const_nhds (x := ‖s‖ / s.re)).mul h
