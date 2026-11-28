@@ -1,5 +1,5 @@
-# Study 010 — Attainability of the corrected Möbius certificate (Parts A–C)
-Date: 2026-11-28. Status: Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-010-03 failed, FV-010-04 pending.
+# Study 010 — Attainability of the corrected Möbius certificate (Parts A–D)
+Date: 2026-11-28. Status: Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED, FV-010-05 pending.
 
 ## Question and motivation
 Study 009 closes the analytic approximation bound at c252af2831af8af8f2437565ff2f7ac4ffc13315, [run 46195589543](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46195589543), all 67 declarations accepted. The remaining route requires a strict corrected residual certificate. Can increasing the approximation cutoff N rescue any fixed Möbius cutoff M? Distinguish error control from inverse construction; do not assume the inverse series converges in the critical strip.
@@ -84,3 +84,29 @@ Pinned pre-cutoff Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b sources: [LSe
 
 ## Part C verification incident and correction (FV-010-04)
 [Run 46197706644](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46197706644) failed at the final shifted-ratio theorem: broad definitional simplification expanded complex multiplication before the complex associativity rewrite. The six preceding declarations produced clean reports but were not accepted separately. The correction preserves the complex expression by an explicit change and uses the local identity Re(z t)=Re(z)t for real t. Statements, mathematical argument and audit gate unchanged. See the register for exact evidence.
+
+## FV-010-04 acceptance
+Exact commit c03b7926343e75d3cd9d5856554183b6d4a8d43c; [run 46198166647](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198166647). All 87 expected reports passed strict CI and logical audit; Part C FORMAL-VERIFIED.
+
+## Part D — A real-axis obstruction to the shifted-ratio test (FV-010-05)
+Status: PAPER-PROVED; formal submission pending.
+
+Question: does the Part C sufficient condition cover every point of the open right critical half-strip? Test the real interval 1/2<x<1 before attempting a general analytic positivity argument.
+
+For real x>1, ordinary partial sums consist of nonnegative real terms and for N≥1 their real part is at least 1. The verified Dirichlet-series limit proves ζ(x) is real and at least 1. For 1/2<x<1 the verified Euler bound at N=1 gives |ζ(x)-(1+1/(x-1))|≤1. Taking real parts yields Re ζ(x)≤2-1/(1-x)<0. No assertion of imaginary part zero on this interval is needed. Thus ζ(x)≠0 and for every real d with x+d>1, Re(ζ(x)/ζ(x+d))<0, including every admissible d≥0. This disproves universal coverage by the shifted-ratio criterion; not a counterexample to RH.
+
+It also fails as a necessary criterion for the unshifted directional test. Take x=2/3, M=3. μ(1)=1, μ(2)=μ(3)=-1. The inequalities 2^(-2/3)>3/5 and 3^(-2/3)>2/5 follow by cubing positive quantities: 1/4>27/125 and 1/9>8/125. Hence M_3(2/3)=1-2^(-2/3)-3^(-2/3)<0, a real number. Since Re ζ(2/3)<0, the real part of their product is positive. Yet every admissible shifted ratio is strictly negative. This is a rigorous explicit witness, not numerical evidence.
+
+Conclusion: do not try to prove universal positivity of a shifted ratio in the previously justified domain Re(s+d)>1. The method remains a sufficient test where applicable; it does not cover even this witness. The unshifted directional criterion is not refuted. A future extension using a wider class of weights would require a separate argument, not unsupported continuation of an infinite series. Prefer to reassess the arithmetic inverse route before adding further equivalent conditions. No RH or novelty claim.
+
+Formal declarations in IRHR/ShiftRatioObstruction.lean:
+- real_dirichlet_weight
+- finite_zeta_real_coordinates
+- riemann_zeta_real_right_positive
+- riemann_zeta_real_half_strip_negative_re
+- real_half_strip_shift_ratio_negative
+- rpow_neg_two_thirds_lower
+- moebius_three_real_negative
+- shift_ratio_test_not_necessary
+
+Sources: accepted Euler estimate and finite zeta convergence; exact pinned classical Mathlib [Pow/Real](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean), [Complex/Norm](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Data/Complex/Norm.lean), [Complex/Basic](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Data/Complex/Basic.lean). No post-cutoff proof consulted.

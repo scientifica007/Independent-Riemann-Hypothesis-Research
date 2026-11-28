@@ -114,3 +114,18 @@ The shift criterion is conditional; no edge establishes the universal directiona
 
 ## FV-010-03 failure and FV-010-04 correction
 [Run 46197706644](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46197706644) failed at the last Part C declaration; six prerequisites printed clean reports, without separate acceptance. The correction changes proof elaboration only: explicit summand shape, existing complex associativity identity, local real-scalar projection identity. The proposed named dependency map above remains valid and pending; no new global theorem or mathematical assumption.
+
+## FV-010-04 acceptance and FV-010-05 candidate
+Part C accepted at c03b7926343e75d3cd9d5856554183b6d4a8d43c, [run 46198166647](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198166647). Direct named source dependencies (Part D pending):
+| Declaration | Direct project references / tools |
+|---|---|
+| real_dirichlet_weight | Complex.ofReal_cpow |
+| finite_zeta_real_coordinates | finite_zeta_succ, real_dirichlet_weight |
+| riemann_zeta_real_right_positive | finite_zeta_tendsto_riemannZeta, finite_zeta_real_coordinates |
+| riemann_zeta_real_half_strip_negative_re | riemann_zeta_euler_error_bound at N=1 |
+| real_half_strip_shift_ratio_negative | riemann_zeta_real_right_positive, riemann_zeta_real_half_strip_negative_re |
+| rpow_neg_two_thirds_lower | Real.rpow_mul, rpow_natCast, rpow_neg; cube order |
+| moebius_three_real_negative | rpow_neg_two_thirds_lower, real_dirichlet_weight; moebius_apply_prime |
+| shift_ratio_test_not_necessary | real_half_strip_shift_ratio_negative, riemann_zeta_real_half_strip_negative_re, moebius_three_real_negative |
+
+No RH or unproved inverse-series convergence is a premise. This is a mathematical limitation of a sufficient test; full proof-term dependency extraction remains outstanding.

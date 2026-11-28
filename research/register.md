@@ -12,7 +12,7 @@
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
-| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED; FV-010-03 failed; FV-010-04 pending | FV-010-01; FV-010-02; FV-010-04; Study 010 |
+| IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–C FORMAL-VERIFIED; Part D PAPER-PROVED; FV-010-05 pending | FV-010-01; FV-010-02; FV-010-04; FV-010-05; Study 010 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -213,3 +213,10 @@ Study 010 Part C: seven declarations for decreasing nonnegative weights preservi
 ## FV-010-04 — corrective submission
 - Replace broad dsimp with an explicitly typed change preserving the complex product under the real projection. Instantiate the shift identity at n=i+1. Keep the existing ring identity hm and use a local lemma for real scalar multiplication under the real projection, avoiding ambiguous rewrites within nested products.
 - Preserve all seven theorem statements, assumptions, imports, pinned dependencies, warnings-as-errors and the 87-declaration gate. 80 accepted; seven pending. No downstream mathematics submitted before acceptance.
+
+## FV-010-04 — PASS — 2026-11-28
+- Exact commit: c03b7926343e75d3cd9d5856554183b6d4a8d43c; [run 46198166647](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46198166647), job 141144036469.
+- Raw log reviewed: exact checkout, strict build and final allowlist success; all 87 distinct reports match the expected set, no unexpected logical axioms. All seven Part C statements audited and accepted. No independent second kernel check.
+
+## FV-010-05 — submitted
+Eight declarations for real-axis zeta bounds and an explicit counterexample to necessity of the shifted-ratio sign test for Möbius directional feasibility. 87 of 95 declarations accepted; strict CI pending. The universal shifted-ratio test is rejected by a paper-proved real-axis obstruction, subject to formal acceptance. The broader directional condition and RH remain OPEN.

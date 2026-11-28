@@ -25,3 +25,6 @@ PAPER-PROVED; FV-010-02 pending. The disk |1-w|<1 corresponds to |w|²<2 Re(w), 
 
 ## I-011 — a sign-preserving transform of the partial sums
 PAPER-PROVED; FV-010-03 pending. Nonnegative decreasing weights preserve nonpositivity of every prefix (Abel summation). For Möbius projections the power weight n^(-d) corresponds to a real argument shift. Positivity of Re(ζ(s)/ζ(s+d)) when Re(s+d)>1 forces a positive unshifted prefix. This gives an analytic test of the directional obstruction without assuming unshifted inverse convergence. It is one-way and conditional; positivity of the ratio already implies nonvanishing. Classical tools, novelty unassessed. [Study 010](../studies/010-certificate-attainability.md).
+
+## I-012 — a rigorous real-axis test of a proposed universal mechanism
+PAPER-PROVED, FV-010-05 pending. The Euler bound at N=1 gives Re ζ(x)≤2-1/(1-x)<0 on (1/2,1), whereas ζ(x+d)≥1 is real when x+d>1. Thus all admissible shifted ratios have negative real part. At x=2/3, M=3, the Möbius sum is negative by rational cube comparisons, so the directional criterion succeeds. The shifted-ratio test is genuinely insufficient as a universal mechanism. The result follows from classical estimates; novelty unassessed. [Study 010 Part D](../studies/010-certificate-attainability.md).

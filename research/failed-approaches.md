@@ -27,3 +27,6 @@ Classification: mathematical insufficiency, PAPER-PROVED in Study 010 Part A, pe
 
 ## F-008 — magnitude alone or positive scaling of a wrong direction (2026-11-28)
 PAPER-PROVED; pending FV-010-02. Generic w=3 shows that positive real part does not alone imply the unscaled disk condition. If Re(w)≤0, no positive scale can satisfy the disk condition; this follows from positive_scaled_residual_iff and positive_scale_exists_iff. These are elementary geometric limitations, not counterexamples involving zeta or the actual Möbius family. No mathematical rejection of the scaled route. [Study 010](../studies/010-certificate-attainability.md).
+
+## F-009 — universal coverage by positive horizontally shifted ratios
+Classification: explicit mathematical counterexample (PAPER-PROVED, FV-010-05 pending). For every real x∈(1/2,1), Re ζ(x)<0, while ζ(x+d)≥1 is real for x+d>1, so Re(ζ(x)/ζ(x+d))<0. At x=2/3, M=3, the directional criterion succeeds because both Re ζ(x) and the real Möbius sum are negative. Thus the Part C sufficient condition is not necessary for directional feasibility and cannot be universal. This rejects that strategy under the original shift domain, not RH or all weighted tests. [Study 010 Part D](../studies/010-certificate-attainability.md).
