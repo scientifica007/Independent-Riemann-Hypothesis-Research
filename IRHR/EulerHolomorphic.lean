@@ -27,12 +27,14 @@ theorem euler_correction_differentiable_at {N : ℕ} (hN : 0 < N)
     {s : ℂ} (hs : s ≠ 1) :
     DifferentiableAt ℂ (eulerCorrection N) s := by
   have hN0 : (N : ℂ) ≠ 0 := by exact_mod_cast (Nat.ne_of_gt hN)
+  have hconst : DifferentiableAt ℂ (fun _ : ℂ => (1 : ℂ)) s :=
+    differentiableAt_const (1 : ℂ)
   have hsub : DifferentiableAt ℂ (fun z : ℂ => 1 - z) s :=
-    differentiableAt_const.sub differentiableAt_id
+    hconst.sub differentiableAt_id
   have hnum : DifferentiableAt ℂ (fun z : ℂ => (N : ℂ) ^ (1 - z)) s :=
     hsub.const_cpow (Or.inl hN0)
   have hden : DifferentiableAt ℂ (fun z : ℂ => z - 1) s :=
-    differentiableAt_id.sub differentiableAt_const
+    differentiableAt_id.sub hconst
   unfold eulerCorrection
   exact hnum.div hden (sub_ne_zero.mpr hs)
 

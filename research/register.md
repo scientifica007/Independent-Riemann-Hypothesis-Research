@@ -11,7 +11,7 @@
 | IRHR-006 | Euler approximation and corrected residual | PARTIAL FORMAL-VERIFIED; full Euler estimate OPEN | FV-006-02; Study 006 |
 | IRHR-007 | Unit-cell quadrature and zeta cell error bound | FORMAL-VERIFIED | FV-007-02 |
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
-| IRHR-009 | Analytic identification of the Euler limit | Part A FORMAL-VERIFIED; Part B PAPER-PROVED; CI pending | FV-009-01; FV-009-02; Study 009 |
+| IRHR-009 | Analytic identification of the Euler limit | Part A FORMAL-VERIFIED; Part B PAPER-PROVED; FV-009-02 failed; FV-009-03 pending | FV-009-01; FV-009-03; Study 009 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -131,3 +131,14 @@ Study 009 Part A: six declarations for the domain, chosen limit, uniqueness, uni
 
 ## FV-009-02 — submitted
 Study 009 Part B: five new declarations for holomorphicity of the finite sum, correction, corrected approximation and its limit. Eventual holomorphicity for N≥1 suffices for the locally uniform limit theorem. 53 of 58 submitted declarations accepted; CI pending. Agreement with zeta on Re(s)>1 and the connected-domain identity remain OPEN. No RH assumption.
+
+## FV-009-02 — FAIL — 2026-11-28
+- Exact commit: fe9d1c3c638df89a6f58218bfe4402a6f6c6e063
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46192697956 ; job 141126892204; failure.
+- Strict build stopped in EulerHolomorphic.lean lines 31 and 35: invalid field notation on differentiableAt_const and application type mismatch in DifferentiableAt.sub. The required constant argument was omitted in both uses.
+- The first two new declarations reported only allowed logical dependencies; euler_correction_differentiable_at failed directly and corrected_approx_holomorphic and euler_limit_holomorphic reported the inherited elaboration-error dependency sorryAx. The full final allowlist was not reached. All five remain unaccepted; 53 previously accepted declarations remain accepted.
+- No explicit placeholder was added and no counterexample to a statement was identified.
+
+## FV-009-03 — corrective submission
+- Pinned [Mathlib FDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Calculus/FDeriv/Basic.lean) defines differentiableAt_const with explicit constant c. Supply (1 : ℂ) through a typed local proof hconst, then use hconst.sub and differentiableAt_id.sub hconst.
+- All theorem statements, imports, dependency pins, warnings-as-errors and 58-declaration allowlist gate unchanged. No downstream identification proof submitted before acceptance. CI pending.

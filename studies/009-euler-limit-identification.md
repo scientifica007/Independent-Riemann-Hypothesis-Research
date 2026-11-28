@@ -1,5 +1,5 @@
 # Study 009 — Analytic identification of the Euler limit (Parts A and B)
-Date: 2026-11-28. Status: Part A FORMAL-VERIFIED; Part B PAPER-PROVED, FV-009-02 pending.
+Date: 2026-11-28. Status: Part A FORMAL-VERIFIED; Part B PAPER-PROVED, FV-009-02 failed, FV-009-03 pending.
 
 ## Question and dependency
 Construct a single function L on D = {s : ℂ | Re(s)>0 and s≠1}, identify its local uniform limit property and prepare the analytic continuation argument. Dependency: Study 008, formally accepted at 58c12c347b7839878ad8681dfc44376e75b34742 (run 46190913149). No RH hypothesis or full Euler estimate for zeta is used.
@@ -50,3 +50,6 @@ Submitted declarations in IRHR/EulerHolomorphic.lean:
 Sources (exact pinned Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b): [Pow/Deriv](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean) (const_cpow differentiation), [FDeriv/Add](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Calculus/FDeriv/Add.lean) (finite sum), [Complex/LocallyUniformLimit](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Complex/LocallyUniformLimit.lean) (TendstoLocallyUniformlyOn.differentiableOn). Only classical pre-cutoff material consulted.
 
 Remaining: prove agreement with the ordinary Dirichlet series for Re(s)>1 and apply the identity theorem on D after establishing connectedness. Equality L=ζ and the full Euler estimate still OPEN in Lean. No claim at s=1 or Re(s)≤0.
+
+## FV-009-02 incident and FV-009-03 correction
+Commit fe9d1c3c638df89a6f58218bfe4402a6f6c6e063; [run 46192697956](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46192697956) failed on two uses of differentiableAt_const without its required explicit constant argument. Both occur in euler_correction_differentiable_at; the next two declarations inherit the failure. The repair uses a typed local proof of differentiability of the constant function 1, passed to both subtraction proofs. See pinned [FDeriv/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Calculus/FDeriv/Basic.lean) and [FDeriv/Add.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Analysis/Calculus/FDeriv/Add.lean). Statements and verification gate unchanged. Part B awaits FV-009-03; no analytic identification submitted.
