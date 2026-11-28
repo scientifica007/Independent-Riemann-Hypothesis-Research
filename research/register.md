@@ -66,3 +66,11 @@ Verification evidence is recorded below. A pending study cannot be used as a ver
 
 ## FV-006-01 — submitted
 Five new declarations in IRHR/EulerApproximation.lean. Analytic Euler error bound supplied as paper proof only; cell norm estimate, holomorphic limit identification, and final instantiation remain OPEN in Lean. Conditional certificate assumes a proved error bound. CI pending.
+
+## FV-006-01 — FAIL — 2026-11-28
+- Exact commit: 3a909ebb9446b4ef6e05cc9ac51cb54b6eb7dcec
+- Run: https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46186513461 ; job 141107529506.
+- Strict build failed at lines 63 and 66: the notation 𝓝 was not in scope in limit_error_of_finite_budget. The other four declarations reported only the permitted axioms. The failing declaration reported sorryAx as a consequence of the elaboration failure. Full batch remains unaccepted; previous 30 declarations remain accepted.
+
+## FV-006-02 — submitted
+- Open the Topology notation scope explicitly. No theorem statements, proof obligations, mathematical dependencies or audit conditions weakened. CI pending. The full Euler error estimate remains unformalized, regardless of whether this repair passes.

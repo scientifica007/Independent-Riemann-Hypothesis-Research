@@ -3,7 +3,7 @@ import Mathlib.Analysis.SpecialFunctions.Integrals
 
 set_option warningAsError true
 
-open scoped BigOperators Interval
+open scoped BigOperators Interval Topology
 open Filter Set
 
 namespace IRHR
