@@ -86,12 +86,19 @@ jobs:
                       "zeta_power_second_derivative", "zeta_power_second_derivative_norm", "zeta_midpoint_cell_error", "odd_sieve_step_bound", "odd_sieve_finite_budget", "odd_sieve_budget_nonneg", "odd_sieve_second_order_error", "odd_sieve_second_order_certificate",
                       "trapezoid_kernel_identity", "trapezoid_cell_bound", "zeta_trapezoid_cell_error", "endpoint_step_identity", "endpoint_step_bound", "endpoint_finite_budget", "endpoint_budget_nonneg", "endpoint_second_order_error", "endpoint_second_order_certificate", "odd_sieve_endpoint_identity", "odd_sieve_endpoint_budget_ratio"}
           allowed = {"propext", "Classical.choice", "Quot.sound"}
-          for name in expected:
-              m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)
-              if not m:
-                  raise SystemExit("Missing axiom report: " + name)
-              deps = {x.strip() for x in (m.group(1) or "").split(",") if x.strip()}
+          seen = set()
+          for m in re.finditer(r"^'([^'\r\n]+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)$", s, re.MULTILINE):
+              name = m.group(1).removeprefix("IRHR.")
+              if name not in expected:
+                  raise SystemExit("Unexpected declaration: " + name)
+              if name in seen:
+                  raise SystemExit("Duplicate explicit axiom report: " + name)
+              seen.add(name)
+              deps = {x.strip() for x in (m.group(2) or "").split(",") if x.strip()}
               if deps - allowed:
                   raise SystemExit("Unexpected axioms for " + name + ": " + str(deps - allowed))
+          if seen != expected:
+              raise SystemExit("Missing axiom reports: " + str(sorted(expected - seen)))
+          print(f"Exact explicit audit: {len(seen)} expected names; no duplicates, missing or unexpected reports.")
           print("All expected declarations passed the axiom allowlist.")
           PY

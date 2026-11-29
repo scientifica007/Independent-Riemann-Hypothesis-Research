@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D FORMAL-VERIFIED, FV-011-08 accepted; Part E FORMAL-VERIFIED, FV-011-09 accepted; Part F PAPER-PROVED, FV-011-10 pending | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D FORMAL-VERIFIED, FV-011-08 accepted; Part E FORMAL-VERIFIED, FV-011-09 accepted; Part F PAPER-PROVED, FV-011-13 pending | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -330,3 +330,10 @@ FV-011-11 corrective submission: use simp for beta reduction and boundary evalua
 
 ## FV-011-12 — targeted refinement
 FV-011-12 preemptive refinement of FV-011-11: the latter is commit f2e9d6c926c161c9d1f4f4e7c65a225ca8f51c47, [run 46235050215](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46235050215), in progress when inspected. Diff review identified that the unrestricted reverse nested-division rewrite could match the left-hand denominator rather than the intended right-hand one. Instantiate all three arguments to target the factored right-hand denominator only. This is not an observed CI failure or new mathematical obstruction. All statements and gate unchanged; 129 accepted, 11 pending.
+
+## FV-011-11 / FV-011-12 — FAIL (2026-11-29)
+FV-011-11 (commit f2e9d6c926c161c9d1f4f4e7c65a225ca8f51c47, [run 46235050215](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46235050215), job 141259116592) and FV-011-12 (commit 405f22ef0a952e80ccd81c476ddbf80691138215, [run 46235110430](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46235110430), job 141259305491) both failed on the unknown identifier div_div_eq_div_mul at EndpointCorrection.lean:220:8. Raw logs inspected: the previous four-site failure was reduced to the budget ratio proof; the other ten new declarations printed clean axiom reports in FV-011-12. The final strict gate was not reached. No mathematical rejection and no separate acceptance.
+
+## FV-011-13 — corrective submission and independent audit
+FV-011-13 replaces the unknown identifier with div_mul_eq_div_div, checked in the pinned Mathlib [Algebra/Group/Basic.lean](https://github.com/leanprover-community/mathlib4/blob/c44e0c8ee63ca166450922a373c7409c5d26b00b/Mathlib/Algebra/Group/Basic.lean). This lemma has the required direction a/(b*c)=a/b/c; no nonzero premise is added. All mathematical statements and dependency pins are unchanged. The existing gate is strengthened to check every explicit axiom report, unexpected names and duplicates, while retaining all 140 names and the identical axiom allowlist. A separate dependency-audit workflow is submitted; it does not substitute for the mathematical gate. All eleven remain PAPER-PROVED until exact CI acceptance.
+Historical re-audit: [HA-001](historical-audit-001.md), all 21 previous accepted runs independently checked against their exact historical workflows and raw logs (2,714 reports, no missing, unexpected or disallowed entries). The local execution environment lacks Lean, Lake and Elan and cannot resolve github.com. No local build or completed graph extraction claimed.

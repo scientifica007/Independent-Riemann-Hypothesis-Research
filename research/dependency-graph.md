@@ -223,3 +223,6 @@ Eight named project/source edges above accepted, not full proof-term extraction.
 Candidate edges, no RH dependency; no full proof-term extraction.
 
 FV-011-10 failed on technical proof elaboration/normalization; FV-011-11 corrects proof scripts only. The eleven named source dependency edges remain candidates; no proof-term extraction or acceptance claimed.
+
+## HA-001 / proof-term extraction submission (2026-11-29)
+See [historical audit](historical-audit-001.md) for reconciliation of earlier snapshots and [proof-term audit](proof-term-audit.md) for the separate mechanical extraction workflow. The historical map above remains a named-source and conceptual map; no extracted graph is asserted until the independent tool has run successfully and its artifact has been inspected. FV-011-11/12 failed only on the budget-ratio identifier; FV-011-13 retains the mathematical statements and candidate edges.
