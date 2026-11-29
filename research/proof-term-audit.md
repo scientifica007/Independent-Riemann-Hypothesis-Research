@@ -48,3 +48,10 @@ python3 scripts/check-dependency-audit.py
 ```
 
 The local session still has no Lean/Lake/Elan installation, so a local Lean build has not been claimed. The Python validator was exercised locally on the recovered graph; the full 140-root validation is delegated to the separate CI validation job and must be inspected before calling the graph formally audited.
+
+
+## Targeted provenance inspection correction — 2026-11-29
+
+The first provenance inspector implementation traversed every constant in the imported environment and attempted to render complete raw expressions for the matching declarations. On run [46241201019](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46241201019), the strict project build completed successfully at 08:12:39Z, but the inspector process was killed with exit code 137 at 08:14:14Z. No Lean type error was reported. This is an over-broad diagnostic implementation/resource failure, not a mathematical or project-build failure.
+
+The inspector is narrowed to the six exact source declarations identified by the recovered graph. It now performs direct kernel-map lookups, reports declaration kind/safety/partial status and counts of constants in type/value, and prints only the three target names when present. It does not traverse the entire imported environment or render full expression bodies. The extraction and validation stages remain separate; no unresolved name is whitelisted. The previous local full-140 graph audit remains based on the recovered artifact and is not replaced by this failed provenance-inspection attempt.

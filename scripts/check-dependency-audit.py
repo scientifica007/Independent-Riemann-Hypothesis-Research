@@ -169,7 +169,7 @@ module_unresolved_report = {
 }
 (lake / "irhr-dependency-diagnostic.json").write_text(
     json.dumps({
-        "status": "MODULE-WIDE AUXILIARY REFERENCES — separately scoped",
+        "status": "MODULE-WIDE UNRESOLVED REFERENCES — separately scoped",
         "audited_proof_closure_unresolved": audited_unresolved,
         "module_wide_unresolved": module_unresolved_report,
     }, indent=2) + "\n", encoding="utf-8"
@@ -237,7 +237,7 @@ summary = {
         for n in sorted(expected)
     },
     "note": (
-        "The module-wide graph includes non-audited auxiliary declarations. "
+        "The module-wide graph includes non-audited project declarations. "
         "The audited closure is computed once from all exact verification roots; "
         "the exact per-declaration axiom audit remains in the Lean gate. "
         "Module-wide unresolved references are retained separately and are not hidden."
