@@ -97,3 +97,6 @@ The accepted dominance result motivates an independent midpoint/block error esti
 
 ## Study 011 Part D — cancellation before absolute value
 For p=2 delete the even endpoint of each block and keep its odd midpoint. The correction equals half the integral subtraction. Apply integration by parts twice on each half; equal and opposite first derivative terms cancel, leaving a quadratic kernel times the second derivative. Unlike Part C this introduces actual derivative information. The local bound is submitted first; global tail and comparison are open. FV-011-05 pending.
+
+Part D technical correction: FV-011-06 specifies μ := volume at all 8 local intervalIntegrable_of_Icc calls (parameter inspected in pinned Mathlib MeasureTheory/Integral/IntervalIntegral/Basic.lean), explicitly rewrites the real endpoints of the two-unit integral, completes the cast equality by normalization/reflexivity, and uses a goal-safe final algebraic tactic sequence. All five statements and hypotheses, pins, 121-name gate and warning policy unchanged. No new mathematical results asserted.
+The integral is with respect to ordinary Lebesgue measure, already implicit in the statement. Explicit measure arguments only resolve Lean's metavariables. The cast corrections align integer and real block endpoints; they do not alter the midpoint mechanism.

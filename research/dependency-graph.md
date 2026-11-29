@@ -190,3 +190,5 @@ Eight named source edges in Part C accepted (not full extracted proof terms).
 - midpoint_cell_bound: midpoint_kernel_identity, bounded_weight_integral, integral adjacency.
 - odd_sieve_midpoint_step: finite_zeta_succ, dirichlet_weight_mul, dilation_euler_correction, euler_cell_integral.
 No global tail declaration in this batch. Candidate named edges only.
+
+FV-011-05 failed on measure inference and cast normalization; FV-011-06 makes these explicit. No named mathematical dependency edges changed. Five new declarations remain pending; full proof-term extraction outstanding.

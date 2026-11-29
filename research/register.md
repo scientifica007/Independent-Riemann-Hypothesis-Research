@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D PAPER-PROVED, FV-011-05 pending | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D PAPER-PROVED, FV-011-05 failed, FV-011-06 pending | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -289,3 +289,9 @@ Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https:/
 
 ## FV-011-05 — submission
 Five declarations: weighted_cell_parts, midpoint_kernel_identity, bounded_weight_integral, midpoint_cell_bound, odd_sieve_midpoint_step. All 116 accepted declarations retained; strict 121-name gate pending. Local kernel and midpoint bound, not global tail bound or RH.
+
+## FV-011-05 — FAIL (2026-11-29)
+FV-011-05 failed at 42f5c901a84a6fccfd144f00c76226f93b28bf46, [run 46205856452](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46205856452), job 141168271591. Raw log inspected: four stuck IsLocallyFiniteMeasure metavariables at MidpointKernel.lean:21:13, 67:51, 82:13, 121:5; one unsolved coercion/reflexivity goal at 154:82. All five new axiom reports contain sorryAx from error recovery. Strict build failed before the explicit final audit. No mathematical counterexample identified; this is a technical elaboration/normalization incident, not a rejection of RP-009. 116 previously accepted declarations remain accepted.
+
+## FV-011-06 — corrective submission
+FV-011-06 specifies μ := volume at all 8 local intervalIntegrable_of_Icc calls (parameter inspected in pinned Mathlib MeasureTheory/Integral/IntervalIntegral/Basic.lean), explicitly rewrites the real endpoints of the two-unit integral, completes the cast equality by normalization/reflexivity, and uses a goal-safe final algebraic tactic sequence. All five statements and hypotheses, pins, 121-name gate and warning policy unchanged. No new mathematical results asserted.

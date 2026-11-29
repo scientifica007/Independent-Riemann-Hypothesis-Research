@@ -18,8 +18,8 @@ theorem weighted_cell_parts {a b : ℝ} (hab : a ≤ b)
     fun x hx => (hu x hx).continuousAt.continuousWithinAt
   have hfc : ContinuousOn f (Icc a b) :=
     fun x hx => (hf x hx).continuousAt.continuousWithinAt
-  have hI := (huc.smul hg).intervalIntegrable_of_Icc hab
-  have hJ := (hdu.smul hfc).intervalIntegrable_of_Icc hab
+  have hI := (huc.smul hg).intervalIntegrable_of_Icc (μ := volume) hab
+  have hJ := (hdu.smul hfc).intervalIntegrable_of_Icc (μ := volume) hab
   rw [← intervalIntegral.integral_add hI hJ]
   apply intervalIntegral.integral_eq_sub_of_hasDerivAt
   · intro x hx
@@ -64,7 +64,7 @@ theorem midpoint_kernel_identity {a : ℝ} {f g h : ℝ → ℂ}
   have hright2 := weighted_cell_parts hbc hquadR (fun x hx => hg x (hR hx))
     ((continuous_const.sub continuous_id).neg).continuousOn (hh.mono hR)
   have hsum := intervalIntegral.integral_add_adjacent_intervals
-    ((hfc.mono hL).intervalIntegrable_of_Icc hab) ((hfc.mono hR).intervalIntegrable_of_Icc hbc)
+    ((hfc.mono hL).intervalIntegrable_of_Icc (μ := volume) hab) ((hfc.mono hR).intervalIntegrable_of_Icc (μ := volume) hbc)
   have h1 : a + 1 - a = 1 := by ring
   have h2 : a + 2 - (a + 1) = 1 := by ring
   rw [← hsum]
@@ -79,8 +79,8 @@ theorem bounded_weight_integral {a b : ℝ} (hab : a ≤ b)
     (hu : ContinuousOn u (Icc a b)) (hh : ContinuousOn h (Icc a b))
     (hw : ∀ x ∈ Icc a b, 0 ≤ u x ∧ u x ≤ 1 / 2) :
     ‖∫ x in a..b, u x • h x‖ ≤ (1 / 2 : ℝ) * ∫ x in a..b, ‖h x‖ := by
-  have hI := (hu.smul hh).norm.intervalIntegrable_of_Icc hab
-  have hJ := (continuous_const.continuousOn.mul hh.norm).intervalIntegrable_of_Icc hab
+  have hI := (hu.smul hh).norm.intervalIntegrable_of_Icc (μ := volume) hab
+  have hJ := (continuous_const.continuousOn.mul hh.norm).intervalIntegrable_of_Icc (μ := volume) hab
   rw [← intervalIntegral.integral_const_mul]
   apply (intervalIntegral.norm_integral_le_integral_norm hab).trans
   apply intervalIntegral.integral_mono_on hab hI hJ
@@ -117,8 +117,8 @@ theorem midpoint_cell_bound {a : ℝ} {f g h : ℝ → ℂ}
       · positivity
       · nlinarith [mul_nonneg h0 (sub_nonneg.mpr h1)])
   have hsum := intervalIntegral.integral_add_adjacent_intervals
-    (((hh.mono hL).norm).intervalIntegrable_of_Icc hab)
-    (((hh.mono hR).norm).intervalIntegrable_of_Icc hbc)
+    (((hh.mono hL).norm).intervalIntegrable_of_Icc (μ := volume) hab)
+    (((hh.mono hR).norm).intervalIntegrable_of_Icc (μ := volume) hbc)
   rw [midpoint_kernel_identity hf hg hh, norm_smul]
   have hc : ‖(-(1 / 2 : ℝ))‖ = 1 / 2 := by norm_num [Real.norm_eq_abs]
   rw [hc]
@@ -150,15 +150,19 @@ theorem odd_sieve_midpoint_step {N : ℕ} (hN : 0 < N) {s : ℂ} (h1 : s ≠ 1) 
   have hC0 := dilation_euler_correction (p := 2) (by decide) N s
   have hI : (∫ x : ℝ in (2 * N : ℝ)..(2 * N + 2 : ℝ), (x : ℂ) ^ (-s)) =
       eulerCorrection (2 * N) s - eulerCorrection (2 * (N + 1)) s := by
-    convert hi using 1 <;> push_cast <;> ring
+    have ha' : ((2 * N : ℕ) : ℝ) = 2 * (N : ℝ) := by
+      push_cast <;> norm_num
+    have hb' : ((2 * (N + 1) : ℕ) : ℝ) = 2 * (N : ℝ) + 2 := by
+      push_cast <;> ring
+    rw [ha', hb'] at hi
+    exact hi
   have hw : dirichletWeight s (2 * N + 1) = (((2 * N : ℝ) + 1 : ℝ) : ℂ) ^ (-s) := by
     unfold dirichletWeight
-    push_cast
+    push_cast <;> norm_num <;> rfl
   rw [hI, ← hw]
   unfold sieveApprox correctedApprox
   rw [hs2, finite_zeta_succ N, hmul, hC1, hC0]
-  norm_num [Complex.real_smul]
-  ring
+  norm_num [Complex.real_smul] <;> ring
 
 #print axioms weighted_cell_parts
 #print axioms midpoint_kernel_identity

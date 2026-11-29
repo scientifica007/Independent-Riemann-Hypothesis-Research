@@ -50,3 +50,5 @@ I-015 acceptance: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46
 
 ## I-016 — midpoint cancellation for the odd sieve
 PAPER-PROVED, FV-011-05 pending. Exact block increment is midpoint quadrature error of x^(-s). First derivative terms cancel across the two halves, yielding a second-derivative kernel with nonnegative quadratic weights (before the overall minus sign). Local norm bound 1/4 times integral of |f''|. Potential tail order (2N)^(-sigma-1) requires formal specialization and telescoping. No certificate superiority yet.
+
+I-016 verification update: FV-011-05 failed for technical measure/cast inference; FV-011-06 corrective submission pending. Local kernel PAPER-PROVED, global tail bound OPEN. See register.
