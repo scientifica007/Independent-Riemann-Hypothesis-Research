@@ -49,10 +49,12 @@ I-015 verification update: FV-011-03 and the charter-update run failed on Nat si
 I-015 acceptance: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
 
 ## I-016 — midpoint cancellation for the odd sieve
-PAPER-PROVED, FV-011-05 pending. Exact block increment is midpoint quadrature error of x^(-s). First derivative terms cancel across the two halves, yielding a second-derivative kernel with nonnegative quadratic weights (before the overall minus sign). Local norm bound 1/4 times integral of |f''|. Potential tail order (2N)^(-sigma-1) requires formal specialization and telescoping. No certificate superiority yet.
+FORMAL-VERIFIED, FV-011-08. Exact block increment is midpoint quadrature error of x^(-s). First derivative terms cancel across the two halves, yielding a second-derivative kernel with nonnegative quadratic weights (before the overall minus sign). Local norm bound 1/4 times integral of |f''|. Potential tail order (2N)^(-sigma-1) requires formal specialization and telescoping. No certificate superiority yet.
 
 I-016 verification update: FV-011-05 failed for technical measure/cast inference; FV-011-06 corrective submission pending. Local kernel PAPER-PROVED, global tail bound OPEN. See register.
 
 I-016 verification update: midpoint_kernel_identity and odd_sieve_midpoint_step report only allowed axioms in FV-011-06, but entire batch failed strict build. FV-011-07 pending; PAPER-PROVED unchanged.
 
 I-016 verification update: all five local midpoint results produced clean axiom reports in FV-011-07, but strict lint prevented acceptance. FV-011-08 pending. Global tail remains OPEN.
+
+I-016 acceptance: Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.

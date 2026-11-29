@@ -1,5 +1,5 @@
 # Study 011 — Foundational limits of approximate-inverse certificates (Parts A–D)
-Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D PAPER-PROVED, FV-011-05/06/07 failed, FV-011-08 pending.
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D FORMAL-VERIFIED (FV-011-08).
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -94,7 +94,7 @@ FV-011-04 replaces the restricted simp proof by an explicit Nat inequality 1 <= 
 Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
 
 ## Part D — Direct block cancellation: the odd-integer midpoint kernel (FV-011-05)
-Status: PAPER-PROVED; FV-011-05/06/07 failed, FV-011-08 correction pending. Part C accepted at 7e17747881879bf555dca8b5bdbe6c3dda5dda4c (run 46204725794). RP-008 LIMITED. Start RP-009 with p=2, the simplest exact discriminator.
+Status: FORMAL-VERIFIED (FV-011-08). Part C accepted at 7e17747881879bf555dca8b5bdbe6c3dda5dda4c (run 46204725794). RP-008 LIMITED. Start RP-009 with p=2, the simplest exact discriminator.
 
 ### Mechanism and early test
 On a length-two block [a,a+2], the sieve removes the even endpoint and keeps the midpoint a+1. For f(x)=x^(-s), the accepted corrected identity yields
@@ -126,3 +126,6 @@ FV-011-07: use sequential convert/ring instead of unnecessary sequence focus; gi
 ## Part D third verification incident
 FV-011-07 failed at 039c086bb602e1256f3903a5bee46ba141a3b422, [run 46206695753](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46206695753), job 141170924114. Raw log inspected: all five new declarations report only propext, Classical.choice, Quot.sound; no unsolved mathematical goals or sorryAx reports in the new module. Four strict unnecessarySeqFocus lint errors at lines 157:16, 159:16, 164:14, 168:31. No other reported Lean errors in the module. Strict build failed before final explicit audit. The five declarations remain PAPER-PROVED pending the complete gate; 116 accepted declarations unchanged.
 FV-011-08 replaces the four flagged <;> tactic sequences with ordinary sequential tactics. The log explicitly identifies each sequence as unnecessary. No theorem statement, hypothesis, import, dependency pin, audit name, axiom allowlist or linter setting changes. No dependent tail proof submitted.
+
+## Part D acceptance
+Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.

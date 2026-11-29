@@ -196,3 +196,6 @@ FV-011-05 failed on measure inference and cast normalization; FV-011-06 makes th
 FV-011-06 technical incident: three clean reports and two affected by the missing local constant type. FV-011-07 changes proof scripts only; named source edges unchanged and pending. See register.
 
 FV-011-07: all five new declarations have clean axiom reports but strict lint failed. FV-011-08 modifies tactic sequencing only; named mathematical edges unchanged, full gate pending. See register.
+
+FV-011-08 accepted: Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.
+Five named source edges in Part D accepted (not full proof-term extraction).

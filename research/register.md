@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D PAPER-PROVED, FV-011-05/06/07 failed, FV-011-08 pending | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D FORMAL-VERIFIED, FV-011-08 accepted | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -307,3 +307,7 @@ FV-011-07 failed at 039c086bb602e1256f3903a5bee46ba141a3b422, [run 46206695753](
 
 ## FV-011-08 — corrective submission
 FV-011-08 replaces the four flagged <;> tactic sequences with ordinary sequential tactics. The log explicitly identifies each sequence as unnecessary. No theorem statement, hypothesis, import, dependency pin, audit name, axiom allowlist or linter setting changes. No dependent tail proof submitted.
+
+## FV-011-08 — FORMAL-VERIFIED — 2026-11-29
+Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.
+121/121 accepted. RH OPEN.
