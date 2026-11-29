@@ -35,3 +35,5 @@ PS-005: FV-011-14 accepted; phase sector dominance, actual increment criterion, 
 PS-005 Part H accepted; finite-center diagnostic only. PS-006 EXPLORING (RP-011, PC-015 candidate): combine PC-009 weighted kernel, PC-010 derivative, PC-011 endpoint telescope; integrate constant kernel component exactly instead of discarding its phase. Same order; nested half-radius disk and candidate actual extra coverage at equal cutoff. Pending strict gate and rigorous witness. MT-001/002/003/004 remain open at global level.
 
 PS-007 (pending): replace pointwise-minimax recentering by mean cancellation and weighted integration by parts; reuse finite telescoping and limit gate. See Study 011 J.
+
+PS-008 pending: antisymmetry + weighted integration by parts + finite telescoping + same-center min radius. See Study 011 K. No RH claim.

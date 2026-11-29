@@ -77,3 +77,5 @@ I-019 accepted FV-011-14. I-020 candidate FV-011-15: signed Euclidean cross term
 I-020 FORMAL-VERIFIED (FV-011-15). I-021 candidate FV-011-16: split nonnegative kernel into midpoint of range plus signed residual; integrate constant component exactly, telescope derivative, get nested disk centered at T_N+sN^(-s-1)/16 with half radius. See Part I, pending gate; no novelty or RH claim.
 
 I-022 (PAPER-PROVED): kernel range midpoint 1/16 and mean 1/12 optimize different objectives; mean removal permits a primitive vanishing at both endpoints, changing the asymptotic exponent. See Study 011 J.
+
+I-023 (PAPER-PROVED): antisymmetric primitive permits second integration by parts with unchanged center; min of two same-center radii is unconditional dominance for the prior mean certificate. Fixed-s asymptotics do not imply uniform high-height nonvanishing.

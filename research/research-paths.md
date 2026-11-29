@@ -87,3 +87,5 @@ RP-009/RP-010: Part G FORMAL-VERIFIED at e0d3752134b63ae5752b30277ee8d328617b53b
 Part H FV-011-15 accepted; RP-009/010 comparison remains scoped. RP-011 EXPLORING (parent RP-010): centered Peano kernel, exact derivative component and residual bound, PS-006. FV-011-16 PAPER-PROVED; early scan finds candidate extra fixed-cutoff coverage vs all three baselines. Next: gate, rigorous witness, stronger oscillation control; no global RH implication or elimination.
 
 RP-011 EXPLORING: FV-011-18 accepted; FV-011-19 zero-mean cancellation submitted. Fixed-s radius gain but no uniform high-height control; investigate antisymmetric primitive after gate.
+
+RP-011 EXPLORING: FV-011-20 accepted; FV-011-21 fourth-order same-center hybrid submitted. Next after gate: evaluate high-height bottleneck and correlated combinations instead of indefinite automatic derivative escalation.

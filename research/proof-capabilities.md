@@ -35,3 +35,5 @@ PC-013 FORMAL-VERIFIED (FV-011-14, e0d3752134b63ae5752b30277ee8d328617b53b2, run
 PC-014 FORMAL-VERIFIED FV-011-15 (150-root audit passed). PC-015 candidate FV-011-16 / RP-011: for sigma>0,s!=1,N>=1, U_N=T_N+sN^(-s-1)/16, radius J_N/2, nested within old endpoint disk. Exact analytic component from centered kernel, same order. Eight declarations in CenteredEndpoint.lean pending. No universal separation.
 
 PC-016 pending: zero-mean integration-by-parts cell residual and third-derivative tail; exact fixed-cutoff comparative numerical witness. Not uniform nonvanishing.
+
+PC-017 pending: second primitive, fourth-derivative tail with unchanged mean center; minimum-radius hybrid and strict same-cutoff numerical gain. No uniform lower bound.

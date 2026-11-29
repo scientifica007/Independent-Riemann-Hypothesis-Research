@@ -128,3 +128,5 @@ Part G FORMAL-VERIFIED, 145 accepted, exact run 46280498757; dependency run 4628
 Part H FORMAL-VERIFIED, 150 accepted. Part I candidate: retain constant component of second-derivative kernel before taking norms; its integral encodes actual complex phase and telescopes. New nested enclosure with same decay order. Exploratory scan shows potential fixed-cutoff additional successes, not a universal separation. RH OPEN.
 
 FV-011-19 discovery: the constant 1/16 minimized pointwise absolute residual; asking instead for exact mean cancellation produced 1/12, a cubic primitive with zero boundary values and a third-derivative tail. See Part J. This is classical quadrature structure, not a novel RH proof.
+
+FV-011-21 discovery: P(1-y)=-P(y) suggested another primitive. Q=-y²(1-y)²/24 vanishes at endpoints, yields fourth derivative residual and sharp sup bound 1/384. No new endpoint correction needed; hybrid radius safely keeps old certificate. See Part K.
