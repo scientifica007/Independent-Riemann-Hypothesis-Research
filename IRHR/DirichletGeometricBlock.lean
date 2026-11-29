@@ -43,7 +43,7 @@ theorem log_linearization_error {x : ℝ} (hx : 0 ≤ x) :
         have hneg := mul_neg_of_neg_of_pos (lt_of_not_ge hn) hpos
         rw [he] at hneg
         exact (not_lt_of_ge (sq_nonneg y)) hneg
-    have h := hm (show (0 : ℝ) ∈ Ici 0 from le_rfl) hx hx
+    have h := hm (Set.mem_Ici.mpr (le_refl (0 : ℝ))) (Set.mem_Ici.mpr hx) hx
     have hzero : f 0 = 0 := by simp [f]
     rw [hzero] at h
     dsimp [f] at h
@@ -86,7 +86,6 @@ theorem dirichlet_block_exp_identity (s : ℂ) {m : ℕ} (hm : 0 < m) (j : ℕ) 
   have he : ((m + j : ℕ) : ℝ) = (m : ℝ) * (1 + (j : ℝ) / (m : ℝ)) := by
     push_cast
     field_simp [hmR.ne']
-    ring
   have hlog : Real.log ((m + j : ℕ) : ℝ) =
       Real.log (m : ℝ) + Real.log (1 + (j : ℝ) / (m : ℝ)) := by
     rw [he, Real.log_mul hmR.ne' hp.ne']
@@ -103,8 +102,8 @@ theorem geometric_ratio_power (s : ℂ) (m j : ℕ) :
     dirichletGeometricRatio s m ^ j =
       Complex.exp (-s * (((j : ℝ) / (m : ℝ)) : ℂ)) := by
   unfold dirichletGeometricRatio
-  rw [← Complex.exp_nat_mul, Complex.ofReal_div, Complex.ofReal_natCast,
-    Complex.ofReal_natCast]
+  rw [← Complex.exp_nat_mul]
+  simp only [Complex.ofReal_natCast]
   congr 1
   simp only [div_eq_mul_inv]
   ring
@@ -124,6 +123,9 @@ theorem dirichlet_geometric_point_error {s : ℂ} (hs : 0 < s.re)
   rw [norm_sub_rev] at hb
   rw [dirichlet_block_exp_identity s hm j, geometric_ratio_power, ← mul_sub, norm_mul,
     dirichlet_weight_norm hm]
+  have hcast : (x : ℂ) = ((j : ℝ) : ℂ) / ((m : ℝ) : ℂ) :=
+    Complex.ofReal_div (j : ℝ) (m : ℝ)
+  rw [← hcast]
   change (m : ℝ) ^ (-s.re) *
     ‖Complex.exp (-s * (Real.log (1 + x) : ℂ)) - Complex.exp (-s * (x : ℂ))‖ ≤ _
   have hp : 0 ≤ (m : ℝ) ^ (-s.re) := Real.rpow_nonneg hmR.le _
