@@ -229,3 +229,36 @@ See [historical audit](historical-audit-001.md) for reconciliation of earlier sn
 
 FV-011-13 acceptance: FV-011-13 FORMAL-VERIFIED under the charter v0.4 mathematical acceptance gate: exact commit 9b8d6be1aa32e81ba325c9597d8129a50ee77744, [run 46236424934](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46236424934), job 141263353089. Run metadata and raw logs independently inspected: successful strict build; 280 reports, exactly 140 distinct expected names, two reports per name, no missing/unexpected names or disallowed axioms; strengthened explicit gate printed 140 expected names with no duplicates, missing or unexpected reports. All eleven statements and named source dependencies reviewed in EndpointCorrection.lean: unchanged hypotheses and conclusions, no RH or nonvanishing premise in the global error bound; certificate is conditional, exact algebraic comparison does not establish coverage dominance. Lean 4.19.0 and Mathlib pin retained. Separate complete dependency extraction remains unresolved (_obj reference in audit tool); no independent local build claimed.
 The eleven named edges in the Part F table are accepted statements/source dependencies; complete term extraction is not established. Structural and proof-term graph review is separate.
+
+
+## HA-002 — mechanically extracted audited proof-term graph (2026-11-29)
+
+The graph artifact was recovered from the timed-out [run 46237196070](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46237196070), artifact ID 15301931920, generated at commit `2e6d5477e15b2ed09eb71f84c320cfaf2869cae6`. The extractor source, mathematical source modules, and exact 140-name allowlist are byte-identical between that extraction commit and the later audit-tool commits. The cancellation occurred after graph traversal had finished; the old Python validator was still recomputing per-root closures.
+
+### Extracted graph
+
+| Measure | Result |
+|---|---:|
+| Project-module roots | 215 |
+| Kernel declarations in module graph | 53,203 |
+| Module-wide unresolved references | 3 |
+| Edge occurrences | 1,972,772 |
+| Audited proof roots | 140 |
+| Kernel declarations reachable from the 140 audited roots | 53,181 |
+| Unresolved references reachable from audited roots | 0 |
+
+The complete closure of the 140 audited declarations contains exactly the permitted axiom nodes: `propext`, `Classical.choice`, and `Quot.sound`. All 140 expected roots were present. No unresolved name occurs in this audited proof closure. The local optimized validator completed this full 140-root test in 15.61 seconds at approximately 149 MB RSS. Its Python syntax check also passed.
+
+### Module-wide unresolved references, explicitly outside the audited proof closure
+
+| Name | Incoming edge occurrences | Source declarations |
+|---|---:|---|
+| `_obj` | 8 | `IRHR.counterexamplePolynomial._cstage2`, `IRHR.counterexamplePolynomial._closed_2._cstage2`, `IRHR.rectangle._cstage2`, `IRHR.counterexamplePolynomial._closed_1._cstage2`, `Nat.cast._at.IRHR.counterexamplePolynomial._spec_1._cstage2` |
+| `_neutral` | 2 | `IRHR.eulerDomain._cstage2` |
+| `Multiset.product._rarg` | 1 | `IRHR.rectangle._cstage2` |
+
+These references are retained in the module-wide diagnostic; none is reachable from the 140 audited proof roots. Their precise compiler/kernel provenance is a separate diagnostic question, not a missing premise in the audited proofs. Do not delete or whitelist them. The whole-module auxiliary graph is therefore not claimed fully resolved; the audited proof-term closure is.
+
+The raw graph is preserved as a GitHub Actions artifact rather than committed as a 146 MB text file. A fresh remote build/extraction/validation is being rerun in [run 46242071545](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242071545) and [run 46242214221](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242214221). Inspect the exact run, artifact and summary before replacing the recovered-artifact result with the fresh reproduction result.
+
+This is a dependency-structure audit, not a new mathematical theorem and not progress toward RH by itself. RH remains OPEN.
