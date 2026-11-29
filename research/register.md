@@ -454,3 +454,5 @@ Exact commit fe32880f138a2865dc0943d0a0df21a9702348f9; strict run 46317383816 jo
 
 ## FV-011-29 submission
 balanced_fourth_cell_bound, zeta_balanced_fourth_cell_error, balanced_fourth_step_bound, balanced_fourth_finite_budget, balanced_fourth_error, balanced_fourth_budget_half, balanced_fourth_displacement, oscillatory_fourth_error, oscillatory_fourth_dominates, oscillatory_fourth_certificate. PAPER-PROVED; 219-name gate pending. 209 accepted. Part Q. RH OPEN.
+
+FV-011-29 submission revision: immediate readback detected one indentation defect in the nested convergence proof, corrected before evaluating gates. No declaration signature changed. Original submission 26ad2e05581685391f46c2657b49a69715244fc8 superseded by the corrective commit; only corrected exact head eligible for acceptance.

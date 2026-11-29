@@ -239,7 +239,7 @@ theorem balanced_fourth_error {N : ℕ} (hN : 0 < N) {s : ℂ}
     ‖riemannZeta s - balancedFourthEndpoint N s‖ ≤ balancedFourthBudget N s := by
   apply limit_error_of_finite_budget (a := fun n => balancedFourthEndpoint n s) N
   · have hm : Tendsto (fun k : ℕ => meanEndpoint (N + k) s) atTop (𝓝 (riemannZeta s)) := by
-    have hA := (euler_limit_spec hs h1).1
+      have hA := (euler_limit_spec hs h1).1
       rw [euler_limit_eq_zeta hs h1] at hA
       have hp : Tendsto (fun n : ℕ => (n : ℝ) ^ (-s.re)) atTop (𝓝 0) :=
         (_root_.tendsto_rpow_neg_atTop hs).comp
