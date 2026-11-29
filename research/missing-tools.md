@@ -25,3 +25,5 @@ MT-003: FV-011-15 accepted diagnostic only. FV-011-16 candidate independent anal
 MT-003: PC-015/016/017 accepted enclosure and same-center hybrid; numerical strict comparisons not Lean-verified arithmetic witnesses. MT-001/002: FV-011-22 identifies a scoped paper obstruction for sublinear-in-height cutoffs at fixed σ; formal envelope/scalar components pending. Need genuinely independent arithmetic or directional lower bound and/or cancellation-sensitive tail. MT-004 OPEN.
 
 MT-001/002: FV-011-22 accepted envelope and scalar comparison; FV-011-23 actual height and fixed-strip link pending. Need independent cancellation-sensitive mechanism. MT-004 OPEN.
+
+MT-001/002: height obstruction fully accepted FV-011-24; FV-011-25 candidate finite phase preservation, not independent global lower bound. MT-003 comparison is against omission/triangle baseline only; exact full V_N certificate dominates this modeled-block certificate at equal N. MT-004 OPEN.

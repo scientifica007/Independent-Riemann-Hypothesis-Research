@@ -41,3 +41,5 @@ PC-017 pending: second primitive, fourth-derivative tail with unchanged mean cen
 PC-015 FORMAL-VERIFIED FV-011-18 (158 roots); PC-016 FV-011-20 (166 roots); PC-017 FV-011-21 (176 roots). PC-018 candidate FV-011-22: upper envelope of V_N, failure criterion and scalar normalized height comparison. Full height theorem not yet formalized; not an RH bridge.
 
 PC-018 FORMAL-VERIFIED FV-011-22 (180 roots); PC-019 candidate FV-011-23: unconditional cutoff failure threshold in actual hybrid family and fixed-strip variant. Gate pending.
+
+PC-019 FORMAL-VERIFIED FV-011-24 (185 roots). PC-020 candidate FV-011-25: exact geometric block and quadratic error interface; phase-preserving recentering with accepted hybrid tail. Analytic zeta-specific premises paper-only. Numeric witness relative to omitted-block triangle baseline; no full-center dominance or complexity claim.

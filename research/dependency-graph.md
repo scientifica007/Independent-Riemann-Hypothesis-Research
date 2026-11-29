@@ -309,3 +309,5 @@ FV-011-21 pending: weighted_cell_parts + trapezoid_kernel_identity → fourth_tr
 FV-011-22 pending: finite_zeta_succ + dirichlet_weight_norm + integral_rpow → finite_dirichlet_norm_le_integral → mean_endpoint_norm_upper → hybrid_endpoint_fails_of_upper. Independent scaled_height_obstruction; actual normalization linkage still paper only.
 
 FV-011-23 pending: height_normalized_upper + height_normalized_third_lower + height_normalized_fourth_lower + scaled_height_obstruction + hybrid_endpoint_fails_of_upper → hybrid_height_obstruction → hybrid_strip_cutoff_obstruction.
+
+FV-011-25 pending: geometric_sum_identity → geometric_block_closed_form; geometric_block_error + block_square_sum → geometric_block_quadratic_error; hybrid_endpoint_error + quadratic_error + block_recenter_error → hybrid_geometric_block_certificate (conditional on exact center split and pointwise bound). Paper analytic linkage remains pending.

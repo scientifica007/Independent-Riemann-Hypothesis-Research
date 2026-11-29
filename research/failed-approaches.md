@@ -65,3 +65,5 @@ F-012 accepted at e0d3752134b63ae5752b30277ee8d328617b53b2 (FV-011-14); strict g
 FV-011-15 accepted: finite-center signed comparison diagnostic is not an independent zeta tail estimate; exact identity C=|B|²+|c|²(e²-|b|²) limits scope. This is not a rejection of all directional approaches. Part I uses independent analytic kernel information instead.
 
 FV-011-22 scoped obstruction (PAPER-PROVED): the specific hybrid radius and mean center cannot certify at t≥16N/(1−σ), 0<σ<1; no implication about actual zeros, higher-order families, or methods with different information. Full analytic linkage awaits formalization. Retain validated enclosure for other cutoffs.
+
+FV-011-25 scoped limitation (paper): adding modeled finite-block error to the unchanged hybrid radius cannot rescue failure of the full exact V_N disk at equal N. Potential value is less individual power evaluation / structural cancellation, not stronger exact-center coverage. Do not equate this with an algorithmic lower bound.

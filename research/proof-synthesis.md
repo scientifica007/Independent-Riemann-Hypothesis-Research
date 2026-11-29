@@ -41,3 +41,5 @@ PS-008 pending: antisymmetry + weighted integration by parts + finite telescopin
 PS-009 pending: reverse magnitude comparison (finite sum integral envelope + two analytic radii + normalized scalar threshold); MT-001/002 remain open. See Part L.
 
 PS-009 component gate accepted FV-011-22; full linkage pending FV-011-23, Study 011 M.
+
+PS-009 full linkage FORMAL-VERIFIED FV-011-24. PS-010 pending: local log linearization + finite geometric model + explicit quadratic pointwise budget + hybrid tail recentering. See Study 011 N. Analytic linkage pending.
