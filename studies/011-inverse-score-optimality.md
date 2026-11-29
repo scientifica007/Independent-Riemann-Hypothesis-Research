@@ -1,5 +1,5 @@
-# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–E)
-Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D FORMAL-VERIFIED (FV-011-08); Part E FORMAL-VERIFIED (FV-011-09).
+# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–F)
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D FORMAL-VERIFIED (FV-011-08); Part E FORMAL-VERIFIED (FV-011-09); Part F PAPER-PROVED, FV-011-10 pending.
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -151,3 +151,20 @@ Named project sources: zeta_power_derivative, midpoint_cell_bound, odd_sieve_mid
 
 ## Part E acceptance
 Exact commit 5ae495f78ae0b4e1d946cd3c6f996a8fe82f599b; [run 46207775193](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207775193), job 141174320180. Raw log inspected: Lean 4.19.0, strict build and final explicit audit passed; 258 reports, 129 distinct expected names, no missing, unexpected or disallowed reports. All eight statements and named project/source dependencies reviewed. No nonvanishing assumption in the error theorem. Node.js checkout deprecation is infrastructure-only. Full proof-term extraction outstanding. Charter v0.4 commit acd8ee98bd322f268083f0b5c6f2bbbddd26041c also has a successful run 46208277975 (status checked, not used in place of the exact mathematical audit).
+
+## Part F — Creative transfer to a stronger endpoint baseline (FV-011-10)
+Status: PAPER-PROVED; strict CI pending. Part E accepted (FV-011-09). First active PS-005 test under charter v0.4; RP-010 EXPLORING.
+
+Define T_N=A_N-(1/2)N^(-s) and J_N=|s||s+1|/[8(sigma+1)]N^(-sigma-1). The subtraction of half the endpoint converts a right-endpoint difference into a trapezoid difference, not a new assumption about zeta:
+T_(N+1)-T_N = (f(N)+f(N+1))/2 - integral_N^(N+1) f.
+
+Transfer PC-009's weighted integration-by-parts capability rather than assume that sieving is essential. On [a,a+1] use u=x-a-1/2 and q=2(x-a)(a+1-x). The first integration gives integral u f' = (f(a)+f(a+1))/2 - integral f; the second gives integral q f'' = 4 integral u f', since q vanishes at both ends and q'=-4u. The exact trapezoid error is therefore (1/4) integral q f''. As 0<=q<=1/2, its norm is at most (1/8) integral |f''|. Specialize PC-010's second derivative norm, integrate and telescope as in Part E. T_N tends to zeta by PC-002 and |N^(-s)|=N^(-sigma)->0; thus |zeta-T_N|<=J_N. Strict J_N<|T_N| implies nonvanishing. No dependence on nonvanishing, no external excluded source.
+
+### Comparative identity and limit of the claimed gain
+Complete multiplicativity makes the endpoint corrections cancel exactly: B_(2,N)=T_(2N)-2^(-s)T_N. The two budgets satisfy G_N=2 J_(2N). Therefore the odd sieve and endpoint-corrected approximation share the same second-order decay at equal maximum index. The scaled ordinary enclosure has radius |1-2^(-s)|J_(2N), which is strictly less than G_N for sigma>0 since |2^(-s)|<1 and J_(2N)>0. This last strict inequality is paper algebra, not a separate formal declaration. Different centers still prevent concluding certificate dominance. In particular, the order improvement alone cannot establish an arithmetic advantage of the sieve. Test actual coverage against this stronger baseline; a rigorous separating example or a scoped dominance theorem is still required (MT-003).
+
+### Capability and synthesis audit
+PS-005 transfers weighted integration by parts from PC-009 and second derivative specialization/telescoping from PC-010 to PC-002's ordinary approximation. Candidate PC-011 is a second-order ordinary enclosure. Candidate PC-012 is exact comparison of sieve and corrected endpoint centers and budgets. New information is the baseline and algebraic interface, not a proof of RH or a novelty claim. Reuse these interfaces in future combinations; stop developing mere higher-order enclosures if no independent magnitude/direction control emerges. All statements retain sigma>0,s!=1,N>=1 where needed.
+
+Formal declarations: IRHR/EndpointCorrection.lean: trapezoid_kernel_identity, trapezoid_cell_bound, zeta_trapezoid_cell_error, endpoint_step_identity, endpoint_step_bound, endpoint_finite_budget, endpoint_budget_nonneg, endpoint_second_order_error, endpoint_second_order_certificate, odd_sieve_endpoint_identity, odd_sieve_endpoint_budget_ratio.
+Named sources: weighted_cell_parts, bounded_weight_integral, zeta_power_derivative, zeta_power_second_derivative and norm, corrected_step_identity, euler_limit_spec, euler_limit_eq_zeta, dirichlet_weight_norm, dirichlet_weight_mul, limit_error_of_finite_budget; pinned Mathlib FTC, derivative product rules, integral_rpow, rpow limit, real/complex norms. No new library version or axiom. Full proof-term extraction outstanding.

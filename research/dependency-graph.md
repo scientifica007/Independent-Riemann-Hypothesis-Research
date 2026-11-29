@@ -212,3 +212,12 @@ Candidate edges; no RH dependency; no full proof-term extraction.
 
 FV-011-09 accepted: Exact commit 5ae495f78ae0b4e1d946cd3c6f996a8fe82f599b; [run 46207775193](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207775193), job 141174320180. Raw log inspected: Lean 4.19.0, strict build and final explicit audit passed; 258 reports, 129 distinct expected names, no missing, unexpected or disallowed reports. All eight statements and named project/source dependencies reviewed. No nonvanishing assumption in the error theorem. Node.js checkout deprecation is infrastructure-only. Full proof-term extraction outstanding. Charter v0.4 commit acd8ee98bd322f268083f0b5c6f2bbbddd26041c also has a successful run 46208277975 (status checked, not used in place of the exact mathematical audit).
 Eight named project/source edges above accepted, not full proof-term extraction.
+
+## FV-011-10 proposed named source dependencies
+- trapezoid_kernel_identity: weighted_cell_parts twice, integral_smul; trapezoid_cell_bound: preceding identity and bounded_weight_integral.
+- zeta_trapezoid_cell_error: preceding bound, zeta_power_derivative, second derivative and norm, integral_rpow.
+- endpoint_step_identity: corrected_step_identity; endpoint_step_bound: identity and zeta_trapezoid_cell_error; endpoint_finite_budget: step bound.
+- endpoint_budget_nonneg: real-power nonnegativity.
+- endpoint_second_order_error: endpoint_finite_budget/nonneg, euler_limit_spec, euler_limit_eq_zeta, dirichlet_weight_norm, limit_error_of_finite_budget, rpow limit.
+- endpoint_second_order_certificate: endpoint_second_order_error; odd_sieve_endpoint_identity: dirichlet_weight_mul; odd_sieve_endpoint_budget_ratio: algebra and definitions.
+Candidate edges, no RH dependency; no full proof-term extraction.

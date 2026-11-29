@@ -48,6 +48,7 @@ jobs:
           lake env lean -DwarningAsError=true IRHR/CorrelatedSieve.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/MidpointKernel.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/OddSieveError.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/EndpointCorrection.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -82,7 +83,8 @@ jobs:
                       "dilation_sum", "dilation_sieved_sum", "dirichlet_weight_norm", "dilation_error_budget", "dilation_euler_correction", "sieve_approx_identity", "sieve_approx_error", "finite_euler_factor_nonzero",
                       "shifted_disk_error", "shifted_disk_certificate_dominated", "dilation_increment_budget", "sieve_correlated_error", "sieve_correlated_budget_le", "sieve_correlated_budget_le_old", "sieve_correlated_certificate_dominated", "sieve_original_certificate_dominated",
                       "weighted_cell_parts", "midpoint_kernel_identity", "bounded_weight_integral", "midpoint_cell_bound", "odd_sieve_midpoint_step",
-                      "zeta_power_second_derivative", "zeta_power_second_derivative_norm", "zeta_midpoint_cell_error", "odd_sieve_step_bound", "odd_sieve_finite_budget", "odd_sieve_budget_nonneg", "odd_sieve_second_order_error", "odd_sieve_second_order_certificate"}
+                      "zeta_power_second_derivative", "zeta_power_second_derivative_norm", "zeta_midpoint_cell_error", "odd_sieve_step_bound", "odd_sieve_finite_budget", "odd_sieve_budget_nonneg", "odd_sieve_second_order_error", "odd_sieve_second_order_certificate",
+                      "trapezoid_kernel_identity", "trapezoid_cell_bound", "zeta_trapezoid_cell_error", "endpoint_step_identity", "endpoint_step_bound", "endpoint_finite_budget", "endpoint_budget_nonneg", "endpoint_second_order_error", "endpoint_second_order_certificate", "odd_sieve_endpoint_identity", "odd_sieve_endpoint_budget_ratio"}
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name in expected:
               m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)

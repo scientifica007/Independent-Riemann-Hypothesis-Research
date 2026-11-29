@@ -11,3 +11,5 @@ Adopted 2026-11-29 under [charter v0.4](charter.md). Initial design specificatio
 For each new specification identify exact target obligation, minimal useful output, admissible inputs, interfaces, obstructions, baseline, proposed test, evidence and status. Mark solved only when the scoped mathematical obligation has passed the existing acceptance gate. Avoid claiming the invention of a tool merely by describing what it would need to prove.
 
 MT-003 review (2026-11-29): PC-010 now accepted (FV-011-09). It provides an independent enclosure but comparative coverage remains OPEN. Proceed with stronger ordinary endpoint baseline.
+
+MT-003 update: FV-011-10 candidate PC-011/012 constructs a stronger baseline and exact comparison interface. Missing tool remains actual extra coverage or a scoped dominance theorem at equal maximum cutoff. MT-001/002 remain open; smaller error does not supply global magnitude/direction.

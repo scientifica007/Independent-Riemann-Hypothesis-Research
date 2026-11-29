@@ -90,3 +90,6 @@ The project owner approved charter v0.4 after discussing the possibility that RH
 
 D-017 acceptance: Exact commit 5ae495f78ae0b4e1d946cd3c6f996a8fe82f599b; [run 46207775193](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207775193), job 141174320180. Raw log inspected: Lean 4.19.0, strict build and final explicit audit passed; 258 reports, 129 distinct expected names, no missing, unexpected or disallowed reports. All eight statements and named project/source dependencies reviewed. No nonvanishing assumption in the error theorem. Node.js checkout deprecation is infrastructure-only. Full proof-term extraction outstanding. Charter v0.4 commit acd8ee98bd322f268083f0b5c6f2bbbddd26041c also has a successful run 46208277975 (status checked, not used in place of the exact mathematical audit).
 Proceed with RP-010/PS-005 as a stronger baseline under charter v0.4.
+
+## D-018 — ACTIVE — v0.4 first creative transfer test (2026-11-29)
+PS-005 uses weighted kernel calculus (PC-009) and second-order tail (PC-010) to build a stronger direct endpoint baseline (RP-010, candidate PC-011), then exposes exact center/budget interface (candidate PC-012). Prefer actual coverage comparison to more primes or more derivative orders. FV-011-10 pending; MT-003 unresolved.
