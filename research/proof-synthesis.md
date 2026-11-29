@@ -1,0 +1,20 @@
+# Creative synthesis register — IRHR
+Adopted 2026-11-29 under [charter v0.4](charter.md). Initial entries are retrospective examples and candidate designs at parent 5ae495f78ae0b4e1d946cd3c6f996a8fe82f599b. No novelty or RH proof is claimed. See [capabilities](proof-capabilities.md), [missing tools](missing-tools.md), [path atlas](research-paths.md), and [formal register](register.md).
+
+| ID | Components and interface | Intended gain | Evidence / disposition / next test |
+|---|---|---|---|
+| PS-001 (retrospective) | PC-002 + PC-003 + PC-004: Euler error and exact finite Möbius boundary product feed strict residual | Finite nonvanishing certificate without assuming critical-strip inverse convergence | Retain conditional mechanism (Studies 005–010); global feasibility MT-001/002 open |
+| PS-002 (retrospective) | PC-004 + PC-005: positive scaling, decreasing damping and shifted reciprocal | Positive prefix direction via shifted ratio | Scoped universal mechanism obstructed, F-009 / FV-010-09; retain local conditional test |
+| PS-003 (retrospective) | PC-002 + PC-007 + PC-008: coarse/fine correlated error using finite budget | Improve certificate coverage at fixed largest cutoff | LIMITED, F-011 / FV-011-04: dominated by ordinary disk; not evidence against all sieves |
+| PS-004 (ongoing) | PC-007 + PC-009 + candidate PC-010: multiplicative sieve, midpoint quadrature and second-derivative control | Independent second-order odd-sieve enclosure | Local kernel accepted FV-011-08; consult current status of global FV-011-09; test actual coverage against PC-002 and endpoint corrections (MT-003) |
+| PS-005 (candidate) | PC-002 + PC-006 + PC-009, compare direct endpoint-corrected ordinary sum with midpoint-derived sieved enclosure | Identify whether extra derivative information is genuinely complementary or obtainable by ordinary correction | No result claimed; design exact comparison after relevant prerequisites accepted; may be redundant with RP-010 |
+
+## New synthesis template
+- PS ID/date; related RP, PC, MT IDs; proposed mathematical mechanism (invention, transfer, composition, or reformulation).
+- State each component's input, output and assumptions; show domain compatibility and exact interface or identify the unproved bridge.
+- Specify the expected new capability, how it differs from the strongest relevant baseline, and the smallest discriminating test.
+- Search for circularity, counterexamples, information loss and cases where the claimed advantage disappears.
+- Label conjecture, experiment, paper proof and formal acceptance distinctly. Record exact declaration names, source provenance, commit and CI/audit evidence when available.
+- Give disposition, scoped limitations, reusable components, and next test or reopening condition. Do not promote a candidate to accepted by documentation alone.
+
+Discovery is free to propose new mechanisms; proof remains rigorous. This registry is not a substitute for research, not a demand to pursue every candidate, and not a complete mathematical dependency graph.
