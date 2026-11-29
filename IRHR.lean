@@ -29,3 +29,4 @@ import IRHR.HeightObstruction
 import IRHR.HeightNormalization
 import IRHR.GeometricBlock
 import IRHR.DirichletGeometricBlock
+import IRHR.GeometricPartition

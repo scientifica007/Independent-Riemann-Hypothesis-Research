@@ -45,3 +45,5 @@ PS-009 component gate accepted FV-011-22; full linkage pending FV-011-23, Study 
 PS-009 full linkage FORMAL-VERIFIED FV-011-24. PS-010 pending: local log linearization + finite geometric model + explicit quadratic pointwise budget + hybrid tail recentering. See Study 011 N. Analytic linkage pending.
 
 PS-010 generic interface accepted FV-011-25. FV-011-26 actual analytic linkage pending; Study 011 O. Full-center block decomposition separate.
+
+PS-010 analytic block linkage FORMAL-VERIFIED FV-011-27. PS-011 pending: exact partition + phase-preserving closed forms + additive residual budget + hybrid tail, Study 011 P. No RH bridge.

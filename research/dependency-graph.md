@@ -313,3 +313,5 @@ FV-011-23 pending: height_normalized_upper + height_normalized_third_lower + hei
 FV-011-25 pending: geometric_sum_identity → geometric_block_closed_form; geometric_block_error + block_square_sum → geometric_block_quadratic_error; hybrid_endpoint_error + quadratic_error + block_recenter_error → hybrid_geometric_block_certificate (conditional on exact center split and pointwise bound). Paper analytic linkage remains pending.
 
 FV-011-26 pending: log_linearization_error + negative_exp_segment_bound + dirichlet_block_exp_identity + geometric_ratio_power → dirichlet_geometric_point_error → dirichlet_geometric_block_error (accepted generic aggregation) → dirichlet_geometric_block_norm_upper.
+
+FV-011-28 pending: dirichlet_geometric_ratio_ne_one → dirichlet_geometric_closed_form; finite_zeta_succ → finite_zeta_block_split → partition_exact_sum; dirichlet_geometric_block_error → partition_geometric_error; exact_sum + geometric_error → partition_mean_error → partition_hybrid_error → partition_hybrid_certificate; partition_mean_error → partition_certificate_dominated.

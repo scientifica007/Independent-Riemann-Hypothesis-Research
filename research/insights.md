@@ -87,3 +87,5 @@ I-025 (PAPER-PROVED): explicit normalization by N^(-σ) connects accepted scalar
 I-026 (PAPER-PROVED): approximate log(1+j/m) by j/m, retaining the rotating exponential rather than replacing every term by its magnitude. A geometric model gives quadratic pointwise and cubic block error. Concrete interval witness beats omission/triangle baseline, not exact full-center certificate.
 
 I-027 pending: real monotonicity of x²/2−x+log(1+x) plus complex segment mean-value estimate supplies analytic phase-preserving pointwise error for actual Dirichlet terms.
+
+I-028 (PAPER-PROVED): a recursive list of block lengths exactly partitions the suffix and composes analytic block error with hybrid tail. A conservative growing exact prefix and growing block size give o(t) representation units and o(1) finite modeling error for N≈2t at fixed σ>0. No actual global nonvanishing or speedup claim; see Part P.

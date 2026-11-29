@@ -45,3 +45,5 @@ PC-018 FORMAL-VERIFIED FV-011-22 (180 roots); PC-019 candidate FV-011-23: uncond
 PC-019 FORMAL-VERIFIED FV-011-24 (185 roots). PC-020 candidate FV-011-25: exact geometric block and quadratic error interface; phase-preserving recentering with accepted hybrid tail. Analytic zeta-specific premises paper-only. Numeric witness relative to omitted-block triangle baseline; no full-center dominance or complexity claim.
 
 PC-020 FORMAL-VERIFIED FV-011-25 (193 roots). PC-021 candidate FV-011-26: actual Dirichlet point and block norm estimates; no global nonvanishing or full-center split theorem yet.
+
+PC-021 FORMAL-VERIFIED FV-011-27 (200 roots). PC-022 candidate FV-011-28: contiguous arbitrary-length suffix partitions with exact prefix and endpoint corrections, aggregate finite modeling budget and hybrid certificate. Exact-center dominance limits scope. Asymptotic finite representation count paper-only.

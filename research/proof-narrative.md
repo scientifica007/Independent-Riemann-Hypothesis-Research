@@ -138,3 +138,5 @@ FV-011-23: isolate three analytic normalization steps, then apply accepted scala
 FV-011-25: shift question from shrinking the infinite tail to preserving cancellation inside finite blocks. Local logarithm linearization gives model w=exp(-s/m); the log error and exponential Lipschitz bound give explicit E. Retain complex G in the center, add E to existing H. Study 011 N; actual zeta-specific interface still requires formal linkage.
 
 FV-011-26: replace abstract quadratic premise with actual positive-real logarithm and negative exponential inequalities, exact product/power identities and accepted finite aggregation. Study 011 O.
+
+FV-011-28: move from one block to contiguous list, exact finite prefix, preserve endpoint corrections. Sum the residual budgets, prove exact-center dominance, and distinguish compression from separation. Derive a paper asymptotic and test adaptive blocks numerically. Part P.

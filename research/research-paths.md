@@ -97,3 +97,5 @@ RP-012 EXPLORING: FV-011-22 components accepted, FV-011-23 full height linkage a
 RP-012 EXPLORING: FV-011-24 full height obstruction accepted. FV-011-25 tests phase-preserving local geometric block model. Interval witness beats anchor-only triangle baseline. Does not reduce N or establish RH separation. Next after gate: formalize analytic per-term bound and exact block splitting; measure coverage/cost of many blocks before any escalation.
 
 RP-012 EXPLORING: FV-011-25 generic interface accepted; FV-011-26 actual Dirichlet block linkage submitted. Exact V_N block decomposition still pending. Evaluate aggregate model after gate; no RH bridge.
+
+RP-012 EXPLORING: FV-011-27 actual Dirichlet block bound accepted. FV-011-28 complete exact partition and hybrid certificate submitted. Paper sublinear finite representation count, floating-point adaptive test; same-cutoff dominance explicitly limits analytical value. No dependent formal work before gate.
