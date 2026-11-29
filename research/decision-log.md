@@ -115,3 +115,8 @@ The 40-minute cancellation was caused by the old validator recomputing a full tr
 
 
 D-AUDIT-001 closure: The exact 140-root proof-term graph was independently validated in [run 46242071545](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242071545), commit `e049860ed7bf4b09c4a19160ae096a9b236a925c`. Summary: 53,181 reachable kernel declarations, no unresolved names in the audited closure, and only the three allowed axioms. The wider project-module graph has three unresolved names originating exclusively in six `unsafe` `_cstage2` definitions; they are not reachable from audited roots. Keep these references visible; do not add axioms or exceptions. Local Lean re-elaboration remains unavailable, but remote pinned build and audit passed. No RH conclusion.
+
+
+### Independent repeat — PASS
+
+A second complete remote extraction and validation after the workflow path-filter change succeeded at [run 46242214221](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242214221), commit `3be93f11b8d21bbb6f6baa20cf0fa03bfdf3aa1e). Extract job `141281339066` and validate job `141282415477` both succeeded, including the targeted provenance inspector. Artifact IDs: graph `15302477765`; validation summary/diagnostic `15302626810`. The summary binds to commit `3be93f11b8d21bbb6f6baa20cf0fa03bfdf3aa1e` and independently reproduces the same counts: 140 audited roots, 53,181 reachable kernel declarations, zero unresolved names in the audited closure, 1,972,772 edge occurrences, and exactly the three permitted axioms. The three module-wide unresolved names remain separately reported and outside the audited closure.
