@@ -221,3 +221,5 @@ Eight named project/source edges above accepted, not full proof-term extraction.
 - endpoint_second_order_error: endpoint_finite_budget/nonneg, euler_limit_spec, euler_limit_eq_zeta, dirichlet_weight_norm, limit_error_of_finite_budget, rpow limit.
 - endpoint_second_order_certificate: endpoint_second_order_error; odd_sieve_endpoint_identity: dirichlet_weight_mul; odd_sieve_endpoint_budget_ratio: algebra and definitions.
 Candidate edges, no RH dependency; no full proof-term extraction.
+
+FV-011-10 failed on technical proof elaboration/normalization; FV-011-11 corrects proof scripts only. The eleven named source dependency edges remain candidates; no proof-term extraction or acceptance claimed.

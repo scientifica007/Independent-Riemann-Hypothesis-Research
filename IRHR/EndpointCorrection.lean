@@ -35,11 +35,11 @@ theorem trapezoid_kernel_identity {a : ℝ} {f g h : ℝ → ℂ}
     simp_rw [mul_smul, intervalIntegral.integral_smul]
   have h1 : a + 1 - a - 1 / 2 = 1 / 2 := by ring
   have h2 : a - a - 1 / 2 = -(1 / 2) := by ring
-  rw [h1, h2] at hfirst
-  simp only [one_smul, neg_smul, sub_neg_eq_add] at hfirst
+  simp only [h1, h2, one_smul, neg_smul, sub_neg_eq_add] at hfirst
   have hq0 : 2 * (a - a) * (a + 1 - a) = 0 := by ring
   have hq1 : 2 * (a + 1 - a) * (a + 1 - (a + 1)) = 0 := by ring
-  rw [hscale, hq0, hq1, zero_smul, zero_smul, sub_self] at hsecond
+  rw [hscale] at hsecond
+  simp only [hq0, hq1, zero_smul, sub_self] at hsecond
   norm_num [Complex.real_smul] at hfirst hsecond ⊢
   linear_combination -hfirst - (1 / 4 : ℂ) * hsecond
 
@@ -60,7 +60,8 @@ theorem trapezoid_cell_bound {a : ℝ} {f g h : ℝ → ℂ}
     · positivity
     · nlinarith [sq_nonneg (x - a - 1 / 2)])
   rw [trapezoid_kernel_identity hf hg hh, norm_smul]
-  rw [show ‖(1 / 4 : ℝ)‖ = 1 / 4 by norm_num [Real.norm_eq_abs]]
+  have hc : ‖(1 / 4 : ℝ)‖ = 1 / 4 := by norm_num [Real.norm_eq_abs]
+  rw [hc]
   linarith
 
 noncomputable def endpointApprox (N : ℕ) (s : ℂ) : ℂ :=
@@ -117,6 +118,7 @@ theorem endpoint_step_identity {N : ℕ} (hN : 0 < N) {s : ℂ} (h1 : s ≠ 1) :
         (∫ x : ℝ in (N : ℝ)..((N + 1 : ℕ) : ℝ), (x : ℂ) ^ (-s)) := by
   have h := corrected_step_identity hN h1
   unfold endpointApprox
+  simp only [Nat.cast_add, Nat.cast_one] at h ⊢
   norm_num [Complex.real_smul]
   linear_combination h
 
@@ -214,6 +216,8 @@ theorem odd_sieve_endpoint_budget_ratio (N : ℕ) (s : ℂ) :
     oddSieveBudget N s = 2 * endpointBudget (2 * N) s := by
   unfold oddSieveBudget endpointBudget
   push_cast
+  rw [show (8 : ℝ) * (s.re + 1) = (4 * (s.re + 1)) * 2 by ring]
+  rw [← div_div_eq_div_mul]
   ring
 
 #print axioms trapezoid_kernel_identity
