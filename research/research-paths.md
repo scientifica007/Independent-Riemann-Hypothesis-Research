@@ -70,3 +70,7 @@ EXPLORING: local cancellation is established. Next test the global tail and comp
 
 ## RP-009 — global second-order test (2026-11-29)
 FV-011-09 submits global G_N=|s||s+1|/[4(sigma+1)](2N)^(-sigma-1), telescoping proof, correct limit and strict nonvanishing test. PAPER-PROVED, gate pending. EXPLORING. Smaller radius at sufficiently large N is a paper comparison, not yet a formal dominance result. Next test actual coverage versus ordinary and endpoint-corrected disks. RP-010 remains CANDIDATE; no global RH bridge established.
+
+## RP-009 — global estimate accepted (2026-11-29)
+Exact commit 5ae495f78ae0b4e1d946cd3c6f996a8fe82f599b; [run 46207775193](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207775193), job 141174320180. Raw log inspected: Lean 4.19.0, strict build and final explicit audit passed; 258 reports, 129 distinct expected names, no missing, unexpected or disallowed reports. All eight statements and named project/source dependencies reviewed. No nonvanishing assumption in the error theorem. Node.js checkout deprecation is infrastructure-only. Full proof-term extraction outstanding. Charter v0.4 commit acd8ee98bd322f268083f0b5c6f2bbbddd26041c also has a successful run 46208277975 (status checked, not used in place of the exact mathematical audit).
+EXPLORING: global second-order enclosure established; comparative certificate strength remains OPEN (MT-003).

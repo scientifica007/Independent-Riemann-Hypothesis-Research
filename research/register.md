@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D FORMAL-VERIFIED, FV-011-08 accepted; Part E PAPER-PROVED, FV-011-09 pending | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D FORMAL-VERIFIED, FV-011-08 accepted; Part E FORMAL-VERIFIED, FV-011-09 accepted | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -314,3 +314,7 @@ Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https:/
 
 ## FV-011-09 — submission
 Eight declarations: zeta_power_second_derivative, zeta_power_second_derivative_norm, zeta_midpoint_cell_error, odd_sieve_step_bound, odd_sieve_finite_budget, odd_sieve_budget_nonneg, odd_sieve_second_order_error, odd_sieve_second_order_certificate. Global second-order error and strict nonvanishing test submitted; all 121 accepted names retained, 129-name strict audit pending. No certificate superiority or RH claimed.
+
+## FV-011-09 — FORMAL-VERIFIED — 2026-11-29
+Exact commit 5ae495f78ae0b4e1d946cd3c6f996a8fe82f599b; [run 46207775193](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207775193), job 141174320180. Raw log inspected: Lean 4.19.0, strict build and final explicit audit passed; 258 reports, 129 distinct expected names, no missing, unexpected or disallowed reports. All eight statements and named project/source dependencies reviewed. No nonvanishing assumption in the error theorem. Node.js checkout deprecation is infrastructure-only. Full proof-term extraction outstanding. Charter v0.4 commit acd8ee98bd322f268083f0b5c6f2bbbddd26041c also has a successful run 46208277975 (status checked, not used in place of the exact mathematical audit).
+129/129 accepted. RH OPEN.

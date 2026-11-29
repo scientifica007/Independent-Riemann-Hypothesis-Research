@@ -1,5 +1,5 @@
 # Study 011 — Foundational limits of approximate-inverse certificates (Parts A–E)
-Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D FORMAL-VERIFIED (FV-011-08); Part E PAPER-PROVED, FV-011-09 pending.
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D FORMAL-VERIFIED (FV-011-08); Part E FORMAL-VERIFIED (FV-011-09).
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -148,3 +148,6 @@ At equal largest index 2N, the paper algebra gives G_N/E_(2N)=sigma|s+1|/[8N(sig
 ### Formal declarations
 IRHR/OddSieveError.lean: zeta_power_second_derivative, zeta_power_second_derivative_norm, zeta_midpoint_cell_error, odd_sieve_step_bound, odd_sieve_finite_budget, odd_sieve_budget_nonneg, odd_sieve_second_order_error, odd_sieve_second_order_certificate.
 Named project sources: zeta_power_derivative, midpoint_cell_bound, odd_sieve_midpoint_step, sieve_approx_error, euler_budget_tendsto_zero, euler_budget_nonneg, limit_error_of_finite_budget. Pinned Mathlib derivative constant multiplication and real-power integration/norm identities (Deriv/Mul, Pow/Deriv, Pow/Real, SpecialFunctions/Integrals), standard norm and metric limit facts. No excluded source consulted; full proof-term extraction outstanding.
+
+## Part E acceptance
+Exact commit 5ae495f78ae0b4e1d946cd3c6f996a8fe82f599b; [run 46207775193](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207775193), job 141174320180. Raw log inspected: Lean 4.19.0, strict build and final explicit audit passed; 258 reports, 129 distinct expected names, no missing, unexpected or disallowed reports. All eight statements and named project/source dependencies reviewed. No nonvanishing assumption in the error theorem. Node.js checkout deprecation is infrastructure-only. Full proof-term extraction outstanding. Charter v0.4 commit acd8ee98bd322f268083f0b5c6f2bbbddd26041c also has a successful run 46208277975 (status checked, not used in place of the exact mathematical audit).

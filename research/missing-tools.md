@@ -9,3 +9,5 @@ Adopted 2026-11-29 under [charter v0.4](charter.md). Initial design specificatio
 | MT-004 | A nontrivial bridge from arithmetic, analytic, geometric, algebraic or spectral structure to the exact zero-free target | Candidate only; choose a concrete representation and lawful interface; no imported excluded proof or assumptions equivalent to RH used as facts | Prove a meaningful intermediate implication with precise hypotheses; test against examples that satisfy only the proposed weaker structure |
 
 For each new specification identify exact target obligation, minimal useful output, admissible inputs, interfaces, obstructions, baseline, proposed test, evidence and status. Mark solved only when the scoped mathematical obligation has passed the existing acceptance gate. Avoid claiming the invention of a tool merely by describing what it would need to prove.
+
+MT-003 review (2026-11-29): PC-010 now accepted (FV-011-09). It provides an independent enclosure but comparative coverage remains OPEN. Proceed with stronger ordinary endpoint baseline.
