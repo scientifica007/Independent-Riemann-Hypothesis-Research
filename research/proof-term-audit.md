@@ -19,3 +19,5 @@ python3 scripts/check-dependency-audit.py
 The existing Lean verification workflow separately performs the complete explicit axiom audit on all modules. Reproduce its full sequence for acceptance, not only the endpoint check.
 
 Outputs: .lake/irhr-dependency-graph.jsonl and .lake/irhr-dependency-summary.json. The separate GitHub Actions workflow uploads both on successful validation. Verify commit, raw log, completeness footer, artifact, and summary before claiming extraction. No extraction output or local build is asserted at submission time. Local environment in the submitting session had no Lean/Lake/Elan and no direct github.com DNS resolution. The remote workflow is not a local build.
+
+Artifact packaging refinement: explicitly enable hidden-file inclusion for the two named .lake outputs only, since upload-artifact v4 can exclude dot-directory contents by default. This does not modify the extractor, mathematical statements, or acceptance gate.

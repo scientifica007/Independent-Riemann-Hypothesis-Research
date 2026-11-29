@@ -32,3 +32,4 @@ jobs:
             .lake/irhr-dependency-graph.jsonl
             .lake/irhr-dependency-summary.json
           if-no-files-found: error
+          include-hidden-files: true
