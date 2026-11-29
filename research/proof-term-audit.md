@@ -24,3 +24,27 @@ Artifact packaging refinement: explicitly enable hidden-file inclusion for the t
 
 ## First extraction incident — 2026-11-29
 Initial extraction run [46236424894](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46236424894), job 141263352800, exact commit 9b8d6be1aa32e81ba325c9597d8129a50ee77744: the strict project build completed and all eleven new endpoint declarations printed only allowed axioms, but the extractor stopped on a missing kernel declaration named _obj. The error is in the independent audit tool, not in the mathematical proof build. Its source and edge type are not yet established. Do not whitelist or discard it. The diagnostic refinement preserves every missing reference and all incoming edges, distinguishes elaborator-only from absent names, traverses all accessible nodes, and fails validation if any unresolved references remain. Upload the graph/diagnostic even on failure. Full extraction is not accepted before this issue is understood.
+
+
+## Cancellation analysis and linear-time validation — 2026-11-29
+
+The cancelled run [46237196070](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46237196070) did not time out while extracting the graph. The raw log records traversal completion at 07:21:12Z: 215 project roots and 53,206 reachable records (53,203 kernel declarations plus three unresolved names). The job was cancelled at 07:56:18Z while the same shell step was still running. Inspection of the old Python validator identified the avoidable cost: it recomputed a full graph closure separately for each of the 140 audited declarations. That is not required to validate the extracted graph.
+
+The old artifact was recovered from artifact ID 15301931920. It contains a 146,879,356-byte JSONL graph (1,972,772 edge occurrences), compressed to an 11.35 MB ZIP. The optimized validator interns names to integer IDs, stores adjacency compactly, performs one module-wide coverage traversal and one traversal from the exact audited roots, and preserves unresolved-reference provenance. It does not compute 140 repeated transitive closures. A local diagnostic run against the recovered artifact with a two-root test allowlist completed in 10.11 seconds and approximately 145 MB RSS. This is a validator performance test, not the full 140-root CI validation.
+
+The three unresolved module-wide references are `_obj`, `_neutral`, and `Multiset.product._rarg`. Their incoming edges originate in generated declarations including `IRHR.counterexamplePolynomial._cstage2`, `IRHR.eulerDomain._cstage2`, and `IRHR.rectangle._cstage2`. The new validator checks whether any such reference is reachable from the 140 audited proof roots. It reports module-wide references separately and does not silently whitelist or delete them. A reference outside the audited proof closure is not a dependency of those audited proofs; the whole-module auxiliary diagnostic remains visible.
+
+The Lean 4.19.0 [Environment.lean](https://github.com/leanprover/lean4/blob/v4.19.0/src/Lean/Environment.lean) documents that `const2ModIdx` also stores code-generator auxiliary names that are not in the kernel constant map and are invisible to the kernel and elaborator. This is a relevant distinction when interpreting module-origin metadata, but it does not by itself establish the nature of these three references. `InspectDependencyNames.lean` records the actual declaration safety and expression context before any exclusion is considered.
+
+The workflow now separates build, provenance inspection, extraction, and graph validation into distinct steps/jobs. The extraction job has a 120-minute ceiling; validation has a 30-minute ceiling. The graph is uploaded by the extraction job and downloaded by the independent validation job. The validator's success condition is exact: all 140 expected roots present; complete reachable closure from those roots; no unresolved reference in that audited closure; all stored bodies present; and no axiom outside the charter allowlist. Module-wide unresolved references outside the audited closure remain recorded in a separate diagnostic artifact.
+
+## Current reproduction commands
+
+```sh
+lake build
+lake env lean -DwarningAsError=true scripts/InspectDependencyNames.lean
+lake env lean -DwarningAsError=true scripts/DependencyAudit.lean
+python3 scripts/check-dependency-audit.py
+```
+
+The local session still has no Lean/Lake/Elan installation, so a local Lean build has not been claimed. The Python validator was exercised locally on the recovered graph; the full 140-root validation is delegated to the separate CI validation job and must be inspected before calling the graph formally audited.

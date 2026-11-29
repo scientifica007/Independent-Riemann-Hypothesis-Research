@@ -8,7 +8,7 @@ permissions:
 jobs:
   extract:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
@@ -17,20 +17,53 @@ jobs:
           build: false
           test: false
           lint: false
-      - name: Build pinned project and extract kernel-expression dependencies
+      - name: Build the pinned Lean project
         shell: bash
         run: |
           set -euo pipefail
           lake build
+      - name: Inspect provenance of non-kernel references
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean -DwarningAsError=true scripts/InspectDependencyNames.lean
+      - name: Extract kernel-expression dependency graph
+        shell: bash
+        run: |
+          set -euo pipefail
           lake env lean -DwarningAsError=true scripts/DependencyAudit.lean
-          python3 scripts/check-dependency-audit.py
-      - name: Preserve graph, summary or failure diagnostic
+      - name: Preserve extracted graph even if a later phase fails
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: irhr-kernel-dependency-audit-${{ github.sha }}
+          name: irhr-kernel-dependency-graph-${{ github.sha }}
+          path: .lake/irhr-dependency-graph.jsonl
+          if-no-files-found: error
+          include-hidden-files: true
+
+  validate:
+    needs: extract
+    if: always() && needs.extract.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download extracted graph
+        uses: actions/download-artifact@v4
+        with:
+          name: irhr-kernel-dependency-graph-${{ github.sha }}
+          path: .lake
+      - name: Validate complete audited proof dependency closure
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/check-dependency-audit.py
+      - name: Preserve validation summary and unresolved-reference diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: irhr-kernel-dependency-validation-${{ github.sha }}
           path: |
-            .lake/irhr-dependency-graph.jsonl
             .lake/irhr-dependency-summary.json
             .lake/irhr-dependency-diagnostic.json
           if-no-files-found: warn
