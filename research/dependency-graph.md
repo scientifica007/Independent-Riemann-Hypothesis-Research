@@ -259,6 +259,15 @@ The complete closure of the 140 audited declarations contains exactly the permit
 
 These references are retained in the module-wide diagnostic; none is reachable from the 140 audited proof roots. Their precise compiler/kernel provenance is a separate diagnostic question, not a missing premise in the audited proofs. Do not delete or whitelist them. The whole-module auxiliary graph is therefore not claimed fully resolved; the audited proof-term closure is.
 
-The raw graph is preserved as a GitHub Actions artifact rather than committed as a 146 MB text file. A fresh remote build/extraction/validation is being rerun in [run 46242071545](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242071545) and [run 46242214221](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242214221). Inspect the exact run, artifact and summary before replacing the recovered-artifact result with the fresh reproduction result.
+The raw graph is preserved as a GitHub Actions artifact rather than committed as a 146 MB text file. A fresh remote build, provenance inspection, extraction and independent validation completed successfully in [run 46242071545](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242071545), on commit `e049860ed7bf4b09c4a19160ae096a9b236a925c`. Both jobs succeeded: extract job `141280904947`, validate job `141281968842`. The graph artifact is ID `15302318078`; the validation summary/diagnostic artifact is ID `15302736162`. The summary records 140 audited roots, 53,181 reachable kernel declarations, zero unresolved references in the audited closure, 1,972,772 edge occurrences, and exactly the three permitted axiom nodes.
 
 This is a dependency-structure audit, not a new mathematical theorem and not progress toward RH by itself. RH remains OPEN.
+
+
+### Remote reproduction and provenance resolution — PASS
+
+The fresh run [46242071545](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242071545) completed successfully. The pinned project build passed; the targeted provenance inspector passed; extraction and independent graph validation passed. The validation artifact binds to commit `e049860ed7bf4b09c4a19160ae096a9b236a925c`.
+
+The inspector found all six incoming source declarations to be definitions with `unsafe=true` and `partial=false`. `_obj` and `_neutral` are absent from both the kernel constant map and module-index map. `Multiset.product._rarg` is absent from the kernel constant map but has module index 1833, consistent with Lean 4.19.0's documented extra code-generator names in `const2ModIdx`. All three remain outside the 140 audited proof roots' transitive closure. They are not axioms or premises of those proofs, and no allowlist exception was introduced.
+
+The mathematical Lean gate separately passed on commit `f62f19f6246c2f461c6fa5467d49bfcc74c3d77b`, [run 46241710284](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46241710284): 140 distinct expected declarations, 280 axiom reports, strict build and final allowlist audit. No mathematical source or expected declaration changed in the later audit-only commits. RH remains OPEN.

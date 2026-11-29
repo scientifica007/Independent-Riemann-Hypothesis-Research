@@ -47,7 +47,7 @@ lake env lean -DwarningAsError=true scripts/DependencyAudit.lean
 python3 scripts/check-dependency-audit.py
 ```
 
-The local session still has no Lean/Lake/Elan installation, so a local Lean build has not been claimed. The Python validator was exercised locally on the recovered graph; the full 140-root validation is delegated to the separate CI validation job and must be inspected before calling the graph formally audited.
+The local session still has no Lean/Lake/Elan installation, so a local Lean rebuild has not been claimed. The Python validator was exercised locally on the recovered graph with all 140 expected roots; the full audited closure passed. A fresh pinned remote Lean build and graph validation subsequently succeeded in run 46242071545.
 
 
 ## Targeted provenance inspection correction — 2026-11-29
@@ -68,4 +68,13 @@ Both workflows now use path filters. The mathematical Lean gate runs for changes
 
 The optimized validator was run locally against the recovered graph with the complete 140-name allowlist copied from the repository's strict gate. It returned `AUDITED PROOF DEPENDENCY GRAPH VALIDATED`: 140/140 roots; 53,181 reachable kernel declarations; zero unresolved names in the audited closure; and exactly the three permitted axiom nodes. The three module-wide unresolved names remain outside this closure and are retained in the diagnostic. This local run validates the extracted graph file; it is not a local Lean compilation. The local container has no `lean`, `lake`, or `elan`, and cannot resolve `github.com`.
 
-The broad provenance probe was resource-killed (exit 137) after the strict build succeeded. The narrowed probe then hit a Lean 4.19.0 formatting error because `Option ModuleIdx` has no `Repr` instance. It now prints `ModuleIdx.toNat`; it is non-blocking and limited to ten minutes. The graph extraction and Python validation do not depend on the probe's success. Fresh remote reproduction is pending in runs 46242071545 and 46242214221; the exact run logs and artifacts remain the acceptance evidence for that reproduction.
+The broad provenance probe was resource-killed (exit 137) after the strict build succeeded. The narrowed probe then hit a Lean 4.19.0 formatting error because `Option ModuleIdx` has no `Repr` instance. It now prints `ModuleIdx.toNat`; it is non-blocking and limited to ten minutes. The graph extraction and Python validation do not depend on the probe's success. Fresh remote reproduction completed successfully in [run 46242071545](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242071545), commit `e049860ed7bf4b09c4a19160ae096a9b236a925c`, extract job `141280904947`, validate job `141281968842`. Artifact IDs: graph `15302318078`; validation summary and diagnostics `15302736162`. The summary binds to the exact run commit and reports 140/140 roots, 53,181 reachable kernel declarations, zero unresolved references in the audited closure, and exactly the permitted axiom nodes.
+
+
+## Final audited-closure result — remote reproduction PASS
+
+The fresh run [46242071545](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242071545) completed both jobs successfully. The extraction job rebuilt the pinned Lean project, ran the targeted six-source inspector, and extracted the graph. The independent validation job downloaded the graph artifact and validated the exact 140-root proof closure. The JSON summary's commit field is exactly `e049860ed7bf4b09c4a19160ae096a9b236a925c`.
+
+The 140-root closure contains 53,181 reachable kernel declarations and zero unresolved names. Its axiom nodes are exactly `propext`, `Classical.choice`, and `Quot.sound`. The wider module graph still records three unresolved references, but the inspector establishes that their incoming sources are six `unsafe`, non-partial generated `_cstage2` definitions, and the validator establishes that none is reachable from any audited proof root. No reference was deleted or whitelisted.
+
+The separate mathematical gate passed at [run 46241710284](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46241710284), with 140 declarations and 280 reports. The later commits changed audit tooling/workflow scope and documentation only; the mathematical files and allowlist remained unchanged. The local container still cannot perform a Lean rebuild because Lean/Lake/Elan are absent and GitHub DNS resolution is unavailable. Local Python validation of the recovered graph passed; the authoritative fresh Lean build and graph validation are the remote CI run above.
