@@ -205,9 +205,12 @@ theorem centered_endpoint_error {N : ℕ} (hN : 0 < N) {s : ℂ}
       dirichlet_weight_norm (by omega : 0 < N + k)] at ht
     have h16 : ‖(1 / 16 : ℝ)‖ = 1 / 16 := by norm_num [Real.norm_eq_abs]
     rw [norm_smul, h16] at hu
-    unfold endpointDerivative at hu
-    rw [zeta_power_derivative_norm (by exact_mod_cast (by omega : 0 < N + k))] at hu
-    linarith
+    have hd : ‖endpointDerivative (N + k) s‖ =
+        ‖s‖ * ((N + k : ℕ) : ℝ) ^ (-s.re - 1) := by
+      unfold endpointDerivative
+      exact zeta_power_derivative_norm (by exact_mod_cast (by omega : 0 < N + k))
+    rw [hd] at hu
+    linarith only [ht, hu, hLA, hpa, hqa, hε]
   · intro k
     have h := centered_endpoint_finite_budget hN hs h1 k
     have hn := endpoint_budget_nonneg (N + k) hs
