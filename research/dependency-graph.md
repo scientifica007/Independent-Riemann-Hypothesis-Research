@@ -182,3 +182,11 @@ FV-011-03 failed at dilation_increment_budget, and propagated to the three named
 
 FV-011-04 accepted: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
 Eight named source edges in Part C accepted (not full extracted proof terms).
+
+## FV-011-05 proposed named source dependencies
+- weighted_cell_parts: FTC, product derivative for real scalar times complex function, integral add.
+- midpoint_kernel_identity: weighted_cell_parts applied twice on each unit half, integral adjacency.
+- bounded_weight_integral: integral norm and monotonicity.
+- midpoint_cell_bound: midpoint_kernel_identity, bounded_weight_integral, integral adjacency.
+- odd_sieve_midpoint_step: finite_zeta_succ, dirichlet_weight_mul, dilation_euler_correction, euler_cell_integral.
+No global tail declaration in this batch. Candidate named edges only.

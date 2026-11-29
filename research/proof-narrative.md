@@ -94,3 +94,6 @@ The mathematical inequality N<=p*N for p>0 is immediate from 1<=p, but the restr
 
 Part C acceptance: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
 The accepted dominance result motivates an independent midpoint/block error estimate, not further disk translation.
+
+## Study 011 Part D — cancellation before absolute value
+For p=2 delete the even endpoint of each block and keep its odd midpoint. The correction equals half the integral subtraction. Apply integration by parts twice on each half; equal and opposite first derivative terms cancel, leaving a quadratic kernel times the second derivative. Unlike Part C this introduces actual derivative information. The local bound is submitted first; global tail and comparison are open. FV-011-05 pending.

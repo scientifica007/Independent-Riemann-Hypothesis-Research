@@ -1,5 +1,5 @@
-# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–C)
-Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04).
+# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–D)
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D PAPER-PROVED, FV-011-05 pending.
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -92,3 +92,25 @@ FV-011-04 replaces the restricted simp proof by an explicit Nat inequality 1 <= 
 
 ## Part C acceptance
 Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
+
+## Part D — Direct block cancellation: the odd-integer midpoint kernel (FV-011-05)
+Status: PAPER-PROVED; strict CI pending. Part C accepted at 7e17747881879bf555dca8b5bdbe6c3dda5dda4c (run 46204725794). RP-008 LIMITED. Start RP-009 with p=2, the simplest exact discriminator.
+
+### Mechanism and early test
+On a length-two block [a,a+2], the sieve removes the even endpoint and keeps the midpoint a+1. For f(x)=x^(-s), the accepted corrected identity yields
+B_(2,N+1)-B_(2,N) = f(2N+1) - (1/2) integral_(2N)^(2N+2) f(x) dx.
+This follows from finiteZeta succession, cancellation of f(2N+2)=2^(-s)f(N+1), and C_(2N)=2*2^(-s)*C_N. It uses s!=1, N>=1. The block rule is exact on affine f, unlike the right endpoint rule. Thus its first derivative constant term cancels before taking a norm.
+
+### Exact kernel and local bound
+For arbitrary complex-valued f with derivative g and second derivative h continuous on [a,a+2], integration by parts on the two unit halves gives
+f(a+1) - (1/2) integral f =
+ - (1/4) [integral_a^(a+1) (x-a)^2 h(x) dx
+          + integral_(a+1)^(a+2) (a+2-x)^2 h(x) dx].
+Derive this without any statement about zeta nonvanishing: on the left, f(c)-integral f = integral (x-a) g = g(c)/2 - integral ((x-a)^2/2)h; on the right f(c)-integral f = -integral (a+2-x)g = -g(c)/2 - integral ((a+2-x)^2/2)h, where c=a+1. Add and divide by two. The two g(c)/2 terms cancel exactly. The squares are between 0 and 1, so the absolute error is at most (1/4) integral_a^(a+2) |h(x)| dx. This is a genuine second-order local bound, not translated-disk algebra.
+
+### Discriminating test and outstanding obligations
+For f=x^(-s), the second derivative is s(s+1)x^(-s-2). In a paper calculation, integrating the proposed local bound over all blocks past 2N would give a tail budget |s||s+1|/[4(sigma+1)] (2N)^(-sigma-1), sigma=Re(s)>0. This is a target for the next formal batch, NOT an accepted global bound. Need to check specialization, integral evaluation, finite telescoping, convergence to the correct target using accepted zeta identification, and strict comparison with the original scaled Euler disk. A smaller radius at fixed s and sufficiently large N would not alone establish certificate superiority or RH. Compare also against the endpoint-corrected baseline RP-010 before investing in many primes. The test of additional certified points remains OPEN; no runtime comparison or novelty claim. RP-009 EXPLORING.
+
+### Formal declarations
+IRHR/MidpointKernel.lean: weighted_cell_parts, midpoint_kernel_identity, bounded_weight_integral, midpoint_cell_bound, odd_sieve_midpoint_step.
+Named project sources: finite_zeta_succ, dirichlet_weight_mul, dilation_euler_correction, euler_cell_integral; pinned Mathlib FTC, HasDerivAt.smul and pow, integral add/mono/norm inequalities, Complex.real_smul. Inspected pinned sources Analysis/Calculus/Deriv/Mul.lean, Pow.lean, Basic.lean, MeasureTheory/Integral/IntervalIntegral/Basic.lean, Data/Complex/Basic.lean. No excluded sources consulted. Full proof-term extraction outstanding.

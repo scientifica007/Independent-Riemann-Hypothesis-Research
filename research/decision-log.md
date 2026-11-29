@@ -65,3 +65,6 @@ No change in mathematical rationale. Do not formally classify RP-008 LIMITED unt
 
 D-015 acceptance: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
 Under v0.3 classify RP-008 LIMITED and redirect to RP-009. Preserve all valid results. Compare independent blockwise enclosure against original and endpoint-corrected baselines.
+
+## D-016 — ACTIVE — smallest independent kernel test (2026-11-29)
+Choose p=2 rather than general p: exact midpoint rule on retained residues eliminates the constant first derivative contribution. Submit generic second-order kernel and norm bound plus exact sieve increment. Do not count local cancellation as global nonvanishing. Next formalize global budget, then compare with ordinary and endpoint-corrected baselines; retain RP-010 as alternative. FV-011-05 pending.

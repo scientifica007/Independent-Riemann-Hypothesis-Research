@@ -47,3 +47,6 @@ FORMAL-VERIFIED, FV-011-04. Correlation R_N=R_(pN)+A_(pN)-A_N gives H<= (|1-w|+1
 I-015 verification update: FV-011-03 and the charter-update run failed on Nat simplification in dilation_increment_budget. FV-011-04 corrective submission; PAPER-PROVED status remains unchanged. See register.
 
 I-015 acceptance: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
+
+## I-016 — midpoint cancellation for the odd sieve
+PAPER-PROVED, FV-011-05 pending. Exact block increment is midpoint quadrature error of x^(-s). First derivative terms cancel across the two halves, yielding a second-derivative kernel with nonnegative quadratic weights (before the overall minus sign). Local norm bound 1/4 times integral of |f''|. Potential tail order (2N)^(-sigma-1) requires formal specialization and telescoping. No certificate superiority yet.

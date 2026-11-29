@@ -46,6 +46,7 @@ jobs:
           lake env lean -DwarningAsError=true IRHR/InverseScoreOptimality.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/DilationSieve.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/CorrelatedSieve.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/MidpointKernel.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
@@ -78,7 +79,8 @@ jobs:
                       "real_dirichlet_weight", "finite_zeta_real_coordinates", "riemann_zeta_real_right_positive", "riemann_zeta_real_half_strip_negative_re", "real_half_strip_shift_ratio_negative", "rpow_neg_two_thirds_lower", "moebius_three_real_negative", "shift_ratio_test_not_necessary",
                       "inverse_score_at_reciprocal", "inverse_score_large_error", "inverse_score_small_error_optimal", "inverse_score_exists_iff", "adaptive_euler_disk_iff",
                       "dilation_sum", "dilation_sieved_sum", "dirichlet_weight_norm", "dilation_error_budget", "dilation_euler_correction", "sieve_approx_identity", "sieve_approx_error", "finite_euler_factor_nonzero",
-                      "shifted_disk_error", "shifted_disk_certificate_dominated", "dilation_increment_budget", "sieve_correlated_error", "sieve_correlated_budget_le", "sieve_correlated_budget_le_old", "sieve_correlated_certificate_dominated", "sieve_original_certificate_dominated"}
+                      "shifted_disk_error", "shifted_disk_certificate_dominated", "dilation_increment_budget", "sieve_correlated_error", "sieve_correlated_budget_le", "sieve_correlated_budget_le_old", "sieve_correlated_certificate_dominated", "sieve_original_certificate_dominated",
+                      "weighted_cell_parts", "midpoint_kernel_identity", "bounded_weight_integral", "midpoint_cell_bound", "odd_sieve_midpoint_step"}
           allowed = {"propext", "Classical.choice", "Quot.sound"}
           for name in expected:
               m = re.search(r"'(?:IRHR\.)?" + name + r"' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", s)
