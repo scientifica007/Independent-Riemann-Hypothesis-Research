@@ -217,7 +217,7 @@ theorem odd_sieve_endpoint_budget_ratio (N : ℕ) (s : ℂ) :
   unfold oddSieveBudget endpointBudget
   push_cast
   rw [show (8 : ℝ) * (s.re + 1) = (4 * (s.re + 1)) * 2 by ring]
-  rw [← div_div_eq_div_mul]
+  rw [← div_div_eq_div_mul (‖s‖ * ‖s + 1‖) (4 * (s.re + 1)) 2]
   ring
 
 #print axioms trapezoid_kernel_identity

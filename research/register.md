@@ -327,3 +327,6 @@ FV-011-10 failed at e7ab4828cb81dff515d14375af61795a23b71a79, [run 46233661254](
 
 ## FV-011-11 — corrective submission
 FV-011-11 corrective submission: use simp for beta reduction and boundary evaluations in weighted integration by parts; name the scalar norm equality separately; normalize the natural-to-real successor cast in both the identity and target; factor the budget denominator and rewrite nested division without imposing any nonzero hypothesis. Proof scripts only; all eleven statements, hypotheses, named dependencies, environment pins, warning policy and 140-name audit retained. No dependent comparative proof submitted before acceptance.
+
+## FV-011-12 — targeted refinement
+FV-011-12 preemptive refinement of FV-011-11: the latter is commit f2e9d6c926c161c9d1f4f4e7c65a225ca8f51c47, [run 46235050215](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46235050215), in progress when inspected. Diff review identified that the unrestricted reverse nested-division rewrite could match the left-hand denominator rather than the intended right-hand one. Instantiate all three arguments to target the factored right-hand denominator only. This is not an observed CI failure or new mathematical obstruction. All statements and gate unchanged; 129 accepted, 11 pending.
