@@ -39,7 +39,10 @@ run_cmd do
   let env ← getEnv
   IO.println s!"MAIN MODULE: {env.mainModule}; trust level: {env.header.trustLevel}"
   for target in missingNames do
-    IO.println s!"MISSING NAME: {target}; kernel-constant={(env.find? target).isSome}; checked-constant={(env.checked.get.find? target).isSome}; module-index={reprStr (env.getModuleIdxFor? target)}"
+    let moduleIndex := match env.getModuleIdxFor? target with
+      | some idx => toString idx.toNat
+      | none => "none"
+    IO.println s!"MISSING NAME: {target}; kernel-constant={(env.find? target).isSome}; checked-constant={(env.checked.get.find? target).isSome}; module-index={moduleIndex}"
   for source in sourceNames do
     match env.find? source with
     | none =>

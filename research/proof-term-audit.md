@@ -55,3 +55,10 @@ The local session still has no Lean/Lake/Elan installation, so a local Lean buil
 The first provenance inspector implementation traversed every constant in the imported environment and attempted to render complete raw expressions for the matching declarations. On run [46241201019](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46241201019), the strict project build completed successfully at 08:12:39Z, but the inspector process was killed with exit code 137 at 08:14:14Z. No Lean type error was reported. This is an over-broad diagnostic implementation/resource failure, not a mathematical or project-build failure.
 
 The inspector is narrowed to the six exact source declarations identified by the recovered graph. It now performs direct kernel-map lookups, reports declaration kind/safety/partial status and counts of constants in type/value, and prints only the three target names when present. It does not traverse the entire imported environment or render full expression bodies. The extraction and validation stages remain separate; no unresolved name is whitelisted. The previous local full-140 graph audit remains based on the recovered artifact and is not replaced by this failed provenance-inspection attempt.
+
+
+## Targeted-inspector compile correction and workflow isolation — 2026-11-29
+
+The targeted inspector compiled until formatting the optional module index: Lean 4.19.0 has no `Repr (Option ModuleIdx)` instance. This is a diagnostic formatting error only. The code now prints the numeric index via `ModuleIdx.toNat` (or `none`). The inspector is explicitly non-blocking and capped at ten minutes; it cannot prevent graph extraction or validation. The extraction and validation jobs remain the authoritative audit path.
+
+Both workflows now use path filters. The mathematical Lean gate runs for changes to mathematical Lean sources and environment pins; the dependency audit additionally runs for changes to its extractor, inspector, validator and workflow. Documentation-only changes no longer launch full Lean builds.

@@ -2,6 +2,17 @@ name: Kernel-expression dependency audit
 on:
   push:
     branches: [main]
+    paths:
+      - 'IRHR/**'
+      - 'IRHR.lean'
+      - 'lean-toolchain'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+      - 'scripts/DependencyAudit.lean'
+      - 'scripts/InspectDependencyNames.lean'
+      - 'scripts/check-dependency-audit.py'
+      - '.github/workflows/dependency-audit.yml'
+      - '.github/workflows/lean.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,6 +34,8 @@ jobs:
           set -euo pipefail
           lake build
       - name: Inspect provenance of non-kernel references
+        timeout-minutes: 10
+        continue-on-error: true
         shell: bash
         run: |
           set -euo pipefail
