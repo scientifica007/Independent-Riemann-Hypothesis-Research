@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D PAPER-PROVED, FV-011-05 failed, FV-011-06 pending | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D PAPER-PROVED, FV-011-05/06 failed, FV-011-07 pending | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -295,3 +295,9 @@ FV-011-05 failed at 42f5c901a84a6fccfd144f00c76226f93b28bf46, [run 46205856452](
 
 ## FV-011-06 — corrective submission
 FV-011-06 specifies μ := volume at all 8 local intervalIntegrable_of_Icc calls (parameter inspected in pinned Mathlib MeasureTheory/Integral/IntervalIntegral/Basic.lean), explicitly rewrites the real endpoints of the two-unit integral, completes the cast equality by normalization/reflexivity, and uses a goal-safe final algebraic tactic sequence. All five statements and hypotheses, pins, 121-name gate and warning policy unchanged. No new mathematical results asserted.
+
+## FV-011-06 — FAIL (2026-11-29)
+FV-011-06 failed at b57e097108ade4a6ebe68c64243bf6e5bed4ebad, [run 46206249626](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46206249626), job 141169507713. Raw log inspected: previous IsLocallyFiniteMeasure and cast goal errors resolved. Strict lint errors unnecessarySeqFocus at lines 57 and 61, unreachableTactic at line 161; line 83 omitted the constant value in a local have, causing unsolved metavariables in bounded_weight_integral. Three reports clean (weighted_cell_parts, midpoint_kernel_identity, odd_sieve_midpoint_step); two contain sorryAx from error recovery (bounded_weight_integral, midpoint_cell_bound). Strict build failed before final explicit audit. All five remain pending. 116 accepted declarations unchanged. No mathematical counterexample identified.
+
+## FV-011-07 — corrective submission
+FV-011-07: use sequential convert/ring instead of unnecessary sequence focus; give hJ its exact IntervalIntegrable type with explicit constant 1/2 and volume; remove the unreachable trailing rfl in the cast proof. All theorem statements, hypotheses, dependencies, pins, strict warning policy and 121-name gate unchanged. No dependent global tail work submitted.

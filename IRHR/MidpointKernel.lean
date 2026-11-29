@@ -54,11 +54,13 @@ theorem midpoint_kernel_identity {a : ℝ} {f g h : ℝ → ℂ}
   have hquadL : ∀ x ∈ Icc a (a + 1),
       HasDerivAt (fun y : ℝ => (y - a)^2 / 2) (x - a) x := by
     intro x _
-    convert (((hasDerivAt_id' x).sub_const a).pow 2).div_const 2 using 1 <;> ring
+    convert (((hasDerivAt_id' x).sub_const a).pow 2).div_const 2 using 1
+    ring
   have hquadR : ∀ x ∈ Icc (a + 1) (a + 2),
       HasDerivAt (fun y : ℝ => (a + 2 - y)^2 / 2) (-(a + 2 - x)) x := by
     intro x _
-    convert (((hasDerivAt_id' x).const_sub (a + 2)).pow 2).div_const 2 using 1 <;> ring
+    convert (((hasDerivAt_id' x).const_sub (a + 2)).pow 2).div_const 2 using 1
+    ring
   have hleft2 := weighted_cell_parts hab hquadL (fun x hx => hg x (hL hx))
     (continuous_id.sub continuous_const).continuousOn (hh.mono hL)
   have hright2 := weighted_cell_parts hbc hquadR (fun x hx => hg x (hR hx))
@@ -80,7 +82,8 @@ theorem bounded_weight_integral {a b : ℝ} (hab : a ≤ b)
     (hw : ∀ x ∈ Icc a b, 0 ≤ u x ∧ u x ≤ 1 / 2) :
     ‖∫ x in a..b, u x • h x‖ ≤ (1 / 2 : ℝ) * ∫ x in a..b, ‖h x‖ := by
   have hI := (hu.smul hh).norm.intervalIntegrable_of_Icc (μ := volume) hab
-  have hJ := (continuous_const.continuousOn.mul hh.norm).intervalIntegrable_of_Icc (μ := volume) hab
+  have hJ : IntervalIntegrable (fun x => (1 / 2 : ℝ) * ‖h x‖) volume a b :=
+    (continuous_const.continuousOn.mul hh.norm).intervalIntegrable_of_Icc hab
   rw [← intervalIntegral.integral_const_mul]
   apply (intervalIntegral.norm_integral_le_integral_norm hab).trans
   apply intervalIntegral.integral_mono_on hab hI hJ
@@ -158,7 +161,7 @@ theorem odd_sieve_midpoint_step {N : ℕ} (hN : 0 < N) {s : ℂ} (h1 : s ≠ 1) 
     exact hi
   have hw : dirichletWeight s (2 * N + 1) = (((2 * N : ℝ) + 1 : ℝ) : ℂ) ^ (-s) := by
     unfold dirichletWeight
-    push_cast <;> norm_num <;> rfl
+    push_cast <;> norm_num
   rw [hI, ← hw]
   unfold sieveApprox correctedApprox
   rw [hs2, finite_zeta_succ N, hmul, hC1, hC0]

@@ -1,5 +1,5 @@
 # Study 011 — Foundational limits of approximate-inverse certificates (Parts A–D)
-Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D PAPER-PROVED, FV-011-05 failed, FV-011-06 pending.
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D PAPER-PROVED, FV-011-05/06 failed, FV-011-07 pending.
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -94,7 +94,7 @@ FV-011-04 replaces the restricted simp proof by an explicit Nat inequality 1 <= 
 Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
 
 ## Part D — Direct block cancellation: the odd-integer midpoint kernel (FV-011-05)
-Status: PAPER-PROVED; FV-011-05 failed, FV-011-06 correction pending. Part C accepted at 7e17747881879bf555dca8b5bdbe6c3dda5dda4c (run 46204725794). RP-008 LIMITED. Start RP-009 with p=2, the simplest exact discriminator.
+Status: PAPER-PROVED; FV-011-05/06 failed, FV-011-07 correction pending. Part C accepted at 7e17747881879bf555dca8b5bdbe6c3dda5dda4c (run 46204725794). RP-008 LIMITED. Start RP-009 with p=2, the simplest exact discriminator.
 
 ### Mechanism and early test
 On a length-two block [a,a+2], the sieve removes the even endpoint and keeps the midpoint a+1. For f(x)=x^(-s), the accepted corrected identity yields
@@ -118,3 +118,7 @@ Named project sources: finite_zeta_succ, dirichlet_weight_mul, dilation_euler_co
 ## Part D verification incident and correction
 FV-011-05 failed at 42f5c901a84a6fccfd144f00c76226f93b28bf46, [run 46205856452](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46205856452), job 141168271591. Raw log inspected: four stuck IsLocallyFiniteMeasure metavariables at MidpointKernel.lean:21:13, 67:51, 82:13, 121:5; one unsolved coercion/reflexivity goal at 154:82. All five new axiom reports contain sorryAx from error recovery. Strict build failed before the explicit final audit. No mathematical counterexample identified; this is a technical elaboration/normalization incident, not a rejection of RP-009. 116 previously accepted declarations remain accepted.
 FV-011-06 specifies μ := volume at all 8 local intervalIntegrable_of_Icc calls (parameter inspected in pinned Mathlib MeasureTheory/Integral/IntervalIntegral/Basic.lean), explicitly rewrites the real endpoints of the two-unit integral, completes the cast equality by normalization/reflexivity, and uses a goal-safe final algebraic tactic sequence. All five statements and hypotheses, pins, 121-name gate and warning policy unchanged. No new mathematical results asserted.
+
+## Part D second verification incident
+FV-011-06 failed at b57e097108ade4a6ebe68c64243bf6e5bed4ebad, [run 46206249626](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46206249626), job 141169507713. Raw log inspected: previous IsLocallyFiniteMeasure and cast goal errors resolved. Strict lint errors unnecessarySeqFocus at lines 57 and 61, unreachableTactic at line 161; line 83 omitted the constant value in a local have, causing unsolved metavariables in bounded_weight_integral. Three reports clean (weighted_cell_parts, midpoint_kernel_identity, odd_sieve_midpoint_step); two contain sorryAx from error recovery (bounded_weight_integral, midpoint_cell_bound). Strict build failed before final explicit audit. All five remain pending. 116 accepted declarations unchanged. No mathematical counterexample identified.
+FV-011-07: use sequential convert/ring instead of unnecessary sequence focus; give hJ its exact IntervalIntegrable type with explicit constant 1/2 and volume; remove the unreachable trailing rfl in the cast proof. All theorem statements, hypotheses, dependencies, pins, strict warning policy and 121-name gate unchanged. No dependent global tail work submitted.
