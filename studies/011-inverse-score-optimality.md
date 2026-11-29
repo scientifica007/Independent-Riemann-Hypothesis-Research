@@ -1,5 +1,5 @@
 # Study 011 — Foundational limits of approximate-inverse certificates (Parts A–C)
-Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C PAPER-PROVED, FV-011-03 failed, FV-011-04 pending.
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04).
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -58,7 +58,7 @@ Direct named project references: dirichlet_weight_mul, riemann_zeta_euler_error_
 Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46202420881](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46202420881), job 141157396570. Strict build and explicit audit passed. Raw log parsed against expected names: 216 reports, 108 unique expected names, no missing, unexpected or disallowed reports. Eight new statements and named source references reviewed against Part B. No RH or critical-strip Euler-product convergence premise. Node.js checkout deprecation notice is infrastructure-only. Full proof-term dependency extraction not performed.
 
 ## Part C — Correlated errors and a dominance obstruction (FV-011-03)
-Status: PAPER-PROVED; FV-011-03 failed, FV-011-04 correction pending. Part B accepted at 832c635b8f956e05784556e38fa3c1714ea5f864 (run 46202420881).
+Status: FORMAL-VERIFIED (FV-011-04). Part B accepted at 832c635b8f956e05784556e38fa3c1714ea5f864 (run 46202420881).
 
 ### Question
 Can the correlation of the two corrected Euler errors in the finite sieve improve the estimate and produce a stronger certificate at the same largest cutoff? Use the accepted cell-budget telescoping bound (Study 008) before developing new integration lemmas. Distinguish a smaller error radius from a stronger nonvanishing test.
@@ -89,3 +89,6 @@ Named source references: corrected_finite_budget, riemann_zeta_euler_error_bound
 ## Part C verification incident and correction (FV-011-04)
 FV-011-03 failed at 0d0e46631e6fee75a25bce99161a6f62a542a604 ([run 46203249707](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46203249707), job 141160010081). The documentation-only charter v0.3 update at 7806ed28a633f474dda2a9f4917d50a05c897a1a reproduced the failure ([run 46204148235](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204148235), job 141162840040). Both raw logs inspected: sole original Lean error at CorrelatedSieve.lean:34:4, Nat.succ 0 * N <= p*N not simplified to N <= p*N by the restricted simp call. Four reports clean (shifted_disk_error, shifted_disk_certificate_dominated, sieve_correlated_error, sieve_correlated_certificate_dominated); four reports contain sorryAx from error recovery (dilation_increment_budget, sieve_correlated_budget_le, sieve_correlated_budget_le_old, sieve_original_certificate_dominated). Strict build failed; explicit final audit not reached. Technical elaboration/normalization failure, not mathematical refutation. All eight remain pending, 108 prior declarations accepted.
 FV-011-04 replaces the restricted simp proof by an explicit Nat inequality 1 <= p (omega) and a two-step calc using Nat.one_mul and Nat.mul_le_mul_right. No change to statements, assumptions, dependency pins, imports, 116-name audit or strict warnings.
+
+## Part C acceptance
+Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.

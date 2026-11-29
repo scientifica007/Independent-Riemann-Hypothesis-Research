@@ -179,3 +179,6 @@ All eight named source edges above accepted, not a full proof-term graph.
 Candidate edges, not a full extracted proof-term graph. No RH assumption.
 
 FV-011-03 failed at dilation_increment_budget, and propagated to the three named downstream declarations. FV-011-04 changes only the proof of N<=p*N, using explicit Nat.one_mul and multiplication monotonicity. Named project dependency edges unchanged and pending; no full proof-term graph claimed. See register for both runs.
+
+FV-011-04 accepted: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
+Eight named source edges in Part C accepted (not full extracted proof terms).

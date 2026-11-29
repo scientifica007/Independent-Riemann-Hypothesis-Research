@@ -91,3 +91,6 @@ The earlier cell-budget theorem bounds the deterministic difference of the two a
 
 ## Part C — FV-011-04 technical correction under charter v0.3
 The mathematical inequality N<=p*N for p>0 is immediate from 1<=p, but the restricted simp call did not normalize Nat.succ 0 * N. State 1<=p explicitly and use Nat.one_mul followed by Nat.mul_le_mul_right. This repairs the implementation, not the mathematical result. F-011 and RP-008 await the full gate; no dependent Part D result submitted.
+
+Part C acceptance: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
+The accepted dominance result motivates an independent midpoint/block error estimate, not further disk translation.
