@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-011-03 pending | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C PAPER-PROVED, FV-011-03 failed, FV-011-04 pending | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -276,3 +276,9 @@ Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46202420881](https:/
 
 ## FV-011-03 — submission
 Study 011 Part C: correlated error via finite cell budgets, and dominance obstruction at equal maximum cutoff. Eight new declarations: shifted_disk_error, shifted_disk_certificate_dominated, dilation_increment_budget, sieve_correlated_error, sieve_correlated_budget_le, sieve_correlated_budget_le_old, sieve_correlated_certificate_dominated, sieve_original_certificate_dominated. All 108 accepted declarations retained; gate expanded to 116. Pins, strict lint and allowlist unchanged. Strict CI pending. RH OPEN.
+
+## FV-011-03 — FAIL and charter-update reproducibility check (2026-11-29)
+FV-011-03 failed at 0d0e46631e6fee75a25bce99161a6f62a542a604 ([run 46203249707](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46203249707), job 141160010081). The documentation-only charter v0.3 update at 7806ed28a633f474dda2a9f4917d50a05c897a1a reproduced the failure ([run 46204148235](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204148235), job 141162840040). Both raw logs inspected: sole original Lean error at CorrelatedSieve.lean:34:4, Nat.succ 0 * N <= p*N not simplified to N <= p*N by the restricted simp call. Four reports clean (shifted_disk_error, shifted_disk_certificate_dominated, sieve_correlated_error, sieve_correlated_certificate_dominated); four reports contain sorryAx from error recovery (dilation_increment_budget, sieve_correlated_budget_le, sieve_correlated_budget_le_old, sieve_original_certificate_dominated). Strict build failed; explicit final audit not reached. Technical elaboration/normalization failure, not mathematical refutation. All eight remain pending, 108 prior declarations accepted.
+
+## FV-011-04 — corrective submission
+FV-011-04 replaces the restricted simp proof by an explicit Nat inequality 1 <= p (omega) and a two-step calc using Nat.one_mul and Nat.mul_le_mul_right. No change to statements, assumptions, dependency pins, imports, 116-name audit or strict warnings.

@@ -177,3 +177,5 @@ All eight named source edges above accepted, not a full proof-term graph.
 - sieve_correlated_certificate_dominated: shifted_disk_certificate_dominated.
 - sieve_original_certificate_dominated: sieve_correlated_certificate_dominated, sieve_correlated_budget_le_old.
 Candidate edges, not a full extracted proof-term graph. No RH assumption.
+
+FV-011-03 failed at dilation_increment_budget, and propagated to the three named downstream declarations. FV-011-04 changes only the proof of N<=p*N, using explicit Nat.one_mul and multiplication monotonicity. Named project dependency edges unchanged and pending; no full proof-term graph claimed. See register for both runs.

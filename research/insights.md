@@ -43,3 +43,5 @@ I-014 acceptance: Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 46
 
 ## I-015 — radius improvement versus certificate strength
 PAPER-PROVED, FV-011-03 pending. Correlation R_N=R_(pN)+A_(pN)-A_N gives H<= (|1-w|+1-|w|) E_(pN)<=2E_(pN), but the resulting disk contains the scaled original disk, so its strict exclusion implies ordinary exclusion. A smaller radius alone is not evidence of a stronger test. Novelty unassessed.
+
+I-015 verification update: FV-011-03 and the charter-update run failed on Nat simplification in dilation_increment_budget. FV-011-04 corrective submission; PAPER-PROVED status remains unchanged. See register.

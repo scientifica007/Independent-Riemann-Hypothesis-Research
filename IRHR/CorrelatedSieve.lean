@@ -30,8 +30,11 @@ theorem dilation_increment_budget {p N : ℕ} (hp : 0 < p) (hN : 0 < N)
     {s : ℂ} (hs : 0 < s.re) (h1 : s ≠ 1) :
     ‖correctedApprox (p * N) s - correctedApprox N s‖ ≤
       eulerErrorBound N s - eulerErrorBound (p * N) s := by
+  have hp1 : 1 ≤ p := by omega
   have hle : N ≤ p * N := by
-    simpa only [one_mul] using Nat.mul_le_mul_right N hp
+    calc
+      N = 1 * N := (Nat.one_mul N).symm
+      _ ≤ p * N := Nat.mul_le_mul_right N hp1
   obtain ⟨k, hk⟩ := Nat.exists_eq_add_of_le hle
   rw [hk]
   exact corrected_finite_budget hN hs h1 k

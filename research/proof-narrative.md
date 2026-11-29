@@ -88,3 +88,6 @@ Part B accepted: Exact commit 832c635b8f956e05784556e38fa3c1714ea5f864; [run 462
 
 ## Study 011 Part C — why correlation alone is insufficient
 The earlier cell-budget theorem bounds the deterministic difference of the two approximants. Rewrite the two true errors using this shared difference; it yields a smaller sieve radius. However, the new disk is precisely bounded by translating the scaled old disk with a triangle-inequality allowance for the displacement. If the original disk could contain zero, the translated estimate cannot exclude it. This explains the dominance theorem. Next obtain new information directly from the fine/coarse quadrature kernel, rather than repeat disk algebra. FV-011-03 pending.
+
+## Part C — FV-011-04 technical correction under charter v0.3
+The mathematical inequality N<=p*N for p>0 is immediate from 1<=p, but the restricted simp call did not normalize Nat.succ 0 * N. State 1<=p explicitly and use Nat.one_mul followed by Nat.mul_le_mul_right. This repairs the implementation, not the mathematical result. F-011 and RP-008 await the full gate; no dependent Part D result submitted.
