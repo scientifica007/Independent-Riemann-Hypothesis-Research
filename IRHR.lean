@@ -25,3 +25,4 @@ import IRHR.DirectionalComparison
 import IRHR.CenteredEndpoint
 import IRHR.MeanZeroEndpoint
 import IRHR.FourthEndpoint
+import IRHR.HeightObstruction

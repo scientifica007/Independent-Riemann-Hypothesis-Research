@@ -305,3 +305,5 @@ FV-011-16 candidate named source edges: centered_trapezoid_cell_bound -> trapezo
 FV-011-19 (pending): weighted_cell_parts + trapezoid_kernel_identity → mean_zero_trapezoid_cell_bound → zeta_mean_trapezoid_cell_error (third derivative and norm) → mean_endpoint_step_bound → finite_budget → mean_endpoint_error → certificate. FV-011-18 accepted.
 
 FV-011-21 pending: weighted_cell_parts + trapezoid_kernel_identity → fourth_trapezoid_cell_bound → zeta_fourth_trapezoid_cell_error (fourth derivative and norm) → fourth_endpoint_step_bound → finite_budget → fourth_endpoint_error → fourth_endpoint_certificate. mean_endpoint_error + fourth_endpoint_error → hybrid_endpoint_error → hybrid_endpoint_certificate.
+
+FV-011-22 pending: finite_zeta_succ + dirichlet_weight_norm + integral_rpow → finite_dirichlet_norm_le_integral → mean_endpoint_norm_upper → hybrid_endpoint_fails_of_upper. Independent scaled_height_obstruction; actual normalization linkage still paper only.

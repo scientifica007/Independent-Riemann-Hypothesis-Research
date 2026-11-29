@@ -403,3 +403,11 @@ Exact commit 78a5973277a540a59a61ce035df910103f5100a2; [strict run 46304699342](
 
 ## FV-011-21 — submission
 fourth_trapezoid_cell_bound, zeta_power_fourth_derivative, zeta_power_fourth_derivative_norm, zeta_fourth_trapezoid_cell_error, fourth_endpoint_step_bound, fourth_endpoint_finite_budget, fourth_endpoint_error, fourth_endpoint_certificate, hybrid_endpoint_error, hybrid_endpoint_certificate. PAPER-PROVED; 176-name gate pending. 166 accepted; Study 011 Part K. RH OPEN.
+
+
+## FV-011-21 — FORMAL-VERIFIED (2026-11-29)
+Exact commit e93d797aa3477a87f7948bbf69792b179d3b364f; strict run 46305917867, job 141481089886: independently parsed exact workflow and raw logs, 352 reports, 176 distinct expected names twice each, no missing, extra, disallowed names; strict and explicit gates PASS. Dependency run 46305917859, extract 141481089897, validate 141482989495 PASS. 176 audited roots, 281 project roots, 53,259 audited kernel declarations, 1,983,758 global edge occurrences, zero unresolved in audited closure, only Classical.choice, Quot.sound, propext. Three known non-kernel references outside audited closure retained. Both ZIPs actually downloaded; local sha256sum matched metadata: graph 15327966323 (11,420,607 bytes; aa4685736dbe001d5fde15f63227fe5c989f2b6afa9448c74e44f4cfd5fc47bf), validation 15328056246 (6,759 bytes; b58fd69e5a5064741b313351089fced739a66ae8a750f89a2f757030b8a40519). Independent local Python JSONL adjacency traversal from 176 summary roots reproduced 53,259 nodes, 1,983,758 global edge occurrences, zero unresolved, three axioms. Re-executed Part K mpmath.iv 45-digit witness; reproduced scores 0.66831933249..., 4.10901146733..., W/R=0.16264722982.... Local Lean rebuild still unavailable. 176 accepted, RH OPEN.
+FV-011-20 owner archive https://drive.google.com/drive/folders/19HcFnA_gE3-bn4PTN2SeiBH6LReqqri1 verified listing: both expected ZIP names and sizes (11,402,953 and 6,445); Drive-copy hashes not independently checked.
+
+## FV-011-22 — submission
+finite_dirichlet_norm_le_integral, mean_endpoint_norm_upper, hybrid_endpoint_fails_of_upper, scaled_height_obstruction. PAPER-PROVED; 180-name gate pending; 176 accepted. Study 011 Part L. The full normalized-height linkage is not yet formalized. RH OPEN.

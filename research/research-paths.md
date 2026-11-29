@@ -89,3 +89,5 @@ Part H FV-011-15 accepted; RP-009/010 comparison remains scoped. RP-011 EXPLORIN
 RP-011 EXPLORING: FV-011-18 accepted; FV-011-19 zero-mean cancellation submitted. Fixed-s radius gain but no uniform high-height control; investigate antisymmetric primitive after gate.
 
 RP-011 EXPLORING: FV-011-20 accepted; FV-011-21 fourth-order same-center hybrid submitted. Next after gate: evaluate high-height bottleneck and correlated combinations instead of indefinite automatic derivative escalation.
+
+RP-011 EXPLORING: FV-011-21 accepted. Fourth-order enclosure retained; stop automatic escalation. RP-012 CANDIDATE (parent RP-011, MT-001/002): high-height magnitude obstruction and search for independent phase/arithmetic control. FV-011-22 submits envelope + scalar comparison. Full height linkage pending; no path-wide rejection.

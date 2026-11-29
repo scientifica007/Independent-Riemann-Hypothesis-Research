@@ -63,3 +63,5 @@ PAPER-PROVED: a=3,b=1,w=-2/3,e=1 satisfies the scalar increment budget and faile
 F-012 accepted at e0d3752134b63ae5752b30277ee8d328617b53b2 (FV-011-14); strict gate and 145-root closure audit passed. Scoped abstract scalar obstruction only. No actual zeta counterexample.
 
 FV-011-15 accepted: finite-center signed comparison diagnostic is not an independent zeta tail estimate; exact identity C=|B|²+|c|²(e²-|b|²) limits scope. This is not a rejection of all directional approaches. Part I uses independent analytic kernel information instead.
+
+FV-011-22 scoped obstruction (PAPER-PROVED): the specific hybrid radius and mean center cannot certify at t≥16N/(1−σ), 0<σ<1; no implication about actual zeros, higher-order families, or methods with different information. Full analytic linkage awaits formalization. Retain validated enclosure for other cutoffs.

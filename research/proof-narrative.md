@@ -130,3 +130,5 @@ Part H FORMAL-VERIFIED, 150 accepted. Part I candidate: retain constant componen
 FV-011-19 discovery: the constant 1/16 minimized pointwise absolute residual; asking instead for exact mean cancellation produced 1/12, a cubic primitive with zero boundary values and a third-derivative tail. See Part J. This is classical quadrature structure, not a novel RH proof.
 
 FV-011-21 discovery: P(1-y)=-P(y) suggested another primitive. Q=-y²(1-y)²/24 vanishes at endpoints, yields fourth derivative residual and sharp sup bound 1/384. No new endpoint correction needed; hybrid radius safely keeps old certificate. See Part K.
+
+FV-011-22 discovery: after the fourth-order radius, reverse the question: upper-bound the center and lower-bound both radii. Normalization by N^(-σ) exposes t/N as the parameter. Crude but rigorous threshold t≥16N/(1−σ) is enough for failure. Avoid equating failure with a zero; see Part L.

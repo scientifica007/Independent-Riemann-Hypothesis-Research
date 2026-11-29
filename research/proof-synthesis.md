@@ -37,3 +37,5 @@ PS-005 Part H accepted; finite-center diagnostic only. PS-006 EXPLORING (RP-011,
 PS-007 (pending): replace pointwise-minimax recentering by mean cancellation and weighted integration by parts; reuse finite telescoping and limit gate. See Study 011 J.
 
 PS-008 pending: antisymmetry + weighted integration by parts + finite telescoping + same-center min radius. See Study 011 K. No RH claim.
+
+PS-009 pending: reverse magnitude comparison (finite sum integral envelope + two analytic radii + normalized scalar threshold); MT-001/002 remain open. See Part L.
