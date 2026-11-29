@@ -1,7 +1,21 @@
 name: Lean verification
 on:
   push:
+    paths:
+      - 'IRHR/**'
+      - 'IRHR.lean'
+      - 'lean-toolchain'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+      - '.github/workflows/lean.yml'
   pull_request:
+    paths:
+      - 'IRHR/**'
+      - 'IRHR.lean'
+      - 'lean-toolchain'
+      - 'lakefile.toml'
+      - 'lake-manifest.json'
+      - '.github/workflows/lean.yml'
   workflow_dispatch:
 permissions:
   contents: read
