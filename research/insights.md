@@ -81,3 +81,5 @@ I-022 (PAPER-PROVED): kernel range midpoint 1/16 and mean 1/12 optimize differen
 I-023 (PAPER-PROVED): antisymmetric primitive permits second integration by parts with unchanged center; min of two same-center radii is unconditional dominance for the prior mean certificate. Fixed-s asymptotics do not imply uniform high-height nonvanishing.
 
 I-024 (PAPER-PROVED): for 0<σ<1, t≥16N/(1−σ) forces failure of the same-center hybrid certificate by an unconditional upper bound on |V_N| and lower bounds on the radii. Scoped method obstruction, not an actual zero. Lean submission covers envelope and scalar comparison; analytic linkage remains pending.
+
+I-025 (PAPER-PROVED): explicit normalization by N^(-σ) connects accepted scalar comparison to actual radii. Strip variant 16N≤δ|Im s| gives a uniform failure domain away from σ=1. Gate pending.

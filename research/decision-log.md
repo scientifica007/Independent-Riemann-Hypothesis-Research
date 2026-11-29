@@ -147,3 +147,5 @@ Exact failed commit 7381001be60448d3dc29e89a7d9f00469c0c1f87; [strict run 463041
 D-023: Accept FV-011-20 after both gates and independent graph traversal. Submit second primitive with identical center and hybrid radius. Stop automatic derivative escalation after gate and reassess high-height lower-bound bottleneck. No dependent work before acceptance.
 
 D-024: Accept FV-011-21 after both gates and independent local graph traversal. Stop automatic derivative escalation; submit magnitude-envelope and normalized scalar obstruction components FV-011-22. The actual quantitative height linkage remains a paper proof until separately formalized. No dependent advance until gate.
+
+D-025: Accept FV-011-22 under both gates and independent graph traversal. Complete height normalization in FV-011-23 before seeking new mechanisms; no new RH claim. Preserve current certificate outside proven failure domain.

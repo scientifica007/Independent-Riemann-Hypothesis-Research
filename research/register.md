@@ -411,3 +411,10 @@ FV-011-20 owner archive https://drive.google.com/drive/folders/19HcFnA_gE3-bn4PT
 
 ## FV-011-22 — submission
 finite_dirichlet_norm_le_integral, mean_endpoint_norm_upper, hybrid_endpoint_fails_of_upper, scaled_height_obstruction. PAPER-PROVED; 180-name gate pending; 176 accepted. Study 011 Part L. The full normalized-height linkage is not yet formalized. RH OPEN.
+
+
+## FV-011-22 — FORMAL-VERIFIED (2026-11-29)
+Exact commit f363a5307ef4105dbdf64bdb985e2e35f841e71d; [strict run 46308332609](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46308332609), job 141488729896. Parsed raw logs against exact workflow: 360 reports, 180 distinct expected names twice each, no missing, extra or disallowed names. Strict build and explicit gate PASS. [Dependency run 46308332465](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46308332465), extract 141488729527 and validate 141490526390 PASS. 180 audited roots, 291 project roots, 53,269 audited reachable kernel declarations, 1,984,966 module-wide edge occurrences, zero unresolved in audited closure; only Classical.choice, Quot.sound, propext. Three known non-kernel references outside closure retained. Both downloaded ZIPs independently hashed in local container and matched metadata: graph 15329191413 (11,427,563 bytes; f5675cfdcbf9009a631c0a8a720ee569d6a2108631d8412e3206e99b5194695f), validation 15328104288 (6,917 bytes; a9725bf5f39e66af39e5459b2b98d141f5830e757744342f8f53bf1a699e2f95). Independent Python JSONL adjacency traversal reproduced all 180 roots, 291 project roots, 53,269 reachable nodes, 1,984,966 edges, zero missing and exactly three allowed axioms. Local Lean rebuild unavailable. The four component statements accepted; unconditional height linkage not covered by this gate. RH OPEN; 180 accepted.
+
+## FV-011-23 — submission
+height_normalized_upper, height_normalized_third_lower, height_normalized_fourth_lower, hybrid_height_obstruction, hybrid_strip_cutoff_obstruction. PAPER-PROVED; 185-name gate pending. 180 accepted. Study 011 Part M. RH OPEN.

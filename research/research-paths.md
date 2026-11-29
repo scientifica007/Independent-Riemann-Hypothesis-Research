@@ -91,3 +91,5 @@ RP-011 EXPLORING: FV-011-18 accepted; FV-011-19 zero-mean cancellation submitted
 RP-011 EXPLORING: FV-011-20 accepted; FV-011-21 fourth-order same-center hybrid submitted. Next after gate: evaluate high-height bottleneck and correlated combinations instead of indefinite automatic derivative escalation.
 
 RP-011 EXPLORING: FV-011-21 accepted. Fourth-order enclosure retained; stop automatic escalation. RP-012 CANDIDATE (parent RP-011, MT-001/002): high-height magnitude obstruction and search for independent phase/arithmetic control. FV-011-22 submits envelope + scalar comparison. Full height linkage pending; no path-wide rejection.
+
+RP-012 EXPLORING: FV-011-22 components accepted, FV-011-23 full height linkage and fixed-strip corollary submitted. No dependent work until gate; next phase-sensitive bounds beyond triangle estimates.

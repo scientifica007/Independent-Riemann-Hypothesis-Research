@@ -39,3 +39,5 @@ PS-007 (pending): replace pointwise-minimax recentering by mean cancellation and
 PS-008 pending: antisymmetry + weighted integration by parts + finite telescoping + same-center min radius. See Study 011 K. No RH claim.
 
 PS-009 pending: reverse magnitude comparison (finite sum integral envelope + two analytic radii + normalized scalar threshold); MT-001/002 remain open. See Part L.
+
+PS-009 component gate accepted FV-011-22; full linkage pending FV-011-23, Study 011 M.

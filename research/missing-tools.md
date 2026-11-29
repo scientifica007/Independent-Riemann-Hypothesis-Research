@@ -23,3 +23,5 @@ MT-003: FV-011-14 sector dominance accepted; global comparison OPEN. FV-011-15 p
 MT-003: FV-011-15 accepted diagnostic only. FV-011-16 candidate independent analytic centered disk; numerical fixed-cutoff witness, rigorous witness and gate pending. MT-002 directional projection candidate from new disk; no global positive direction. MT-001/004 OPEN.
 
 MT-003: PC-015/016/017 accepted enclosure and same-center hybrid; numerical strict comparisons not Lean-verified arithmetic witnesses. MT-001/002: FV-011-22 identifies a scoped paper obstruction for sublinear-in-height cutoffs at fixed σ; formal envelope/scalar components pending. Need genuinely independent arithmetic or directional lower bound and/or cancellation-sensitive tail. MT-004 OPEN.
+
+MT-001/002: FV-011-22 accepted envelope and scalar comparison; FV-011-23 actual height and fixed-strip link pending. Need independent cancellation-sensitive mechanism. MT-004 OPEN.
