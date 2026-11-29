@@ -12,8 +12,12 @@ theorem height_normalized_upper {N : ℕ} (hN : 0 < N) {s : ℂ}
         (|s.im| / (N : ℝ) + 1) / 12 := by
   let n : ℝ := N
   let p : ℝ := n ^ (-s.re)
-  have hn : 0 < n := by exact_mod_cast hN
-  have hn1 : 1 ≤ n := by exact_mod_cast (by omega : 1 ≤ N)
+  have hn : 0 < n := by
+    change (0 : ℝ) < (N : ℝ)
+    exact_mod_cast hN
+  have hn1 : 1 ≤ n := by
+    change (1 : ℝ) ≤ (N : ℝ)
+    exact_mod_cast (by omega : 1 ≤ N)
   have hp : 0 < p := Real.rpow_pos_of_pos hn _
   have hd : 0 < 1 - s.re := by linarith
   have hnorm : |s.im| ≤ ‖s - 1‖ := by
@@ -61,7 +65,9 @@ theorem height_normalized_third_lower {N : ℕ} (hN : 0 < N) {s : ℂ}
   let n : ℝ := N
   let p : ℝ := n ^ (-s.re)
   let t : ℝ := |s.im|
-  have hn : 0 < n := by exact_mod_cast hN
+  have hn : 0 < n := by
+    change (0 : ℝ) < (N : ℝ)
+    exact_mod_cast hN
   have hp : 0 < p := Real.rpow_pos_of_pos hn _
   have ht : 0 ≤ t := abs_nonneg _
   have h0 : t ≤ ‖s‖ := Complex.abs_im_le_norm s
@@ -81,9 +87,9 @@ theorem height_normalized_third_lower {N : ℕ} (hN : 0 < N) {s : ℂ}
     ring
   have hpow : n ^ (-s.re - 2) = p / n ^ 2 := by
     rw [show -s.re - 2 = (-s.re - 1) - 1 by ring, hstep, hstep]
-    change p / n / n = _
-    field_simp [hn.ne']
-    ring
+    change p / n / n = p / n ^ 2
+    apply (eq_div_iff (pow_ne_zero 2 hn.ne')).2
+    rw [pow_two, ← mul_assoc, div_mul_cancel₀ _ hn.ne', div_mul_cancel₀ _ hn.ne']
   have hd : 0 < s.re + 2 := by linarith
   have he : meanEndpointBudget N s / p =
       (‖s‖ * ‖s + 1‖ * ‖s + 2‖) / (48 * (s.re + 2) * n ^ 2) := by
@@ -111,7 +117,9 @@ theorem height_normalized_fourth_lower {N : ℕ} (hN : 0 < N) {s : ℂ}
   let n : ℝ := N
   let p : ℝ := n ^ (-s.re)
   let t : ℝ := |s.im|
-  have hn : 0 < n := by exact_mod_cast hN
+  have hn : 0 < n := by
+    change (0 : ℝ) < (N : ℝ)
+    exact_mod_cast hN
   have hp : 0 < p := Real.rpow_pos_of_pos hn _
   have ht : 0 ≤ t := abs_nonneg _
   have h0 : t ≤ ‖s‖ := Complex.abs_im_le_norm s
@@ -135,9 +143,10 @@ theorem height_normalized_fourth_lower {N : ℕ} (hN : 0 < N) {s : ℂ}
     ring
   have hpow : n ^ (-s.re - 3) = p / n ^ 3 := by
     rw [show -s.re - 3 = ((-s.re - 1) - 1) - 1 by ring, hstep, hstep, hstep]
-    change p / n / n / n = _
-    field_simp [hn.ne']
-    ring
+    change p / n / n / n = p / n ^ 3
+    apply (eq_div_iff (pow_ne_zero 3 hn.ne')).2
+    rw [pow_succ, pow_two, ← mul_assoc, ← mul_assoc, div_mul_cancel₀ _ hn.ne',
+      div_mul_cancel₀ _ hn.ne', div_mul_cancel₀ _ hn.ne']
   have hd : 0 < s.re + 3 := by linarith
   have he : fourthEndpointBudget N s / p =
       (‖s‖ * ‖s + 1‖ * ‖s + 2‖ * ‖s + 3‖) / (384 * (s.re + 3) * n ^ 3) := by
@@ -164,8 +173,12 @@ theorem hybrid_height_obstruction {N : ℕ} (hN : 0 < N) {s : ℂ}
   let q : ℝ := |s.im| / n
   let d : ℝ := 1 / (1 - s.re)
   let p : ℝ := n ^ (-s.re)
-  have hn : 0 < n := by exact_mod_cast hN
-  have hn1 : 1 ≤ n := by exact_mod_cast (by omega : 1 ≤ N)
+  have hn : 0 < n := by
+    change (0 : ℝ) < (N : ℝ)
+    exact_mod_cast hN
+  have hn1 : 1 ≤ n := by
+    change (1 : ℝ) ≤ (N : ℝ)
+    exact_mod_cast (by omega : 1 ≤ N)
   have hp : 0 < p := Real.rpow_pos_of_pos hn _
   have hd : 0 < 1 - s.re := by linarith
   have hd1 : 1 ≤ d := by
