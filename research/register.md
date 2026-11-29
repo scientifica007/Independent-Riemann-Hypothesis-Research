@@ -370,3 +370,10 @@ Exact commit e0d3752134b63ae5752b30277ee8d328617b53b2, [mathematical run 4628049
 
 ## FV-011-15 — submission (Part H)
 Five declarations: directional_square_identity, directional_disk_bound, directional_budget_le_triangle_of_failure, odd_sieve_endpoint_dominated_of_direction, directional_budget_strict_gain. PAPER-PROVED; strict 150-name gate and dependency audit pending; 145 accepted. See Part H. No unconditional nonvanishing or novelty claim.
+
+
+### FV-011-15 — FORMAL-VERIFIED (2026-11-29)
+Exact commit e80d81d05e572ae9744618688f732b2183808639; [strict run 46298203719](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46298203719), job 141456906853. Independently parsed raw logs against exact workflow: 300 genuine reports, 150 distinct names, twice each (build and explicit audit), no missing, extra or disallowed reports. Strict build and final explicit 150-name gate passed. Five statements and dependencies reviewed; finite-center diagnostic only. [Dependency audit 46298203629](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46298203629), extract 141456906675, validate 141458309537: 150 audited roots, 228 project roots, 53,201 reachable kernel declarations, 1,974,933 global edge occurrences, zero unresolved within audited closure, only the three allowed logical axioms. Three unresolved references remain outside closure. Artifacts 15325425897 (graph, 11,367,362 bytes) and 15324708862 (validation, 5,838 bytes). Lean 4.19.0 and Mathlib pin unchanged. Local Lean reproduction deferred. RH OPEN; 150 accepted.
+
+## FV-011-16 — submission
+Eight declarations, 158-name gate pending. 150 accepted. Study 011 Part I; independent recentering and strict same-cutoff comparison candidate, exploratory numeric scan only. RH OPEN.

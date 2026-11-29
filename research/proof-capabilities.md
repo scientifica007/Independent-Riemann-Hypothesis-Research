@@ -31,3 +31,5 @@ PC-011 supplies the second-order direct enclosure and conditional strict certifi
 PC-013 (candidate FV-011-14): exact second-order dilation and phase/realized-increment certificate comparison, domain sigma>0,s!=1,N>=1 for sector theorem. Gives scoped dominance, not universal dominance or an RH bridge. Abstract countermodel describes limits. Pending gate.
 
 PC-013 FORMAL-VERIFIED (FV-011-14, e0d3752134b63ae5752b30277ee8d328617b53b2, run 46280498757); 145-root dependency audit passed. PC-014 candidate FV-011-15: signed squared-norm comparison with finite known centers, no worse than triangle under endpoint failure. Does not bound unknown tail independently.
+
+PC-014 FORMAL-VERIFIED FV-011-15 (150-root audit passed). PC-015 candidate FV-011-16 / RP-011: for sigma>0,s!=1,N>=1, U_N=T_N+sN^(-s-1)/16, radius J_N/2, nested within old endpoint disk. Exact analytic component from centered kernel, same order. Eight declarations in CenteredEndpoint.lean pending. No universal separation.

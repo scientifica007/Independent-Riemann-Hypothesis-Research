@@ -61,3 +61,5 @@ RP-008 LIMITED only for specified translated-disk certificates.
 PAPER-PROVED: a=3,b=1,w=-2/3,e=1 satisfies the scalar increment budget and failed endpoint test but passes abstract sieve test. Reject only inference of unconditional dominance from those constraints alone; not an actual zeta counterexample or rejection of RP-009. Gate pending.
 
 F-012 accepted at e0d3752134b63ae5752b30277ee8d328617b53b2 (FV-011-14); strict gate and 145-root closure audit passed. Scoped abstract scalar obstruction only. No actual zeta counterexample.
+
+FV-011-15 accepted: finite-center signed comparison diagnostic is not an independent zeta tail estimate; exact identity C=|B|²+|c|²(e²-|b|²) limits scope. This is not a rejection of all directional approaches. Part I uses independent analytic kernel information instead.

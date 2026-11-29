@@ -19,3 +19,5 @@ MT-003 update: PC-011 and PC-012 accepted under the mathematical gate at 9b8d6be
 MT-003: FV-011-14 proposes a scoped dominance theorem in the phase sector Re(2^(-s))>=1/2 and a realized-increment sufficient test. Global coverage remains OPEN; scalar countermodel shows budget-only inference insufficient. No numerical result used as a proof.
 
 MT-003: FV-011-14 sector dominance accepted; global comparison OPEN. FV-011-15 proposes signed finite-center diagnostic. The missing independent information is a directional enclosure of the unknown analytic error; not supplied by the diagnostic. No change to MT-001/002/004.
+
+MT-003: FV-011-15 accepted diagnostic only. FV-011-16 candidate independent analytic centered disk; numerical fixed-cutoff witness, rigorous witness and gate pending. MT-002 directional projection candidate from new disk; no global positive direction. MT-001/004 OPEN.

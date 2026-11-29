@@ -83,3 +83,5 @@ Both remain EXPLORING. MT-003 coverage comparison remains OPEN; audit phase does
 RP-009/RP-010: FV-011-14 candidate sector dominance and realized-increment test at equal cutoff. 10 million floating-point comparisons found no sieve-only success; scoped abstract obstruction is not an actual zeta witness. Both EXPLORING, do not mark global dominance or reject RP-009 pending evidence.
 
 RP-009/RP-010: Part G FORMAL-VERIFIED at e0d3752134b63ae5752b30277ee8d328617b53b2. Phase sector dominance established; universal comparison OPEN. Part H FV-011-15 candidate signed dominance diagnostic; no sieve-only success in repeated 10-million scan; no path elimination from numerical evidence. Next seek independent directional tail bound after gate.
+
+Part H FV-011-15 accepted; RP-009/010 comparison remains scoped. RP-011 EXPLORING (parent RP-010): centered Peano kernel, exact derivative component and residual bound, PS-006. FV-011-16 PAPER-PROVED; early scan finds candidate extra fixed-cutoff coverage vs all three baselines. Next: gate, rigorous witness, stronger oscillation control; no global RH implication or elimination.
