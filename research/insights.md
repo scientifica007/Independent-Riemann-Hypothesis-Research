@@ -85,3 +85,5 @@ I-024 (PAPER-PROVED): for 0<σ<1, t≥16N/(1−σ) forces failure of the same-ce
 I-025 (PAPER-PROVED): explicit normalization by N^(-σ) connects accepted scalar comparison to actual radii. Strip variant 16N≤δ|Im s| gives a uniform failure domain away from σ=1. Gate pending.
 
 I-026 (PAPER-PROVED): approximate log(1+j/m) by j/m, retaining the rotating exponential rather than replacing every term by its magnitude. A geometric model gives quadratic pointwise and cubic block error. Concrete interval witness beats omission/triangle baseline, not exact full-center certificate.
+
+I-027 pending: real monotonicity of x²/2−x+log(1+x) plus complex segment mean-value estimate supplies analytic phase-preserving pointwise error for actual Dirichlet terms.

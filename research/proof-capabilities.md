@@ -43,3 +43,5 @@ PC-015 FORMAL-VERIFIED FV-011-18 (158 roots); PC-016 FV-011-20 (166 roots); PC-0
 PC-018 FORMAL-VERIFIED FV-011-22 (180 roots); PC-019 candidate FV-011-23: unconditional cutoff failure threshold in actual hybrid family and fixed-strip variant. Gate pending.
 
 PC-019 FORMAL-VERIFIED FV-011-24 (185 roots). PC-020 candidate FV-011-25: exact geometric block and quadratic error interface; phase-preserving recentering with accepted hybrid tail. Analytic zeta-specific premises paper-only. Numeric witness relative to omitted-block triangle baseline; no full-center dominance or complexity claim.
+
+PC-020 FORMAL-VERIFIED FV-011-25 (193 roots). PC-021 candidate FV-011-26: actual Dirichlet point and block norm estimates; no global nonvanishing or full-center split theorem yet.

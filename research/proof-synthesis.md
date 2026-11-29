@@ -43,3 +43,5 @@ PS-009 pending: reverse magnitude comparison (finite sum integral envelope + two
 PS-009 component gate accepted FV-011-22; full linkage pending FV-011-23, Study 011 M.
 
 PS-009 full linkage FORMAL-VERIFIED FV-011-24. PS-010 pending: local log linearization + finite geometric model + explicit quadratic pointwise budget + hybrid tail recentering. See Study 011 N. Analytic linkage pending.
+
+PS-010 generic interface accepted FV-011-25. FV-011-26 actual analytic linkage pending; Study 011 O. Full-center block decomposition separate.
