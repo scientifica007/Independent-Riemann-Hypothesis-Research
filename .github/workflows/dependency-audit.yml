@@ -24,12 +24,14 @@ jobs:
           lake build
           lake env lean -DwarningAsError=true scripts/DependencyAudit.lean
           python3 scripts/check-dependency-audit.py
-      - name: Preserve dependency graph and summary
+      - name: Preserve graph, summary or failure diagnostic
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: irhr-kernel-dependency-audit-${{ github.sha }}
           path: |
             .lake/irhr-dependency-graph.jsonl
             .lake/irhr-dependency-summary.json
-          if-no-files-found: error
+            .lake/irhr-dependency-diagnostic.json
+          if-no-files-found: warn
           include-hidden-files: true

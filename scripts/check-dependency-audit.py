@@ -14,7 +14,7 @@ if not match:
     raise SystemExit("Cannot read the authoritative verification list")
 expected = {"IRHR." + n for n in re.findall(r'"([^"]+)"', match.group(1))}
 allowed = {"propext", "Classical.choice", "Quot.sound"}
-nodes, roots, edges, footer = {}, set(), set(), None
+nodes, unresolved, roots, edges, footer = {}, {}, set(), set(), None
 for line in graph.read_text().splitlines():
     record = json.loads(line)
     kind, *fields = record
@@ -30,6 +30,11 @@ for line in graph.read_text().splitlines():
         if name in nodes:
             raise SystemExit(f"Duplicate node: {name}")
         nodes[name] = (decl_kind, module, availability)
+    elif kind == "unresolved":
+        name, availability = fields
+        if name in unresolved or name in nodes:
+            raise SystemExit(f"Duplicate unresolved node: {name}")
+        unresolved[name] = availability
     elif kind == "edge":
         src, label, dst = fields
         edges.add((src, label, dst))
@@ -37,16 +42,25 @@ for line in graph.read_text().splitlines():
         footer = tuple(map(int, fields))
     else:
         raise SystemExit(f"Unknown record: {kind}")
-if footer != (len(roots), len(nodes)):
+if footer != (len(roots), len(nodes) + len(unresolved)):
     raise SystemExit("Missing or inconsistent extraction footer")
 missing = expected - roots
 if missing:
     raise SystemExit(f"Missing audited roots: {sorted(missing)}")
-if roots - nodes.keys():
-    raise SystemExit("Root without node")
+if roots - (nodes.keys() | unresolved.keys()):
+    raise SystemExit("Root without node or explicit unresolved record")
 for src, label, dst in edges:
-    if src not in nodes or dst not in nodes:
-        raise SystemExit(f"Unresolved edge: {src} {label} {dst}")
+    if src not in nodes or dst not in (nodes.keys() | unresolved.keys()):
+        raise SystemExit(f"Unrecorded edge: {src} {label} {dst}")
+if unresolved:
+    diagnostic = {
+        name: {"availability": availability, "is_root": name in roots,
+               "incoming_edges": sorted((src, label) for src, label, dst in edges if dst == name)}
+        for name, availability in unresolved.items()
+    }
+    (lake / "irhr-dependency-diagnostic.json").write_text(json.dumps(diagnostic, indent=2) + "\n")
+    print(json.dumps(diagnostic, indent=2))
+    raise SystemExit(f"Kernel references remain unresolved: {len(unresolved)}; graph NOT validated")
 for name, (kind, _, availability) in nodes.items():
     if kind in {"definition", "theorem", "opaque"} and availability != "value":
         raise SystemExit(f"Missing body: {name}")

@@ -67,12 +67,16 @@ private def extractDependencies (env : Environment) (out : IO.FS.Handle) : IO Un
   let rootCount := (← queue.get).size
   if rootCount == 0 then
     throw (IO.userError "No project roots found")
+  IO.println s!"DEPENDENCY ROOTS: {rootCount}"
   let mut i := 0
   while i < (← queue.get).size do
     let n := (← queue.get)[i]!
     i := i + 1
     match env.checked.get.find? n with
-    | none => throw (IO.userError ("Missing kernel declaration: " ++ n.toString))
+    | none =>
+      let availability := if (env.find? n).isSome then "elaborator-only" else "absent"
+      emit out #["unresolved", n.toString, availability]
+      IO.println s!"UNRESOLVED KERNEL REFERENCE: {n} ({availability})"
     | some info =>
       let value := info.value? (allowOpaque := true)
       emit out #["node", n.toString, declKind info, moduleOrigin env n,
@@ -96,7 +100,7 @@ private def extractDependencies (env : Environment) (out : IO.FS.Handle) : IO Un
           expressionEdges out queue queued n "recursor.rule" rule.rhs
       | _ => pure ()
   emit out #["complete", toString rootCount, toString i]
-  IO.println s!"DEPENDENCY EXTRACTION COMPLETE: {rootCount} project roots; {i} reachable declarations"
+  IO.println s!"DEPENDENCY TRAVERSAL FINISHED (validation required): {rootCount} project roots; {i} reachable declarations"
 
 run_cmd do
   let env ← getEnv
