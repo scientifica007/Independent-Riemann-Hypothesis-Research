@@ -19,7 +19,6 @@ theorem centered_trapezoid_cell_bound {a : ℝ} {f g h : ℝ → ℂ}
   let u : ℝ → ℝ := fun x => (1 / 4 : ℝ) * q x - 1 / 16
   have hqc : ContinuousOn q (Icc a (a + 1)) := by dsimp [q]; fun_prop
   have huc : ContinuousOn u (Icc a (a + 1)) := by dsimp [u, q]; fun_prop
-  have hI := (hqc.smul hh).intervalIntegrable_of_Icc (μ := volume) hab
   have hH := hh.intervalIntegrable_of_Icc (μ := volume) hab
   have hQ : (∫ x in a..(a + 1), (1 / 4 : ℝ) • (q x • h x)) =
       (1 / 4 : ℝ) • (∫ x in a..(a + 1), q x • h x) := by
@@ -34,8 +33,14 @@ theorem centered_trapezoid_cell_bound {a : ℝ} {f g h : ℝ → ℂ}
       (1 / 4 : ℝ) • (∫ x in a..(a + 1), q x • h x) -
         (1 / 16 : ℝ) • (g (a + 1) - g a) := by
     simp only [u, sub_smul, mul_smul]
-    rw [intervalIntegral.integral_sub (hI.smul (1 / 4 : ℝ)) (hH.smul (1 / 16 : ℝ)),
-      hQ, intervalIntegral.integral_smul, hFTC]
+    have hI' : IntervalIntegrable (fun x => (1 / 4 : ℝ) • (q x • h x))
+        volume a (a + 1) :=
+      (continuous_const.continuousOn.smul (hqc.smul hh)).intervalIntegrable_of_Icc hab
+    have hH' : IntervalIntegrable (fun x => (1 / 16 : ℝ) • h x)
+        volume a (a + 1) :=
+      (continuous_const.continuousOn.smul hh).intervalIntegrable_of_Icc hab
+    rw [intervalIntegral.integral_sub hI' hH', hQ,
+      intervalIntegral.integral_smul, hFTC]
   have hk := trapezoid_kernel_identity hf hg hh
   change (1 / 2 : ℝ) • (f a + f (a + 1)) - (∫ x in a..(a + 1), f x) =
       (1 / 4 : ℝ) • (∫ x in a..(a + 1), q x • h x) at hk
@@ -198,7 +203,8 @@ theorem centered_endpoint_error {N : ℕ} (hN : 0 < N) {s : ℂ}
       ((1 / 16 : ℝ) • endpointDerivative (N + k) s)
     rw [norm_smul, show ‖(1 / 2 : ℝ)‖ = 1 / 2 by norm_num [Real.norm_eq_abs],
       dirichlet_weight_norm (by omega : 0 < N + k)] at ht
-    rw [norm_smul, show ‖(1 / 16 : ℝ)‖ = 1 / 16 by norm_num [Real.norm_eq_abs]] at hu
+    have h16 : ‖(1 / 16 : ℝ)‖ = 1 / 16 := by norm_num [Real.norm_eq_abs]
+    rw [norm_smul, h16] at hu
     unfold endpointDerivative at hu
     rw [zeta_power_derivative_norm (by exact_mod_cast (by omega : 0 < N + k))] at hu
     linarith
@@ -220,8 +226,8 @@ theorem centered_endpoint_displacement_bound {N : ℕ} (hN : 0 < N) {s : ℂ}
     (hs : 0 < s.re) :
     ‖centeredEndpoint N s - endpointApprox N s‖ ≤ endpointBudget N s / 2 := by
   unfold centeredEndpoint
-  rw [sub_sub_cancel_left, norm_neg, norm_smul,
-    show ‖(1 / 16 : ℝ)‖ = 1 / 16 by norm_num [Real.norm_eq_abs]]
+  have h16 : ‖(1 / 16 : ℝ)‖ = 1 / 16 := by norm_num [Real.norm_eq_abs]
+  rw [sub_sub_cancel_left, norm_neg, norm_smul, h16]
   unfold endpointDerivative endpointBudget
   rw [zeta_power_derivative_norm (by exact_mod_cast hN)]
   have hp : 0 < s.re + 1 := by linarith

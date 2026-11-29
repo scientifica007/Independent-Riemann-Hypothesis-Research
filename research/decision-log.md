@@ -131,3 +131,5 @@ Exact commit e0d3752134b63ae5752b30277ee8d328617b53b2, [mathematical run 4628049
 Reproduce previous scan and test actual increment dominance among endpoint failures: 28 inconclusive cases; signed test explains all 28 in floating point. Exact signed cross-term bound and noninferiority under endpoint failure; abstract strict witness only. This is a finite-center diagnostic, not new tail information. Next seek independently bounded projection of the Peano kernel, not mere higher order. Gate pending.
 
 D-020 accepted FV-011-15 (exact evidence in register). D-021: use midpoint of kernel range to evaluate constant component exactly and halve residual radius without raising decay order. Test actual comparative coverage, not just radius. Part I PAPER-PROVED; no global RH bridge. Defer stronger oscillatory residual bounds until gate and rigorous separating witness.
+
+D-021: FV-011-16 failed on formal rewriting/parser issues; FV-011-17 proof-script correction only. Retain RP-011 EXPLORING; no mathematical rejection or acceptance.

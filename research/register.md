@@ -377,3 +377,7 @@ Exact commit e80d81d05e572ae9744618688f732b2183808639; [strict run 46298203719](
 
 ## FV-011-16 — submission
 Eight declarations, 158-name gate pending. 150 accepted. Study 011 Part I; independent recentering and strict same-cutoff comparison candidate, exploratory numeric scan only. RH OPEN.
+
+
+## FV-011-16 failure / FV-011-17 corrective submission
+Exact failed commit b0e0faed65411209353062c57996ad677396d5ae; [strict run 46300440969](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46300440969), job 141463863066; [dependency run 46300440921](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46300440921), extract job 141463862936, validation skipped. Raw logs show three primary sites: line 37 integral_sub rewrite cannot match pointwise scalar multiplication; lines 201 and 224 unexpected token closing brackets in inline norm proofs. Secondary unclosed goals and all eight reports contain error-recovery sorryAx; no new declaration accepted. FV-011-17 gives explicit IntervalIntegrable types for the two scaled integrands and separates the scalar norm equalities into named facts. Mathematical statements, hypotheses, imports, pins and 158-name gate unchanged. No dependent mathematical work until acceptance; 150 accepted, RH OPEN.
