@@ -20,3 +20,4 @@ import IRHR.CorrelatedSieve
 import IRHR.MidpointKernel
 import IRHR.OddSieveError
 import IRHR.EndpointCorrection
+import IRHR.EndpointComparison

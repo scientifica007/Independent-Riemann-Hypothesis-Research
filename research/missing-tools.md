@@ -15,3 +15,5 @@ MT-003 review (2026-11-29): PC-010 now accepted (FV-011-09). It provides an inde
 MT-003 update: FV-011-10 candidate PC-011/012 constructs a stronger baseline and exact comparison interface. Missing tool remains actual extra coverage or a scoped dominance theorem at equal maximum cutoff. MT-001/002 remain open; smaller error does not supply global magnitude/direction.
 
 MT-003 update: PC-011 and PC-012 accepted under the mathematical gate at 9b8d6be1 (FV-011-13); actual additional coverage or scoped dominance remains OPEN. MT-001/002/004 remain OPEN. Additional independent audit unresolved, not a mathematical obstruction.
+
+MT-003: FV-011-14 proposes a scoped dominance theorem in the phase sector Re(2^(-s))>=1/2 and a realized-increment sufficient test. Global coverage remains OPEN; scalar countermodel shows budget-only inference insufficient. No numerical result used as a proof.

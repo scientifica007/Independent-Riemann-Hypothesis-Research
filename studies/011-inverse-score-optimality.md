@@ -184,3 +184,25 @@ FV-011-13 replaces the unknown identifier with div_mul_eq_div_div, checked in th
 ### Part F — formal acceptance
 FV-011-13 FORMAL-VERIFIED under the charter v0.4 mathematical acceptance gate: exact commit 9b8d6be1aa32e81ba325c9597d8129a50ee77744, [run 46236424934](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46236424934), job 141263353089. Run metadata and raw logs independently inspected: successful strict build; 280 reports, exactly 140 distinct expected names, two reports per name, no missing/unexpected names or disallowed axioms; strengthened explicit gate printed 140 expected names with no duplicates, missing or unexpected reports. All eleven statements and named source dependencies reviewed in EndpointCorrection.lean: unchanged hypotheses and conclusions, no RH or nonvanishing premise in the global error bound; certificate is conditional, exact algebraic comparison does not establish coverage dominance. Lean 4.19.0 and Mathlib pin retained. Separate complete dependency extraction remains unresolved (_obj reference in audit tool); no independent local build claimed.
 No Part G submitted in the independent audit phase.
+
+## Part G — Phase-conditioned dominance and a scalar-information obstruction (FV-011-14)
+
+Status: PAPER-PROVED; strict CI pending. Prerequisites FV-011-13, PC-008/011/012. HA-002 separately reproduced the earlier 140-root closure. Local Lean reproduction remains deferred at the owner's request while awaiting a new computer.
+
+### Question and early discriminating test
+
+At equal maximum cutoff M=2N, can the midpoint-derived odd sieve certify nonvanishing where the endpoint-corrected baseline cannot? A deterministic exploratory NumPy scan (scripts/compare-endpoint-sieve.py) used sigma in {0.501,0.55,0.70,0.90,0.99}, t=0,0.025,...,249.975 and M=2,4,...,400 (10,000,000 comparisons). Results: no sieve-only successes; endpoint-only successes respectively 244429,230628,161306,83221,64885 (784469 total). Complex floating-point arithmetic, not interval bounds or certified witnesses; no universal inference. The scan motivates a dominance investigation, not a decision to reject RP-009 globally.
+
+### Paper argument
+
+Write w=2^(-s), a=T_N, b=T_(2N), e=J_(2N), G=2e. Assume sigma>0, s!=1, N>=1. Accepted identity B=b-wa=(1-w)b+w(b-a). The accepted finite endpoint bound yields |b-a|<=J_N-e. Exact dilation gives |w| J_N=2e by positive-real power multiplication and 2^(-sigma)=2*2^(-sigma-1). Hence
+|w| |b-a| <= (2-|w|)e.
+If the computable increment satisfies |1-w|e+|w||b-a|<=G, then a strict sieve certificate G<|B| forces e<|b| by the already verified shifted_disk_certificate_dominated. This comparison needs no nonvanishing assumption. In particular, if Re(w)>=1/2, then |1-w|<=|w| (square both sides using residual_square_identity). The finite increment budget implies the computable condition, so odd-sieve success entails endpoint success throughout this phase sector. At t=0 and 1/2<sigma<1 the sector condition holds; outside that sector no theorem of dominance follows from this argument alone. More generally the realized increment test can be applied outside the sector.
+
+### Information obstruction
+
+The finite scalar budget alone cannot establish universal dominance for arbitrary abstract centers and multipliers. Take a=3,b=1,w=-2/3,e=1. Then 0<|w|<1, |b|=e, |w||b-a|=4/3=(2-|w|)e, yet |b-wa|=3>2e. This countermodel does not claim these numbers arise as zeta approximations. It rejects only an inference from the listed scalar constraints, not actual universal dominance for zeta. The phase sector and realized increment expose where more directional/oscillatory information is necessary. No new approximation order, universal nonvanishing or RH claim.
+
+### Formal interface
+
+IRHR/EndpointComparison.lean: endpoint_dilation_budget, halfplane_norm_comparison, odd_sieve_endpoint_dominated_of_increment, odd_sieve_endpoint_dominated_in_sector, second_order_scalar_budget_countermodel. Named accepted inputs: dirichlet_weight_norm, residual_square_identity, shifted_disk_certificate_dominated, endpoint_finite_budget, endpoint_budget_nonneg, odd_sieve_endpoint_identity, odd_sieve_endpoint_budget_ratio. Pinned Mathlib Real.rpow_add_one and Real.mul_rpow, basic ordered-real and complex norm algebra; no excluded source or new pin. Candidate PC-013; PS-005 scoped comparative test; F-012 scalar-information obstruction (pending). MT-003 remains OPEN outside proven scope; MT-001/002/004 unchanged. Do not advance through this milestone before strict gate and dependency audit.

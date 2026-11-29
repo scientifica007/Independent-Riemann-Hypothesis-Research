@@ -56,3 +56,6 @@ F-011 is still PAPER-PROVED; do not confuse this CI incident with a mathematical
 
 F-011 acceptance: Exact commit 7e17747881879bf555dca8b5bdbe6c3dda5dda4c; [run 46204725794](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46204725794), job 141164649840. Raw log inspected: Lean 4.19.0, strict build and final explicit axiom audit passed; 232 reports, 116 distinct expected declarations, no missing, unexpected or disallowed reports. All eight statements and named source dependencies reviewed; proof-only Nat correction preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction remains outstanding.
 RP-008 LIMITED only for specified translated-disk certificates.
+
+## F-012 — candidate scalar-information obstruction (FV-011-14)
+PAPER-PROVED: a=3,b=1,w=-2/3,e=1 satisfies the scalar increment budget and failed endpoint test but passes abstract sieve test. Reject only inference of unconditional dominance from those constraints alone; not an actual zeta counterexample or rejection of RP-009. Gate pending.

@@ -276,3 +276,11 @@ The mathematical Lean gate separately passed on commit `f62f19f6246c2f461c6fa546
 ### Independent repeat — PASS
 
 A second complete remote extraction and validation after the workflow path-filter change succeeded at [run 46242214221](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46242214221), commit `3be93f11b8d21bbb6f6baa20cf0fa03bfdf3aa1e). Extract job `141281339066` and validate job `141282415477` both succeeded, including the targeted provenance inspector. Artifact IDs: graph `15302477765`; validation summary/diagnostic `15302626810`. The summary binds to commit `3be93f11b8d21bbb6f6baa20cf0fa03bfdf3aa1e` and independently reproduces the same counts: 140 audited roots, 53,181 reachable kernel declarations, zero unresolved names in the audited closure, 1,972,772 edge occurrences, and exactly the three permitted axioms. The three module-wide unresolved names remain separately reported and outside the audited closure.
+
+## FV-011-14 candidate edges
+- endpoint_dilation_budget: dirichlet_weight_norm; pinned real power laws.
+- halfplane_norm_comparison: residual_square_identity, Complex.sq_norm, order.
+- odd_sieve_endpoint_dominated_of_increment: odd_sieve_endpoint_identity, shifted_disk_certificate_dominated.
+- odd_sieve_endpoint_dominated_in_sector: endpoint_finite_budget, endpoint_dilation_budget, halfplane_norm_comparison, endpoint_budget_nonneg, odd_sieve_endpoint_budget_ratio, realized-increment theorem.
+- second_order_scalar_budget_countermodel: explicit rational complex witness, norm algebra.
+Named source edges only; new 145-root graph pending. Previous 140-root HA-002 acceptance unchanged.
