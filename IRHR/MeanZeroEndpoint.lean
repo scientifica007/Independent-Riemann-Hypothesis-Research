@@ -54,7 +54,8 @@ theorem mean_zero_trapezoid_cell_bound {a : ℝ} {f g h j : ℝ → ℂ}
     have h2 := (((hasDerivAt_id' x).sub_const a).pow 2).div_const 4
     have h3 := (((hasDerivAt_id' x).sub_const a).pow 3).div_const 6
     have h1 := ((hasDerivAt_id' x).sub_const a).div_const 12
-    convert (h2.sub h3).sub h1 using 1 <;> ring
+    convert (h2.sub h3).sub h1 using 1
+    ring
   have hpc : ContinuousOn p (Icc a (a + 1)) := by dsimp [p]; fun_prop
   have hparts := weighted_cell_parts hab hp hh huc hj
   have hp0 : p a = 0 := by dsimp [p]; ring
@@ -174,11 +175,10 @@ theorem mean_endpoint_step_bound {N : ℕ} (hN : 0 < N) {s : ℂ}
     abel
   rw [he, endpoint_step_identity hN h1]
   unfold endpointDerivative meanEndpointBudget dirichletWeight
-  rw [← mul_sub]
   have hc : ((N + 1 : ℕ) : ℝ) = (N : ℝ) + 1 := by simp
   rw [hc]
   simpa only [Complex.ofReal_add, Complex.ofReal_natCast, Complex.ofReal_one,
-    Nat.cast_add, Nat.cast_one] using h
+    Nat.cast_add, Nat.cast_one, mul_sub] using h
 
 theorem mean_endpoint_finite_budget {N : ℕ} (hN : 0 < N) {s : ℂ}
     (hs : 0 < s.re) (h1 : s ≠ 1) (k : ℕ) :

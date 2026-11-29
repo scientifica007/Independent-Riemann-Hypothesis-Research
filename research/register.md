@@ -392,3 +392,7 @@ Exact commit 930d787c2ed069e1c5207a7bd6fa430ad9be88ef; [strict run 46302773847](
 
 ## FV-011-19 — submission
 mean_zero_trapezoid_cell_bound, zeta_power_third_derivative, zeta_power_third_derivative_norm, zeta_mean_trapezoid_cell_error, mean_endpoint_step_bound, mean_endpoint_finite_budget, mean_endpoint_error, mean_endpoint_certificate. PAPER-PROVED; 166-name gate pending. 158 accepted; Study 011 Part J. RH OPEN.
+
+
+## FV-011-19 failure / FV-011-20 corrective submission
+Exact failed commit 7381001be60448d3dc29e89a7d9f00469c0c1f87; [strict run 46304107214](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46304107214), job 141475426726; [dependency run 46304107138](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46304107138), extract 141475426415; validate 141476780312 skipped. Both raw logs inspected. Two primary errors: line 57 unnecessarySeqFocus linter under warningAsError; line 180 type mismatch after an unqualified reverse mul_sub rewrite factored the complex derivative difference rather than the intended real budget difference. Four declarations report only allowed axioms; remaining four report error-recovery sorryAx from mean_endpoint_step_bound. FV-011-20 replaces unnecessary sequencing with separate ring tactic, removes ambiguous reverse rewrite and normalizes multiplication over subtraction in both statement and source via simpa only. No statement, definition, hypotheses, workflow, pin or linter changes. 158 accepted, 8 pending full 166-name gate; RH OPEN.
