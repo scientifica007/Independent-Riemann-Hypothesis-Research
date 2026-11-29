@@ -126,3 +126,5 @@ Part G (PAPER-PROVED): combine exact center identity with endpoint finite increm
 Part G FORMAL-VERIFIED, 145 accepted, exact run 46280498757; dependency run 46280498768 passed. Part H candidate: preserve signed inner product in squared sieve center norm. Derive dominance under signed budget; compare with triangle under endpoint failure. The next genuinely different information source is signed projection of the analytic tail kernel, not this finite-center rearrangement. RH OPEN.
 
 Part H FORMAL-VERIFIED, 150 accepted. Part I candidate: retain constant component of second-derivative kernel before taking norms; its integral encodes actual complex phase and telescopes. New nested enclosure with same decay order. Exploratory scan shows potential fixed-cutoff additional successes, not a universal separation. RH OPEN.
+
+FV-011-19 discovery: the constant 1/16 minimized pointwise absolute residual; asking instead for exact mean cancellation produced 1/12, a cubic primitive with zero boundary values and a third-derivative tail. See Part J. This is classical quadrature structure, not a novel RH proof.

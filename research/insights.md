@@ -75,3 +75,5 @@ I-019 (candidate, FV-011-14): phase Re(2^(-s))>=1/2 makes the midpoint odd-sieve
 I-019 accepted FV-011-14. I-020 candidate FV-011-15: signed Euclidean cross term restores relative finite-center orientation in dominance comparison. Under endpoint failure the squared bound is at most the triangle bound squared; abstract strict gain. Numerical scan explains 28 previously inconclusive cases, not a universal proof or independent tail estimate.
 
 I-020 FORMAL-VERIFIED (FV-011-15). I-021 candidate FV-011-16: split nonnegative kernel into midpoint of range plus signed residual; integrate constant component exactly, telescope derivative, get nested disk centered at T_N+sN^(-s-1)/16 with half radius. See Part I, pending gate; no novelty or RH claim.
+
+I-022 (PAPER-PROVED): kernel range midpoint 1/16 and mean 1/12 optimize different objectives; mean removal permits a primitive vanishing at both endpoints, changing the asymptotic exponent. See Study 011 J.

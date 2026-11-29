@@ -23,3 +23,4 @@ import IRHR.EndpointCorrection
 import IRHR.EndpointComparison
 import IRHR.DirectionalComparison
 import IRHR.CenteredEndpoint
+import IRHR.MeanZeroEndpoint

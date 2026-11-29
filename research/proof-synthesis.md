@@ -33,3 +33,5 @@ PS-005 second test (FV-011-14 PAPER-PROVED): PC-008/011/012 yield candidate PC-0
 PS-005: FV-011-14 accepted; phase sector dominance, actual increment criterion, scalar countermodel. FV-011-15 candidate PC-014 preserves signed cross term; exact abstract strict improvement in comparison diagnostic and exploratory scan explains remaining 28 cases. Not new nonvanishing coverage. Next independent kernel-projection test after gate.
 
 PS-005 Part H accepted; finite-center diagnostic only. PS-006 EXPLORING (RP-011, PC-015 candidate): combine PC-009 weighted kernel, PC-010 derivative, PC-011 endpoint telescope; integrate constant kernel component exactly instead of discarding its phase. Same order; nested half-radius disk and candidate actual extra coverage at equal cutoff. Pending strict gate and rigorous witness. MT-001/002/003/004 remain open at global level.
+
+PS-007 (pending): replace pointwise-minimax recentering by mean cancellation and weighted integration by parts; reuse finite telescoping and limit gate. See Study 011 J.
