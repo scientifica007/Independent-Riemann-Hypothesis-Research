@@ -47,3 +47,5 @@ PC-019 FORMAL-VERIFIED FV-011-24 (185 roots). PC-020 candidate FV-011-25: exact 
 PC-020 FORMAL-VERIFIED FV-011-25 (193 roots). PC-021 candidate FV-011-26: actual Dirichlet point and block norm estimates; no global nonvanishing or full-center split theorem yet.
 
 PC-021 FORMAL-VERIFIED FV-011-27 (200 roots). PC-022 candidate FV-011-28: contiguous arbitrary-length suffix partitions with exact prefix and endpoint corrections, aggregate finite modeling budget and hybrid certificate. Exact-center dominance limits scope. Asymptotic finite representation count paper-only.
+
+PC-022 FORMAL-VERIFIED FV-011-28 (209 roots); PC-023 candidate FV-011-29: constant-mode separation at fourth derivative order, same-center radius J≤W and interval strict comparison versus R,W.

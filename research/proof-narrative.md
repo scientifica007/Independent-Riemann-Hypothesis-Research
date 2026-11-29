@@ -140,3 +140,5 @@ FV-011-25: shift question from shrinking the infinite tail to preserving cancell
 FV-011-26: replace abstract quadratic premise with actual positive-real logarithm and negative exponential inequalities, exact product/power identities and accepted finite aggregation. Study 011 O.
 
 FV-011-28: move from one block to contiguous list, exact finite prefix, preserve endpoint corrections. Sum the residual budgets, prove exact-center dominance, and distinguish compression from separation. Derive a paper asymptotic and test adaptive blocks numerically. Part P.
+
+FV-011-29: retain fourth derivative, exploit exact telescoping integral of constant kernel component. Recenter with c f''' then return to original center with smaller radius. Distinguish from finite compression (which cannot strengthen same-cutoff full-center certificate). Part Q.

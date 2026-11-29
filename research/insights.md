@@ -89,3 +89,5 @@ I-026 (PAPER-PROVED): approximate log(1+j/m) by j/m, retaining the rotating expo
 I-027 pending: real monotonicity of x²/2−x+log(1+x) plus complex segment mean-value estimate supplies analytic phase-preserving pointwise error for actual Dirichlet terms.
 
 I-028 (PAPER-PROVED): a recursive list of block lengths exactly partitions the suffix and composes analytic block error with hybrid tail. A conservative growing exact prefix and growing block size give o(t) representation units and o(1) finite modeling error for N≈2t at fixed σ>0. No actual global nonvanishing or speedup claim; see Part P.
+
+I-029 PAPER-PROVED: split Q=(Q+1/768)−1/768, telescope constant-mode integral exactly. Same-center radius J=W/2+C, strictly smaller than W off real axis. Interval witness at s=.51+11.95i,N=2 passes where R and W fail. Part Q.

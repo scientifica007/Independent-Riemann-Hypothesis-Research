@@ -31,3 +31,5 @@ MT-001/002: height obstruction fully accepted FV-011-24; FV-011-25 candidate fin
 MT-001/002: FV-011-25 generic block model accepted; FV-011-26 actual analytic block bounds pending. Still no independent global lower bound. MT-004 OPEN.
 
 MT-001/002: actual block error accepted FV-011-27; FV-011-28 partition candidate provides computational representation compression, not independent global lower bound. MT-003 exact-center dominance submitted; MT-004 OPEN.
+
+MT-001/004 OPEN; MT-003 FV-011-29 same-cutoff, same-center comparative gain witnessed by 45-digit interval arithmetic, not yet Lean numeric proof. No global nonvanishing estimate.

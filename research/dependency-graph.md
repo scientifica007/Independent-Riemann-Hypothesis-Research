@@ -315,3 +315,5 @@ FV-011-25 pending: geometric_sum_identity → geometric_block_closed_form; geome
 FV-011-26 pending: log_linearization_error + negative_exp_segment_bound + dirichlet_block_exp_identity + geometric_ratio_power → dirichlet_geometric_point_error → dirichlet_geometric_block_error (accepted generic aggregation) → dirichlet_geometric_block_norm_upper.
 
 FV-011-28 pending: dirichlet_geometric_ratio_ne_one → dirichlet_geometric_closed_form; finite_zeta_succ → finite_zeta_block_split → partition_exact_sum; dirichlet_geometric_block_error → partition_geometric_error; exact_sum + geometric_error → partition_mean_error → partition_hybrid_error → partition_hybrid_certificate; partition_mean_error → partition_certificate_dominated.
+
+FV-011-29 pending: fourth cell kernel derivation + constant FTC → balanced_fourth_cell_bound → zeta_balanced_fourth_cell_error → balanced_fourth_step_bound → balanced_fourth_finite_budget → balanced_fourth_error. Displacement + half-budget → oscillatory_fourth_error/dominates → oscillatory_fourth_certificate.
