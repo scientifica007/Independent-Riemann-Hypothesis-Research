@@ -58,3 +58,6 @@ I-016 verification update: midpoint_kernel_identity and odd_sieve_midpoint_step 
 I-016 verification update: all five local midpoint results produced clean axiom reports in FV-011-07, but strict lint prevented acceptance. FV-011-08 pending. Global tail remains OPEN.
 
 I-016 acceptance: Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.
+
+## I-017 — second-order tail from local midpoint cancellation
+PAPER-PROVED, FV-011-09 pending. G_N=|s||s+1|/[4(sigma+1)](2N)^(-sigma-1) is a proposed global error bound for the odd sieve on sigma>0,s!=1. Local bound telescopes exactly; earlier sieve convergence identifies the target. Fixed-s rate improvement does not imply larger certified region or RH. Comparison with stronger endpoint baseline remains open.

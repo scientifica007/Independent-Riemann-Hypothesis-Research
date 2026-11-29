@@ -109,3 +109,6 @@ The latest failure concerns redundant tactic focus, not the analytic identity or
 
 Part D acceptance: Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.
 Local kernel and norm bound now available as verified dependencies.
+
+## Study 011 Part E — telescoping the second-order budget
+The local bound integrates the second derivative rather than the first. Its integral is a difference of endpoint powers with exponent -sigma-1. Summing block increments cancels intermediate powers and leaves a finite tail bounded by the starting budget. The already verified first-order convergence identifies the target; passing to the limit transports the sharper bound without assuming nonvanishing. FV-011-09 pending. Next test actual comparative strength, not just rate.

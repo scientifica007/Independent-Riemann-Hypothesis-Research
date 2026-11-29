@@ -199,3 +199,13 @@ FV-011-07: all five new declarations have clean axiom reports but strict lint fa
 
 FV-011-08 accepted: Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.
 Five named source edges in Part D accepted (not full proof-term extraction).
+
+## FV-011-09 proposed named source dependencies
+- zeta_power_second_derivative and norm: pinned cpow derivative and norm rules.
+- zeta_midpoint_cell_error: zeta_power_derivative, new second derivative/norm, midpoint_cell_bound, integral_rpow.
+- odd_sieve_step_bound: zeta_midpoint_cell_error, odd_sieve_midpoint_step.
+- odd_sieve_finite_budget: odd_sieve_step_bound and induction.
+- odd_sieve_budget_nonneg: real-power nonnegativity.
+- odd_sieve_second_order_error: odd_sieve_finite_budget/nonneg, sieve_approx_error, euler_budget_tendsto_zero, euler_budget_nonneg, limit_error_of_finite_budget.
+- odd_sieve_second_order_certificate: odd_sieve_second_order_error and contradiction at zero.
+Candidate edges; no RH dependency; no full proof-term extraction.

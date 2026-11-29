@@ -1,5 +1,5 @@
-# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–D)
-Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D FORMAL-VERIFIED (FV-011-08).
+# Study 011 — Foundational limits of approximate-inverse certificates (Parts A–E)
+Date: 2026-11-29 (Algeria). Status: Parts A–B FORMAL-VERIFIED (FV-011-01/02); Part C FORMAL-VERIFIED (FV-011-04); Part D FORMAL-VERIFIED (FV-011-08); Part E PAPER-PROVED, FV-011-09 pending.
 
 ## Question and motivation
 Study 010 Parts A–D accepted at 9fff1f5b1c98103ae5a1abf566b0bd43e0ab5f7e, run 46200177488 (95 declarations). Instead of generating more sufficient Möbius sign tests, ask what the existing error-disk data alone can certify, when the multiplier is unrestricted. This is a diagnostic baseline, not an arithmetic inverse construction or a proof of RH.
@@ -129,3 +129,22 @@ FV-011-08 replaces the four flagged <;> tactic sequences with ordinary sequentia
 
 ## Part D acceptance
 Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.
+
+## Part E — Global second-order odd-sieve enclosure (FV-011-09)
+Status: PAPER-PROVED; strict CI pending. Part D accepted at 351f67428e6fb647383fbd5ee3e1e641b1fd1e41 (run 46207049371). RP-009 EXPLORING.
+
+### Mechanism
+Let sigma=Re(s)>0, s!=1 and N>=1. Write f_s(x)=x^(-s), x>0. Differentiating the accepted first derivative yields f_s''(x)=s(s+1)x^(-s-2), hence its norm is |s||s+1| x^(-sigma-2). The accepted midpoint_cell_bound applied to a=2N, together with odd_sieve_midpoint_step, gives
+|B_(2,N+1)-B_(2,N)| <= K(s)[(2N)^(-sigma-1)-(2N+2)^(-sigma-1)]
+where K(s)=|s||s+1|/[4(sigma+1)]. Define G_N=K(s)(2N)^(-sigma-1). The integral of x^(-sigma-2) over the block is the difference of endpoint powers divided by sigma+1. Thus each increment is bounded by G_N-G_(N+1).
+
+Induction using the triangle inequality gives |B_(2,N+k)-B_(2,N)|<=G_N-G_(N+k)<=G_N. The earlier accepted first-order sieve error already proves convergence to (1-2^(-s))zeta(s) (E_(2N)->0). Taking limits in the finite bound gives the proposed global theorem
+|(1-2^(-s))zeta(s)-B_(2,N)(s)|<=G_N.
+No assumption of zeta nonvanishing, no conditional inverse series or infinite Euler product. A strict test G_N<|B_(2,N)| implies zeta(s)!=0 by contradiction at a zero.
+
+### Early comparison and limitations
+At equal largest index 2N, the paper algebra gives G_N/E_(2N)=sigma|s+1|/[8N(sigma+1)] (E>0). For the scaled ordinary disk divide further by |1-2^(-s)|>0. At fixed s, sufficiently large N therefore gives a strictly smaller radius than the scaled original disk; the coefficient grows with |Im(s)|, so the improvement is not a uniform fixed-cutoff statement. These ratio comparisons are a proposed next formal test, not declarations of this batch. Different centers still prevent inferring actual certificate superiority from radius alone. The old F-011 dominance proof used a translated disk and does not apply directly to this independently derived radius. No demonstrated extra certified point yet. Need compare to RP-010 (endpoint-corrected ordinary approximation) and seek a rigorous separating example or a structural dominance theorem. Do not infer RH or novelty from the second-order enclosure. No numerical algorithm or runtime advantage claimed.
+
+### Formal declarations
+IRHR/OddSieveError.lean: zeta_power_second_derivative, zeta_power_second_derivative_norm, zeta_midpoint_cell_error, odd_sieve_step_bound, odd_sieve_finite_budget, odd_sieve_budget_nonneg, odd_sieve_second_order_error, odd_sieve_second_order_certificate.
+Named project sources: zeta_power_derivative, midpoint_cell_bound, odd_sieve_midpoint_step, sieve_approx_error, euler_budget_tendsto_zero, euler_budget_nonneg, limit_error_of_finite_budget. Pinned Mathlib derivative constant multiplication and real-power integration/norm identities (Deriv/Mul, Pow/Deriv, Pow/Real, SpecialFunctions/Integrals), standard norm and metric limit facts. No excluded source consulted; full proof-term extraction outstanding.

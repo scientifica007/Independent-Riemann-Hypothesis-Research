@@ -67,3 +67,6 @@ EXPLORING remains unchanged; no formal acceptance or mathematical obstruction in
 ## RP-009 — local kernel accepted (2026-11-29)
 Exact commit 351f67428e6fb647383fbd5ee3e1e641b1fd1e41; [run 46207049371](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46207049371), job 141172042744. Raw log inspected: Lean 4.19.0, strict build and explicit audit passed; 242 reports, 121 distinct expected names, no missing, unexpected or disallowed reports. All five statements and named source dependencies reviewed. Proof-only corrections preserved statements and gate. Node.js checkout deprecation notice is infrastructure-only. Full proof-term extraction outstanding.
 EXPLORING: local cancellation is established. Next test the global tail and compare with RP-003 and RP-010. No global nonvanishing or certificate superiority established.
+
+## RP-009 — global second-order test (2026-11-29)
+FV-011-09 submits global G_N=|s||s+1|/[4(sigma+1)](2N)^(-sigma-1), telescoping proof, correct limit and strict nonvanishing test. PAPER-PROVED, gate pending. EXPLORING. Smaller radius at sufficiently large N is a paper comparison, not yet a formal dominance result. Next test actual coverage versus ordinary and endpoint-corrected disks. RP-010 remains CANDIDATE; no global RH bridge established.
