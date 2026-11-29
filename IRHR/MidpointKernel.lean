@@ -154,18 +154,22 @@ theorem odd_sieve_midpoint_step {N : ℕ} (hN : 0 < N) {s : ℂ} (h1 : s ≠ 1) 
   have hI : (∫ x : ℝ in (2 * N : ℝ)..(2 * N + 2 : ℝ), (x : ℂ) ^ (-s)) =
       eulerCorrection (2 * N) s - eulerCorrection (2 * (N + 1)) s := by
     have ha' : ((2 * N : ℕ) : ℝ) = 2 * (N : ℝ) := by
-      push_cast <;> norm_num
+      push_cast
+      norm_num
     have hb' : ((2 * (N + 1) : ℕ) : ℝ) = 2 * (N : ℝ) + 2 := by
-      push_cast <;> ring
+      push_cast
+      ring
     rw [ha', hb'] at hi
     exact hi
   have hw : dirichletWeight s (2 * N + 1) = (((2 * N : ℝ) + 1 : ℝ) : ℂ) ^ (-s) := by
     unfold dirichletWeight
-    push_cast <;> norm_num
+    push_cast
+    norm_num
   rw [hI, ← hw]
   unfold sieveApprox correctedApprox
   rw [hs2, finite_zeta_succ N, hmul, hC1, hC0]
-  norm_num [Complex.real_smul] <;> ring
+  norm_num [Complex.real_smul]
+  ring
 
 #print axioms weighted_cell_parts
 #print axioms midpoint_kernel_identity

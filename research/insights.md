@@ -54,3 +54,5 @@ PAPER-PROVED, FV-011-05 pending. Exact block increment is midpoint quadrature er
 I-016 verification update: FV-011-05 failed for technical measure/cast inference; FV-011-06 corrective submission pending. Local kernel PAPER-PROVED, global tail bound OPEN. See register.
 
 I-016 verification update: midpoint_kernel_identity and odd_sieve_midpoint_step report only allowed axioms in FV-011-06, but entire batch failed strict build. FV-011-07 pending; PAPER-PROVED unchanged.
+
+I-016 verification update: all five local midpoint results produced clean axiom reports in FV-011-07, but strict lint prevented acceptance. FV-011-08 pending. Global tail remains OPEN.

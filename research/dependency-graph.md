@@ -194,3 +194,5 @@ No global tail declaration in this batch. Candidate named edges only.
 FV-011-05 failed on measure inference and cast normalization; FV-011-06 makes these explicit. No named mathematical dependency edges changed. Five new declarations remain pending; full proof-term extraction outstanding.
 
 FV-011-06 technical incident: three clean reports and two affected by the missing local constant type. FV-011-07 changes proof scripts only; named source edges unchanged and pending. See register.
+
+FV-011-07: all five new declarations have clean axiom reports but strict lint failed. FV-011-08 modifies tactic sequencing only; named mathematical edges unchanged, full gate pending. See register.

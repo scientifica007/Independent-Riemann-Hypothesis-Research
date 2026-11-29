@@ -103,3 +103,6 @@ The integral is with respect to ordinary Lebesgue measure, already implicit in t
 
 Part D verification follow-up: FV-011-07: use sequential convert/ring instead of unnecessary sequence focus; give hJ its exact IntervalIntegrable type with explicit constant 1/2 and volume; remove the unreachable trailing rfl in the cast proof. All theorem statements, hypotheses, dependencies, pins, strict warning policy and 121-name gate unchanged. No dependent global tail work submitted.
 The constant 1/2 is explicit in the intended norm estimate; this repair makes the integrability argument match that estimate rather than asking Lean to guess the constant.
+
+Part D verification follow-up: FV-011-08 replaces the four flagged <;> tactic sequences with ordinary sequential tactics. The log explicitly identifies each sequence as unnecessary. No theorem statement, hypothesis, import, dependency pin, audit name, axiom allowlist or linter setting changes. No dependent tail proof submitted.
+The latest failure concerns redundant tactic focus, not the analytic identity or bound. Clean individual reports do not replace the full acceptance gate.

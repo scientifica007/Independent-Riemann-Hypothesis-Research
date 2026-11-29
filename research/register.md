@@ -13,7 +13,7 @@
 | IRHR-008 | Finite Euler error budget and pointwise convergence | FORMAL-VERIFIED | FV-008-02; Study 008 |
 | IRHR-009 | Analytic identification of the Euler limit | FORMAL-VERIFIED | FV-009-01; FV-009-03; FV-009-05; FV-009-07; Study 009 |
 | IRHR-010 | Attainability and geometry of corrected Möbius certificates | Parts A–D FORMAL-VERIFIED; FV-010-09 accepted | FV-010-01; FV-010-02; FV-010-04; FV-010-09; Study 010 |
-| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D PAPER-PROVED, FV-011-05/06 failed, FV-011-07 pending | Study 011 |
+| IRHR-011 | Foundational limits: exact optimization of unrestricted inverse score | Parts A–B FORMAL-VERIFIED; Part C FORMAL-VERIFIED, FV-011-04 accepted; Part D PAPER-PROVED, FV-011-05/06/07 failed, FV-011-08 pending | Study 011 |
 | RH | Mathlib RiemannHypothesis | OPEN in this project | No proof claimed |
 
 Verification evidence is recorded below. A pending study cannot be used as a verified dependency.
@@ -301,3 +301,9 @@ FV-011-06 failed at b57e097108ade4a6ebe68c64243bf6e5bed4ebad, [run 46206249626](
 
 ## FV-011-07 — corrective submission
 FV-011-07: use sequential convert/ring instead of unnecessary sequence focus; give hJ its exact IntervalIntegrable type with explicit constant 1/2 and volume; remove the unreachable trailing rfl in the cast proof. All theorem statements, hypotheses, dependencies, pins, strict warning policy and 121-name gate unchanged. No dependent global tail work submitted.
+
+## FV-011-07 — FAIL (2026-11-29)
+FV-011-07 failed at 039c086bb602e1256f3903a5bee46ba141a3b422, [run 46206695753](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46206695753), job 141170924114. Raw log inspected: all five new declarations report only propext, Classical.choice, Quot.sound; no unsolved mathematical goals or sorryAx reports in the new module. Four strict unnecessarySeqFocus lint errors at lines 157:16, 159:16, 164:14, 168:31. No other reported Lean errors in the module. Strict build failed before final explicit audit. The five declarations remain PAPER-PROVED pending the complete gate; 116 accepted declarations unchanged.
+
+## FV-011-08 — corrective submission
+FV-011-08 replaces the four flagged <;> tactic sequences with ordinary sequential tactics. The log explicitly identifies each sequence as unnecessary. No theorem statement, hypothesis, import, dependency pin, audit name, axiom allowlist or linter setting changes. No dependent tail proof submitted.
