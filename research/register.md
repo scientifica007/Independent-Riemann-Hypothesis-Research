@@ -364,3 +364,9 @@ A second complete remote extraction and validation after the workflow path-filte
 
 ## FV-011-14 — submission (Part G)
 Five declarations: endpoint_dilation_budget, halfplane_norm_comparison, odd_sieve_endpoint_dominated_of_increment, odd_sieve_endpoint_dominated_in_sector, second_order_scalar_budget_countermodel. PAPER-PROVED; 145-name strict gate pending; 140 accepted unchanged. See Study 011 Part G. HA-002 audited 140-root closure complete remotely. Local Lean reproduction deferred by owner. No RH or universal dominance claim.
+
+### FV-011-14 — FORMAL-VERIFIED (2026-11-29)
+Exact commit e0d3752134b63ae5752b30277ee8d328617b53b2, [mathematical run 46280498757](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46280498757), job 141401341137. Raw log and exact workflow inspected: strict build, 290 reports, 145 expected distinct declarations, exactly two reports per name, no missing/unexpected/disallowed names; explicit audit passed. All five statements reviewed, with phase hypothesis and increment bound retained; scalar witness is abstract, not an actual zeta witness. Separate [dependency run 46280498768](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46280498768), validation job 141402602080: exact commit, 145 audited roots, 220 project roots, 53,188 reachable kernel declarations, 1,973,694 edge occurrences, zero unresolved in audited closure; only the three permitted axioms. RH OPEN; 145 accepted. Local Lean reproduction deferred.
+
+## FV-011-15 — submission (Part H)
+Five declarations: directional_square_identity, directional_disk_bound, directional_budget_le_triangle_of_failure, odd_sieve_endpoint_dominated_of_direction, directional_budget_strict_gain. PAPER-PROVED; strict 150-name gate and dependency audit pending; 145 accepted. See Part H. No unconditional nonvanishing or novelty claim.

@@ -284,3 +284,14 @@ A second complete remote extraction and validation after the workflow path-filte
 - odd_sieve_endpoint_dominated_in_sector: endpoint_finite_budget, endpoint_dilation_budget, halfplane_norm_comparison, endpoint_budget_nonneg, odd_sieve_endpoint_budget_ratio, realized-increment theorem.
 - second_order_scalar_budget_countermodel: explicit rational complex witness, norm algebra.
 Named source edges only; new 145-root graph pending. Previous 140-root HA-002 acceptance unchanged.
+
+### FV-011-14 — FORMAL-VERIFIED (2026-11-29)
+Exact commit e0d3752134b63ae5752b30277ee8d328617b53b2, [mathematical run 46280498757](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46280498757), job 141401341137. Raw log and exact workflow inspected: strict build, 290 reports, 145 expected distinct declarations, exactly two reports per name, no missing/unexpected/disallowed names; explicit audit passed. All five statements reviewed, with phase hypothesis and increment bound retained; scalar witness is abstract, not an actual zeta witness. Separate [dependency run 46280498768](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46280498768), validation job 141402602080: exact commit, 145 audited roots, 220 project roots, 53,188 reachable kernel declarations, 1,973,694 edge occurrences, zero unresolved in audited closure; only the three permitted axioms. RH OPEN; 145 accepted. Local Lean reproduction deferred.
+
+## FV-011-15 candidate edges
+- directional_square_identity: Complex.normSq_apply, coordinate addition.
+- directional_disk_bound: directional_square_identity, Complex.normSq_mul, Complex.sq_norm, order.
+- directional_budget_le_triangle_of_failure: directional_square_identity, norm triangle, real arithmetic.
+- odd_sieve_endpoint_dominated_of_direction: directional_disk_bound, odd_sieve_endpoint_identity, endpoint/odd budget nonnegativity.
+- directional_budget_strict_gain: explicit rational complex witness.
+Named source edges; fresh 150-root audit pending.

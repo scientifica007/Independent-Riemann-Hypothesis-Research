@@ -29,3 +29,5 @@ PS-005 acceptance of component results: FV-011-13 FORMAL-VERIFIED under the char
 PS-005 remains EXPLORING; the intended comparative gain has not been established. No new synthesis claimed.
 
 PS-005 second test (FV-011-14 PAPER-PROVED): PC-008/011/012 yield candidate PC-013; phase-sector redundancy and realized-increment dominance. No sieve-only success in exploratory scan; scalar countermodel prevents global inference from scalar constraints. Next discriminating test after gate: independent oscillatory control outside sector, or rigorous actual separating witness. No mere higher-order escalation.
+
+PS-005: FV-011-14 accepted; phase sector dominance, actual increment criterion, scalar countermodel. FV-011-15 candidate PC-014 preserves signed cross term; exact abstract strict improvement in comparison diagnostic and exploratory scan explains remaining 28 cases. Not new nonvanishing coverage. Next independent kernel-projection test after gate.

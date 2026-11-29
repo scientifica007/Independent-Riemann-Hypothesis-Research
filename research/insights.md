@@ -71,3 +71,5 @@ I-018 acceptance: FV-011-13 FORMAL-VERIFIED under the charter v0.4 mathematical 
 The endpoint correction achieves the same second-order decay without sieving; this does not establish either certificate's actual superiority.
 
 I-019 (candidate, FV-011-14): phase Re(2^(-s))>=1/2 makes the midpoint odd-sieve certificate dominated by the endpoint baseline at equal cutoff. Realized increment condition may give larger scope. Scalar countermodel identifies information missing from budget-only comparison. Floating-point scan is exploratory only.
+
+I-019 accepted FV-011-14. I-020 candidate FV-011-15: signed Euclidean cross term restores relative finite-center orientation in dominance comparison. Under endpoint failure the squared bound is at most the triangle bound squared; abstract strict gain. Numerical scan explains 28 previously inconclusive cases, not a universal proof or independent tail estimate.

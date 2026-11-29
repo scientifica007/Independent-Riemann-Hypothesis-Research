@@ -206,3 +206,28 @@ The finite scalar budget alone cannot establish universal dominance for arbitrar
 ### Formal interface
 
 IRHR/EndpointComparison.lean: endpoint_dilation_budget, halfplane_norm_comparison, odd_sieve_endpoint_dominated_of_increment, odd_sieve_endpoint_dominated_in_sector, second_order_scalar_budget_countermodel. Named accepted inputs: dirichlet_weight_norm, residual_square_identity, shifted_disk_certificate_dominated, endpoint_finite_budget, endpoint_budget_nonneg, odd_sieve_endpoint_identity, odd_sieve_endpoint_budget_ratio. Pinned Mathlib Real.rpow_add_one and Real.mul_rpow, basic ordered-real and complex norm algebra; no excluded source or new pin. Candidate PC-013; PS-005 scoped comparative test; F-012 scalar-information obstruction (pending). MT-003 remains OPEN outside proven scope; MT-001/002/004 unchanged. Do not advance through this milestone before strict gate and dependency audit.
+
+### FV-011-14 — FORMAL-VERIFIED (2026-11-29)
+Exact commit e0d3752134b63ae5752b30277ee8d328617b53b2, [mathematical run 46280498757](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46280498757), job 141401341137. Raw log and exact workflow inspected: strict build, 290 reports, 145 expected distinct declarations, exactly two reports per name, no missing/unexpected/disallowed names; explicit audit passed. All five statements reviewed, with phase hypothesis and increment bound retained; scalar witness is abstract, not an actual zeta witness. Separate [dependency run 46280498768](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/46280498768), validation job 141402602080: exact commit, 145 audited roots, 220 project roots, 53,188 reachable kernel declarations, 1,973,694 edge occurrences, zero unresolved in audited closure; only the three permitted axioms. RH OPEN; 145 accepted. Local Lean reproduction deferred.
+
+## Part H — Signed directional information at equal cutoff (FV-011-15)
+Status: PAPER-PROVED, strict CI and new dependency audit pending. Part G accepted above. This is a scoped comparison diagnostic, not an independent tail estimate or a proof of RH.
+
+### Discriminating experiment
+Repeat the original 10-million-point scan, now counting failure of the endpoint test (|b|<=e) and of the actual increment dominance test (|1-w|+|w||b-a|/e>2). The script scripts/compare-directional-sieve.py was executed locally using NumPy floating point. Exact endpoint-only and sieve-only counts reproduce Part G. Among 2,000,441 endpoint failures, the actual increment criterion does not explain 28 cases, all sigma=0.501 and maximum cutoff M=4. No actual sieve-only success observed. The signed test below explains all 28: its normalized squared bound is <=4 in each (maximum about 2.876105). For example, sigma=0.501,t=13.3,M=4 gives |b|/e=0.416225, triangle bound/e=2.00004545, signed squared bound/e^2=2.65256338, |B|/(2e)=0.25946343. The numbers are exploratory, not certified inequalities or universal evidence.
+
+| sigma | endpoint fails | triangle test inconclusive among failures | signed test also inconclusive |
+|---|---:|---:|---:|
+| .501 | 685012 | 28 | 0 |
+| .55 | 603399 | 0 | 0 |
+| .70 | 354320 | 0 | 0 |
+| .90 | 197889 | 0 | 0 |
+| .99 | 159821 | 0 | 0 |
+
+### Mathematical mechanism
+Let c=1-w, v=w(b-a), so B=cb+v. Use the real Euclidean inner product on complex coordinates P(u,v)=Re(u)Re(v)+Im(u)Im(v). Exact identity |cb+v|^2=|c|^2|b|^2+|v|^2+2P(cb,v). Define C=|c|^2 e^2+|v|^2+2P(cb,v). Under |b|<=e, e>=0, |B|^2<=C. If C<=g^2 with g>=0, then |B|<=g. Thus g<|B| implies e<|b|. For g=G=2e this gives a directional dominance criterion. Unlike replacing the cross term with its absolute upper bound, it preserves the actual relative direction. Moreover, under |b|<=e, P(cb,v)<=|c||b||v|<=|c|e|v|, hence C<=(|c|e+|v|)^2. This proves noninferiority to the actual increment test on the relevant endpoint-failure domain. Equality is not asserted. Abstract strict example c=5/3,b=1,v=-2/3,e=1,g=2: triangle bound 7/3>2 while C=1<=4. Compatible with w=-2/3,a=0, but not claimed to be actual zeta data.
+
+### Limits and next test
+The cross term uses known finite centers only. The exact identity C=|B|^2+|c|^2(e^2-|b|^2) shows that this is a diagnostic for dominance, not an independent estimate of the unknown zeta tail. In particular it cannot supply a new nonvanishing certificate at a point where neither existing certificate succeeds. The scan provides no universal theorem outside the sector. Do not escalate higher-order approximation or claim actual comparative gain from this diagnostic. Candidate next mechanism (OPEN): exploit projection of the exact second-derivative Peano kernel along a chosen unit complex direction, before replacing the integrand by its norm. Seek an independently computable signed projection enclosure for the tail; compare to the endpoint disk and test strict additional coverage. This requires new analytic control, not just algebraic rearrangement of finite centers. No excluded proof consulted, no novelty claim.
+
+Formal module IRHR/DirectionalComparison.lean: directional_square_identity, directional_disk_bound, directional_budget_le_triangle_of_failure, odd_sieve_endpoint_dominated_of_direction, directional_budget_strict_gain. Named inputs: endpoint_budget_nonneg, odd_sieve_budget_nonneg, odd_sieve_endpoint_identity, and pinned Mathlib complex normSq coordinate/multiplicative identities, norm triangle, ordered real arithmetic. No extra hypotheses on zeta or new axioms. PC-014 candidate. PS-005 comparative diagnostic; MT-003 universal comparison OPEN; MT-001/002/004 OPEN.

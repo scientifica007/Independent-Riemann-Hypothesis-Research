@@ -81,3 +81,5 @@ RP-009/RP-010 update: FV-011-13 FORMAL-VERIFIED under the charter v0.4 mathemati
 Both remain EXPLORING. MT-003 coverage comparison remains OPEN; audit phase does not reject or advance either mathematical path.
 
 RP-009/RP-010: FV-011-14 candidate sector dominance and realized-increment test at equal cutoff. 10 million floating-point comparisons found no sieve-only success; scoped abstract obstruction is not an actual zeta witness. Both EXPLORING, do not mark global dominance or reject RP-009 pending evidence.
+
+RP-009/RP-010: Part G FORMAL-VERIFIED at e0d3752134b63ae5752b30277ee8d328617b53b2. Phase sector dominance established; universal comparison OPEN. Part H FV-011-15 candidate signed dominance diagnostic; no sieve-only success in repeated 10-million scan; no path elimination from numerical evidence. Next seek independent directional tail bound after gate.

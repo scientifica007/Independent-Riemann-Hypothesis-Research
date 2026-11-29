@@ -122,3 +122,5 @@ Part F acceptance: FV-011-13 FORMAL-VERIFIED under the charter v0.4 mathematical
 The stronger ordinary baseline and exact center/budget interface are available under the mathematical gate. No new comparative test submitted in this audit phase.
 
 Part G (PAPER-PROVED): combine exact center identity with endpoint finite increment and exact budget dilation. Sieve advantage requires failure of the realized-increment comparison; in particular it requires Re(2^(-s))<1/2. This is a necessary condition for sieve-only success, not a sufficient one. Scalar countermodel clarifies why more information is needed. Gate pending.
+
+Part G FORMAL-VERIFIED, 145 accepted, exact run 46280498757; dependency run 46280498768 passed. Part H candidate: preserve signed inner product in squared sieve center norm. Derive dominance under signed budget; compare with triangle under endpoint failure. The next genuinely different information source is signed projection of the analytic tail kernel, not this finite-center rearrangement. RH OPEN.

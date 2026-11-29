@@ -29,3 +29,5 @@ PC-011 and PC-012 acceptance: FV-011-13 FORMAL-VERIFIED under the charter v0.4 m
 PC-011 supplies the second-order direct enclosure and conditional strict certificate on sigma>0, s!=1, N>=1. PC-012 supplies the exact center and budget relations for all N,s as formally stated. Neither gives unconditional separation or an extra certified point. Retain these precise interfaces for comparison. Independent full-term graph outstanding.
 
 PC-013 (candidate FV-011-14): exact second-order dilation and phase/realized-increment certificate comparison, domain sigma>0,s!=1,N>=1 for sector theorem. Gives scoped dominance, not universal dominance or an RH bridge. Abstract countermodel describes limits. Pending gate.
+
+PC-013 FORMAL-VERIFIED (FV-011-14, e0d3752134b63ae5752b30277ee8d328617b53b2, run 46280498757); 145-root dependency audit passed. PC-014 candidate FV-011-15: signed squared-norm comparison with finite known centers, no worse than triangle under endpoint failure. Does not bound unknown tail independently.
