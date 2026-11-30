@@ -45,3 +45,6 @@ MT-002/004: global centered uniform B=o(M^σ) impossible on full tail by Study 0
 MT-002/004: Study 012G anchored primitive J_M and weighted split; first-window exact paired Mertens increments, but far term needs U larger than fixed multiple of M or independent tail cancellation. No bound beyond first window yet.
 
 MT-002/004: Study 012H proves universal first-window power control as strong as same-exponent Mertens growth. Do not assume it as weak input. Weighted signed primitive/control of Δ remains missing. Next discriminating test before further escalation.
+
+
+MT-002/004 OPEN; RP-014 suspended following 012I strength diagnostics. Need independent large-height adaptive complex estimate to reopen. RP-015: theta-specific control of complex Fourier cancellation not supplied by positivity/evenness/decay alone; investigate structural correlation.

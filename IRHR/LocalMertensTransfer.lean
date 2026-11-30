@@ -105,6 +105,22 @@ theorem mertens_from_dyadic_budget (b c : ℕ → ℝ)
     have ht := mertens_halving_bound k
     linarith only [hi, hd, hb, ht]
 
+theorem contractive_halving_bound (u : ℕ → ℝ) (q c K : ℝ)
+    (hq : 0 ≤ q) (hbase : ∀ n < 2, |u n| ≤ K)
+    (hstep : ∀ n : ℕ, 2 ≤ n → |u n| ≤ q * |u (n / 2)| + c)
+    (hbudget : q * K + c ≤ K) (n : ℕ) : |u n| ≤ K := by
+  refine Nat.strongRecOn n ?_
+  intro k ih
+  by_cases hk : k < 2
+  · exact hbase k hk
+  · have hpos : 2 ≤ k := by omega
+    have hm : k / 2 < k := by omega
+    have hi := ih (k / 2) hm
+    have hmul := mul_le_mul_of_nonneg_left hi hq
+    have hs := hstep k hpos
+    linarith only [hmul, hs, hbudget]
+
+#print axioms contractive_halving_bound
 #print axioms mertens_real_succ
 #print axioms local_parity_increment
 #print axioms mertens_halving_residual

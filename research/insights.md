@@ -103,3 +103,7 @@ I-032 PAPER-PROVED: centering still controls Mertens at common multiples. Strong
 I-033 PAPER-PROVED: P_M(x)=−1−A(2x)+A(x) on [M,3M/2]. Anchored difference is paired Mertens increments; integral functional annihilates constants. Local/far split makes need for quantitative longer-range cancellation explicit. Study 012G.
 
 I-034 PAPER-PROVED: local anchored parity power bound on all M≤x≤1.5M iff Mertens growth of same positive exponent. First chain m=ceil(2n/3) bounds dyadic increments, second chain floor(n/2) bounds A. No impossibility or unconditional RH result. Study 012H.
+
+
+I-035 PAPER-PROVED: overlapping anchored Mellin prefixes cancel H(x) and recover H(M)-H(N) with denominator bounded below independently of Im(s). Uniform prefix power bound equivalent to Mertens exponent.
+I-036 PAPER-PROVED: exact dyadic residual recurrence at real sigma is contractive (a=1-eta(sigma) in (0,1)); bounded residual implies A(n)=O(n^sigma). Family sigma>1/2 has RH strength. Scope excludes high-height-only adaptive certificates.

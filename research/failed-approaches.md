@@ -79,3 +79,6 @@ Study 012E paper diagnostic: uncentered uniform parity sum bound controls Merten
 RP-014a scoped paper obstruction (FV-012-05 pending): uniform centered parity sup on every x≥M at least half number of primes in (M/2,M], ~M/(4log M) via PNT. Thus cannot be o(M^σ) for fixed σ<1. Does not reject correlated weighted Mellin error. Keep evidence and reopen only with genuinely localized/weighted hypothesis.
 
 RP-014b1 suspended, not disproved: 012H shows uniform local anchored O(M^θ) iff Mertens O(n^θ), θ>0. Family θ=1/2+ε implies RH. This is a strength diagnosis (paper), not an unconditional contradiction. Reopen if independent arithmetic estimate available; weighted route separate.
+
+
+012I: uniform signed weighted prefixes on first windows recover pointwise differences by overlap; full-tail boundedness at each real sigma>1/2 recovers Mertens through contraction. Strength diagnosis, not impossibility. Suspend RP-014 active search, retain identities. Positive even Gaussian-decaying Fourier kernel alone insufficient (explicit mixture in 012I); RP-015 must use theta-specific structure.

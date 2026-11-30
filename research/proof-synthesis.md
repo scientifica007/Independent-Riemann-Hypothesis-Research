@@ -61,3 +61,6 @@ PS-012 update: FV-012-04 actual algebra accepted. Global uniform centered sup in
 PS-012 update: CRT obstruction accepted. Local arithmetic identity plus anchored Mellin functional replaces global pointwise bound; required independent control of weighted primitives still absent. FV-012-06 pending.
 
 PS-012: local pointwise bound equivalent to Mertens growth via two scale recursions (paper), formal discrete transfer pending FV-012-07. Need independently justified weighted signed bound or retire route; no weaker sufficient assumption yet.
+
+
+PS-012 suspended D-036: overlap recovers H differences; full residual recurrence plus eta and Abel summation diagnoses Mertens strength. Preserve useful exact identities. PS-013 candidate: theta-kernel Fourier correlation plus theta-specific differential/arithmetic structure; positivity alone fails explicit Gaussian mixture test. No actual separation bound.

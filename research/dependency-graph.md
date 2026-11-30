@@ -329,3 +329,6 @@ FV-012-05 pending: Nat.chineseRemainder + coprime product + prime divisor isolat
 FV-012-06 pending: hyperbolic_full_rows → floor_rows_full → floor_rows_truncated → floor_rows_first_window and floor_rows_double_window; moebius_segment_difference + parity_row_floor_difference → parity_floor_rows_identity → local_parity_mertens_identity with both window lemmas. Integral split paper-only.
 
 FV-012-07 pending: moebius_segment_difference → mertens_real_succ → mertens_halving_residual → mertens_halving_bound → mertens_from_dyadic_budget. local_parity_mertens_identity → local_parity_increment → dyadic_from_local_budget. Power budgets and analytic implication paper-only.
+
+
+FV-012-07 accepted after exact gates. FV-012-08 pending: contractive_halving_bound uses strong natural induction and monotone scalar multiplication; paper-only actual dyadic residual recurrence + eta contraction + Abel transfer. No analytic theorem added.

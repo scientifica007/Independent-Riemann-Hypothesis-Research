@@ -154,3 +154,6 @@ Study 012F: test proposed uniform centered bound rather than blindly pursuing it
 Study 012G: after global obstruction acceptance, derive exact local floor-row decomposition, Mertens increment identity, anchor at M and integrate primitive on finite interval. Tail bound explains why first-window control alone is insufficient. Exact discrete tests; formal finite core pending.
 
 Study 012H: test strength of local bound using two scale recursions; derive explicit geometric-budget constants and converse triangle bound. This turns candidate into an equivalent Mertens-growth formulation, not an independent estimate. Formal recursive core pending; analytic corollary paper-only.
+
+
+012I: test signed integrals by overlapping anchors, then exploit joint Delta/residual algebra before any triangle bound: real eta contraction recovers bounded weighted Moebius sums and Abel transfer. No independent full residual estimate; suspend RP-014 and probe theta-kernel-specific structure next. FV-012-08 isolates contractive induction core, no analytic formalization yet.

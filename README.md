@@ -42,3 +42,6 @@ Do not use a newer mathematical dependency without documenting its provenance an
 
 ## Independent audit and reproduction
 See [historical audit](research/historical-audit-001.md) and [mechanical dependency extraction protocol](research/proof-term-audit.md). HA-002 validated the 140-root closure twice; three module-wide compiler references remain separately recorded. Local Lean rebuild remains outstanding.
+
+
+Current research checkpoint (2026-11-30): FV-012-07 FORMAL-VERIFIED, 252 accepted after independent artifact traversal; FV-012-08 abstract contraction submission pending. Study 012I Mertens-strength diagnostics motivate suspension of RP-014, candidate RP-015 theta-kernel structure. RH OPEN. See research/register.md and research/decision-log.md.
