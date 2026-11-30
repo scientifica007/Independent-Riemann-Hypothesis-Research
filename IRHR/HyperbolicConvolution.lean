@@ -94,7 +94,7 @@ theorem hyperbolic_product_rows (X M : ℕ) (w : ℕ → ℂ)
           have hab : a * d ≤ X := (Nat.le_div_iff_mul_le hdp).1 hax
           have hh : (a, d) ∈ hyperbolaPairs X M := Finset.mem_filter.mpr ⟨hr, hab⟩
           exact Finset.mem_filter.mpr ⟨hh, rfl⟩
-      rw [hf]
+      rw [hf, Finset.product_eq_sprod]
       rw [Finset.sum_product (Finset.Icc 1 (X / d)) ({d} : Finset ℕ)
         (fun p : ℕ × ℕ => (ArithmeticFunction.moebius p.2 : ℂ) * w (p.1 * p.2))]
       simp only [Finset.sum_singleton]
