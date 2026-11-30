@@ -49,3 +49,5 @@ PS-010 generic interface accepted FV-011-25. FV-011-26 actual analytic linkage p
 PS-010 analytic block linkage FORMAL-VERIFIED FV-011-27. PS-011 pending: exact partition + phase-preserving closed forms + additive residual budget + hybrid tail, Study 011 P. No RH bridge.
 
 PS-011 partition interface accepted. PS-012 pending: fourth kernel + midpoint constant split + exact derivative telescoping + same-center triangle displacement. Part Q.
+
+D-030: prioritize a genuine arithmetic/analytic interface (MT-001/002/004) over further constant-factor radius refinement. Study 012 probes hyperbolic convolution, dyadic pole cancellation and correlated Möbius residual.

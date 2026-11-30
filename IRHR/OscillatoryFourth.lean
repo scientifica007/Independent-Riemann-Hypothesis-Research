@@ -308,8 +308,8 @@ theorem balanced_fourth_error {N : ℕ} (hN : 0 < N) {s : ℂ}
       refine ⟨L, fun k hk => ?_⟩
       have h := hL (N + k) (by omega : L ≤ N + k)
       rw [Real.dist_eq, sub_zero, abs_of_nonneg (by positivity)] at h
-      rw [dist_eq_norm, sub_zero, norm_smul,
-        show ‖(1 / 768 : ℝ)‖ = 1 / 768 by norm_num [Real.norm_eq_abs]]
+      have hc : ‖(1 / 768 : ℝ)‖ = 1 / 768 := by norm_num [Real.norm_eq_abs]
+      rw [dist_eq_norm, sub_zero, norm_smul, hc]
       unfold endpointThirdDerivative
       rw [zeta_power_third_derivative_norm (by exact_mod_cast (by omega : 0 < N + k))]
       exact h

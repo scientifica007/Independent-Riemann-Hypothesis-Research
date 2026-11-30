@@ -33,3 +33,5 @@ MT-001/002: FV-011-25 generic block model accepted; FV-011-26 actual analytic bl
 MT-001/002: actual block error accepted FV-011-27; FV-011-28 partition candidate provides computational representation compression, not independent global lower bound. MT-003 exact-center dominance submitted; MT-004 OPEN.
 
 MT-001/004 OPEN; MT-003 FV-011-29 same-cutoff, same-center comparative gain witnessed by 45-digit interval arithmetic, not yet Lean numeric proof. No global nonvanishing estimate.
+
+D-030 priority: MT-001/002/004 central. MT-003 only supporting unless qualitative improvement or demonstrated bridge; seek independent arithmetic cancellation at all sufficiently large heights, not unbounded samples. RP-014 candidate hyperbolic convolution.

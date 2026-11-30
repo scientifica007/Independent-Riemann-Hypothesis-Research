@@ -142,3 +142,5 @@ FV-011-26: replace abstract quadratic premise with actual positive-real logarith
 FV-011-28: move from one block to contiguous list, exact finite prefix, preserve endpoint corrections. Sum the residual budgets, prove exact-center dominance, and distinguish compression from separation. Derive a paper asymptotic and test adaptive blocks numerically. Part P.
 
 FV-011-29: retain fourth derivative, exploit exact telescoping integral of constant kernel component. Recenter with c f''' then return to original center with smaller radius. Distinguish from finite compression (which cannot strengthen same-cutoff full-center certificate). Part Q.
+
+D-030 reorientation: retain all accepted approximations and partition tools, shift from error-only improvement to independent arithmetic structure of exact cancellation. Complete FV-011-30 syntax repair separately; start Study 012 from accepted finite convolution without dependency on FV-011-29.

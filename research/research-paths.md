@@ -101,3 +101,5 @@ RP-012 EXPLORING: FV-011-25 generic interface accepted; FV-011-26 actual Dirichl
 RP-012 EXPLORING: FV-011-27 actual Dirichlet block bound accepted. FV-011-28 complete exact partition and hybrid certificate submitted. Paper sublinear finite representation count, floating-point adaptive test; same-cutoff dominance explicitly limits analytical value. No dependent formal work before gate.
 
 RP-012 finite partition interface accepted FV-011-28; computational scope limited by dominance. RP-013 EXPLORING: constant-mode cancellation FV-011-29, actual strict same-center improvement interval witness. No global lower bound or new RH bridge.
+
+D-030: RP-012 finite compression retained as auxiliary; RP-013 constant-mode radius refinement limited supporting role, FV-011-30 syntax repair pending. RP-014 CANDIDATE: hyperbolic Möbius convolution and correlated arithmetic residual, independent of FV-011-29/30; new Study 012. Probe cancellation of pole corrections and test absolute-budget obstruction early.

@@ -317,3 +317,5 @@ FV-011-26 pending: log_linearization_error + negative_exp_segment_bound + dirich
 FV-011-28 pending: dirichlet_geometric_ratio_ne_one → dirichlet_geometric_closed_form; finite_zeta_succ → finite_zeta_block_split → partition_exact_sum; dirichlet_geometric_block_error → partition_geometric_error; exact_sum + geometric_error → partition_mean_error → partition_hybrid_error → partition_hybrid_certificate; partition_mean_error → partition_certificate_dominated.
 
 FV-011-29 pending: fourth cell kernel derivation + constant FTC → balanced_fourth_cell_bound → zeta_balanced_fourth_cell_error → balanced_fourth_step_bound → balanced_fourth_finite_budget → balanced_fourth_error. Displacement + half-budget → oscillatory_fourth_error/dominates → oscillatory_fourth_certificate.
+
+D-030: Study 012 independent of OscillatoryFourth pending gate; uses only accepted FiniteConvolution and EulerIdentification, later possible linkage to other accepted enclosures.

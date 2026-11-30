@@ -67,3 +67,5 @@ FV-011-15 accepted: finite-center signed comparison diagnostic is not an indepen
 FV-011-22 scoped obstruction (PAPER-PROVED): the specific hybrid radius and mean center cannot certify at t≥16N/(1−σ), 0<σ<1; no implication about actual zeros, higher-order families, or methods with different information. Full analytic linkage awaits formalization. Retain validated enclosure for other cutoffs.
 
 FV-011-25 scoped limitation (paper): adding modeled finite-block error to the unchanged hybrid radius cannot rescue failure of the full exact V_N disk at equal N. Potential value is less individual power evaluation / structural cancellation, not stronger exact-center coverage. Do not equate this with an algorithmic lower bound.
+
+D-030: constant-factor error improvements alone do not close MT-001; finite compression is dominated at equal cutoff. Preserve both as computational tools; no automatic escalation without new evidence.
