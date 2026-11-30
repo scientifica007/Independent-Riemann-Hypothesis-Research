@@ -37,3 +37,5 @@ MT-001/004 OPEN; MT-003 FV-011-29 same-cutoff, same-center comparative gain witn
 D-030 priority: MT-001/002/004 central. MT-003 only supporting unless qualitative improvement or demonstrated bridge; seek independent arithmetic cancellation at all sufficiently large heights, not unbounded samples. RP-014 candidate hyperbolic convolution.
 
 MT-002/004 RP-014: seek independent bound on |λ E_M−E_2M| and joint direction with λ−1+Δ_M, across all sufficiently large heights in fixed right substrip. Identity alone does not supply bound. Paper absolute-budget lower bound; quantitative arithmetic proof and formal analytical linkage pending.
+
+MT-002/004: Study 012E identifies centered parity sum Q_M, endpoint plus weighted integral. Need independent bound at all large heights and joint control of Δ. Do not assume an uncentered uniform bound that already entails Mertens estimates. Centered estimate not established.

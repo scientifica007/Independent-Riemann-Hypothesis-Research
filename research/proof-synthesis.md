@@ -53,3 +53,5 @@ PS-011 partition interface accepted. PS-012 pending: fourth kernel + midpoint co
 D-030: prioritize a genuine arithmetic/analytic interface (MT-001/002/004) over further constant-factor radius refinement. Study 012 probes hyperbolic convolution, dyadic pole cancellation and correlated Möbius residual.
 
 PS-012 candidate: accepted finite Möbius divisor cancellation + hyperbolic cutoff + dyadic elimination of common analytic pole + independent correlation estimate (missing). Study 012; exact finite core and algebra pending, analytic linkage paper-only. No global separation established.
+
+PS-012 update: finite hyperbolic core accepted. FV-012-04 actual analytic algebra pending; paper bridge to centered arithmetic parity kernel with Mellin functional killing constants. This identifies independent object but provides no global lower bound.

@@ -73,3 +73,5 @@ D-030: constant-factor error improvements alone do not close MT-001; finite comp
 Study 012C PAPER-PROVED scoped obstruction: summing independent Euler row radii under full hyperbola cutoff yields B_M≥|s| M^(1−σ)/(4σ) for 0<σ<1 by elementary squarefree counting. It cannot give a radius tending to zero with M; does not bound actual residual from below or reject correlated method.
 
 FV-012-01: technical CI failure, not counterexample; see decision log. FV-012-02 corrects row membership and reserved identifier.
+
+Study 012E paper diagnostic: uncentered uniform parity sum bound controls Mertens by averaging over a common period. This is not a proof that centered parity estimates fail. Functional kills constants; full-period mean alone gives no local tail control.

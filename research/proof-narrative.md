@@ -146,3 +146,5 @@ FV-011-29: retain fourth derivative, exploit exact telescoping integral of const
 D-030 reorientation: retain all accepted approximations and partition tools, shift from error-only improvement to independent arithmetic structure of exact cancellation. Complete FV-011-30 syntax repair separately; start Study 012 from accepted finite convolution without dependency on FV-011-29.
 
 Study 012: alter truncation geometry, not approximation order. Exact hyperbola sum and dyadic boundary expose arithmetic increment Δ_M; subtract scales to remove shared pole. A positive gap requires a genuinely independent bound on the correlated residual, not another restatement of ζM. Paper lower bound blocks naive shrinking absolute row budget. Formal core pending.
+
+FV-012-04: accepted hyperbolic identities + real positive quotient power identity → actual dyadic equation. On paper, use fractional-part partial summation and dilation to produce parity kernel; remove exact constant mean. A global bound still missing; full-period averaging does not imply local cancellation. Study 012E.

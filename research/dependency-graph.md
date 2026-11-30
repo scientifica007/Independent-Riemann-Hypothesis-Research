@@ -321,3 +321,5 @@ FV-011-29 pending: fourth cell kernel derivation + constant FTC → balanced_fou
 D-030: Study 012 independent of OscillatoryFourth pending gate; uses only accepted FiniteConvolution and EulerIdentification, later possible linkage to other accepted enclosures.
 
 FV-012-01 pending: cut_coefficient_low + finite_product grouping technique → hyperbolic_product_grouped; row grouping and floor division → hyperbolic_product_rows; these → hyperbolic_full_identity/full_rows → hyperbolic_dyadic_boundary. dyadic_pole_elimination → dyadic_zero_obstruction and dyadic_correlated_certificate. No OscillatoryFourth import. Real-cutoff linkage and arithmetic residual estimate unresolved.
+
+FV-012-04 pending: real_cutoff_pole_factor → hyperbolic_analytic_decomposition; dilation_euler_correction → hyperbolic_pole_dyadic; these + accepted dyadic boundary and elimination → hyperbolic_actual_dyadic_identity / hyperbolic_actual_correlated_certificate. parity_row_period_sum independent. Integral linkage paper-only.
