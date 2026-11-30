@@ -148,3 +148,5 @@ D-030 reorientation: retain all accepted approximations and partition tools, shi
 Study 012: alter truncation geometry, not approximation order. Exact hyperbola sum and dyadic boundary expose arithmetic increment Δ_M; subtract scales to remove shared pole. A positive gap requires a genuinely independent bound on the correlated residual, not another restatement of ζM. Paper lower bound blocks naive shrinking absolute row budget. Formal core pending.
 
 FV-012-04: accepted hyperbolic identities + real positive quotient power identity → actual dyadic equation. On paper, use fractional-part partial summation and dilation to produce parity kernel; remove exact constant mean. A global bound still missing; full-period averaging does not imply local cancellation. Study 012E.
+
+Study 012F: test proposed uniform centered bound rather than blindly pursuing it. Two congruences (multiples of nonlarge moduli and −1 modulo large prime product) give exact spread, leading to unconditional obstruction via PNT. Preserve arithmetic core, shift to weighted/local kernel control.

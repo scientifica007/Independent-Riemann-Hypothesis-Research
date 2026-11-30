@@ -75,3 +75,5 @@ Study 012C PAPER-PROVED scoped obstruction: summing independent Euler row radii 
 FV-012-01: technical CI failure, not counterexample; see decision log. FV-012-02 corrects row membership and reserved identifier.
 
 Study 012E paper diagnostic: uncentered uniform parity sum bound controls Mertens by averaging over a common period. This is not a proof that centered parity estimates fail. Functional kills constants; full-period mean alone gives no local tail control.
+
+RP-014a scoped paper obstruction (FV-012-05 pending): uniform centered parity sup on every x≥M at least half number of primes in (M/2,M], ~M/(4log M) via PNT. Thus cannot be o(M^σ) for fixed σ<1. Does not reject correlated weighted Mellin error. Keep evidence and reopen only with genuinely localized/weighted hypothesis.

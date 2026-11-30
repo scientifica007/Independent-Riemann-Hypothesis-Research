@@ -97,3 +97,5 @@ D-030: for the scoped disk method, |V_N|-H_N>0 is the actual gap; decrease of H_
 I-030 PAPER-PROVED: hyperbolic cutoff preserves all divisor pairs for n≤X when M=X, hence exact 1. At dyadic X=2M, omitted rows are singletons, giving exact 1−Δ_M. Common real-cutoff pole term cancels by λ=2^(1−s). Correlated residual needs independent control. Naive row absolute radius grows at least |s|M^(1−σ)/(4σ) in 0<σ<1.
 
 I-031 PAPER-PROVED: correlated real-cutoff residual is 2^(-s) times endpoint-plus-Mellin integral of P_M(x)=Σ μ(d)(floor(2x/d)−2floor(x/d)). Mean A(M)/2 over common period, exactly annihilated by the functional; centered Q_M is the true target. Uniform uncentered bound implies Mertens bound; centered sup estimate candidate only. Study 012E.
+
+I-032 PAPER-PROVED: centering still controls Mertens at common multiples. Stronger CRT isolates all primes M/2<p≤M, gives parity values 0 and −k beyond any R, so any centered uniform sup ≥k/2∼M/(4log M). Impossible o(M^σ) for σ<1. Local weighted residual not refuted. Study 012F.

@@ -484,3 +484,10 @@ Exact commit 4eba5910c6b9f770973224b756cdcc6870dc2b21; strict run 46364569337 jo
 
 ## FV-012-04 submission
 real_cutoff_pole_factor, hyperbolic_analytic_decomposition, hyperbolic_pole_dyadic, hyperbolic_actual_dyadic_identity, hyperbolic_actual_correlated_certificate, parity_row_period_sum. PAPER-PROVED; 233-name gate pending; 227 accepted. Study 012E. Actual integral and centered-kernel bound paper-only; RH OPEN.
+
+
+## FV-012-04 — FORMAL-VERIFIED (2026-11-30)
+Exact commit 826e0009c259d6d096986fad2f4433994ddbcc22; strict run 46366549368 job 141673481289 PASS; raw logs independently parsed, 466 reports, 233 expected names twice each, no missing, extra, wrong multiplicity or disallowed axioms. Dependency run 46366549422 extract 141673481230 validate 141676107704 PASS. 233 audited roots, 427 project roots, 53,439 audited reachable kernel declarations, 2,001,330 global edge occurrences, zero unresolved inside closure, exactly Classical.choice, Quot.sound, propext; five known outside unresolved retained. Downloaded graph 15352064040 (11,531,815 bytes; SHA256 18a6baaacc5c5b30fd0ddd72754b829325ee8d8e874c38692004b48597083c2a), validation 15352844233 (9,213 bytes; SHA256 5a8ac5a8a1e1709256b883e7bd739fc866bc7b59304de0c2697b0685ea2bdd42); local sha256sum and independent Python JSONL adjacency traversal executed, reproduced all counts, empty missing set and exact axioms/outside references. Owner archive FV-012-03 https://drive.google.com/drive/folders/1O0syKbTstCuicGBS880Padd5Iy3lVvMi listing matched both original names and sizes; Drive-copy hashes not checked. Local Lean rebuild deferred. Six statements accepted; 233 total; RH OPEN.
+
+## FV-012-05 submission
+parity_row_zero_of_dvd, parity_row_one_of_dvd_succ, large_parity_prime_coprime, parity_prime_spread, centered_parity_uniform_obstruction. PAPER-PROVED, 238-name gate pending, 233 accepted. Exact finite prime isolation lower bound; PNT asymptotic paper-only. Study 012F. RH OPEN.
