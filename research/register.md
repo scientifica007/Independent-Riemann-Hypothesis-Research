@@ -526,3 +526,7 @@ Exact commit e617dbe204bf855b6f073792c1aa4ecdd189e779; strict run 46380304794 jo
 
 ## FV-013-02 submission
 real_two_channel_cancellation. PAPER-PROVED explicit real determinant cancellation; 256-name gate pending, 255 accepted. Study 013B actual curvature-profile stability obstruction paper-only. RH OPEN.
+
+
+## FV-013-02 — failed gate, style-only repair FV-013-03 (2026-11-30)
+Exact failed commit f70113d79fd3ecb75768fd7181d6132a6ca52788; strict run 46385993273 job 141736329492 FAIL; extraction run 46385992702 job 141736327259 FAIL, validation 141739444127 SKIPPED. Both raw build logs identify the same two errors at IRHR/ThetaVariance.lean:42:20 and :43:20: unnecessarySeqFocus reports that tac1 <;> tac2 can be replaced by sequential tactics. The theorem's axiom report was printed with only propext, Classical.choice, Quot.sound, but the strict gate failed and no dependency graph was produced. Not accepted. FV-013-03 changes only the two tactic sequences to separate field_simp [hd] and ring lines; theorem statement, hypotheses, expected 256 names, pinned environment, warningAsError and linter settings remain unchanged. Owner FV-013-01 archive https://drive.google.com/drive/folders/1SDKx5IeHYpy1Krm-KbjBetvG_XnJ9bMv verified both filenames and sizes: 15357794561 ZIP 11,587,829 bytes and 15358881139 ZIP 10,343 bytes. Drive-copy SHA-256 not independently recomputed. 255 accepted; one pending. No new dependent mathematical work during repair; local Lean rebuild deferred. RH OPEN.

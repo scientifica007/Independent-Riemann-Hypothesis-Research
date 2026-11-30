@@ -39,8 +39,10 @@ theorem real_two_channel_cancellation (a b c d r t : ℝ)
       t + c * ((b * t - d * r) / (a * d - b * c)) +
         d * ((c * r - a * t) / (a * d - b * c)) = 0 := by
   constructor
-  · field_simp [hd] <;> ring
-  · field_simp [hd] <;> ring
+  · field_simp [hd]
+    ring
+  · field_simp [hd]
+    ring
 
 #print axioms real_two_channel_cancellation
 

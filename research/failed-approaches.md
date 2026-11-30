@@ -88,3 +88,6 @@ RP-014b1 suspended, not disproved: 012H shows uniform local anchored O(M^θ) iff
 
 
 013B: previous Gaussian countermodel did not match theta superexponential curvature. New two-channel perturbation of actual Phi preserves the exact advertised curvature inequality globally and produces a nonreal Fourier zero at chosen fixed positive imaginary part and sufficiently large real part. Therefore suspend universal geometry-only criterion even with this profile. Perturbation does not preserve exact theta arithmetic, and depends on real frequency; not a counterexample to RH or to every stronger criterion.
+
+
+FV-013-02: technical CI failure only, unnecessarySeqFocus on two field_simp/ring sequences; not a counterexample to 013B. FV-013-03 replaces the two sequences with consecutive tactics, preserving all mathematical statements and strict checks. See register and D-039.

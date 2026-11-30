@@ -203,3 +203,6 @@ D-037 (2026-11-30): accept FV-012-08 after exact gates and independently rehashe
 
 
 D-038 (2026-11-30): accept FV-013-01 after strict exact gates and independent artifact rehash/traversal, 255 accepted; record owner FV-012-08 archive names/sizes. 013B sharpens 013A curvature slack and constructs real two-channel perturbations of actual Phi, retaining positive even superexponential decay and the bound (log g)''<=-2 pi exp(2|u|), with a prescribed nonreal Fourier zero at x+iy for each sufficiently large x and fixed y>0. Kernels depend on x; no statement about actual Xi zeros. Obstruct universal geometry-only criterion; RP-015a suspended, RP-015 remains exploratory for exact theta arithmetic/modularity/correlation. FV-013-02 finite two-channel determinant core submitted. RH OPEN.
+
+
+D-039 (2026-11-30): FV-013-02 failed strictly on unnecessarySeqFocus at ThetaVariance.lean lines 42 and 43; dependency extraction failed at build and validation skipped. FV-013-03 style-only sequential tactic repair, no changes to theorem, assumptions, gate or linter. Record verified archive listing for FV-013-01: https://drive.google.com/drive/folders/1SDKx5IeHYpy1Krm-KbjBetvG_XnJ9bMv. 255 accepted; no new dependent work before gate. RH OPEN.
