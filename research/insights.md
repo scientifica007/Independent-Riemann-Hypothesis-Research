@@ -93,3 +93,5 @@ I-028 (PAPER-PROVED): a recursive list of block lengths exactly partitions the s
 I-029 PAPER-PROVED: split Q=(Q+1/768)−1/768, telescope constant-mode integral exactly. Same-center radius J=W/2+C, strictly smaller than W off real axis. Interval witness at s=.51+11.95i,N=2 passes where R and W fail. Part Q.
 
 D-030: for the scoped disk method, |V_N|-H_N>0 is the actual gap; decrease of H_N alone is not evidence of a global gap. A positive height-dependent margin suffices; an unbounded set of sampled heights does not.
+
+I-030 PAPER-PROVED: hyperbolic cutoff preserves all divisor pairs for n≤X when M=X, hence exact 1. At dyadic X=2M, omitted rows are singletons, giving exact 1−Δ_M. Common real-cutoff pole term cancels by λ=2^(1−s). Correlated residual needs independent control. Naive row absolute radius grows at least |s|M^(1−σ)/(4σ) in 0<σ<1.

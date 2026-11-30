@@ -51,3 +51,5 @@ PS-010 analytic block linkage FORMAL-VERIFIED FV-011-27. PS-011 pending: exact p
 PS-011 partition interface accepted. PS-012 pending: fourth kernel + midpoint constant split + exact derivative telescoping + same-center triangle displacement. Part Q.
 
 D-030: prioritize a genuine arithmetic/analytic interface (MT-001/002/004) over further constant-factor radius refinement. Study 012 probes hyperbolic convolution, dyadic pole cancellation and correlated Möbius residual.
+
+PS-012 candidate: accepted finite Möbius divisor cancellation + hyperbolic cutoff + dyadic elimination of common analytic pole + independent correlation estimate (missing). Study 012; exact finite core and algebra pending, analytic linkage paper-only. No global separation established.

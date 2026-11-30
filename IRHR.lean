@@ -31,3 +31,4 @@ import IRHR.GeometricBlock
 import IRHR.DirichletGeometricBlock
 import IRHR.GeometricPartition
 import IRHR.OscillatoryFourth
+import IRHR.HyperbolicConvolution

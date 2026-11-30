@@ -69,3 +69,5 @@ FV-011-22 scoped obstruction (PAPER-PROVED): the specific hybrid radius and mean
 FV-011-25 scoped limitation (paper): adding modeled finite-block error to the unchanged hybrid radius cannot rescue failure of the full exact V_N disk at equal N. Potential value is less individual power evaluation / structural cancellation, not stronger exact-center coverage. Do not equate this with an algorithmic lower bound.
 
 D-030: constant-factor error improvements alone do not close MT-001; finite compression is dominated at equal cutoff. Preserve both as computational tools; no automatic escalation without new evidence.
+
+Study 012C PAPER-PROVED scoped obstruction: summing independent Euler row radii under full hyperbola cutoff yields B_M≥|s| M^(1−σ)/(4σ) for 0<σ<1 by elementary squarefree counting. It cannot give a radius tending to zero with M; does not bound actual residual from below or reject correlated method.
