@@ -105,3 +105,5 @@ RP-012 finite partition interface accepted FV-011-28; computational scope limite
 D-030: RP-012 finite compression retained as auxiliary; RP-013 constant-mode radius refinement limited supporting role, FV-011-30 syntax repair pending. RP-014 CANDIDATE: hyperbolic Möbius convolution and correlated arithmetic residual, independent of FV-011-29/30; new Study 012. Probe cancellation of pole corrections and test absolute-budget obstruction early.
 
 RP-014 EXPLORING (parent RP-001/Study 005, D-030): hyperbolic convolution, full triangle exact cancellation, dyadic difference and correlated residual. FV-012-01 pending. Paper lower bound B_M≥|s|M^(1−σ)/(4σ) rejects vanishing of the stated absolute aggregate only; does not reject all correlated estimates. Next test kernel and Möbius correlation; independent arithmetic input required.
+
+RP-013 FV-011-30 FORMAL-VERIFIED, 219 accepted; supporting role. RP-014 FV-012-01 build failure; FV-012-02 proof syntax and membership correction, eight statements unchanged. No mathematical path rejection from CI failure.

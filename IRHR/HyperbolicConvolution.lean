@@ -71,15 +71,32 @@ theorem hyperbolic_product_rows (X M : ℕ) (w : ℕ → ℂ)
           (Finset.Icc 1 (X / d)).product ({d} : Finset ℕ) := by
         ext p
         rcases p with ⟨a, b⟩
-        simp only [hyperbolaPairs, rectangle, Finset.mem_filter, Finset.mem_product,
-          Finset.mem_Icc, Finset.mem_singleton]
         constructor
-        · rintro ⟨⟨⟨⟨ha, _⟩, _, _⟩, hab⟩, rfl⟩
-          exact ⟨⟨ha, (Nat.le_div_iff_mul_le hdp).2 hab⟩, rfl⟩
-        · rintro ⟨⟨ha, hax⟩, rfl⟩
-          exact ⟨⟨⟨⟨ha, hax.trans (Nat.div_le_self X d)⟩, hd1, hdM⟩,
-            (Nat.le_div_iff_mul_le hdp).1 hax⟩, rfl⟩
-      rw [hf, Finset.sum_product]
+        · intro hp
+          obtain ⟨hh, he⟩ := Finset.mem_filter.mp hp
+          change b = d at he
+          subst b
+          obtain ⟨hr, hab⟩ := Finset.mem_filter.mp hh
+          change (a, d) ∈ (Finset.Icc 1 X).product (Finset.Icc 1 M) at hr
+          obtain ⟨ha, _⟩ := Finset.mem_product.mp hr
+          have hab' : a * d ≤ X := hab
+          exact Finset.mem_product.mpr
+            ⟨Finset.mem_Icc.mpr ⟨(Finset.mem_Icc.mp ha).1,
+              (Nat.le_div_iff_mul_le hdp).2 hab'⟩, Finset.mem_singleton.mpr rfl⟩
+        · intro hp
+          obtain ⟨ha, hb⟩ := Finset.mem_product.mp hp
+          have he : b = d := Finset.mem_singleton.mp hb
+          subst b
+          obtain ⟨ha1, hax⟩ := Finset.mem_Icc.mp ha
+          have hr : (a, d) ∈ rectangle X M := Finset.mem_product.mpr
+            ⟨Finset.mem_Icc.mpr ⟨ha1, hax.trans (Nat.div_le_self X d)⟩,
+              Finset.mem_Icc.mpr ⟨hd1, hdM⟩⟩
+          have hab : a * d ≤ X := (Nat.le_div_iff_mul_le hdp).1 hax
+          have hh : (a, d) ∈ hyperbolaPairs X M := Finset.mem_filter.mpr ⟨hr, hab⟩
+          exact Finset.mem_filter.mpr ⟨hh, rfl⟩
+      rw [hf]
+      rw [Finset.sum_product (Finset.Icc 1 (X / d)) ({d} : Finset ℕ)
+        (fun p : ℕ × ℕ => (ArithmeticFunction.moebius p.2 : ℂ) * w (p.1 * p.2))]
       simp only [Finset.sum_singleton]
       unfold finiteZeta
       rw [Finset.mul_sum]
@@ -143,35 +160,35 @@ theorem hyperbolic_dyadic_boundary {M : ℕ} (hM : 0 < M) (s : ℂ) :
   unfold hyperbolicRows
   linear_combination hfull - hmu
 
-theorem dyadic_pole_elimination (z m c e₁ e₂ Δ λ : ℂ)
+theorem dyadic_pole_elimination (z m c e₁ e₂ Δ lam : ℂ)
     (h₁ : 1 = z * m - c + e₁)
-    (h₂ : 1 - Δ = z * m - λ * c + e₂) :
-    (λ - 1) * (z * m) = λ - 1 + Δ - λ * e₁ + e₂ := by
-  linear_combination -λ * h₁ + h₂
+    (h₂ : 1 - Δ = z * m - lam * c + e₂) :
+    (lam - 1) * (z * m) = lam - 1 + Δ - lam * e₁ + e₂ := by
+  linear_combination -lam * h₁ + h₂
 
-theorem dyadic_zero_obstruction (z m c e₁ e₂ Δ λ : ℂ) (E₁ E₂ : ℝ)
+theorem dyadic_zero_obstruction (z m c e₁ e₂ Δ lam : ℂ) (E₁ E₂ : ℝ)
     (h₁ : 1 = z * m - c + e₁)
-    (h₂ : 1 - Δ = z * m - λ * c + e₂)
+    (h₂ : 1 - Δ = z * m - lam * c + e₂)
     (he₁ : ‖e₁‖ ≤ E₁) (he₂ : ‖e₂‖ ≤ E₂)
-    (hz : z = 0) : ‖λ - 1 + Δ‖ ≤ ‖λ‖ * E₁ + E₂ := by
-  have h := dyadic_pole_elimination z m c e₁ e₂ Δ λ h₁ h₂
+    (hz : z = 0) : ‖lam - 1 + Δ‖ ≤ ‖lam‖ * E₁ + E₂ := by
+  have h := dyadic_pole_elimination z m c e₁ e₂ Δ lam h₁ h₂
   rw [hz, zero_mul, mul_zero] at h
-  have he : λ - 1 + Δ = λ * e₁ - e₂ := by linear_combination -h
+  have he : lam - 1 + Δ = lam * e₁ - e₂ := by linear_combination -h
   rw [he]
   calc
-    _ ≤ ‖λ * e₁‖ + ‖e₂‖ := norm_sub_le _ _
+    _ ≤ ‖lam * e₁‖ + ‖e₂‖ := norm_sub_le _ _
     _ ≤ _ := by
       rw [norm_mul]
-      exact add_le_add (mul_le_mul_of_nonneg_left he₁ (norm_nonneg λ)) he₂
+      exact add_le_add (mul_le_mul_of_nonneg_left he₁ (norm_nonneg lam)) he₂
 
-theorem dyadic_correlated_certificate (z m c e₁ e₂ Δ λ : ℂ)
+theorem dyadic_correlated_certificate (z m c e₁ e₂ Δ lam : ℂ)
     (h₁ : 1 = z * m - c + e₁)
-    (h₂ : 1 - Δ = z * m - λ * c + e₂)
-    (hc : ‖λ * e₁ - e₂‖ < ‖λ - 1 + Δ‖) : z ≠ 0 := by
+    (h₂ : 1 - Δ = z * m - lam * c + e₂)
+    (hc : ‖lam * e₁ - e₂‖ < ‖lam - 1 + Δ‖) : z ≠ 0 := by
   intro hz
-  have h := dyadic_pole_elimination z m c e₁ e₂ Δ λ h₁ h₂
+  have h := dyadic_pole_elimination z m c e₁ e₂ Δ lam h₁ h₂
   rw [hz, zero_mul, mul_zero] at h
-  have he : λ - 1 + Δ = λ * e₁ - e₂ := by linear_combination -h
+  have he : lam - 1 + Δ = lam * e₁ - e₂ := by linear_combination -h
   rw [he] at hc
   exact (lt_irrefl _ hc)
 
