@@ -45,3 +45,6 @@ See [historical audit](research/historical-audit-001.md) and [mechanical depende
 
 
 Current research checkpoint (2026-11-30): FV-012-07 FORMAL-VERIFIED, 252 accepted after independent artifact traversal; FV-012-08 abstract contraction submission pending. Study 012I Mertens-strength diagnostics motivate suspension of RP-014, candidate RP-015 theta-kernel structure. RH OPEN. See research/register.md and research/decision-log.md.
+
+
+Current checkpoint: FV-012-08 FORMAL-VERIFIED, 253 accepted. RP-014 suspended; Study 013A/RP-015 explores completed xi theta kernel, actual explicit log-curvature bound and countermodel to generic constant strong log concavity (paper). FV-013-01 finite variance core pending. RH OPEN.

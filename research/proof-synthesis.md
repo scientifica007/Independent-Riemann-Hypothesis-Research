@@ -64,3 +64,6 @@ PS-012: local pointwise bound equivalent to Mertens growth via two scale recursi
 
 
 PS-012 suspended D-036: overlap recovers H differences; full residual recurrence plus eta and Abel summation diagnoses Mertens strength. Preserve useful exact identities. PS-013 candidate: theta-kernel Fourier correlation plus theta-specific differential/arithmetic structure; positivity alone fails explicit Gaussian mixture test. No actual separation bound.
+
+
+PS-013 013A: classical theta modularity + Mellin differentiation + log-mixture curvature/variance + first-term dominance -> quantitative actual theta curvature on paper. General strong-log-concavity countermodel blocks shortcut. Need theta-specific signed Fourier correlation estimate; no nonvanishing result.

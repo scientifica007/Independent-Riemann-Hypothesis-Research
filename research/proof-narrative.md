@@ -157,3 +157,6 @@ Study 012H: test strength of local bound using two scale recursions; derive expl
 
 
 012I: test signed integrals by overlapping anchors, then exploit joint Delta/residual algebra before any triangle bound: real eta contraction recovers bounded weighted Moebius sums and Abel transfer. No independent full residual estimate; suspend RP-014 and probe theta-kernel-specific structure next. FV-012-08 isolates contractive induction core, no analytic formalization yet.
+
+
+Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel. Establish exact normalization and evenness, calculate slope variance against first term, exploit exponential-in-n^2 dominance to prove explicit curvature estimate. Test whether strength suffices: Gaussian mixture retains strong log-concavity but has nonreal zeros. Next investigate signed bilinear Fourier correlation specific to theta; no independent RH bridge yet.

@@ -332,3 +332,6 @@ FV-012-07 pending: moebius_segment_difference → mertens_real_succ → mertens_
 
 
 FV-012-07 accepted after exact gates. FV-012-08 pending: contractive_halving_bound uses strong natural induction and monotone scalar multiplication; paper-only actual dyadic residual recurrence + eta contraction + Abel transfer. No analytic theorem added.
+
+
+FV-012-08 accepted after independent gates. FV-013-01 pending: weighted_variance_center_shift -> weighted_variance_le_center. Finite real algebra; theta series specialization, curvature proof and Fourier countermodel paper-only, no actual xi theorem in Lean yet.

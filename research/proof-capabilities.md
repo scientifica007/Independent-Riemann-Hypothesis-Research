@@ -52,3 +52,6 @@ PC-022 FORMAL-VERIFIED FV-011-28 (209 roots); PC-023 candidate FV-011-29: consta
 
 
 PC-024 candidate FV-012-08: contractive dyadic halving induction with bounded forcing and invariant budget; actual eta contraction and Abel transfer paper-only. Diagnostic, not independent RH mechanism.
+
+
+PC-024 FORMAL-VERIFIED FV-012-08 (253 roots). PC-025 candidate FV-013-01: normalized finite weighted variance centering identity and arbitrary-center upper bound; used on paper for actual theta mixture curvature estimate and Gaussian countermodel. No spectral positivity theorem.

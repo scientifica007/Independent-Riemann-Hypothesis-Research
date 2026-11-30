@@ -48,3 +48,6 @@ MT-002/004: Study 012H proves universal first-window power control as strong as 
 
 
 MT-002/004 OPEN; RP-014 suspended following 012I strength diagnostics. Need independent large-height adaptive complex estimate to reopen. RP-015: theta-specific control of complex Fourier cancellation not supplied by positivity/evenness/decay alone; investigate structural correlation.
+
+
+RP-015 013A: quantitative theta log curvature obtained on paper. MT-001/004 OPEN: convert specific theta structure to strict signed Fourier correlation bound at all sufficiently large real frequencies and positive imaginary strip, not mere spatial positivity or constant strong log concavity. Finite variance core pending.

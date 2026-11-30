@@ -82,3 +82,6 @@ RP-014b1 suspended, not disproved: 012H shows uniform local anchored O(M^θ) iff
 
 
 012I: uniform signed weighted prefixes on first windows recover pointwise differences by overlap; full-tail boundedness at each real sigma>1/2 recovers Mertens through contraction. Strength diagnosis, not impossibility. Suspend RP-014 active search, retain identities. Positive even Gaussian-decaying Fourier kernel alone insufficient (explicit mixture in 012I); RP-015 must use theta-specific structure.
+
+
+013A: positive even strongly log-concave strictly decreasing Gaussian-decaying kernels can have prescribed nonreal Fourier zeros with real part arbitrarily large. Obstructs generic constant strong-log-concavity criterion, not the special theta superexponential curvature profile or its specific arithmetic structure. Signed cosine correlation not automatically nonnegative just because its spatial kernel is nonnegative.

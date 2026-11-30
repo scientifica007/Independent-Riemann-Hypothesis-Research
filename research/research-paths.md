@@ -122,3 +122,6 @@ RP-014b: FV-012-06 local finite identity accepted. RP-014b1 universal first-wind
 
 
 RP-014b2 and RP-014 SUSPENDED (D-036): signed prefix bounds and universal real full-tail boundedness targets are Mertens/RH strength (012I paper). No impossibility asserted for adaptive complex high-height estimate. Reopen only with independent quantitative mechanism. RP-015 EXPLORING candidate: completed xi theta-kernel correlation, positivity-only countermodel; actual theta-specific estimate OPEN.
+
+
+RP-015 EXPLORING (013A): actual theta kernel log curvature <= -2 pi exp(2|u|) PAPER-PROVED by first-term slope-variance control. Constant strong log-concavity-only route OBSTRUCTED by Gaussian shift mixture (paper); special theta curvature/correlation route OPEN. FV-013-01 finite variance core pending. No revival of RP-014. RH OPEN.

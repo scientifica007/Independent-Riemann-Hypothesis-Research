@@ -107,3 +107,6 @@ I-034 PAPER-PROVED: local anchored parity power bound on all M≤x≤1.5M iff Me
 
 I-035 PAPER-PROVED: overlapping anchored Mellin prefixes cancel H(x) and recover H(M)-H(N) with denominator bounded below independently of Im(s). Uniform prefix power bound equivalent to Mertens exponent.
 I-036 PAPER-PROVED: exact dyadic residual recurrence at real sigma is contractive (a=1-eta(sigma) in (0,1)); bounded residual implies A(n)=O(n^sigma). Family sigma>1/2 has RH strength. Scope excludes high-height-only adaptive certificates.
+
+
+I-037 PAPER-PROVED: actual theta Phi normalization via Mellin differentiation and modularity; mixture log curvature = weighted curvature + slope variance. First-term reference bound gives (log Phi)''<=-2 pi exp(2|u|). General constant strong log concavity insufficient by shifted Gaussian mixture; prescribed zeros x+iy for x>pi sqrt(2), y>0. Scope explicitly excludes special profile. 013A.
