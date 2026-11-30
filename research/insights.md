@@ -99,3 +99,5 @@ I-030 PAPER-PROVED: hyperbolic cutoff preserves all divisor pairs for n≤X when
 I-031 PAPER-PROVED: correlated real-cutoff residual is 2^(-s) times endpoint-plus-Mellin integral of P_M(x)=Σ μ(d)(floor(2x/d)−2floor(x/d)). Mean A(M)/2 over common period, exactly annihilated by the functional; centered Q_M is the true target. Uniform uncentered bound implies Mertens bound; centered sup estimate candidate only. Study 012E.
 
 I-032 PAPER-PROVED: centering still controls Mertens at common multiples. Stronger CRT isolates all primes M/2<p≤M, gives parity values 0 and −k beyond any R, so any centered uniform sup ≥k/2∼M/(4log M). Impossible o(M^σ) for σ<1. Local weighted residual not refuted. Study 012F.
+
+I-033 PAPER-PROVED: P_M(x)=−1−A(2x)+A(x) on [M,3M/2]. Anchored difference is paired Mertens increments; integral functional annihilates constants. Local/far split makes need for quantitative longer-range cancellation explicit. Study 012G.

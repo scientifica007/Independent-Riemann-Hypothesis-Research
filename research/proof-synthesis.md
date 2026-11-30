@@ -57,3 +57,5 @@ PS-012 candidate: accepted finite Möbius divisor cancellation + hyperbolic cuto
 PS-012 update: finite hyperbolic core accepted. FV-012-04 actual analytic algebra pending; paper bridge to centered arithmetic parity kernel with Mellin functional killing constants. This identifies independent object but provides no global lower bound.
 
 PS-012 update: FV-012-04 actual algebra accepted. Global uniform centered sup interface fails by paper CRT obstruction and PNT. Need localized weighted information; do not use global sup as sufficient research target. FV-012-05 pending formal finite core.
+
+PS-012 update: CRT obstruction accepted. Local arithmetic identity plus anchored Mellin functional replaces global pointwise bound; required independent control of weighted primitives still absent. FV-012-06 pending.

@@ -115,3 +115,5 @@ Exact failed commit cc560f83d7c63fd3782568dd0856f6f5423cba3c; strict run 4636348
 RP-014 EXPLORING: FV-012-03 accepted (227); FV-012-04 actual dyadic analytic linkage pending. Paper centered parity kernel formula; uncentered uniform bound implies Mertens bound, but functional annihilates constants. Zero mean alone does not estimate short intervals. Next discriminate centered correlation and Δ; no RH result.
 
 RP-014 EXPLORING: FV-012-04 accepted (233); RP-014a global uniform centered parity bound PAPER-OBSTRUCTED by upper-half prime isolation (FV-012-05 pending exact finite gate, PNT corollary paper-only); RP-014b local/weighted correlation OPEN. Do not mistake global sup impossibility for obstruction to weighted integral or RH.
+
+RP-014a finite CRT obstruction FORMAL-VERIFIED FV-012-05; global little-o impossible via classical PNT paper corollary. RP-014b local weighted route EXPLORING: local parity identity in first window submitted FV-012-06, anchored primitive/tail bound paper-only. Far term large at U=1.5M; longer-range independent control missing.

@@ -325,3 +325,5 @@ FV-012-01 pending: cut_coefficient_low + finite_product grouping technique → h
 FV-012-04 pending: real_cutoff_pole_factor → hyperbolic_analytic_decomposition; dilation_euler_correction → hyperbolic_pole_dyadic; these + accepted dyadic boundary and elimination → hyperbolic_actual_dyadic_identity / hyperbolic_actual_correlated_certificate. parity_row_period_sum independent. Integral linkage paper-only.
 
 FV-012-05 pending: Nat.chineseRemainder + coprime product + prime divisor isolation + moebius_apply_prime → parity_prime_spread using parity_row_zero_of_dvd and parity_row_one_of_dvd_succ; spread → centered_parity_uniform_obstruction. PNT asymptotic only paper, not part of Lean gate.
+
+FV-012-06 pending: hyperbolic_full_rows → floor_rows_full → floor_rows_truncated → floor_rows_first_window and floor_rows_double_window; moebius_segment_difference + parity_row_floor_difference → parity_floor_rows_identity → local_parity_mertens_identity with both window lemmas. Integral split paper-only.

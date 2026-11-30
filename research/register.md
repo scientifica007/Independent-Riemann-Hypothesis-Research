@@ -491,3 +491,10 @@ Exact commit 826e0009c259d6d096986fad2f4433994ddbcc22; strict run 46366549368 jo
 
 ## FV-012-05 submission
 parity_row_zero_of_dvd, parity_row_one_of_dvd_succ, large_parity_prime_coprime, parity_prime_spread, centered_parity_uniform_obstruction. PAPER-PROVED, 238-name gate pending, 233 accepted. Exact finite prime isolation lower bound; PNT asymptotic paper-only. Study 012F. RH OPEN.
+
+
+## FV-012-05 — FORMAL-VERIFIED (2026-11-30)
+Exact commit 25323d82cfb266e8250c06bbc4c640ecb379d7a5; strict run 46369016924 job 141681285658 PASS, independently parsed 476 reports for 238 exact names twice each, zero missing/extra/wrong multiplicity/disallowed axioms. Dependency run 46369017068 extract 141681285878 validate 141683813900 PASS: 238 audited roots, 459 project roots, 53,499 audited reachable kernel declarations, 2,004,712 edge occurrences, zero unresolved audited closure, only Classical.choice, Quot.sound, propext. Five outside-closure references unchanged. Graph 15354261250 (11,553,404 bytes, SHA256 2002df29d79813798899804c2606ff09cac09c740dcdc396203eaabbdb4648c8), validation 15353034507 (9,581 bytes, SHA256 925cd74b4cad3b97bb1c6b1f8b38c9003a22ae8dfa6cdea29078983530d71622) downloaded and hashed in container; independent JSONL adjacency traversal reproduced all counts, empty missing set, three allowed axioms, five outside references. Owner archive FV-012-04 https://drive.google.com/drive/folders/1zXUYF4zeOmsewRNw0r7qhaApdwRbTW2v listing matched both original names/sizes; Drive-copy hashes not checked. Local Lean rebuild deferred. Finite CRT obstruction accepted; PNT asymptotic paper-only. 238 accepted; RH OPEN.
+
+## FV-012-06 submission
+floor_rows_full, floor_rows_truncated, moebius_segment_difference, floor_rows_first_window, floor_rows_double_window, parity_row_floor_difference, parity_floor_rows_identity, local_parity_mertens_identity. PAPER-PROVED; 246-name gate pending, 238 accepted. Study 012G; local identity at natural integer samples, analytic anchored functional paper-only. RH OPEN.
