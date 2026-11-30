@@ -43,3 +43,5 @@ MT-002/004: Study 012E identifies centered parity sum Q_M, endpoint plus weighte
 MT-002/004: global centered uniform B=o(M^σ) impossible on full tail by Study 012F paper result; seek local/weighted kernel cancellation independently, not global supremum. No change to RH target.
 
 MT-002/004: Study 012G anchored primitive J_M and weighted split; first-window exact paired Mertens increments, but far term needs U larger than fixed multiple of M or independent tail cancellation. No bound beyond first window yet.
+
+MT-002/004: Study 012H proves universal first-window power control as strong as same-exponent Mertens growth. Do not assume it as weak input. Weighted signed primitive/control of Δ remains missing. Next discriminating test before further escalation.

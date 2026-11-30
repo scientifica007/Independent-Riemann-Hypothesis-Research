@@ -101,3 +101,5 @@ I-031 PAPER-PROVED: correlated real-cutoff residual is 2^(-s) times endpoint-plu
 I-032 PAPER-PROVED: centering still controls Mertens at common multiples. Stronger CRT isolates all primes M/2<p≤M, gives parity values 0 and −k beyond any R, so any centered uniform sup ≥k/2∼M/(4log M). Impossible o(M^σ) for σ<1. Local weighted residual not refuted. Study 012F.
 
 I-033 PAPER-PROVED: P_M(x)=−1−A(2x)+A(x) on [M,3M/2]. Anchored difference is paired Mertens increments; integral functional annihilates constants. Local/far split makes need for quantitative longer-range cancellation explicit. Study 012G.
+
+I-034 PAPER-PROVED: local anchored parity power bound on all M≤x≤1.5M iff Mertens growth of same positive exponent. First chain m=ceil(2n/3) bounds dyadic increments, second chain floor(n/2) bounds A. No impossibility or unconditional RH result. Study 012H.

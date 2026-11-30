@@ -59,3 +59,5 @@ PS-012 update: finite hyperbolic core accepted. FV-012-04 actual analytic algebr
 PS-012 update: FV-012-04 actual algebra accepted. Global uniform centered sup interface fails by paper CRT obstruction and PNT. Need localized weighted information; do not use global sup as sufficient research target. FV-012-05 pending formal finite core.
 
 PS-012 update: CRT obstruction accepted. Local arithmetic identity plus anchored Mellin functional replaces global pointwise bound; required independent control of weighted primitives still absent. FV-012-06 pending.
+
+PS-012: local pointwise bound equivalent to Mertens growth via two scale recursions (paper), formal discrete transfer pending FV-012-07. Need independently justified weighted signed bound or retire route; no weaker sufficient assumption yet.

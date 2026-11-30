@@ -117,3 +117,5 @@ RP-014 EXPLORING: FV-012-03 accepted (227); FV-012-04 actual dyadic analytic lin
 RP-014 EXPLORING: FV-012-04 accepted (233); RP-014a global uniform centered parity bound PAPER-OBSTRUCTED by upper-half prime isolation (FV-012-05 pending exact finite gate, PNT corollary paper-only); RP-014b local/weighted correlation OPEN. Do not mistake global sup impossibility for obstruction to weighted integral or RH.
 
 RP-014a finite CRT obstruction FORMAL-VERIFIED FV-012-05; global little-o impossible via classical PNT paper corollary. RP-014b local weighted route EXPLORING: local parity identity in first window submitted FV-012-06, anchored primitive/tail bound paper-only. Far term large at U=1.5M; longer-range independent control missing.
+
+RP-014b: FV-012-06 local finite identity accepted. RP-014b1 universal first-window pointwise power bound PAPER-EQUIVALENT to classical Mertens bound (012H), not a weaker intermediate target; suspended absent independent breakthrough. RP-014b2 signed weighted/primitive route OPEN for discriminating test. FV-012-07 pending, RH OPEN.

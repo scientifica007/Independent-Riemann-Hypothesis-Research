@@ -152,3 +152,5 @@ FV-012-04: accepted hyperbolic identities + real positive quotient power identit
 Study 012F: test proposed uniform centered bound rather than blindly pursuing it. Two congruences (multiples of nonlarge moduli and −1 modulo large prime product) give exact spread, leading to unconditional obstruction via PNT. Preserve arithmetic core, shift to weighted/local kernel control.
 
 Study 012G: after global obstruction acceptance, derive exact local floor-row decomposition, Mertens increment identity, anchor at M and integrate primitive on finite interval. Tail bound explains why first-window control alone is insufficient. Exact discrete tests; formal finite core pending.
+
+Study 012H: test strength of local bound using two scale recursions; derive explicit geometric-budget constants and converse triangle bound. This turns candidate into an equivalent Mertens-growth formulation, not an independent estimate. Formal recursive core pending; analytic corollary paper-only.

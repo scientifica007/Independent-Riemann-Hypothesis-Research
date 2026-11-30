@@ -498,3 +498,10 @@ Exact commit 25323d82cfb266e8250c06bbc4c640ecb379d7a5; strict run 46369016924 jo
 
 ## FV-012-06 submission
 floor_rows_full, floor_rows_truncated, moebius_segment_difference, floor_rows_first_window, floor_rows_double_window, parity_row_floor_difference, parity_floor_rows_identity, local_parity_mertens_identity. PAPER-PROVED; 246-name gate pending, 238 accepted. Study 012G; local identity at natural integer samples, analytic anchored functional paper-only. RH OPEN.
+
+
+## FV-012-06 — FORMAL-VERIFIED (2026-11-30)
+Exact commit b71fa2050d9c4340bd4239733067353136d35f96; strict run 46371146240 job 141688002002 PASS, raw logs independently parsed 492 reports for 246 exact names twice each, no missing, extra, wrong multiplicity or disallowed axioms. Dependency run 46371146247 extract 141688002158 validate 141690470509 PASS; 246 audited roots, 495 project roots, 53,535 audited reachable kernel declarations, 2,007,790 global edge occurrences, zero unresolved in closure, exactly Classical.choice, Quot.sound, propext; five existing outside-closure references unchanged. Graph 15355130827 (11,571,811 bytes, SHA256 61d39cc5ca8adf685c678d2ef66f2fc6339f02360f66575b9d2a3b27c3c98f18) and validation 15353914881 (9,999 bytes, SHA256 00a6ad388c7e30628e93b7999d6a54ec60c4600f7f3825d5a2297f804ac44f9b) downloaded and locally rehashed; independently executed Python JSONL graph adjacency traversal reproduced all counts, empty missing set, exact three axioms and five outside references. Owner archive FV-012-05 https://drive.google.com/drive/folders/1HnJMjWeT2Gl_kwvaTT_XktFNQXo2WNO6 verified listing names and sizes, Drive-copy hashes not checked. Local Lean rebuild deferred. Eight finite statements accepted; 246 total. Integral linkage and weighted bound paper-only; RH OPEN.
+
+## FV-012-07 submission
+mertens_real_succ, local_parity_increment, mertens_halving_residual, mertens_halving_bound, dyadic_from_local_budget, mertens_from_dyadic_budget. PAPER-PROVED; 252-name gate pending; 246 accepted. Study 012H; abstract recursive transfer in Lean, actual power specialization and RH implication on paper. RH OPEN.
