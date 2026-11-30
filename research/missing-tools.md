@@ -51,3 +51,6 @@ MT-002/004 OPEN; RP-014 suspended following 012I strength diagnostics. Need inde
 
 
 RP-015 013A: quantitative theta log curvature obtained on paper. MT-001/004 OPEN: convert specific theta structure to strict signed Fourier correlation bound at all sufficiently large real frequencies and positive imaginary strip, not mere spatial positivity or constant strong log concavity. Finite variance core pending.
+
+
+RP-015 013B: geometric curvature profile and smooth closeness insufficient for universal strict spectral gap. MT-001/004 remain OPEN. Need additional theta-specific arithmetic/modular or frequency-sensitive analytic mechanism, not just stronger spatial curvature bounds. No such mechanism established.

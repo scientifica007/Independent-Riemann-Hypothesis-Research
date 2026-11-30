@@ -67,3 +67,6 @@ PS-012 suspended D-036: overlap recovers H differences; full residual recurrence
 
 
 PS-013 013A: classical theta modularity + Mellin differentiation + log-mixture curvature/variance + first-term dominance -> quantitative actual theta curvature on paper. General strong-log-concavity countermodel blocks shortcut. Need theta-specific signed Fourier correlation estimate; no nonvanishing result.
+
+
+PS-013 updated 013B: curvature slack + rapid Fourier decay + two independent frequency-shifted channels + determinant cancellation + log-curvature stability -> scoped countermodel preserving actual advertised profile. Geometry-only criterion obstructed; retain exact theta arithmetic/modular structure for new tests. No nonvanishing proof.

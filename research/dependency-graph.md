@@ -335,3 +335,6 @@ FV-012-07 accepted after exact gates. FV-012-08 pending: contractive_halving_bou
 
 
 FV-012-08 accepted after independent gates. FV-013-01 pending: weighted_variance_center_shift -> weighted_variance_le_center. Finite real algebra; theta series specialization, curvature proof and Fourier countermodel paper-only, no actual xi theorem in Lean yet.
+
+
+FV-013-01 accepted. FV-013-02 pending: real_two_channel_cancellation explicit real 2x2 cancellation; paper-only chain from 013A margin + repeated Fourier integration by parts + determinant limit + log-derivative stability to countermodel. No actual xi theorem formalized.

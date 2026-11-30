@@ -48,3 +48,6 @@ Current research checkpoint (2026-11-30): FV-012-07 FORMAL-VERIFIED, 252 accepte
 
 
 Current checkpoint: FV-012-08 FORMAL-VERIFIED, 253 accepted. RP-014 suspended; Study 013A/RP-015 explores completed xi theta kernel, actual explicit log-curvature bound and countermodel to generic constant strong log concavity (paper). FV-013-01 finite variance core pending. RH OPEN.
+
+
+Current checkpoint (2026-11-30): FV-013-01 FORMAL-VERIFIED, 255 accepted. Study 013B paper countermodel preserves exact theta curvature profile under tiny frequency-dependent perturbations; geometry-only subroute obstructed, RP-015 exact theta structure exploratory. FV-013-02 finite determinant cancellation pending. RH OPEN.

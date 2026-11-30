@@ -32,4 +32,16 @@ theorem weighted_variance_le_center {ι : Type*} (S : Finset ι)
 #print axioms weighted_variance_center_shift
 #print axioms weighted_variance_le_center
 
+theorem real_two_channel_cancellation (a b c d r t : ℝ)
+    (hd : a * d - b * c ≠ 0) :
+    r + a * ((b * t - d * r) / (a * d - b * c)) +
+        b * ((c * r - a * t) / (a * d - b * c)) = 0 ∧
+      t + c * ((b * t - d * r) / (a * d - b * c)) +
+        d * ((c * r - a * t) / (a * d - b * c)) = 0 := by
+  constructor
+  · field_simp [hd] <;> ring
+  · field_simp [hd] <;> ring
+
+#print axioms real_two_channel_cancellation
+
 end IRHR

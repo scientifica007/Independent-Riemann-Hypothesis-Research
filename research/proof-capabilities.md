@@ -55,3 +55,6 @@ PC-024 candidate FV-012-08: contractive dyadic halving induction with bounded fo
 
 
 PC-024 FORMAL-VERIFIED FV-012-08 (253 roots). PC-025 candidate FV-013-01: normalized finite weighted variance centering identity and arbitrary-center upper bound; used on paper for actual theta mixture curvature estimate and Gaussian countermodel. No spectral positivity theorem.
+
+
+PC-025 FORMAL-VERIFIED FV-013-01 (255 roots). PC-026 candidate FV-013-02: exact real two-channel cancellation with nonzero determinant; used to design perturbation countermodels; analytic specialization paper-only.

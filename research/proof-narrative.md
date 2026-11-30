@@ -160,3 +160,6 @@ Study 012H: test strength of local bound using two scale recursions; derive expl
 
 
 Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel. Establish exact normalization and evenness, calculate slope variance against first term, exploit exponential-in-n^2 dominance to prove explicit curvature estimate. Test whether strength suffices: Gaussian mixture retains strong log-concavity but has nonreal zeros. Next investigate signed bilinear Fourier correlation specific to theta; no independent RH bridge yet.
+
+
+013B: test stronger curvature profile, not just constant log-concavity. Reuse quantitative slack, shift Fourier frequencies to zero via cos(xu) and odd p(u)sin(xu), obtain independent real/imag channels from positivity and signed odd integral, solve determinant system; smallness in derivative norms preserves exact profile. Scoped countermodel to geometry-only proof, not RH. Next retain exact arithmetic/modular information in theta correlation rather than smoothing it away.

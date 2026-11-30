@@ -125,3 +125,6 @@ RP-014b2 and RP-014 SUSPENDED (D-036): signed prefix bounds and universal real f
 
 
 RP-015 EXPLORING (013A): actual theta kernel log curvature <= -2 pi exp(2|u|) PAPER-PROVED by first-term slope-variance control. Constant strong log-concavity-only route OBSTRUCTED by Gaussian shift mixture (paper); special theta curvature/correlation route OPEN. FV-013-01 finite variance core pending. No revival of RP-014. RH OPEN.
+
+
+RP-015a OBSTRUCTED (PAPER, 013B): curvature-only class, including exact 013A superexponential curvature profile and fixed finite relative smooth closeness, admits nonreal Fourier zeros. RP-015b EXPLORING: exact arithmetic theta expansion and modular correlation, no independent bound yet. RP-015 retained; 013A accepted finite variance core, 013B finite cancellation core pending. RH OPEN.

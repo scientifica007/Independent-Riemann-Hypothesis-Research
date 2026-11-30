@@ -110,3 +110,6 @@ I-036 PAPER-PROVED: exact dyadic residual recurrence at real sigma is contractiv
 
 
 I-037 PAPER-PROVED: actual theta Phi normalization via Mellin differentiation and modularity; mixture log curvature = weighted curvature + slope variance. First-term reference bound gives (log Phi)''<=-2 pi exp(2|u|). General constant strong log concavity insufficient by shifted Gaussian mixture; prescribed zeros x+iy for x>pi sqrt(2), y>0. Scope explicitly excludes special profile. 013A.
+
+
+I-038 PAPER-PROVED: 013A variance budget <7q/4 gives curvature slack pi exp(2|u|)/4 beyond advertised profile. Two bounded even oscillatory perturbation channels with asymptotically independent complex Fourier values cancel any fixed-height high-frequency value exactly with superalgebraically small coefficients. Retains positivity, evenness, curvature profile and relative smooth closeness to actual Phi, but changes theta arithmetic. Geometry-only class not sufficient; 013B.
