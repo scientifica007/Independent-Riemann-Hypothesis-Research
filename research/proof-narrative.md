@@ -163,3 +163,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 013B: test stronger curvature profile, not just constant log-concavity. Reuse quantitative slack, shift Fourier frequencies to zero via cos(xu) and odd p(u)sin(xu), obtain independent real/imag channels from positivity and signed odd integral, solve determinant system; smallness in derivative norms preserves exact profile. Scoped countermodel to geometry-only proof, not RH. Next retain exact arithmetic/modular information in theta correlation rather than smoothing it away.
+
+
+013C: retained actual theta arithmetic, tested fixed truncation rather than generic geometry. Modularity gives Phi'(0)=0; omitted slopes negative -> f_N'(0)>0 -> reflection cusp -> repeated half-line integrations by parts -> negative high-frequency gap. Shows why modular cancellation must precede truncation or grouping. Not a result about actual Xi gap. Next preserve cancellation explicitly.

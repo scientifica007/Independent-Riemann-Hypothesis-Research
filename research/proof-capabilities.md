@@ -58,3 +58,6 @@ PC-024 FORMAL-VERIFIED FV-012-08 (253 roots). PC-025 candidate FV-013-01: normal
 
 
 PC-025 FORMAL-VERIFIED FV-013-01 (255 roots). PC-026 candidate FV-013-02: exact real two-channel cancellation with nonzero determinant; used to design perturbation countermodels; analytic specialization paper-only.
+
+
+PC-026 FORMAL-VERIFIED FV-013-03 (256 roots). PC-027 candidate FV-013-04: explicit rational tail slope negativity and leading inverse-square spectral gap comparison. Analytic truncation obstruction remains paper-only.

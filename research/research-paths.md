@@ -128,3 +128,6 @@ RP-015 EXPLORING (013A): actual theta kernel log curvature <= -2 pi exp(2|u|) PA
 
 
 RP-015a OBSTRUCTED (PAPER, 013B): curvature-only class, including exact 013A superexponential curvature profile and fixed finite relative smooth closeness, admits nonreal Fourier zeros. RP-015b EXPLORING: exact arithmetic theta expansion and modular correlation, no independent bound yet. RP-015 retained; 013A accepted finite variance core, 013B finite cancellation core pending. RH OPEN.
+
+
+RP-015b1 OBSTRUCTED (013C paper) for fixed reflected finite theta cutoffs and a positive high-frequency spectral gap: modular odd-derivative cancellation lost, leading gap -8 d_N^2 y^2 x^-6. RP-015b EXPLORING for modularity-preserving analytic structure; adaptive truncation and exact regrouping not excluded. FV-013-03 accepted, FV-013-04 pending. RH OPEN.

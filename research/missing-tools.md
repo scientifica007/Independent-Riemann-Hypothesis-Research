@@ -54,3 +54,6 @@ RP-015 013A: quantitative theta log curvature obtained on paper. MT-001/004 OPEN
 
 
 RP-015 013B: geometric curvature profile and smooth closeness insufficient for universal strict spectral gap. MT-001/004 remain OPEN. Need additional theta-specific arithmetic/modular or frequency-sensitive analytic mechanism, not just stronger spatial curvature bounds. No such mechanism established.
+
+
+RP-015b 013C: fixed reflected theta truncation has forced algebraic spectral tail and wrong eventual gap sign; need modularity-preserving representation or adaptive analytic control of signed spectral correlations. MT-001/004 still OPEN.

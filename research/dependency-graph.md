@@ -338,3 +338,6 @@ FV-012-08 accepted after independent gates. FV-013-01 pending: weighted_variance
 
 
 FV-013-01 accepted. FV-013-02 pending: real_two_channel_cancellation explicit real 2x2 cancellation; paper-only chain from 013A margin + repeated Fourier integration by parts + determinant limit + log-derivative stability to countermodel. No actual xi theorem formalized.
+
+
+FV-013-03 accepted. FV-013-04 pending: theta_tail_log_slope_lt_neg and inverse_square_gap_strict. 013C paper chain modular derivative cancellation + negative omitted slopes -> cusp -> Fourier boundary asymptotics -> gap sign reversal. No analytic asymptotic formalized.

@@ -46,4 +46,24 @@ theorem real_two_channel_cancellation (a b c d r t : ℝ)
 
 #print axioms real_two_channel_cancellation
 
+theorem theta_tail_log_slope_lt_neg (t : ℝ) (ht : 12 ≤ t) :
+    (5 : ℝ) / 2 + 4 * t / (2 * t - 3) - 2 * t < -t := by
+  have hd : 0 < 2 * t - 3 := by linarith
+  have hf : 4 * t / (2 * t - 3) < 4 := by
+    apply (div_lt_iff₀ hd).2
+    linarith
+  linarith
+
+theorem inverse_square_gap_strict (x y c : ℝ)
+    (hx : x ≠ 0) (hy : y ≠ 0) (hc : c ≠ 0) :
+    c^2 / (x^2 + y^2)^2 < c^2 / (x^2)^2 := by
+  have hx2 : 0 < x^2 := sq_pos_of_ne_zero hx
+  have hy2 : 0 < y^2 := sq_pos_of_ne_zero hy
+  have hs : (x^2)^2 < (x^2 + y^2)^2 := by
+    nlinarith only [mul_pos hx2 hy2, sq_nonneg (y^2)]
+  exact div_lt_div_of_pos_left (sq_pos_of_ne_zero hc) (by positivity) hs
+
+#print axioms theta_tail_log_slope_lt_neg
+#print axioms inverse_square_gap_strict
+
 end IRHR

@@ -70,3 +70,6 @@ PS-013 013A: classical theta modularity + Mellin differentiation + log-mixture c
 
 
 PS-013 updated 013B: curvature slack + rapid Fourier decay + two independent frequency-shifted channels + determinant cancellation + log-curvature stability -> scoped countermodel preserving actual advertised profile. Geometry-only criterion obstructed; retain exact theta arithmetic/modular structure for new tests. No nonvanishing proof.
+
+
+PS-013 013C: exact modular identity + arithmetic tail slope sign + integration by parts -> obstruction to fixed reflected theta truncation. Preserve modularity before taking high-frequency limit. No actual Xi nonvanishing mechanism.

@@ -51,3 +51,6 @@ Current checkpoint: FV-012-08 FORMAL-VERIFIED, 253 accepted. RP-014 suspended; S
 
 
 Current checkpoint (2026-11-30): FV-013-01 FORMAL-VERIFIED, 255 accepted. Study 013B paper countermodel preserves exact theta curvature profile under tiny frequency-dependent perturbations; geometry-only subroute obstructed, RP-015 exact theta structure exploratory. FV-013-02 finite determinant cancellation pending. RH OPEN.
+
+
+Current checkpoint (2026-12-01): FV-013-03 FORMAL-VERIFIED, 256 accepted. 013C fixed reflected theta cutoff loses modular derivative cancellation and has eventually negative spectral gap (paper); RP-015b remains exploratory for exact modular arithmetic. FV-013-04 two finite algebra statements pending. RH OPEN.

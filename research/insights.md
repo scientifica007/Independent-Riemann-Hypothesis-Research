@@ -113,3 +113,6 @@ I-037 PAPER-PROVED: actual theta Phi normalization via Mellin differentiation an
 
 
 I-038 PAPER-PROVED: 013A variance budget <7q/4 gives curvature slack pi exp(2|u|)/4 beyond advertised profile. Two bounded even oscillatory perturbation channels with asymptotically independent complex Fourier values cancel any fixed-height high-frequency value exactly with superalgebraically small coefficients. Retains positivity, evenness, curvature profile and relative smooth closeness to actual Phi, but changes theta arithmetic. Geometry-only class not sufficient; 013B.
+
+
+I-040 PAPER-PROVED: exact theta modularity cancels first derivative at 0; all omitted n>=2 summands have negative slope there. Every fixed reflected cutoff has d_N>0, creating an algebraic Fourier tail and asymptotically wrong signed gap even though locally uniform convergence holds as N->infty. Quantifier order matters. 013C.

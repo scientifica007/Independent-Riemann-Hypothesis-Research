@@ -91,3 +91,6 @@ RP-014b1 suspended, not disproved: 012H shows uniform local anchored O(M^θ) iff
 
 
 FV-013-02: technical CI failure only, unnecessarySeqFocus on two field_simp/ring sequences; not a counterexample to 013B. FV-013-03 replaces the two sequences with consecutive tactics, preserving all mathematical statements and strict checks. See register and D-039.
+
+
+013C: fixed finite reflected half-line theta truncation has right derivative d_N>0, left derivative -d_N, unlike actual even smooth Phi. Its Fourier tail is -2d_N/z^2+O(x^-4) and its squared-norm gap eventually negative for fixed y!=0. Cannot use fixed-N high-frequency limit to certify positive actual gap. No claim against adaptive cutoffs, other smooth/modular truncations or actual Xi.

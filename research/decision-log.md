@@ -206,3 +206,6 @@ D-038 (2026-11-30): accept FV-013-01 after strict exact gates and independent ar
 
 
 D-039 (2026-11-30): FV-013-02 failed strictly on unnecessarySeqFocus at ThetaVariance.lean lines 42 and 43; dependency extraction failed at build and validation skipped. FV-013-03 style-only sequential tactic repair, no changes to theorem, assumptions, gate or linter. Record verified archive listing for FV-013-01: https://drive.google.com/drive/folders/1SDKx5IeHYpy1Krm-KbjBetvG_XnJ9bMv. 255 accepted; no new dependent work before gate. RH OPEN.
+
+
+D-040 (2026-12-01): accept FV-013-03 after both gates and independent artifact rehash/traversal; 256 accepted. 013C PAPER-PROVED: every fixed finite reflected half-line theta truncation loses modular derivative cancellation, producing a cusp and an algebraic Fourier tail. For fixed nonzero y its spectral squared-norm gap is eventually negative at large x. Obstruct RP-015b1 fixed reflected truncation for strict high-frequency spectral gap. Does not address actual Xi gap, adaptive N, smooth modular cutoffs or zeros. RP-015b remains exploratory; prioritize exact modular cancellation. FV-013-04 finite slope and leading-gap algebra submitted, analytic specialization paper-only. RH OPEN.
