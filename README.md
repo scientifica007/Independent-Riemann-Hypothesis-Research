@@ -60,3 +60,6 @@ Current checkpoint (2026-12-01): FV-013-04 FORMAL-VERIFIED, 258 accepted. 013D s
 
 
 Current checkpoint (2026-12-01): FV-013-06 FORMAL-VERIFIED, 260 accepted. 013E paper actual eta pair mass grows as t^(1-sigma), signed mean-square bounded; uniform all-pair direction/absolute mass criterion obstructed. RP-015b2 cancellation-aware exploration; FV-013-07 two finite phase statements pending. RH OPEN.
+
+
+Current checkpoint (2026-12-01): FV-013-07 FORMAL-VERIFIED, 262 accepted. 013F paper adaptive consecutive block mass bound and density-one obstruction to subcritical uniform cone/ratio certificates. FV-013-08 finite weighted projection lemma pending. RH OPEN.

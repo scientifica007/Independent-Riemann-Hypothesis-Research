@@ -79,3 +79,6 @@ PS-013 013D: arithmetic dilation cancellation + weighted derivative convergence 
 
 
 PS-013 013E: phase geometry of actual adjacent eta pairs gives growing absolute mass; bounded primitive of alternating tail phases plus finite time mean square gives bounded signed mean square. Positive-density ratio obstruction shows a uniform all-pair cone cannot work. Search for cancellation-aware relative arithmetic mechanisms instead; no separation proof.
+
+
+PS-013 013F: exact pair integral enables tail blocks of bounded length to be individually coherent but their global sum still cancels. Quantitative block mass lower bound plus mean square excludes uniform positive ratio at subcritical cap. Need independent signed correlation instead of larger cone budgets. RH OPEN.

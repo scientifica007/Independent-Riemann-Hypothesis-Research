@@ -67,3 +67,6 @@ PC-027 FORMAL-VERIFIED FV-013-04 (258 roots). PC-028 candidate FV-013-05: dyadic
 
 
 PC-028 FORMAL-VERIFIED FV-013-06 (260 roots). PC-029 candidate FV-013-07: real-coordinate unit-phase squared norm decomposition and lower bound with a phase gap. Analytic eta mean-square and ratio results paper-only.
+
+
+PC-029 FORMAL-VERIFIED FV-013-07 (262 roots). PC-030 candidate FV-013-08: finite weighted phase projection lower bound. 013F integral and measure specialization paper-only.

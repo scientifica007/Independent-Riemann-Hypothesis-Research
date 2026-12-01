@@ -172,3 +172,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 013E: tested actual arithmetic pair directions after 013D. Exact phase difference formula plus pairs n~t gives growing absolute mass, while alternating phase telescoping yields uniform tail and diagonal/off-diagonal integration gives bounded signed mean square. Markov translates to quantitative obstruction to uniform cone; retain exact cancellation structure rather than absolute domination. No claim eta approaches zero.
+
+
+013F: extend singleton cone obstruction to consecutive adaptive blocks. Rotate each block integral relative to its start; at n>=4tH, phase oscillation within the block <=1/2. The alternating unit intervals carry at least half of the tail's decreasing integral. Combine universal absolute block mass bound with actual eta mean square to get density-one obstruction for subcritical caps. No statement on larger/nonconsecutive/signed schemes. Next prioritize multiplicative arithmetic correlation.

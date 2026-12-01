@@ -63,3 +63,6 @@ RP-015b2 013D: specific boundary defect removed by exact whole-line pairing and 
 
 
 RP-015b2 013E: uniform positive cone / absolute pair mass lower comparison fails for actual complete eta. MT-001/004 remain OPEN: need frequency-sensitive cancellation-aware arithmetic correlations, not uniform phase alignment or absolute approximation. No independent nonvanishing result.
+
+
+RP-015b2 013F: a necessary cap exponent for uniform consecutive-block cone estimates is (1-sigma)/sigma on moderate-height sets. No construction at or beyond that exponent. MT-001/004 remain OPEN: independent frequency-relative signed arithmetic mechanism, not uniform absolute block mass comparison.

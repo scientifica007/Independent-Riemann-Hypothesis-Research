@@ -137,3 +137,6 @@ RP-015b2 EXPLORING (013D paper): whole-line paired theta terms, dyadic correctio
 
 
 RP-015b2a OBSTRUCTED (013E paper): uniform positive all-pair cone, even with height-dependent axis, or uniform signed-to-absolute-mass lower ratio fails for the actual complete eta series at each fixed sigma in (1/2,1) on a positive-density collection of high heights. RP-015b2 exploratory for cancellation-aware adaptive/block arithmetic correlations. No independent separation yet. FV-013-06 accepted; FV-013-07 pending. RH OPEN.
+
+
+RP-015b2b OBSTRUCTED (013F paper) for uniform positive ratio/common cone among consecutive blocks with adaptive but subcritical maximum length H=O(t^alpha), alpha<(1-sigma)/sigma at each fixed 1/2<sigma<1. Exceptions have vanishing relative outer measure on dyadic height intervals. Larger caps, nonconsecutive/weighted/signed correlations not excluded. RP-015b2 remains exploratory, prioritize independent signed arithmetic structure, not larger absolute-mass budgets. FV-013-07 accepted; FV-013-08 pending. RH OPEN.

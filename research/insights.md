@@ -122,3 +122,6 @@ I-041 PAPER-PROVED: continuous dilation parameter derivative makes adjacent thet
 
 
 I-043 PAPER-PROVED: actual adjacent eta pair phase decomposition yields absolute mass comparable to t^(1-sigma). For n>ceil(2T), alternating phase increments on [pi-1,pi] give a bounded telescoping primitive and uniform tail O(T^-sigma) on [T,2T]; finite Dirichlet polynomial orthogonality then gives mean square -> zeta(2sigma). Positive-density signed/absolute ratio ->0. 013E; scope fixed sigma>1/2 and <1, no novelty claim.
+
+
+I-044 PAPER-PROVED: exact pair integral P_m=s integral_[2m-1,2m] v^(-s-1)dv gives positive rotated projection of every block starting n>=4tH with <=H pairs. The far-tail sum of their norms is >=c_sigma t^(1-sigma)H^(-sigma). Independent of phase-adaptive consecutive partitions. Mean-square controls the exceptional set for fixed positive ratio; necessary block size exponent (1-sigma)/sigma. 013F.

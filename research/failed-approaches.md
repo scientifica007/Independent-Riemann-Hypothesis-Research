@@ -100,3 +100,6 @@ FV-013-05 technical failures: malformed leantar archive during strict setup, and
 
 
 013E: a uniform positive all-pair direction cone or signed-to-absolute-mass bound cannot certify actual eta on a fixed right half-strip line. Complete pair mass comparable to t^(1-sigma), but mean square bounded, yielding ratio ->0 along positive-density sets in dyadic intervals. Does not imply eta ->0, a zero, or an obstruction to adaptive signed block criteria.
+
+
+013F: adapting consecutive eta pair block boundaries cannot rescue a uniform positive cone/absolute mass ratio if their maximum lengths grow slower than t^((1-sigma)/sigma) by a fixed power. A far-tail coherent-block lower bound plus 013E mean square gives a density-one obstruction. Necessary cap scale only, not optimality, sufficiency, or obstruction to all arithmetic regroupings.

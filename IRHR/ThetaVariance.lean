@@ -110,4 +110,17 @@ theorem pair_phase_norm_sq_lower (a b x y d : ℝ)
 #print axioms pair_phase_norm_sq
 #print axioms pair_phase_norm_sq_lower
 
+theorem weighted_phase_projection_lower {ι : Type*} (S : Finset ι)
+    (w r : ι → ℝ) (c : ℝ)
+    (hw : ∀ i ∈ S, 0 ≤ w i) (hr : ∀ i ∈ S, c ≤ r i) :
+    c * (∑ i ∈ S, w i) ≤ ∑ i ∈ S, w i * r i := by
+  rw [Finset.mul_sum]
+  apply Finset.sum_le_sum
+  intro i hi
+  calc
+    c * w i = w i * c := mul_comm _ _
+    _ ≤ w i * r i := mul_le_mul_of_nonneg_left (hr i hi) (hw i hi)
+
+#print axioms weighted_phase_projection_lower
+
 end IRHR

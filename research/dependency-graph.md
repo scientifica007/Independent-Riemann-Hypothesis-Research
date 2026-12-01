@@ -347,3 +347,6 @@ FV-013-04 accepted; FV-013-05 pending symmetric_dyadic_factor_identity and two_f
 
 
 FV-013-06 accepted. FV-013-07 pending: pair_phase_norm_sq -> pair_phase_norm_sq_lower. 013E analytic chain exact phase identity + mass estimate + alternating phase telescoping + finite polynomial mean-square + Markov -> cone obstruction; paper-only analytic specialization. No new RH implication.
+
+
+FV-013-07 accepted. FV-013-08 pending weighted_phase_projection_lower. 013F paper chain exact pair integral + local phase cap + tail integral -> uniform block mass lower bound; 013E mean square + Chebyshev -> subcritical cone obstruction and necessary scale. Only finite weighted projection step submitted, no analytic claim formalized.
