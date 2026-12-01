@@ -344,3 +344,6 @@ FV-013-03 accepted. FV-013-04 pending: theta_tail_log_slope_lt_neg and inverse_s
 
 
 FV-013-04 accepted; FV-013-05 pending symmetric_dyadic_factor_identity and two_factor_norm_separation. 013D paper: scale derivative -> weighted pair summability -> shifted evenization -> Fourier multiplier -> zero-set equivalence. Gamma/eta identification and analytic estimates paper-only.
+
+
+FV-013-06 accepted. FV-013-07 pending: pair_phase_norm_sq -> pair_phase_norm_sq_lower. 013E analytic chain exact phase identity + mass estimate + alternating phase telescoping + finite polynomial mean-square + Markov -> cone obstruction; paper-only analytic specialization. No new RH implication.

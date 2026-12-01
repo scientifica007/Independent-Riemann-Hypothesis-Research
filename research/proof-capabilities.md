@@ -64,3 +64,6 @@ PC-026 FORMAL-VERIFIED FV-013-03 (256 roots). PC-027 candidate FV-013-04: explic
 
 
 PC-027 FORMAL-VERIFIED FV-013-04 (258 roots). PC-028 candidate FV-013-05: dyadic factor identity and quantitative lower bound for product of two complex norm-separated factors. 013D actual specialization paper-only.
+
+
+PC-028 FORMAL-VERIFIED FV-013-06 (260 roots). PC-029 candidate FV-013-07: real-coordinate unit-phase squared norm decomposition and lower bound with a phase gap. Analytic eta mean-square and ratio results paper-only.

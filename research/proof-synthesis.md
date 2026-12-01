@@ -76,3 +76,6 @@ PS-013 013C: exact modular identity + arithmetic tail slope sign + integration b
 
 
 PS-013 013D: arithmetic dilation cancellation + weighted derivative convergence + symmetric dyadic correction -> smooth approximation of B and nonvanishing multiplier relative to Xi. Classical eta interpretation; does not supply independent RH criterion. Need frequency-relative arithmetic mechanism.
+
+
+PS-013 013E: phase geometry of actual adjacent eta pairs gives growing absolute mass; bounded primitive of alternating tail phases plus finite time mean square gives bounded signed mean square. Positive-density ratio obstruction shows a uniform all-pair cone cannot work. Search for cancellation-aware relative arithmetic mechanisms instead; no separation proof.

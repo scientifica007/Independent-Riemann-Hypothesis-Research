@@ -169,3 +169,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 013D: address 013C boundary defect via whole-line adjacent arithmetic pair cancellation before evenization. Derivative in scale parameter yields explicit weighted norm summability; shifts and reflection preserve smoothness; product factor gives zero equivalence in open strip. Gamma substitution identifies classical eta pairing, revealing no independent zero separation yet. Next target frequency-relative signed arithmetic relation, not more absolute bounds.
+
+
+013E: tested actual arithmetic pair directions after 013D. Exact phase difference formula plus pairs n~t gives growing absolute mass, while alternating phase telescoping yields uniform tail and diagonal/off-diagonal integration gives bounded signed mean square. Markov translates to quantitative obstruction to uniform cone; retain exact cancellation structure rather than absolute domination. No claim eta approaches zero.

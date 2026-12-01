@@ -91,4 +91,23 @@ theorem two_factor_norm_separation (a b : ℂ)
 #print axioms symmetric_dyadic_factor_identity
 #print axioms two_factor_norm_separation
 
+theorem pair_phase_norm_sq (a b x y : ℝ) (hunit : x^2 + y^2 = 1) :
+    (a - b*x)^2 + (b*y)^2 = (a-b)^2 + 2*a*b*(1-x) := by
+  calc
+    (a - b*x)^2 + (b*y)^2 =
+        (a-b)^2 + 2*a*b*(1-x) + b^2*(x^2+y^2-1) := by ring
+    _ = _ := by simp [hunit]
+
+theorem pair_phase_norm_sq_lower (a b x y d : ℝ)
+    (hunit : x^2 + y^2 = 1) (ha : 0 ≤ a) (hb : 0 ≤ b)
+    (hgap : d ≤ 1-x) :
+    2*a*b*d ≤ (a - b*x)^2 + (b*y)^2 := by
+  rw [pair_phase_norm_sq a b x y hunit]
+  have hp : 0 ≤ 2*a*b := mul_nonneg (mul_nonneg (by norm_num) ha) hb
+  have h := mul_le_mul_of_nonneg_left hgap hp
+  linarith only [h, sq_nonneg (a-b)]
+
+#print axioms pair_phase_norm_sq
+#print axioms pair_phase_norm_sq_lower
+
 end IRHR

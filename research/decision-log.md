@@ -215,3 +215,6 @@ D-041 (2026-12-01): accept FV-013-04 after both exact gates and independent arti
 
 
 D-042 (2026-12-01): FV-013-05 failed for two independently observed technical reasons: strict job failed before building while extracting malformed leantar 0.1.15 download; dependency job failed pinned build on unused hypothesis ha. FV-013-06 minimal proof-only repair explicitly derives nonnegativity from ha and h₁; retry setup unchanged. Preserve both gates, 260 expected names, strict linter, pinned environment and theorem statements. Record FV-013-04 owner archive names/sizes match. 258 accepted; two pending. No new dependent research until gates pass. RH OPEN.
+
+
+D-043 (2026-12-01): accept FV-013-06 after exact gates and independent artifact rehash/traversal; 260 accepted, prior infrastructure failure did not recur. 013E PAPER-PROVED actual complete eta pairs: absolute mass comparable to t^(1-sigma); elementary mean-square proof on [T,2T] tends to zeta(2sigma) for fixed 1/2<sigma<1. On at least (3/4-o(1))T heights the signed/absolute mass ratio tends to zero at rate O(T^(sigma-1)). Obstruct RP-015b2a uniform all-pair direction cone / absolute mass lower comparison, not adaptive signed correlations or RH. Retain RP-015b2 exploratory for independent cancellation-aware mechanisms. FV-013-07 two finite phase identities submitted. RH OPEN.

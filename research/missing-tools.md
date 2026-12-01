@@ -60,3 +60,6 @@ RP-015b 013C: fixed reflected theta truncation has forced algebraic spectral tai
 
 
 RP-015b2 013D: specific boundary defect removed by exact whole-line pairing and evenization. MT-001/004 still OPEN: independent signed correlation or frequency-relative lower bound for actual transform, not absolute approximation or eta equivalence.
+
+
+RP-015b2 013E: uniform positive cone / absolute pair mass lower comparison fails for actual complete eta. MT-001/004 remain OPEN: need frequency-sensitive cancellation-aware arithmetic correlations, not uniform phase alignment or absolute approximation. No independent nonvanishing result.

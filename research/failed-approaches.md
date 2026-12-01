@@ -97,3 +97,6 @@ FV-013-02: technical CI failure only, unnecessarySeqFocus on two field_simp/ring
 
 
 FV-013-05 technical failures: malformed leantar archive during strict setup, and unused-variable linter in dependency build. No mathematical counterexample. FV-013-06 explicitly uses ha via sub_nonneg and le_trans, without weakening the theorem or checks. Retry existing cache setup without guessing at the download failure's cause. See D-042 and register.
+
+
+013E: a uniform positive all-pair direction cone or signed-to-absolute-mass bound cannot certify actual eta on a fixed right half-strip line. Complete pair mass comparable to t^(1-sigma), but mean square bounded, yielding ratio ->0 along positive-density sets in dyadic intervals. Does not imply eta ->0, a zero, or an obstruction to adaptive signed block criteria.

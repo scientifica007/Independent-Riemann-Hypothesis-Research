@@ -57,3 +57,6 @@ Current checkpoint (2026-12-01): FV-013-03 FORMAL-VERIFIED, 256 accepted. 013C f
 
 
 Current checkpoint (2026-12-01): FV-013-04 FORMAL-VERIFIED, 258 accepted. 013D smooth symmetric dyadic theta pairing and zero-preserving factor paper-only, classical eta relation, no independent nonvanishing. RP-015b2 exploratory; FV-013-05 two finite factor lemmas pending. RH OPEN.
+
+
+Current checkpoint (2026-12-01): FV-013-06 FORMAL-VERIFIED, 260 accepted. 013E paper actual eta pair mass grows as t^(1-sigma), signed mean-square bounded; uniform all-pair direction/absolute mass criterion obstructed. RP-015b2 cancellation-aware exploration; FV-013-07 two finite phase statements pending. RH OPEN.

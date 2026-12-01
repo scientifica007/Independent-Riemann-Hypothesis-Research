@@ -119,3 +119,6 @@ I-040 PAPER-PROVED: exact theta modularity cancels first derivative at 0; all om
 
 
 I-041 PAPER-PROVED: continuous dilation parameter derivative makes adjacent theta pair differences summable in weighted L1 for every fixed derivative order in critical strip. Corrected evenized pair sums approximate 3Phi-sqrt(2)(Phi(u+log2)+Phi(u-log2)), with nonzero Fourier factor; no cusp. Exact arithmetic meaning classical eta regularization. No spectral gap invariance, only zero-set invariance.
+
+
+I-043 PAPER-PROVED: actual adjacent eta pair phase decomposition yields absolute mass comparable to t^(1-sigma). For n>ceil(2T), alternating phase increments on [pi-1,pi] give a bounded telescoping primitive and uniform tail O(T^-sigma) on [T,2T]; finite Dirichlet polynomial orthogonality then gives mean square -> zeta(2sigma). Positive-density signed/absolute ratio ->0. 013E; scope fixed sigma>1/2 and <1, no novelty claim.

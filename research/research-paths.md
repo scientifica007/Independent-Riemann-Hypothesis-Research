@@ -134,3 +134,6 @@ RP-015b1 OBSTRUCTED (013C paper) for fixed reflected finite theta cutoffs and a 
 
 
 RP-015b2 EXPLORING (013D paper): whole-line paired theta terms, dyadic correction, smooth evenization and nonzero multiplier. Specific 013C boundary defect removed. Absolute convergence estimates and classical eta identity do not imply independent nonvanishing. Need signed/frequency-relative structural mechanism; no further absolute-only refinement priority. FV-013-05 pending; RH OPEN.
+
+
+RP-015b2a OBSTRUCTED (013E paper): uniform positive all-pair cone, even with height-dependent axis, or uniform signed-to-absolute-mass lower ratio fails for the actual complete eta series at each fixed sigma in (1/2,1) on a positive-density collection of high heights. RP-015b2 exploratory for cancellation-aware adaptive/block arithmetic correlations. No independent separation yet. FV-013-06 accepted; FV-013-07 pending. RH OPEN.
