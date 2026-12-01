@@ -178,3 +178,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 013G: switch from additive consecutive-block cones to multiplicative inversion. Isolate pure powers of 2 in actual eta residual coefficients, use evaluation at the dyadic factor's interior auxiliary zero and Cauchy-Schwarz; construct extremizer using Taylor polynomials and finite odd prime products. Distinguish artificial eta dyadic barrier from true zeta problem; mean square is not pointwise separation. Next seek independent signed pointwise arithmetic information.
+
+
+014A: research reset following owner-provided review. Start with a hypothetical zero, not a candidate sufficient condition. Classical real log-derivative represents nonnegative sum of zero contributions; Euler prime-power cosine polynomial independently constrains that sum. One zero forces 4/(a-beta) into budget; explicit gamma bound calibrates known near-1 zero-free region. Pair reflection strengthens target contribution; background grows logarithmically. Next localize detector and obtain independent arithmetic control, benchmark against published results. No new analytic formal verification or novelty claim.

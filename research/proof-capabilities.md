@@ -73,3 +73,6 @@ PC-029 FORMAL-VERIFIED FV-013-07 (262 roots). PC-030 candidate FV-013-08: finite
 
 
 PC-030 FORMAL-VERIFIED FV-013-08 (263 roots). PC-031 candidate FV-013-09: rational dyadic optimal residual identity and order conversion from product budgets. Full mean-square optimization remains paper-only.
+
+
+PC-031 FORMAL-VERIFIED FV-013-09 (265 roots). PC-032 candidate FV-014-01: scalar strict calibration of actual classical zero-imprint budget. Analytic zero sum, arithmetic identity and gamma bounds paper-only/classical imported. Prioritize meaningful analytic formalization, not declaration count.

@@ -353,3 +353,6 @@ FV-013-07 accepted. FV-013-08 pending weighted_phase_projection_lower. 013F pape
 
 
 FV-013-08 accepted. FV-013-09 pending dyadic_optimal_residual_identity and residual_budget_lower. 013G paper: 013E uniform eta tail + finite weighted mean square -> coefficient identity -> pure 2-power residual evaluation and Cauchy-Schwarz -> sharp lower bound; Taylor and odd-prime convolution -> infimum. Analytic steps paper-only.
+
+
+FV-013-09 accepted (265 roots). FV-014-01 pending calibrated_zero_imprint_budget. 014A paper chain classical Hadamard product + gamma recurrence -> positive zero sum; Euler product -> nonnegative prime-power polynomial -> exact budget -> hypothetical-zero term -> conservative region. Classical inputs and analytic steps not yet verified in Lean. RP-016 local detector obligation OPEN; no implication proving RH.

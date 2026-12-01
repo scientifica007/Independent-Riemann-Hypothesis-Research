@@ -66,3 +66,6 @@ Current checkpoint (2026-12-01): FV-013-07 FORMAL-VERIFIED, 262 accepted. 013F p
 
 
 Current checkpoint (2026-12-01): FV-013-08 FORMAL-VERIFIED, 263 accepted. 013G paper sharp dyadic mean-square eta inversion obstruction for fixed ordinary Dirichlet polynomials, infimum 1-2^(2sigma-2); not a zeta or RH obstruction. FV-013-09 two finite lemmas pending. RH OPEN.
+
+
+Current checkpoint (2026-12-01): FV-013-09 FORMAL-VERIFIED, 265 accepted. D-046 prioritizes direct zero-imprint/local arithmetic detection (RP-016), suspends RP-015 refinements. Study 014A classical calibration PAPER-PROVED, weaker than published zero-free regions; FV-014-01 one scalar calibration pending. Analytic formalization and fixed right-half-strip separation OPEN. RH OPEN.

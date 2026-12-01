@@ -143,3 +143,6 @@ RP-015b2b OBSTRUCTED (013F paper) for uniform positive ratio/common cone among c
 
 
 RP-015c EXPLORING multiplicative signed correlations. RP-015c1 OBSTRUCTED (013G paper) for arbitrarily small vertical mean-square eta inversion by fixed ordinary Dirichlet polynomials: exact infimum 1-2^(2sigma-2), due to dyadic auxiliary factor. Negative 2-frequencies or division by known eta factor remove this local barrier. No exclusion of residual <1 or zeta mechanisms. FV-013-08 accepted; FV-013-09 pending. RH OPEN.
+
+
+D-046: RP-015 and remaining exploratory descendants SUSPENDED pragmatically; scoped OBSTRUCTED results unchanged, not general impossibility. Reopen only on independent pointwise arithmetic information relevant to one hypothetical zero. RP-016 EXPLORING — direct zero-imprint/local signed detector. 014A classical calibration PAPER-PROVED, establishes conservative region sigma>=1-1/[35(log|t|+7)] (|t|>=2), known much wider published benchmark. Goal fixed beta0>1/2; exact contribution C(a,beta0), background O(log t). Next choose local zero detector with independently bounded arithmetic/contour term and sign; compare actual domain to known results. FV-014-01 pending; RH OPEN.

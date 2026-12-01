@@ -85,3 +85,6 @@ PS-013 013F: exact pair integral enables tail blocks of bounded length to be ind
 
 
 PS-013 013G: exact multiplicative coefficient decomposition detects sharp dyadic mean-square inversion floor. Separate known eta factor from actual zeta obstruction; avoid mistaking mean-square success for pointwise nonvanishing. No independent RH bridge.
+
+
+PS-014: shift from eliminating candidate sufficient conditions to directly constraining a hypothetical zero. Calibrate actual zeta via classical positive zero-imprint budget. Localized signed arithmetic detector with independently bounded background is next missing interface. Published zero-free bounds are comparator, no new region claimed.

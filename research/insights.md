@@ -128,3 +128,6 @@ I-044 PAPER-PROVED: exact pair integral P_m=s integral_[2m-1,2m] v^(-s-1)dv give
 
 
 I-045 PAPER-PROVED: finite multiplier mean-square equals weighted coefficient residual norm; pure 2-power residual takes value 1 at r=2^(sigma-1) in auxiliary disk, forcing norm^2>=1-r^2. Optimal residual (1-r^2)/(1-rz) is approached by geometric Taylor truncations of P_*=r^2(1-qz)/(1-rz) and odd-prime product cancellation. Exact infimum, with fixed multiplier during height limit. 013G.
+
+
+I-046: classical universality rules out fixed positive residual margin for fixed multipliers on fixed right-half-strip lines and translated disks. Local disk mean <1 valid, but optimal constant multiplier existence equivalent to center nonvanishing. 014A uses actual prime-power positivity and real Hadamard zero sum, yielding a conservative classical zero-free region and explicit isolated reflected-zero footprint. Background log-height scale is next precise obligation, not a new zero-free discovery.

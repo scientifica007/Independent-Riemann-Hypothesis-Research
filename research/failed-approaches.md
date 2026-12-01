@@ -106,3 +106,6 @@ FV-013-05 technical failures: malformed leantar archive during strict setup, and
 
 
 013G: fixed ordinary Dirichlet polynomial eta mollifiers cannot make limiting vertical mean-square residual arbitrarily small. Sharp floor 1-2^(2sigma-2), from pure 2-power coefficients and auxiliary disk evaluation. This is below 1 and does not rule out strict pointwise certificates <1; not an obstruction to Laurent frequencies or zeta itself. No RH implication.
+
+
+D-046 literature screen: fixed-polynomial uniform positive residual margins on fixed right-half-strip lines and fixed translated disks are impossible by classical Voronin universality (pre-cutoff). Local disk criterion is valid but existential optimization over constants alone is circular. Suspend further RP-015 mean-square-only work pragmatically, not a claim against every adaptive or multiplicative method.

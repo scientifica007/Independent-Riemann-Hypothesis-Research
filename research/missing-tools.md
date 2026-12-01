@@ -69,3 +69,6 @@ RP-015b2 013F: a necessary cap exponent for uniform consecutive-block cone estim
 
 
 RP-015c 013G: exact mean-square eta residual floor for fixed ordinary multipliers, artificial local 2-factor obstruction. MT-001/004 remain OPEN: independent pointwise signed multiplicative structure, not optimization of a mean-square-only residual. No pointwise nonvanishing proof.
+
+
+RP-016 014A: MT-001/004 remain OPEN. At fixed beta0>1/2 target reflected pair has explicit positive bounded contribution at a>1; total zero sum grows logarithmically with height. Need local signed zero detector with independent control of remaining contributions, arithmetic or contour estimates and actual known-region calibration. No generic average alone suffices. Prioritize analytic Lean bridge for real zero sum and prime-power positivity.
