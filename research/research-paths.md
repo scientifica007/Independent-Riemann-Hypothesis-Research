@@ -149,3 +149,6 @@ D-046: RP-015 and remaining exploratory descendants SUSPENDED pragmatically; sco
 
 
 RP-016 EXPLORING (014B paper): reflected two-anchor subtraction retains nonnegative paired contributions and cancels the u^-2 term, with explicit independently controlled distant-zero tail. Actual calibration widens internal 014A region but not known results. At a=5/4 and R=10 local background >=0.2 log|t|-O(1); next horizontal displacement detector with independently controlled local population or contour term. FV-014-01 accepted; FV-014-02 pending. RH OPEN.
+
+
+RP-016 EXPLORING (014C): finite-radius Jensen disk detector ignores critical-line background and yields independent finite arithmetic certificate using EM + interval upper mean, actually calibrated at height 14 in a bounded rectangle. Not yet a height-uniform analytic bound. Next seek independent estimate at arbitrary heights, with known benchmarks; do not infer universal exclusion from finite calibration. FV-014-02 accepted; FV-014-03 pending. RH OPEN.

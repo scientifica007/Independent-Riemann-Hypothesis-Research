@@ -79,3 +79,6 @@ PC-031 FORMAL-VERIFIED FV-013-09 (265 roots). PC-032 candidate FV-014-01: scalar
 
 
 PC-032 FORMAL-VERIFIED FV-014-01 (266 roots). PC-033 candidate FV-014-02: rational two-anchor sign and actual reflected-pair specialization, scalar calibrated budget. 014B analytic whole-zero sums, gamma/prime arithmetic and tail comparison paper-only.
+
+
+PC-033 FORMAL-VERIFIED FV-014-02 (269 roots). PC-034 candidate FV-014-03 rational rectangle containment in finite Jensen disk. 014C PAPER-PROVED analytical interface and executed interval calculation (external mpmath dependency not verified). Height-uniform estimate OPEN.

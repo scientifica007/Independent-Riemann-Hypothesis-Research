@@ -134,3 +134,6 @@ I-046: classical universality rules out fixed positive residual margin for fixed
 
 
 I-047 PAPER-PROVED: reflected two-anchor kernel J=2A(M-N)(NM-C)/[(N^2+C)(M^2+C)] is nonnegative and O(u^-4) for 1<a<2 and second anchor 2. Actual tail <=(10/R^2)S(2,t), which is bounded via prime-power and gamma data. Yet actual local contribution for a=5/4,R=10 grows >=0.2 log|t|-O(1). Distinguish vertical localization from horizontal-displacement detection. 014B calibration 24(log|t|+8), weaker than known results.
+
+
+I-048 PAPER-PROVED analytic criterion + executed interval calibration: mapped disk entirely in Re>1/2, Jensen sum nonnegative only for zeros within it. Upper bound log norms of finite EM approximants on entire arcs with explicit remainder, subtract certified center lower log. N=64,M=4096 at center 5/4+14i yields J upper <0.037 <log(80/77), excluding stated rectangle subject to numerical implementation correctness. No critical-line contribution. 014C. Uniform height bound OPEN.

@@ -184,3 +184,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014B: apply reflected pair symmetry to a two-anchor rational subtraction in Stechkin's classical family. Pairwise sign allows exact positive local budget and removes leading far tail; arithmetic series provides an independent evaluator. Recover a wider internal near-1 region by a fixed 1/3 subtraction. Quantify the local background remaining after far-tail removal; this is the next analytic issue, not a new general impossibility. Compare with pre-cutoff Ford/MTY contour approach.
+
+
+014C: replace 014B vertical localization with finite disk Jensen, cutting out the critical line geometrically. One hypothetical zero contributes positive log(r/r0), while finite integer sums plus EM error bound boundary mean from above and center from below. Executed interval computation verifies the comparison at bounded height 14 without zero data. This calibrates real exclusion only, not novelty or asymptotic improvement. Need independent height-uniform local estimate next.

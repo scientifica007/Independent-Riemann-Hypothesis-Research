@@ -359,3 +359,6 @@ FV-013-09 accepted (265 roots). FV-014-01 pending calibrated_zero_imprint_budget
 
 
 FV-014-01 accepted. FV-014-02 pending normalized_pair_kernel_comparison -> reflected_kernel_normalized_comparison; two_anchor_calibration_budget. 014B paper chain reflected symmetry + rational sign -> positive quartic kernel -> actual arithmetic and far-tail bound -> local background estimate and classical calibration. Analytic dependencies not formalized. RH OPEN.
+
+
+FV-014-02 accepted. FV-014-03 pending jensen_rectangle_radius_sq_bound. 014C analytic chain Möbius map -> disk Jensen -> finite arithmetic Euler–Maclaurin remainder -> interval arc upper mean and center lower bound -> bounded-region exclusion. Analytic and interval implementation not formally verified. No RH implication.

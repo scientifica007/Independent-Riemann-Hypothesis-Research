@@ -1,0 +1,8 @@
+014C — interval calibration executed 2026-12-01
+Python mpmath 1.3.0; iv.dps=30; N=64, M=4096.
+Executed equivalent script /tmp/irhr_jensen014c.py; repository script adds explicit version/positive-M assertions and formatting, same arithmetic. No zero data used.
+
+N 64 M 4096 err [0.00018859282135963439941406249999995185, 0.00018859282135963439941406250000004815] center lower log [-0.79991931649645976574780057554684907, -0.79991931649645976574780057554684907] mean upper [-0.76319536361120499859818801352049796, -0.76319536361120499859818801329379906] Jensen upper [0.036723952885254767149612562026351111, 0.036723952885254767149612562253050013] threshold [0.038221212820197763102391497650282277, 0.038221212820197763102391497650855433] PASS True
+
+All final assertions passed (exit code 0): J upper <0.037, threshold >0.038, strict comparison, 173/293 < (77/100)^2.
+Scope: analytical Jensen/EM reasoning PAPER-PROVED, interval run computational evidence conditional on numerical library correctness. No Lean verification of arithmetic implementation, no new literature result, RH OPEN.

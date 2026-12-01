@@ -91,3 +91,6 @@ PS-014: shift from eliminating candidate sufficient conditions to directly const
 
 
 PS-014 014B: combine reflected-zero pairing with normalized two-anchor subtraction, independent arithmetic evaluation, and positive-kernel tail comparison. Exact quartic pair tail and actual conservative region improvement over project baseline, not published baseline. Local population remains logarithmic, requiring horizontal sensitivity.
+
+
+PS-014 014C: combine classical finite-radius Jensen, exact disk geometry excluding critical-line zeros, finite EM arithmetic and interval arc upper bound. Demonstrated actual finite exclusion without zero data. Distinguish from global BSY equivalence and from uniform high-height proof. No new zero-free region in literature.

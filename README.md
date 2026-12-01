@@ -72,3 +72,6 @@ Current checkpoint (2026-12-01): FV-013-09 FORMAL-VERIFIED, 265 accepted. D-046 
 
 
 Current checkpoint (2026-12-01): FV-014-01 FORMAL-VERIFIED, 266 accepted. 014B reflected two-anchor positive detector and quartic tail, conservative calibration 1-1/[24(log|t|+8)] PAPER-PROVED, weaker than published regions. Local background remains logarithmic. FV-014-02 three rational/order statements pending; RP-016 exploratory. RH OPEN.
+
+
+Current checkpoint (2026-12-01): FV-014-02 FORMAL-VERIFIED, 269 accepted. 014C finite Jensen detector with executed interval calibration at height 14 (N=64,M=4096), bounded rectangle only, analytic and numerical proof not Lean-verified. FV-014-03 rational containment pending. RP-016 exploratory; RH OPEN.

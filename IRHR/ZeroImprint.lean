@@ -64,4 +64,22 @@ theorem two_anchor_calibration_budget (h d L : ℝ)
 #print axioms reflected_kernel_normalized_comparison
 #print axioms two_anchor_calibration_budget
 
+theorem jensen_rectangle_radius_sq_bound (beta u : ℝ)
+    (hlo : (3 : ℝ)/5 ≤ beta) (hhi : beta ≤ 1) (hu : u^2 ≤ 1/100) :
+    ((5/4-beta)^2+u^2)/((beta+1/4)^2+u^2) ≤ ((77 : ℝ)/100)^2 := by
+  have hn₁ : 0 ≤ (13 : ℝ)/20-(5/4-beta) := by linarith
+  have hn₂ : 0 ≤ (13 : ℝ)/20+(5/4-beta) := by linarith
+  have hn : (5/4-beta)^2 ≤ ((13 : ℝ)/20)^2 := by
+    nlinarith only [mul_nonneg hn₁ hn₂]
+  have hd₁ : 0 ≤ beta+1/4-(17 : ℝ)/20 := by linarith
+  have hd₂ : 0 ≤ beta+1/4+(17 : ℝ)/20 := by linarith
+  have hd : ((17 : ℝ)/20)^2 ≤ (beta+1/4)^2 := by
+    nlinarith only [mul_nonneg hd₁ hd₂]
+  have hp : 0 < (beta+1/4)^2+u^2 := by
+    linarith only [hd, sq_nonneg u]
+  apply (div_le_iff₀ hp).2
+  nlinarith only [hn, hd, hu]
+
+#print axioms jensen_rectangle_radius_sq_bound
+
 end IRHR

@@ -75,3 +75,6 @@ RP-016 014A: MT-001/004 remain OPEN. At fixed beta0>1/2 target reflected pair ha
 
 
 RP-016 014B: MT-001/004 still OPEN. Positive quartic vertical localization and independent far-tail control now available on paper; at fixed anchor the local background itself grows logarithmically. Need independently controlled horizontal displacement-sensitive signed detector or inside-strip contour term, not mere improvement of distant tails. Analytic formalization remains OPEN.
+
+
+RP-016 014C: finite Jensen disk eliminates critical-line population, and independent arithmetic enclosure works at one bounded height. MT-001/004 remain OPEN: height-uniform upper bound below the fixed beta0 zero imprint (or new signed local arithmetic estimate). Numerical enclosure correctness and analytic Jensen/EM formalization OPEN. No new uniform region.
