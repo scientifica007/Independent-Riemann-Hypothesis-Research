@@ -66,3 +66,6 @@ RP-015b2 013E: uniform positive cone / absolute pair mass lower comparison fails
 
 
 RP-015b2 013F: a necessary cap exponent for uniform consecutive-block cone estimates is (1-sigma)/sigma on moderate-height sets. No construction at or beyond that exponent. MT-001/004 remain OPEN: independent frequency-relative signed arithmetic mechanism, not uniform absolute block mass comparison.
+
+
+RP-015c 013G: exact mean-square eta residual floor for fixed ordinary multipliers, artificial local 2-factor obstruction. MT-001/004 remain OPEN: independent pointwise signed multiplicative structure, not optimization of a mean-square-only residual. No pointwise nonvanishing proof.

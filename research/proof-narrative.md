@@ -175,3 +175,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 013F: extend singleton cone obstruction to consecutive adaptive blocks. Rotate each block integral relative to its start; at n>=4tH, phase oscillation within the block <=1/2. The alternating unit intervals carry at least half of the tail's decreasing integral. Combine universal absolute block mass bound with actual eta mean square to get density-one obstruction for subcritical caps. No statement on larger/nonconsecutive/signed schemes. Next prioritize multiplicative arithmetic correlation.
+
+
+013G: switch from additive consecutive-block cones to multiplicative inversion. Isolate pure powers of 2 in actual eta residual coefficients, use evaluation at the dyadic factor's interior auxiliary zero and Cauchy-Schwarz; construct extremizer using Taylor polynomials and finite odd prime products. Distinguish artificial eta dyadic barrier from true zeta problem; mean square is not pointwise separation. Next seek independent signed pointwise arithmetic information.

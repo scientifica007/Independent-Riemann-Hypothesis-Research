@@ -125,3 +125,6 @@ I-043 PAPER-PROVED: actual adjacent eta pair phase decomposition yields absolute
 
 
 I-044 PAPER-PROVED: exact pair integral P_m=s integral_[2m-1,2m] v^(-s-1)dv gives positive rotated projection of every block starting n>=4tH with <=H pairs. The far-tail sum of their norms is >=c_sigma t^(1-sigma)H^(-sigma). Independent of phase-adaptive consecutive partitions. Mean-square controls the exceptional set for fixed positive ratio; necessary block size exponent (1-sigma)/sigma. 013F.
+
+
+I-045 PAPER-PROVED: finite multiplier mean-square equals weighted coefficient residual norm; pure 2-power residual takes value 1 at r=2^(sigma-1) in auxiliary disk, forcing norm^2>=1-r^2. Optimal residual (1-r^2)/(1-rz) is approached by geometric Taylor truncations of P_*=r^2(1-qz)/(1-rz) and odd-prime product cancellation. Exact infimum, with fixed multiplier during height limit. 013G.

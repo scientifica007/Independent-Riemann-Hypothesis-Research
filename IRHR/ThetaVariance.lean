@@ -123,4 +123,20 @@ theorem weighted_phase_projection_lower {ι : Type*} (S : Finset ι)
 
 #print axioms weighted_phase_projection_lower
 
+theorem dyadic_optimal_residual_identity (r z : ℂ) (h : 1 - r*z ≠ 0) :
+    1 - r*(r-z)/(1-r*z) = (1-r^2)/(1-r*z) := by
+  field_simp [h]
+  ring
+
+theorem residual_budget_lower (e g c : ℝ) (hg : 0 < g)
+    (hc : c*g ≤ 1) (hb : 1 ≤ e*g) :
+    c ≤ e := by
+  by_contra hn
+  have hlt : e < c := lt_of_not_ge hn
+  have hmul := mul_lt_mul_of_pos_right hlt hg
+  linarith only [hc, hb, hmul]
+
+#print axioms dyadic_optimal_residual_identity
+#print axioms residual_budget_lower
+
 end IRHR

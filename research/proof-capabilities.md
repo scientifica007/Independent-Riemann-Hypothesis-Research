@@ -70,3 +70,6 @@ PC-028 FORMAL-VERIFIED FV-013-06 (260 roots). PC-029 candidate FV-013-07: real-c
 
 
 PC-029 FORMAL-VERIFIED FV-013-07 (262 roots). PC-030 candidate FV-013-08: finite weighted phase projection lower bound. 013F integral and measure specialization paper-only.
+
+
+PC-030 FORMAL-VERIFIED FV-013-08 (263 roots). PC-031 candidate FV-013-09: rational dyadic optimal residual identity and order conversion from product budgets. Full mean-square optimization remains paper-only.

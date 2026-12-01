@@ -63,3 +63,6 @@ Current checkpoint (2026-12-01): FV-013-06 FORMAL-VERIFIED, 260 accepted. 013E p
 
 
 Current checkpoint (2026-12-01): FV-013-07 FORMAL-VERIFIED, 262 accepted. 013F paper adaptive consecutive block mass bound and density-one obstruction to subcritical uniform cone/ratio certificates. FV-013-08 finite weighted projection lemma pending. RH OPEN.
+
+
+Current checkpoint (2026-12-01): FV-013-08 FORMAL-VERIFIED, 263 accepted. 013G paper sharp dyadic mean-square eta inversion obstruction for fixed ordinary Dirichlet polynomials, infimum 1-2^(2sigma-2); not a zeta or RH obstruction. FV-013-09 two finite lemmas pending. RH OPEN.

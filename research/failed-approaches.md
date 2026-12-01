@@ -103,3 +103,6 @@ FV-013-05 technical failures: malformed leantar archive during strict setup, and
 
 
 013F: adapting consecutive eta pair block boundaries cannot rescue a uniform positive cone/absolute mass ratio if their maximum lengths grow slower than t^((1-sigma)/sigma) by a fixed power. A far-tail coherent-block lower bound plus 013E mean square gives a density-one obstruction. Necessary cap scale only, not optimality, sufficiency, or obstruction to all arithmetic regroupings.
+
+
+013G: fixed ordinary Dirichlet polynomial eta mollifiers cannot make limiting vertical mean-square residual arbitrarily small. Sharp floor 1-2^(2sigma-2), from pure 2-power coefficients and auxiliary disk evaluation. This is below 1 and does not rule out strict pointwise certificates <1; not an obstruction to Laurent frequencies or zeta itself. No RH implication.

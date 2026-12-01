@@ -82,3 +82,6 @@ PS-013 013E: phase geometry of actual adjacent eta pairs gives growing absolute 
 
 
 PS-013 013F: exact pair integral enables tail blocks of bounded length to be individually coherent but their global sum still cancels. Quantitative block mass lower bound plus mean square excludes uniform positive ratio at subcritical cap. Need independent signed correlation instead of larger cone budgets. RH OPEN.
+
+
+PS-013 013G: exact multiplicative coefficient decomposition detects sharp dyadic mean-square inversion floor. Separate known eta factor from actual zeta obstruction; avoid mistaking mean-square success for pointwise nonvanishing. No independent RH bridge.

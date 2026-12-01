@@ -350,3 +350,6 @@ FV-013-06 accepted. FV-013-07 pending: pair_phase_norm_sq -> pair_phase_norm_sq_
 
 
 FV-013-07 accepted. FV-013-08 pending weighted_phase_projection_lower. 013F paper chain exact pair integral + local phase cap + tail integral -> uniform block mass lower bound; 013E mean square + Chebyshev -> subcritical cone obstruction and necessary scale. Only finite weighted projection step submitted, no analytic claim formalized.
+
+
+FV-013-08 accepted. FV-013-09 pending dyadic_optimal_residual_identity and residual_budget_lower. 013G paper: 013E uniform eta tail + finite weighted mean square -> coefficient identity -> pure 2-power residual evaluation and Cauchy-Schwarz -> sharp lower bound; Taylor and odd-prime convolution -> infimum. Analytic steps paper-only.
