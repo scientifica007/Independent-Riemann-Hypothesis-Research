@@ -341,3 +341,6 @@ FV-013-01 accepted. FV-013-02 pending: real_two_channel_cancellation explicit re
 
 
 FV-013-03 accepted. FV-013-04 pending: theta_tail_log_slope_lt_neg and inverse_square_gap_strict. 013C paper chain modular derivative cancellation + negative omitted slopes -> cusp -> Fourier boundary asymptotics -> gap sign reversal. No analytic asymptotic formalized.
+
+
+FV-013-04 accepted; FV-013-05 pending symmetric_dyadic_factor_identity and two_factor_norm_separation. 013D paper: scale derivative -> weighted pair summability -> shifted evenization -> Fourier multiplier -> zero-set equivalence. Gamma/eta identification and analytic estimates paper-only.

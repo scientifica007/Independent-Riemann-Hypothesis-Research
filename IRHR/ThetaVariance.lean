@@ -66,4 +66,29 @@ theorem inverse_square_gap_strict (x y c : ℝ)
 #print axioms theta_tail_log_slope_lt_neg
 #print axioms inverse_square_gap_strict
 
+theorem symmetric_dyadic_factor_identity (a b : ℂ) (hab : a * b = 2) :
+    (1 - a) * (1 - b) = 3 - a - b := by
+  calc
+    (1 - a) * (1 - b) = 1 - a - b + a * b := by ring
+    _ = 3 - a - b := by
+      rw [hab]
+      ring
+
+theorem two_factor_norm_separation (a b : ℂ)
+    (ha : 1 < ‖a‖) (hb : 1 < ‖b‖) :
+    (‖a‖ - 1) * (‖b‖ - 1) ≤ ‖(1 - a) * (1 - b)‖ := by
+  have h₁ : ‖a‖ - 1 ≤ ‖1 - a‖ := by
+    have h := norm_add_le (a - 1) (1 : ℂ)
+    rw [sub_add_cancel, norm_one, norm_sub_rev] at h
+    linarith
+  have h₂ : ‖b‖ - 1 ≤ ‖1 - b‖ := by
+    have h := norm_add_le (b - 1) (1 : ℂ)
+    rw [sub_add_cancel, norm_one, norm_sub_rev] at h
+    linarith
+  rw [norm_mul]
+  exact mul_le_mul h₁ h₂ (sub_nonneg.mpr hb.le) (norm_nonneg _)
+
+#print axioms symmetric_dyadic_factor_identity
+#print axioms two_factor_norm_separation
+
 end IRHR

@@ -54,3 +54,6 @@ Current checkpoint (2026-11-30): FV-013-01 FORMAL-VERIFIED, 255 accepted. Study 
 
 
 Current checkpoint (2026-12-01): FV-013-03 FORMAL-VERIFIED, 256 accepted. 013C fixed reflected theta cutoff loses modular derivative cancellation and has eventually negative spectral gap (paper); RP-015b remains exploratory for exact modular arithmetic. FV-013-04 two finite algebra statements pending. RH OPEN.
+
+
+Current checkpoint (2026-12-01): FV-013-04 FORMAL-VERIFIED, 258 accepted. 013D smooth symmetric dyadic theta pairing and zero-preserving factor paper-only, classical eta relation, no independent nonvanishing. RP-015b2 exploratory; FV-013-05 two finite factor lemmas pending. RH OPEN.

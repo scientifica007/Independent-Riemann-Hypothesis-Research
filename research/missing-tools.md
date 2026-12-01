@@ -57,3 +57,6 @@ RP-015 013B: geometric curvature profile and smooth closeness insufficient for u
 
 
 RP-015b 013C: fixed reflected theta truncation has forced algebraic spectral tail and wrong eventual gap sign; need modularity-preserving representation or adaptive analytic control of signed spectral correlations. MT-001/004 still OPEN.
+
+
+RP-015b2 013D: specific boundary defect removed by exact whole-line pairing and evenization. MT-001/004 still OPEN: independent signed correlation or frequency-relative lower bound for actual transform, not absolute approximation or eta equivalence.

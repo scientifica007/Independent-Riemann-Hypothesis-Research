@@ -116,3 +116,6 @@ I-038 PAPER-PROVED: 013A variance budget <7q/4 gives curvature slack pi exp(2|u|
 
 
 I-040 PAPER-PROVED: exact theta modularity cancels first derivative at 0; all omitted n>=2 summands have negative slope there. Every fixed reflected cutoff has d_N>0, creating an algebraic Fourier tail and asymptotically wrong signed gap even though locally uniform convergence holds as N->infty. Quantifier order matters. 013C.
+
+
+I-041 PAPER-PROVED: continuous dilation parameter derivative makes adjacent theta pair differences summable in weighted L1 for every fixed derivative order in critical strip. Corrected evenized pair sums approximate 3Phi-sqrt(2)(Phi(u+log2)+Phi(u-log2)), with nonzero Fourier factor; no cusp. Exact arithmetic meaning classical eta regularization. No spectral gap invariance, only zero-set invariance.

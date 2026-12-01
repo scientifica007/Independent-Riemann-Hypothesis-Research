@@ -166,3 +166,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 013C: retained actual theta arithmetic, tested fixed truncation rather than generic geometry. Modularity gives Phi'(0)=0; omitted slopes negative -> f_N'(0)>0 -> reflection cusp -> repeated half-line integrations by parts -> negative high-frequency gap. Shows why modular cancellation must precede truncation or grouping. Not a result about actual Xi gap. Next preserve cancellation explicitly.
+
+
+013D: address 013C boundary defect via whole-line adjacent arithmetic pair cancellation before evenization. Derivative in scale parameter yields explicit weighted norm summability; shifts and reflection preserve smoothness; product factor gives zero equivalence in open strip. Gamma substitution identifies classical eta pairing, revealing no independent zero separation yet. Next target frequency-relative signed arithmetic relation, not more absolute bounds.

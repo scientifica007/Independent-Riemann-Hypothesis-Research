@@ -73,3 +73,6 @@ PS-013 updated 013B: curvature slack + rapid Fourier decay + two independent fre
 
 
 PS-013 013C: exact modular identity + arithmetic tail slope sign + integration by parts -> obstruction to fixed reflected theta truncation. Preserve modularity before taking high-frequency limit. No actual Xi nonvanishing mechanism.
+
+
+PS-013 013D: arithmetic dilation cancellation + weighted derivative convergence + symmetric dyadic correction -> smooth approximation of B and nonvanishing multiplier relative to Xi. Classical eta interpretation; does not supply independent RH criterion. Need frequency-relative arithmetic mechanism.

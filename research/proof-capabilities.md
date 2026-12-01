@@ -61,3 +61,6 @@ PC-025 FORMAL-VERIFIED FV-013-01 (255 roots). PC-026 candidate FV-013-02: exact 
 
 
 PC-026 FORMAL-VERIFIED FV-013-03 (256 roots). PC-027 candidate FV-013-04: explicit rational tail slope negativity and leading inverse-square spectral gap comparison. Analytic truncation obstruction remains paper-only.
+
+
+PC-027 FORMAL-VERIFIED FV-013-04 (258 roots). PC-028 candidate FV-013-05: dyadic factor identity and quantitative lower bound for product of two complex norm-separated factors. 013D actual specialization paper-only.

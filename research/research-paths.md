@@ -131,3 +131,6 @@ RP-015a OBSTRUCTED (PAPER, 013B): curvature-only class, including exact 013A sup
 
 
 RP-015b1 OBSTRUCTED (013C paper) for fixed reflected finite theta cutoffs and a positive high-frequency spectral gap: modular odd-derivative cancellation lost, leading gap -8 d_N^2 y^2 x^-6. RP-015b EXPLORING for modularity-preserving analytic structure; adaptive truncation and exact regrouping not excluded. FV-013-03 accepted, FV-013-04 pending. RH OPEN.
+
+
+RP-015b2 EXPLORING (013D paper): whole-line paired theta terms, dyadic correction, smooth evenization and nonzero multiplier. Specific 013C boundary defect removed. Absolute convergence estimates and classical eta identity do not imply independent nonvanishing. Need signed/frequency-relative structural mechanism; no further absolute-only refinement priority. FV-013-05 pending; RH OPEN.
