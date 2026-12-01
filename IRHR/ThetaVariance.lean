@@ -86,7 +86,7 @@ theorem two_factor_norm_separation (a b : ℂ)
     rw [sub_add_cancel, norm_one, norm_sub_rev] at h
     linarith
   rw [norm_mul]
-  exact mul_le_mul h₁ h₂ (sub_nonneg.mpr hb.le) (norm_nonneg _)
+  exact mul_le_mul h₁ h₂ (sub_nonneg.mpr hb.le) (le_trans (sub_nonneg.mpr ha.le) h₁)
 
 #print axioms symmetric_dyadic_factor_identity
 #print axioms two_factor_norm_separation

@@ -212,3 +212,6 @@ D-040 (2026-12-01): accept FV-013-03 after both gates and independent artifact r
 
 
 D-041 (2026-12-01): accept FV-013-04 after both exact gates and independent artifact rehash/traversal; 258 accepted; FV-013-03 owner archive names/sizes match. 013D constructs whole-line adjacent arithmetic pairing then dyadic correction and evenization, with weighted derivative convergence and exact nonzero factor (1-2^s)(1-2^(1-s)) in critical strip. Removes specific fixed-reflection cusp of 013C but changes kernel; eta regularization is classical, no new independent RH bridge. RP-015b2 exploratory for relative arithmetic correlation only. FV-013-05 two finite factor lemmas submitted. RH OPEN.
+
+
+D-042 (2026-12-01): FV-013-05 failed for two independently observed technical reasons: strict job failed before building while extracting malformed leantar 0.1.15 download; dependency job failed pinned build on unused hypothesis ha. FV-013-06 minimal proof-only repair explicitly derives nonnegativity from ha and h₁; retry setup unchanged. Preserve both gates, 260 expected names, strict linter, pinned environment and theorem statements. Record FV-013-04 owner archive names/sizes match. 258 accepted; two pending. No new dependent research until gates pass. RH OPEN.
