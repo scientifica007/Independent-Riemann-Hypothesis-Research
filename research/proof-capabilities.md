@@ -76,3 +76,6 @@ PC-030 FORMAL-VERIFIED FV-013-08 (263 roots). PC-031 candidate FV-013-09: ration
 
 
 PC-031 FORMAL-VERIFIED FV-013-09 (265 roots). PC-032 candidate FV-014-01: scalar strict calibration of actual classical zero-imprint budget. Analytic zero sum, arithmetic identity and gamma bounds paper-only/classical imported. Prioritize meaningful analytic formalization, not declaration count.
+
+
+PC-032 FORMAL-VERIFIED FV-014-01 (266 roots). PC-033 candidate FV-014-02: rational two-anchor sign and actual reflected-pair specialization, scalar calibrated budget. 014B analytic whole-zero sums, gamma/prime arithmetic and tail comparison paper-only.

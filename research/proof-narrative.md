@@ -181,3 +181,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014A: research reset following owner-provided review. Start with a hypothetical zero, not a candidate sufficient condition. Classical real log-derivative represents nonnegative sum of zero contributions; Euler prime-power cosine polynomial independently constrains that sum. One zero forces 4/(a-beta) into budget; explicit gamma bound calibrates known near-1 zero-free region. Pair reflection strengthens target contribution; background grows logarithmically. Next localize detector and obtain independent arithmetic control, benchmark against published results. No new analytic formal verification or novelty claim.
+
+
+014B: apply reflected pair symmetry to a two-anchor rational subtraction in Stechkin's classical family. Pairwise sign allows exact positive local budget and removes leading far tail; arithmetic series provides an independent evaluator. Recover a wider internal near-1 region by a fixed 1/3 subtraction. Quantify the local background remaining after far-tail removal; this is the next analytic issue, not a new general impossibility. Compare with pre-cutoff Ford/MTY contour approach.

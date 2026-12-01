@@ -356,3 +356,6 @@ FV-013-08 accepted. FV-013-09 pending dyadic_optimal_residual_identity and resid
 
 
 FV-013-09 accepted (265 roots). FV-014-01 pending calibrated_zero_imprint_budget. 014A paper chain classical Hadamard product + gamma recurrence -> positive zero sum; Euler product -> nonnegative prime-power polynomial -> exact budget -> hypothetical-zero term -> conservative region. Classical inputs and analytic steps not yet verified in Lean. RP-016 local detector obligation OPEN; no implication proving RH.
+
+
+FV-014-01 accepted. FV-014-02 pending normalized_pair_kernel_comparison -> reflected_kernel_normalized_comparison; two_anchor_calibration_budget. 014B paper chain reflected symmetry + rational sign -> positive quartic kernel -> actual arithmetic and far-tail bound -> local background estimate and classical calibration. Analytic dependencies not formalized. RH OPEN.

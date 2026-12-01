@@ -146,3 +146,6 @@ RP-015c EXPLORING multiplicative signed correlations. RP-015c1 OBSTRUCTED (013G 
 
 
 D-046: RP-015 and remaining exploratory descendants SUSPENDED pragmatically; scoped OBSTRUCTED results unchanged, not general impossibility. Reopen only on independent pointwise arithmetic information relevant to one hypothetical zero. RP-016 EXPLORING — direct zero-imprint/local signed detector. 014A classical calibration PAPER-PROVED, establishes conservative region sigma>=1-1/[35(log|t|+7)] (|t|>=2), known much wider published benchmark. Goal fixed beta0>1/2; exact contribution C(a,beta0), background O(log t). Next choose local zero detector with independently bounded arithmetic/contour term and sign; compare actual domain to known results. FV-014-01 pending; RH OPEN.
+
+
+RP-016 EXPLORING (014B paper): reflected two-anchor subtraction retains nonnegative paired contributions and cancels the u^-2 term, with explicit independently controlled distant-zero tail. Actual calibration widens internal 014A region but not known results. At a=5/4 and R=10 local background >=0.2 log|t|-O(1); next horizontal displacement detector with independently controlled local population or contour term. FV-014-01 accepted; FV-014-02 pending. RH OPEN.

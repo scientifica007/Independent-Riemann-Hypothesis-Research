@@ -88,3 +88,6 @@ PS-013 013G: exact multiplicative coefficient decomposition detects sharp dyadic
 
 
 PS-014: shift from eliminating candidate sufficient conditions to directly constraining a hypothetical zero. Calibrate actual zeta via classical positive zero-imprint budget. Localized signed arithmetic detector with independently bounded background is next missing interface. Published zero-free bounds are comparator, no new region claimed.
+
+
+PS-014 014B: combine reflected-zero pairing with normalized two-anchor subtraction, independent arithmetic evaluation, and positive-kernel tail comparison. Exact quartic pair tail and actual conservative region improvement over project baseline, not published baseline. Local population remains logarithmic, requiring horizontal sensitivity.

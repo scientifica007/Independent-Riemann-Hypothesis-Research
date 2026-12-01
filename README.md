@@ -69,3 +69,6 @@ Current checkpoint (2026-12-01): FV-013-08 FORMAL-VERIFIED, 263 accepted. 013G p
 
 
 Current checkpoint (2026-12-01): FV-013-09 FORMAL-VERIFIED, 265 accepted. D-046 prioritizes direct zero-imprint/local arithmetic detection (RP-016), suspends RP-015 refinements. Study 014A classical calibration PAPER-PROVED, weaker than published zero-free regions; FV-014-01 one scalar calibration pending. Analytic formalization and fixed right-half-strip separation OPEN. RH OPEN.
+
+
+Current checkpoint (2026-12-01): FV-014-01 FORMAL-VERIFIED, 266 accepted. 014B reflected two-anchor positive detector and quartic tail, conservative calibration 1-1/[24(log|t|+8)] PAPER-PROVED, weaker than published regions. Local background remains logarithmic. FV-014-02 three rational/order statements pending; RP-016 exploratory. RH OPEN.

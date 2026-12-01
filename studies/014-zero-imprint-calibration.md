@@ -40,3 +40,54 @@ For fixed beta0 in (1/2,1), the reflected-pair contribution for beta>=beta0 is a
 Next discriminating task: choose one local zero detector (e.g. strip Jensen/Poisson weighted zero-counting formula of Ford 2002, or nonnegative kernel from real logarithmic derivatives with independent control of non-target contributions) and derive its exact prime-power or contour arithmetic input and sign. Use the pre-cutoff explicit zero-free literature to avoid duplicating known optimizations. Test its estimate on the calibrated region, then determine precisely which term obstructs a fixed beta0<1. Do not claim a better constant or a new equivalent criterion as proof progress unless its actual domain or missing bound improves. A local residual detector remains optional if an independent arithmetic upper bound is available. No assumption of RH, no use of a claimed modern solution.
 ## 7. Formal submission
 FV-014-01: calibrated_zero_imprint_budget, the exact scalar strict-inequality step in section 5. This is not formalization of Hadamard product, zero sum, Euler product identity, gamma bounds, universality, or the analytic zero-free region. Those are classical imported/paper arguments; actual analytic dependencies remain OPEN for Lean. No advancement on an unverified dependency. Exact 266-name gate pending; 265 accepted. RH OPEN.
+
+
+## FV-014-01 — FORMAL-VERIFIED (2026-12-01)
+Exact commit 80f6a91227c806d1281a09a8fb3d2a1218b5d483; strict run 46638932329 job 142612683627 PASS; independent raw-log parsing matched 532 reports for 266 exact expected names twice each, no missing/extra/wrong multiplicity/disallowed axioms. Dependency run 46638932131 extraction job 142612683443 PASS (266 exact reports), validation job 142616431390 PASS. Graph artifact 15485415970 (11,598,185 bytes; SHA256 6dc3aae0327ee5933764cebc9eb8b3ff032f504447f2b0ffad51e3b3ea2d9ab0), validation artifact 15484492201 (10,544 bytes; SHA256 3bdf52cf851f32d542ea8be170bf8288249e4c00cc05223aa071ba40795f12c0). Both downloaded and rehashed in container. Independent Python JSONL adjacency traversal verified 533 project roots, 53,639 actual kernel nodes + five unresolved records, completion 533/53644, 266 audited roots, 53,575 audited closure declarations, 2,012,415 global edge occurrences, 53,596 edge sources, all ten edge-kind counts and each per-root direct count and project/axiom dependency pair. No missing/unresolved in audited closure; axioms exactly Classical.choice, Quot.sound, propext. Five unresolved outside references unchanged: List.reverse._rarg, Multiset.product._rarg, _neutral, _obj, _private.IRHR.GeometricPartition.0.IRHR.partitionExact.match_1.splitter._rarg. Audited-name fingerprint length 8517 FNV1a64 5c3ef8f86e4b5ef0 matches logs. External owner archive pending for FV-013-09 and FV-014-01 (no new archive link supplied this turn). Scalar calibration accepted; 266 total. Local Lean rebuild deferred; analytic calibration of 014A remains PAPER-PROVED. RH OPEN.
+
+
+## 014B — Reflected two-anchor detector and an explicit bound on the distant-zero contribution (PAPER-PROVED)
+### A. Literature screen and precise objective
+The classical Stechkin two-point device and the stronger localized Jensen/smoothing methods already exploit signed combinations of logarithmic derivatives. Pre-cutoff comparison: M. J. Mossinghoff and T. S. Trudgian, Nonnegative trigonometric polynomials and a zero-free region for the Riemann zeta-function, https://arxiv.org/abs/1410.3926 (2014 preprint); H. Kadiri, Explicit zero-free regions for Dedekind zeta functions (2012), Stechkin lemma, https://www.cs.uleth.ca/~kadiri/articles/zero-free-region-Dedekind-June07-2011.pdf (bibliographic/search-excerpt check only, not a full-paper review); Mossinghoff–Trudgian–Yang (2024), section 4, https://doi.org/10.1007/s40993-023-00498-y (HTML text checked: Lemmas 4.3–4.7 explicitly bound contour and distant-zero contributions). No excluded solution consulted. The elementary fixed-second-anchor variant below is a deliberately simpler calibration and analytic interface, not a claim of novelty or a competitor to the published results. Goal: control the actual far-zero background with a positive paired kernel, obtain a real zero-free calibration gain, and test whether far-tail removal is the main missing information for a fixed half-strip.
+### B. A positive paired subtraction with quartic vertical decay
+Use the S,Q notation of 014A. For 1<a<2 put A=a-1/2, B=3/2, lambda=A/B. For a reflected pair with real parts 1/2+v and 1/2-v, |v|<1/2, and vertical offset u=t-gamma, set
+ K_A(v,u)=(A-v)/((A-v)^2+u^2)+(A+v)/((A+v)^2+u^2).
+Write V=v^2, U=u^2, N=A^2-V+U, M=B^2-V+U, C=4VU. Direct fraction addition gives K_A=2A N/(N^2+C); K_B=2B M/(M^2+C). All denominators positive since A>1/2>|v|. Hence
+ J_a(v,u)=K_A-lambda K_B
+ =2A (M-N)(NM-C)/[(N^2+C)(M^2+C)].
+Now M>=N>0, N>=U, M>=2+U>=4V. Consequently NM>=4VU=C, proving J_a>=0 for EVERY reflected pair. At u!=0, N,M>=U and NM-C<=NM, so
+ 0<=J_a(v,u)<=2A(B^2-A^2)/u^4<=6/u^4.
+This removes the entire u^-2 leading term for each reflected pair. For the full zero multiset, symmetry rho -> 1-conj(rho) (with multiplicities) gives
+ D_a(t)=S(a,t)-lambda S(2,t)=(1/2) sum_rho J_a(beta-1/2,t-gamma)>=0.
+The half factor handles critical-line fixed points correctly. No RH assumption.
+### C. Exact arithmetic detector and independently bounded far tail
+By 014A, on a>1,
+ D_a(t)=Q(a,t)-lambda Q(2,t)-sum_(n>=2) Lambda(n)(n^-a-lambda n^-2)cos(t log n).
+The coefficients before cosine are nonnegative and the series converges absolutely; this evaluates the detector from arithmetic and gamma data without evaluating zeta at a hypothetical zero. If a reflected pair with beta>=beta0>1/2 lies at height t, the pair contributes
+ J_a(beta-1/2,0)=2A[1/(A^2-(beta-1/2)^2)-1/(B^2-(beta-1/2)^2)].
+The expression increases with (beta-1/2)^2, by direct fraction comparison or differentiation. Thus D_a(t)<J_a(beta0-1/2,0) is a sufficient actual zero exclusion at that height for beta>=beta0. For N>=3, the finite prime-power truncation error is bounded independently by
+ sum_(n>N) (log n)n^-a <= integral_N^infty (log x)x^-a dx
+ = N^(1-a)[log N/(a-1)+1/(a-1)^2],
+ using Lambda(n)<=log n and monotonicity of (log x)x^-a for x>=3. Q can be evaluated from its convergent digamma series; this is a finite-arithmetic certificate in principle, not a reported interval computation.
+For R>=1 define D_far=(1/2)sum_(|t-gamma|>R) J_a. Since B=3/2, the two widths B±v lie between 1 and 2; hence K_B>=3/(u^2+4). For |u|>R, J_a/K_B<=2(u^2+4)/u^4<=10/R^2. Summing and using the same reflection identity yields
+ 0<=D_far(a,t;R)<= (10/R^2) S(2,t).
+S(2,t) itself is bounded from independent gamma and prime-power arithmetic by Q(2,t)+sum Lambda(n)n^-2; in particular S(2,t)=0.5 log|t|+O(1) by the classical digamma asymptotic. This is an explicit bound on the contribution of distant zeros, without knowing any zero locations or using RH.
+### D. Actual calibration with fixed lambda0=1/3
+Use a=1+h, 0<h<1. Because lambda>=1/3,
+ S(a,t)-(1/3)S(2,t)>=0
+ termwise on reflected pairs. Also n^-a-(1/3)n^-2>0, so the same nonnegative trigonometric polynomial of 014A gives the actual necessary zero budget W(a,t)-(1/3)W(2,t)<=B(a,t)-(1/3)B(2,t), where W and B(a,t) here denote the weighted combinations in 014A (B=3/2 above was a distinct anchor parameter).
+For an off-line reflected pair beta>1/2 at height t, the contribution to the middle S-difference is at least 1/(a-beta): indeed
+ 1/(a-1+beta)>=1/(1+beta)>=(1/3)[1/(2-beta)+1/(1+beta)]
+ since 2(2-beta)>=1+beta for beta<=1. Thus for any such zero,
+ 4/(a-beta)<=B(a,t)-(1/3)B(2,t).
+The following slightly sharper elementary digamma bounds suffice for explicit comparison. The upper bound from 014A is Re psi(1+(a+it)/2)<=2+log(3+|t|/2). At t=0, log3<log pi gives Q(a,0)<1/h+1. At t>=2, h/(h^2+t^2)<=1/4 and 3+t/2<=2t, so Q(a,t)<5/4+0.5 log t. Applying it to 2t, log2<1 gives Q(a,2t)<7/4+0.5 log t. Hence B(a,t)<3/h+39/4+(5/2)log t.
+For the lower bound at a=2, write w=2+iv, v=t/2>=1 and N0=floor v. In psi(w)=-EulerGamma+sum[1/(n+1)-1/(n+w)], the real terms are nonnegative. The first N0 harmonic terms sum >=log(N0+1)>=log v; each subtracted real term (n+2)/((n+2)^2+v^2)<=1/(2v). Thus Re psi(w)>=log v-3/2 using EulerGamma<=1. Since log(2pi)<5/2 and the pole term is positive, Q(2,t)>0.5 log t-2. Also Q(2,0)=1-0.5 log pi+0.5(1-EulerGamma)>0. Therefore B(2,t)>(5/2)log t-10.
+Combining gives
+ 4/(a-beta)<3/h+(5/3)log t+157/12<3/h+(5/3)L, L=log t+8.
+Choose h=1/(3L), d=1-beta. Then 4/(h+d)<(32/3)L; multiplication by h+d gives 4<32/9+(32/3)dL and dL>1/24. Consequently no zeros for
+ sigma>=1-1/[24(log|t|+8)], |t|>=2.
+This region lies strictly inside the right half-strip boundary and is strictly wider than 014A's conservative region for ALL |t|>=2: 24(log t+8)<35(log t+7). It is still strictly narrower than the published 2024 region 1-1/(5.558691 log|t|); no new zero-free region in mathematical knowledge is claimed. This is a gain in the project's calibration only.
+### E. The remaining local background (not a generic obstruction)
+At a=5/4, lambda=1/2; classical asymptotic and bounded prime-power sums give D_a(t)=0.25 log|t|+O(1). For R=10, C proves D_far<=0.1 S(2,t)<=0.05 log|t|+O(1). Therefore the NONNEGATIVE local contribution from |t-gamma|<=10 is at least 0.2 log|t|-O(1). A single off-line reflected pair at a fixed beta0<1 and fixed a has bounded contribution. This proves the logarithmic background is not merely a distant-tail problem in this actual detector. Further tail sharpening alone is not a sufficient next step. The substantive remaining task is to distinguish the horizontal displacement of a hypothetical pair from the ordinary local zero population, using independent signed arithmetic information or a contour detector with a controlled inside-strip term. The classical Ford/MTY literature already shows how growth estimates on zeta enter such local detectors; do not reoptimize classical constants without evidence of a fixed-substrip gain. RP-016 remains EXPLORING. Next choose a detector of horizontal displacement with independently controlled critical-line background, or rigorously derive the exact missing contour term and test its available bounds at a fixed beta0. No claim of an impossibility theorem for other detectors.
+### F. Formal status
+FV-014-02 submits normalized_pair_kernel_comparison, reflected_kernel_normalized_comparison, and two_anchor_calibration_budget: the rational sign mechanism, its actual reflected-pair parameter specialization and scalar calibration. The finite algebra is pending the exact 269-name gate; 266 accepted. Reflected-kernel fraction identity, full zero sum, prime-power series, digamma estimates, tail sum and zero-free calibration remain PAPER-PROVED; no Lean claim about the analytic dependencies. No numerical interval certificate executed. RH OPEN.

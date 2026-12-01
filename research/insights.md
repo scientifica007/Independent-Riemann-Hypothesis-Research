@@ -131,3 +131,6 @@ I-045 PAPER-PROVED: finite multiplier mean-square equals weighted coefficient re
 
 
 I-046: classical universality rules out fixed positive residual margin for fixed multipliers on fixed right-half-strip lines and translated disks. Local disk mean <1 valid, but optimal constant multiplier existence equivalent to center nonvanishing. 014A uses actual prime-power positivity and real Hadamard zero sum, yielding a conservative classical zero-free region and explicit isolated reflected-zero footprint. Background log-height scale is next precise obligation, not a new zero-free discovery.
+
+
+I-047 PAPER-PROVED: reflected two-anchor kernel J=2A(M-N)(NM-C)/[(N^2+C)(M^2+C)] is nonnegative and O(u^-4) for 1<a<2 and second anchor 2. Actual tail <=(10/R^2)S(2,t), which is bounded via prime-power and gamma data. Yet actual local contribution for a=5/4,R=10 grows >=0.2 log|t|-O(1). Distinguish vertical localization from horizontal-displacement detection. 014B calibration 24(log|t|+8), weaker than known results.

@@ -15,4 +15,53 @@ theorem calibrated_zero_imprint_budget (h d L : ℝ)
 
 #print axioms calibrated_zero_imprint_budget
 
+theorem normalized_pair_kernel_comparison (n m c : ℝ)
+    (hn : 0 < n) (hm : n ≤ m) (hc : 0 ≤ c) (hprod : c ≤ n*m) :
+    m / (m^2+c) ≤ n / (n^2+c) := by
+  have hmpos : 0 < m := lt_of_lt_of_le hn hm
+  have hd₁ : 0 < m^2+c :=
+    add_pos_of_pos_of_nonneg (sq_pos_of_ne_zero (ne_of_gt hmpos)) hc
+  have hd₂ : 0 < n^2+c :=
+    add_pos_of_pos_of_nonneg (sq_pos_of_ne_zero (ne_of_gt hn)) hc
+  apply (div_le_div_iff₀ hd₁ hd₂).2
+  have hp := mul_nonneg (sub_nonneg.mpr hm) (sub_nonneg.mpr hprod)
+  nlinarith only [hp]
+
+theorem reflected_kernel_normalized_comparison (A v u : ℝ)
+    (hA : 1/2 < A) (hA' : A ≤ 3/2) (hv : v^2 ≤ 1/4) :
+    ((3/2 : ℝ)^2-v^2+u^2) /
+        (((3/2 : ℝ)^2-v^2+u^2)^2+4*v^2*u^2) ≤
+      (A^2-v^2+u^2) / ((A^2-v^2+u^2)^2+4*v^2*u^2) := by
+  have hApos : 0 < A + 1/2 := by linarith
+  have hBpos : 0 ≤ 3/2 + A := by linarith
+  have hA2 : (1 : ℝ)/4 < A^2 := by
+    nlinarith only [mul_pos (sub_pos.mpr hA) hApos]
+  have hAB : A^2 ≤ (3/2 : ℝ)^2 := by
+    nlinarith only [mul_nonneg (sub_nonneg.mpr hA') hBpos]
+  have hN : 0 < A^2-v^2+u^2 := by
+    linarith only [hA2, hv, sq_nonneg u]
+  have hNM : A^2-v^2+u^2 ≤ (3/2 : ℝ)^2-v^2+u^2 := by
+    linarith only [hAB]
+  have hU : u^2 ≤ A^2-v^2+u^2 := by linarith only [hA2, hv]
+  have hM : 4*v^2 ≤ (3/2 : ℝ)^2-v^2+u^2 := by
+    linarith only [hv, sq_nonneg u]
+  have hprod : 4*v^2*u^2 ≤
+      (A^2-v^2+u^2)*((3/2 : ℝ)^2-v^2+u^2) := by
+    calc
+      4*v^2*u^2 = u^2*(4*v^2) := by ring
+      _ ≤ _ := mul_le_mul hU hM (by positivity) hN.le
+  exact normalized_pair_kernel_comparison _ _ _ hN hNM (by positivity) hprod
+
+theorem two_anchor_calibration_budget (h d L : ℝ)
+    (hh : 0 < h) (hd : 0 ≤ d) (hscale : h * L = 1/3)
+    (hbudget : 4 / (h+d) < (32/3)*L) :
+    (1 : ℝ)/24 < d*L := by
+  have hp : 0 < h+d := add_pos_of_pos_of_nonneg hh hd
+  have hb := (div_lt_iff₀ hp).mp hbudget
+  nlinarith only [hb, hscale]
+
+#print axioms normalized_pair_kernel_comparison
+#print axioms reflected_kernel_normalized_comparison
+#print axioms two_anchor_calibration_budget
+
 end IRHR

@@ -72,3 +72,6 @@ RP-015c 013G: exact mean-square eta residual floor for fixed ordinary multiplier
 
 
 RP-016 014A: MT-001/004 remain OPEN. At fixed beta0>1/2 target reflected pair has explicit positive bounded contribution at a>1; total zero sum grows logarithmically with height. Need local signed zero detector with independent control of remaining contributions, arithmetic or contour estimates and actual known-region calibration. No generic average alone suffices. Prioritize analytic Lean bridge for real zero sum and prime-power positivity.
+
+
+RP-016 014B: MT-001/004 still OPEN. Positive quartic vertical localization and independent far-tail control now available on paper; at fixed anchor the local background itself grows logarithmically. Need independently controlled horizontal displacement-sensitive signed detector or inside-strip contour term, not mere improvement of distant tails. Analytic formalization remains OPEN.
