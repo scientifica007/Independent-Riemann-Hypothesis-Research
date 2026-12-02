@@ -78,3 +78,6 @@ RP-016 014B: MT-001/004 still OPEN. Positive quartic vertical localization and i
 
 
 RP-016 014C: finite Jensen disk eliminates critical-line population, and independent arithmetic enclosure works at one bounded height. MT-001/004 remain OPEN: height-uniform upper bound below the fixed beta0 zero imprint (or new signed local arithmetic estimate). Numerical enclosure correctness and analytic Jensen/EM formalization OPEN. No new uniform region.
+
+
+RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed reciprocal Möbius moments up to K~log T at each fixed disk geometry, strong enough to violate the zero-imprint necessary bound. Absolute estimates and bounded calibration do not furnish it; compare Turán/zero-density literature before further work.

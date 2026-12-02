@@ -187,3 +187,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014C: replace 014B vertical localization with finite disk Jensen, cutting out the critical line geometrically. One hypothetical zero contributes positive log(r/r0), while finite integer sums plus EM error bound boundary mean from above and center from below. Executed interval computation verifies the comparison at bounded height 14 without zero data. This calibrates real exclusion only, not novelty or asymptotic improvement. Need independent height-uniform local estimate next.
+
+
+014D: remove circle integration by using a local inverse Taylor polynomial; a hypothetical zero forces residual 1, while a high-order zero at the measurement center forces a maximum-modulus decay factor. Exact arithmetic moments determine the required lower norm if a zero exists. Actual bounded calibration via finite EM Taylor convolution and outward residual enclosures; new target is uniform growing-order signed cancellation, not a finite zero survey.

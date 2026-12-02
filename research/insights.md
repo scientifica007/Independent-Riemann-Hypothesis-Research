@@ -137,3 +137,6 @@ I-047 PAPER-PROVED: reflected two-anchor kernel J=2A(M-N)(NM-C)/[(N^2+C)(M^2+C)]
 
 
 I-048 PAPER-PROVED analytic criterion + executed interval calibration: mapped disk entirely in Re>1/2, Jensen sum nonnegative only for zeros within it. Upper bound log norms of finite EM approximants on entire arcs with explicit remainder, subtract certified center lower log. N=64,M=4096 at center 5/4+14i yields J upper <0.037 <log(80/77), excluding stated rectangle subject to numerical implementation correctness. No critical-line contribution. 014C. Uniform height bound OPEN.
+
+
+I-049 PAPER-PROVED: exact reciprocal Taylor coefficients at safe center are weighted signed Möbius moments. Max modulus of the residual after its first K coefficients cancel yields a finite necessary lower bound on their sum of magnitudes if a zero is present. K proportional to log T converts the zero imprint to explicit polynomial growth. The finite approximate EM inverse certificate verifies the residual without assuming correctness of the approximate inverse recurrence. Bounded IV test passed, no analytic formalization.

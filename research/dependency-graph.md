@@ -362,3 +362,6 @@ FV-014-01 accepted. FV-014-02 pending normalized_pair_kernel_comparison -> refle
 
 
 FV-014-02 accepted. FV-014-03 pending jensen_rectangle_radius_sq_bound. 014C analytic chain Möbius map -> disk Jensen -> finite arithmetic Euler–Maclaurin remainder -> interval arc upper mean and center lower bound -> bounded-region exclusion. Analytic and interval implementation not formally verified. No RH implication.
+
+
+FV-014-03 accepted. FV-014-04 pending inverse_moment_zero_budget and inverse_disk_rectangle_sq_bound. 014D paper chain reciprocal Euler product derivatives -> finite inverse Taylor convolution -> max modulus -> necessary zero signature at K~log T. Parallel EM coefficients + numerical enclosure -> bounded local exclusion. Analytic steps and interval implementation outside Lean verification.

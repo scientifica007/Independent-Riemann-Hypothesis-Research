@@ -94,3 +94,6 @@ PS-014 014B: combine reflected-zero pairing with normalized two-anchor subtracti
 
 
 PS-014 014C: combine classical finite-radius Jensen, exact disk geometry excluding critical-line zeros, finite EM arithmetic and interval arc upper bound. Demonstrated actual finite exclusion without zero data. Distinguish from global BSY equivalence and from uniform high-height proof. No new zero-free region in literature.
+
+
+PS-014 014D: combine safe-center inverse Euler arithmetic, local Taylor convolution, high-order maximum-modulus bound and independent EM coefficient enclosure. Actual zero implies explicit large finite moment norm at logarithmic order. Bounded local certificate passes; high-height arithmetic input missing. No new asymptotic region.

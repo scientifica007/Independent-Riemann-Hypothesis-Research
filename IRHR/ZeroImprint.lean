@@ -82,4 +82,23 @@ theorem jensen_rectangle_radius_sq_bound (beta u : ℝ)
 
 #print axioms jensen_rectangle_radius_sq_bound
 
+theorem inverse_moment_zero_budget (q B U : ℝ)
+    (hq : 0 < q) (hB : 0 < B) (h : 1 ≤ q * (1+B*U)) :
+    (1/q-1)/B ≤ U := by
+  have h' : (1 : ℝ)/q ≤ 1+B*U := (div_le_iff₀ hq).2 (by nlinarith only [h])
+  apply (div_le_iff₀ hB).2
+  nlinarith only [h']
+
+theorem inverse_disk_rectangle_sq_bound (beta u : ℝ)
+    (hlo : (14 : ℝ)/25 ≤ beta) (hhi : beta ≤ 1) (hu : u^2 ≤ 1/100) :
+    ((5/4-beta)^2+u^2) < ((7 : ℝ)/10)^2 := by
+  have h₁ : 0 ≤ (69 : ℝ)/100-(5/4-beta) := by linarith
+  have h₂ : 0 ≤ (69 : ℝ)/100+(5/4-beta) := by linarith
+  have hn : (5/4-beta)^2 ≤ ((69 : ℝ)/100)^2 := by
+    nlinarith only [mul_nonneg h₁ h₂]
+  nlinarith only [hn, hu]
+
+#print axioms inverse_moment_zero_budget
+#print axioms inverse_disk_rectangle_sq_bound
+
 end IRHR

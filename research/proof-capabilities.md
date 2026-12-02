@@ -82,3 +82,6 @@ PC-032 FORMAL-VERIFIED FV-014-01 (266 roots). PC-033 candidate FV-014-02: ration
 
 
 PC-033 FORMAL-VERIFIED FV-014-02 (269 roots). PC-034 candidate FV-014-03 rational rectangle containment in finite Jensen disk. 014C PAPER-PROVED analytical interface and executed interval calculation (external mpmath dependency not verified). Height-uniform estimate OPEN.
+
+
+PC-034 FORMAL-VERIFIED FV-014-03 (270 roots). PC-035 candidate FV-014-04 scalar reciprocal-coefficient budget and disk rectangle geometry. Actual 014D analytic detector and IV computation not formalized. Signed moment bound OPEN.

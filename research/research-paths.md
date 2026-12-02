@@ -152,3 +152,6 @@ RP-016 EXPLORING (014B paper): reflected two-anchor subtraction retains nonnegat
 
 
 RP-016 EXPLORING (014C): finite-radius Jensen disk detector ignores critical-line background and yields independent finite arithmetic certificate using EM + interval upper mean, actually calibrated at height 14 in a bounded rectangle. Not yet a height-uniform analytic bound. Next seek independent estimate at arbitrary heights, with known benchmarks; do not infer universal exclusion from finite calibration. FV-014-02 accepted; FV-014-03 pending. RH OPEN.
+
+
+RP-016 EXPLORING (014D paper): center reciprocal Taylor polynomial provides a pointwise finite necessary signature of a hypothetical zero, at K~log T, in actual signed Möbius moments. A rigorously scoped EM/interval residual calibration at t=14 succeeds to Re=0.56. Independent height-uniform signed estimate remains OPEN; no novelty or global exclusion. FV-014-03 accepted; FV-014-04 pending. Next test arithmetic cancellation in growing-order moments, not more finite scans.

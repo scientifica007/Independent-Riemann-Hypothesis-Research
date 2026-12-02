@@ -75,3 +75,6 @@ Current checkpoint (2026-12-01): FV-014-01 FORMAL-VERIFIED, 266 accepted. 014B r
 
 
 Current checkpoint (2026-12-01): FV-014-02 FORMAL-VERIFIED, 269 accepted. 014C finite Jensen detector with executed interval calibration at height 14 (N=64,M=4096), bounded rectangle only, analytic and numerical proof not Lean-verified. FV-014-03 rational containment pending. RP-016 exploratory; RH OPEN.
+
+
+Current checkpoint (2026-12-02): FV-014-03 FORMAL-VERIFIED, 270 accepted. 014D finite inverse Taylor zero-imprint and executed bounded EM/interval calibration (t=14, residual <0.013, rectangle Re>=0.56). FV-014-04 two scalar/geometric declarations pending. Analytic formalization and high-height signed estimate OPEN. RH OPEN.
