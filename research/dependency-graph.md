@@ -369,3 +369,5 @@ FV-014-03 accepted. FV-014-04 pending inverse_moment_zero_budget and inverse_dis
 FV-014-04 accepted. 014E paper: 014D zero budget -> lower slope; eventual zero-free wider disks + anchored Euler log + Borel–Caratheodory + Cauchy + finite norm-sum bound -> upper slope. FV-014-05 inverse_moment_geometric_sum_bound pending; all analytical links remain paper-only.
 
 FV-014-05 accepted at a9eee7157dc26f23b290fc4d0b8bc965ec16c3fe; independent closure 53582 declarations, zero unresolved within audited closure. 014E analytic dependencies remain paper-only.
+
+014F paper: real analytic symmetrization -> identity obstruction; Fourier support -> exponential growth -> Jensen disk distance and log budget -> simple critical-zero density (BCY 2011) + Riemann–von Mangoldt -> asymptotic bandwidth lower bound. FV-014-06 two finite statements pending; analytic links not formally verified.

@@ -89,3 +89,5 @@ PC-034 FORMAL-VERIFIED FV-014-03 (270 roots). PC-035 candidate FV-014-04 scalar 
 PC-035 FORMAL-VERIFIED FV-014-04 (272 roots). PC-036 candidate FV-014-05 finite geometric majorization; 014E analytic slope theorem paper only.
 
 PC-036 FORMAL-VERIFIED FV-014-05: inverse_moment_geometric_sum_bound; 273 accepted. Full analytical 014E theorem and coefficient recurrence not Lean-verified.
+
+PC-037 candidate FV-014-06: critical_line_annihilation_distance_bound and critical_line_annihilation_log_budget, scalar inputs to Jensen bandwidth obstruction. Full analytic and literature specialization PAPER-PROVED.

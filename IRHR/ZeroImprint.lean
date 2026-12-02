@@ -123,4 +123,36 @@ theorem inverse_moment_geometric_sum_bound (b : ℕ → ℂ) (K : ℕ) (A g : �
 
 #print axioms inverse_moment_geometric_sum_bound
 
+
+/-- The cumulative real ordinates lie in the inner Jensen disk. -/
+theorem critical_line_annihilation_distance_bound (t gamma d : ℝ)
+    (ht : 1 ≤ t) (hg : 0 ≤ gamma) (hgt : gamma ≤ t)
+    (hd : d^2 ≤ 1/4) :
+    (t-gamma)^2+d^2 ≤ (3*t/2)^2 := by
+  have hp : 0 ≤ gamma*(2*t-gamma) :=
+    mul_nonneg hg (by linarith)
+  have ht2 : 1 ≤ t^2 := by
+    nlinarith only [mul_nonneg (sub_nonneg.mpr ht)
+      (show 0 ≤ t+1 by linarith)]
+  nlinarith only [hp, ht2, hd]
+
+/-- Logarithmic form of the finite Jensen suppression budget. -/
+theorem critical_line_annihilation_log_budget (M eta X : ℝ) (m : ℕ)
+    (hM : 0 < M) (heta : 0 < eta)
+    (h : eta ≤ M * Real.exp X * ((3 : ℝ)/4)^m) :
+    (m : ℝ)*Real.log (4/3) ≤ Real.log M - Real.log eta + X := by
+  have hlog := Real.log_le_log heta h
+  have hq : ((3 : ℝ)/4)^m ≠ 0 := pow_ne_zero m (by norm_num)
+  rw [Real.log_mul (mul_ne_zero (ne_of_gt hM) (Real.exp_ne_zero X)) hq,
+    Real.log_mul (ne_of_gt hM) (Real.exp_ne_zero X),
+    Real.log_exp, Real.log_pow] at hlog
+  have hr : ((4 : ℝ)/3)⁻¹ = 3/4 := by norm_num
+  have hrec : Real.log ((3 : ℝ)/4) = - Real.log (4/3) := by
+    rw [← hr, Real.log_inv]
+  rw [hrec] at hlog
+  nlinarith only [hlog]
+
+#print axioms critical_line_annihilation_distance_bound
+#print axioms critical_line_annihilation_log_budget
+
 end IRHR

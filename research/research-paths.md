@@ -159,3 +159,5 @@ RP-016 EXPLORING (014D paper): center reciprocal Taylor polynomial provides a po
 RP-016 active; RP-016a inverse-moment refinements SUSPENDED pragmatically (014E, D-050). Exact asymptotic slope encodes high-height boundary; triangular equivalence with log derivatives gives no new finite information by itself. Reopen on genuinely independent signed arithmetic estimate. No no-go theorem for all moment methods. Next discriminate an independent explicit-formula test with suppressed critical-line background. FV-014-04 accepted; FV-014-05 pending. RH OPEN.
 
 FV-014-05 FORMAL-VERIFIED (273 accepted); RP-016 remains EXPLORING, RP-016a remains SUSPENDED pragmatically, pending independent signed input. No new exclusion.
+
+RP-016b EXPLORING (014F): signed explicit-formula local detector. RP-016b1 exact global finite-bandwidth critical-line annihilation OBSTRUCTED (paper); adaptive cumulative exact annihilation through t with polynomial normalization requires bandwidth >= (log(4/3)/40-o(1))log t. Finite interpolation possible, not independent. Local/approximate suppression not ruled out; next seek independently bounded prime-side margin. FV-014-06 pending. RH OPEN.
