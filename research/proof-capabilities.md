@@ -87,3 +87,5 @@ PC-033 FORMAL-VERIFIED FV-014-02 (269 roots). PC-034 candidate FV-014-03 rationa
 PC-034 FORMAL-VERIFIED FV-014-03 (270 roots). PC-035 candidate FV-014-04 scalar reciprocal-coefficient budget and disk rectangle geometry. Actual 014D analytic detector and IV computation not formalized. Signed moment bound OPEN.
 
 PC-035 FORMAL-VERIFIED FV-014-04 (272 roots). PC-036 candidate FV-014-05 finite geometric majorization; 014E analytic slope theorem paper only.
+
+PC-036 FORMAL-VERIFIED FV-014-05: inverse_moment_geometric_sum_bound; 273 accepted. Full analytical 014E theorem and coefficient recurrence not Lean-verified.
