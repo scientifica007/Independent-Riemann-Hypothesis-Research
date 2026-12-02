@@ -81,3 +81,5 @@ RP-016 014C: finite Jensen disk eliminates critical-line population, and indepen
 
 
 RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed reciprocal Möbius moments up to K~log T at each fixed disk geometry, strong enough to violate the zero-imprint necessary bound. Absolute estimates and bounded calibration do not furnish it; compare Turán/zero-density literature before further work.
+
+014E: independent pointwise signed arithmetic control still OPEN. Uniform asymptotic slope zero across all radii equivalent to Theta=1/2 (not bounded-height RH). Seek an independently controlled zero detector, not a mere germ reparametrization.

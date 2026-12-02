@@ -190,3 +190,5 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014D: remove circle integration by using a local inverse Taylor polynomial; a hypothetical zero forces residual 1, while a high-order zero at the measurement center forces a maximum-modulus decay factor. Exact arithmetic moments determine the required lower norm if a zero exists. Actual bounded calibration via finite EM Taylor convolution and outward residual enclosures; new target is uniform growing-order signed cancellation, not a finite zero survey.
+
+014E: compare inverse moments with classical log derivatives via G'=HG. Use hypothetical zeros for lower slope and the converse zero-free disk for upper slope using Borel–Caratheodory then Cauchy. The resulting exact asymptotic slope recovers the zero boundary, rather than supplying a separate mechanism. No new exclusion.

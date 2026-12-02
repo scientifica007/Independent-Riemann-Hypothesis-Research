@@ -176,3 +176,36 @@ The executable asserted the strict comparison total<1 and geometric containment.
 
 ### F. Decision and next research target
 D-049: keep RP-016 active. The next analytical task is to find independent pointwise control of growing-order signed arithmetic moments (or equivalent noncircular local data), with scale explicitly given in B/C, not a repeated finite scan. Compare with Turán-type zero detection and known zero-density methods; do not merely restate RH as an upper bound on inverse coefficients. At present no independent high-height upper bound at the required scale has been proved. If no new cancellation mechanism is found, suspend this particular moment-control route rather than accumulate elementary lemmas. FV-014-04 submits inverse_moment_zero_budget (scalar necessary lower bound) and inverse_disk_rectangle_sq_bound (exact rectangle containment). 272-name gate pending; 270 accepted. Analytic max-modulus, Dirichlet-series differentiation, EM and all interval arithmetic remain unformalized. RH OPEN.
+
+## 014E — Exact high-height slope of growing-order inverse moments (PAPER-PROVED, 2026-12-02)
+Question: does the proposed moment budget contain independent information or quantitatively encode the very zero boundary we seek? No new zero-free region is claimed.
+
+### A. Classical benchmark and finite triangular equivalence
+Pre-cutoff screening: Thorner–Zaman, Explicit results on the distribution of zeros of Hecke L-functions (2015 preprint https://arxiv.org/abs/1510.08086), abstract; Turan power-sum method in their classical zero-density context, not a pointwise zero-free theorem for a fixed substrip. Leong, Explicit estimates for the logarithmic derivative and the reciprocal of the Riemann zeta-function (2024, https://arxiv.org/abs/2405.04869), abstract and introduction inspected, not full proof. Classical Borel–Caratheodory, Cauchy estimate, Euler logarithm are used below. No prohibited solution or derivative material used. No prior-art exhaustiveness claimed.
+
+At a>1 let F(z)=zeta(a+it+Rz), G=1/F=sum b_k z^k, H=-F'/F=sum h_j z^j, all germs at zero. G'=HG yields
+ (k+1)b_(k+1)=sum_(j=0)^k h_j b_(k-j).
+Here h_j=R(-R)^j/j! sum_(n>=1) Lambda(n)(log n)^j n^(-a-it), absolutely convergent for fixed j. Since b_0!=0, the identity is reversible:
+ h_k=((k+1)b_(k+1)-sum_(j=0)^(k-1) h_j b_(k-j))/b_0.
+Thus b_0,...,b_K and (b_0,h_0,...,h_(K-1)) carry precisely the same finite information, not necessarily the same numerical conditioning or arithmetic tractability. This is a germ identity, not analytic continuation of G across its poles. Replacing primes by Mobius alone is not independent information; alternative arithmetic estimates may still matter.
+
+### B. Asymptotic zero-boundary invariant
+Fix a>1 and 0<R<a-1/2. Set T=|t|+2 and K_C(t)=ceil(C log T) for C>0. Let
+ Theta=max(1/2, lim_(Y->infty) sup({1/2} union {Re rho: zeta(rho)=0, |Im rho|>=Y, rho nontrivial})).
+The decreasing suprema give 1/2<=Theta<=1; the max is redundant but avoids any convention about empty sets. This describes the asymptotic boundary, not the supremum over bounded heights. Define
+ L(C)=limsup_(|t|->infty) log U_(K_C(t))(t)/log T, U_K=sum_(k=0)^K |b_k(t)|.
+For all fixed C this is finite above by the unconditional absolute estimate of 014D with any d in (0,a-1), and nonnegative because U_K>=|b_0|=1/|zeta(a+it)|>=1/zeta(a)>0.
+
+Claim:
+ lim_(C->infty) L(C)/C = max(0, log(R/(a-Theta))).
+Proof of lower bound: if Theta>a-R, for every sufficiently small eps>0 there are zeros rho=beta+i gamma at arbitrarily large |gamma| with beta>Theta-eps. At t=gamma their distance from the center is a-beta<a-Theta+eps=r<R. On the outer disk the elementary 014D zeta bound B(T)=O_(a,R)(T) holds (pole absent at high height, Re>1/2); the exact 014D detector yields U_K >= ((R/r)^(K+1)-1)/B(T). Along these heights, L(C)>=C log(R/r)-1. Let eps decrease to zero. With L(C)>=0 this proves L(C)>=max(0,C log(R/(a-Theta))-1) when Theta>a-R and gives the required zero lower slope otherwise.
+
+Proof of upper bound: choose 0<d<S<min(a-Theta,a-1/2) (which is positive). For all sufficiently large |t| the closed disk |s-(a+it)|<=S has no zeros: every point has Re>=a-S>Theta, and its heights tend uniformly to infinity. The disk is also pole-free. There is a holomorphic logarithm f(s) of zeta there, anchored to the absolutely convergent Euler logarithm at the center. Its central modulus is bounded by log zeta(a), independently of t. On the outer disk Re f=log|zeta|<=O_(a,S)(log T) by the elementary fixed-strip upper bound. Classical Borel–Caratheodory gives sup_(|s-s_c|<=d)|f(s)|<=A_0 log T+O(1), with constants depending on a,S,d but NOT on C or k. Hence sup |1/zeta(s)|<=A_1 T^A_0 on that smaller disk. Cauchy's estimate for the original, R-scaled Taylor coefficients (valid even if R>d) gives |b_k(t)|<=A_1 T^A_0 (R/d)^k. Consequently
+ U_K<= A_1 T^A_0 (K+1) max(1,R/d)^K,
+ L(C)<=A_0+C log max(1,R/d).
+First let C tend to infinity for fixed d,S, then let d increase to a-Theta (if Theta=1/2 use d<a-1/2 throughout). This proves the upper slope and the asserted limit. No unjustified exchange of the two limits: each inequality holds for every fixed C, and A_0 is independent of C.
+
+### C. Consequences and scope
+For fixed a,R the slope is zero iff Theta<=a-R. For all R in (0,a-1/2), zero slopes iff Theta=1/2, i.e. every fixed right substrip has only finitely many zeros. This is NOT full RH without excluding finite-height off-line zeros, and a single fixed geometry tests only its own boundary. At a=1.25,R=.74 the slope tests Theta<=.51, NOT the finite 014D detection radius .70. The single-C sufficient bound of 014D is still valid; the slope criterion concerns C->infty AFTER the high-height limsup. A uniform polynomial bound on U_K for all K or all C with common exponent, obtained from an already assumed zero-free wider disk, does not independently exclude zeros. The exact slope is an encoding of the asymptotic boundary, not an independent arithmetic estimate. No impossibility theorem for obtaining that estimate from Mobius or von Mangoldt cancellation.
+ 
+FV-014-05 submits only the finite norm-sum geometric majorization used in the upper direction; the Borel–Caratheodory argument, Cauchy estimate as specialized here, coefficient recurrence and asymptotic limit remain PAPER-PROVED, not Lean-verified. No new certified region. RP-016 remains active; suspend refinement of the moment-budget slope unless an independent pointwise arithmetic input emerges. Next test a local zero detector whose independent input is not just inverse/prime coefficient reparametrization, e.g. a signed prime-side test with exact critical-line annihilation or bounded critical-line contribution; verify feasibility and compare against explicit-formula positivity obstructions before adoption. RH OPEN.

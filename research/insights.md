@@ -140,3 +140,5 @@ I-048 PAPER-PROVED analytic criterion + executed interval calibration: mapped di
 
 
 I-049 PAPER-PROVED: exact reciprocal Taylor coefficients at safe center are weighted signed Möbius moments. Max modulus of the residual after its first K coefficients cancel yields a finite necessary lower bound on their sum of magnitudes if a zero is present. K proportional to log T converts the zero imprint to explicit polynomial growth. The finite approximate EM inverse certificate verifies the residual without assuming correctness of the approximate inverse recurrence. Bounded IV test passed, no analytic formalization.
+
+I-050 PAPER-PROVED: finite triangular reciprocal/logarithmic-derivative coefficient equivalence, and exact limit lim_(C->infty) L(C)/C=max(0,log(R/(a-Theta))) via 014D detector lower bound and zero-free-disk logarithm/Cauchy upper bound. Precise distinction between high-height boundary and bounded-height obligation.

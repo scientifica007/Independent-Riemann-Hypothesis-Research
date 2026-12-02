@@ -155,3 +155,5 @@ RP-016 EXPLORING (014C): finite-radius Jensen disk detector ignores critical-lin
 
 
 RP-016 EXPLORING (014D paper): center reciprocal Taylor polynomial provides a pointwise finite necessary signature of a hypothetical zero, at K~log T, in actual signed Möbius moments. A rigorously scoped EM/interval residual calibration at t=14 succeeds to Re=0.56. Independent height-uniform signed estimate remains OPEN; no novelty or global exclusion. FV-014-03 accepted; FV-014-04 pending. Next test arithmetic cancellation in growing-order moments, not more finite scans.
+
+RP-016 active; RP-016a inverse-moment refinements SUSPENDED pragmatically (014E, D-050). Exact asymptotic slope encodes high-height boundary; triangular equivalence with log derivatives gives no new finite information by itself. Reopen on genuinely independent signed arithmetic estimate. No no-go theorem for all moment methods. Next discriminate an independent explicit-formula test with suppressed critical-line background. FV-014-04 accepted; FV-014-05 pending. RH OPEN.

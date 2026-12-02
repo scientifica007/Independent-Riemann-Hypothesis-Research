@@ -78,3 +78,5 @@ Current checkpoint (2026-12-01): FV-014-02 FORMAL-VERIFIED, 269 accepted. 014C f
 
 
 Current checkpoint (2026-12-02): FV-014-03 FORMAL-VERIFIED, 270 accepted. 014D finite inverse Taylor zero-imprint and executed bounded EM/interval calibration (t=14, residual <0.013, rectangle Re>=0.56). FV-014-04 two scalar/geometric declarations pending. Analytic formalization and high-height signed estimate OPEN. RH OPEN.
+
+Current checkpoint (2026-12-02): FV-014-04 FORMAL-VERIFIED, 272 accepted; archives reconciled. 014E PAPER-PROVED exact asymptotic growing-order inverse-moment slope encodes rightmost high-height zero boundary; finite triangular equivalence with log-derivative coefficients. FV-014-05 one finite sum bound pending. No new zero-free region. RP-016 active, moment-only refinements suspended pragmatically. RH OPEN.

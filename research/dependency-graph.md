@@ -365,3 +365,5 @@ FV-014-02 accepted. FV-014-03 pending jensen_rectangle_radius_sq_bound. 014C ana
 
 
 FV-014-03 accepted. FV-014-04 pending inverse_moment_zero_budget and inverse_disk_rectangle_sq_bound. 014D paper chain reciprocal Euler product derivatives -> finite inverse Taylor convolution -> max modulus -> necessary zero signature at K~log T. Parallel EM coefficients + numerical enclosure -> bounded local exclusion. Analytic steps and interval implementation outside Lean verification.
+
+FV-014-04 accepted. 014E paper: 014D zero budget -> lower slope; eventual zero-free wider disks + anchored Euler log + Borel–Caratheodory + Cauchy + finite norm-sum bound -> upper slope. FV-014-05 inverse_moment_geometric_sum_bound pending; all analytical links remain paper-only.

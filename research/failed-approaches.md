@@ -109,3 +109,5 @@ FV-013-05 technical failures: malformed leantar archive during strict setup, and
 
 
 D-046 literature screen: fixed-polynomial uniform positive residual margins on fixed right-half-strip lines and fixed translated disks are impossible by classical Voronin universality (pre-cutoff). Local disk criterion is valid but existential optimization over constants alone is circular. Suspend further RP-015 mean-square-only work pragmatically, not a claim against every adaptive or multiplicative method.
+
+014E: moment-budget slope improvement without independent arithmetic input is an equivalent high-height boundary formulation when all radii are tested. Not an obstruction to proving the arithmetic estimate; no claim of impossibility. D-050 suspends refinements pragmatically.

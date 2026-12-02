@@ -597,3 +597,23 @@ Exact commit 7d140da0a35ae6e05bec4a16a26ee1ed06e2c96f; strict run 46648784837 jo
 
 ## FV-014-04 submission
 inverse_moment_zero_budget, inverse_disk_rectangle_sq_bound; 272-name gate pending, 270 accepted. 014D paper exact finite center reciprocal coefficient zero-imprint inequality at K~log T; independent signed upper bound OPEN. Executed bounded interval calibration of EM polynomial inverse with N=128,K=220, residual <0.013, rectangle Re>=0.56 up to 1, Im in [13.9,14.1], conditional on analytic and interval correctness. No new region in literature. D-049. RH OPEN.
+
+## FV-014-04 — FORMAL-VERIFIED (2026-12-02)
+Exact commit 2334c261568d0dcd65d04aa2d73dbba54f7700fc; strict run 46837731009 job 143310235235 SUCCESS; extraction run 46837731038 job 143310235474 SUCCESS; validation job 143313891886 SUCCESS (job conclusions independently rechecked in continuation). Prior-session independent raw-log, SHA256 and JSONL audit reported in owner handoff: 272 accepted names, 544 strict reports, 272 extraction reports; sorted name list length 8742, FNV1a64 cd9ea1307e6b3201; 539 project roots, 53645 actual kernel nodes, 53581 audited closure nodes, 2013811 full edge occurrences, 53602 edge sources, ten edge kinds checked; zero forbidden axioms and zero unresolved in audited closure. Five outside unresolved references retained: List.reverse._rarg, Multiset.product._rarg, _neutral, _obj, _private.IRHR.GeometricPartition.0.IRHR.partitionExact.match_1.splitter._rarg. Graph artifact 15581969564 (11606713 bytes, SHA256 5d61039410d833bab4e883d365cfea3339ac8104883cd63873430827ca2aad7d); validation artifact 15583695496 (10656 bytes, SHA256 9cfa80f73fa8eef730acba98607e740b10686879259685635fc41d85794e665f). Accepted inverse_moment_zero_budget and inverse_disk_rectangle_sq_bound. This entry records previous-session audit, not a fresh rehash/traversal. Drive filenames/sizes rechecked directly; no rehash of Drive copies. Local rebuild deferred. 014D analytic and interval proof not Lean-verified. RH OPEN.
+
+## Archive reconciliation (2026-12-02)
+All eight folders below were re-listed through Drive in this continuation; each contains exactly the two indicated ZIP files and byte sizes. Prior owner handoff reports matching expected filenames/sizes and full archive inventory. No Drive-copy hashes recomputed. Historical pending archive entries superseded, not erased.
+| Batch | Drive folder | Artifact IDs (bytes) |
+|---|---|---|
+| FV-011-14 | https://drive.google.com/drive/folders/1mqN6hSjb1x4Rmm7FmBxtDW6I-6fGMwNN | 15317583944 (5668); 15317364899 (11359935) |
+| FV-011-18 | https://drive.google.com/drive/folders/1JdXHxMv1BbRVl__t4n4NMdFGnxInGet4 | 15326666811 (6139); 15327016560 (11384313) |
+| FV-011-21 | https://drive.google.com/drive/folders/1kQvKw2Ti52foPBuTJfsgaWw7IcDGv8ma | 15328056246 (6759); 15327966323 (11420607) |
+| FV-011-28 | https://drive.google.com/drive/folders/12GEUysqdynyQPUtski6c_dCAEzUrFWMh | 15332293749 (7956); 15332262550 (11484832) |
+| FV-013-09 | https://drive.google.com/drive/folders/1EeJveZ085S5frS79DFWcfYTFWFA1WNkE | 15481323451 (10525); 15481606175 (11596742) |
+| FV-014-02 | https://drive.google.com/drive/folders/1_PRlUDhLNE_GBAkZMWGPZoIq5_MzezSo | 15486738024 (10602); 15487261844 (11603144) |
+| FV-014-03 | https://drive.google.com/drive/folders/1xkNRf1QA_Q-t3ZVDPHV3pTVnVFsQBm9J | 15490062293 (10615); 15489302593 (11604907) |
+| FV-014-04 | https://drive.google.com/drive/folders/1qJvFCCusKun_bTjE_3IcosvPzJh7HZ2O | 15583695496 (10656); 15581969564 (11606713) |
+Main archive https://drive.google.com/drive/folders/16pUBW0mVMgD4wlZh_zHDcK0GHXPyrn3E ; owner-reported backup of 2334c261568d0dcd65d04aa2d73dbba54f7700fc: https://drive.google.com/file/d/17W0wcT65xtDjwAFc3iFKl-UmqgoVGwMa/view (not rebuilt or inspected this turn). Git Bundle remains pending.
+
+## FV-014-05 submission
+inverse_moment_geometric_sum_bound; 273-name gate pending, 272 accepted. 014E paper slope identity and finite reciprocal/log-derivative triangular equivalence. No independent cancellation or new zero-free region. D-050. RH OPEN.

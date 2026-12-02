@@ -101,4 +101,26 @@ theorem inverse_disk_rectangle_sq_bound (beta u : ℝ)
 #print axioms inverse_moment_zero_budget
 #print axioms inverse_disk_rectangle_sq_bound
 
+
+open scoped BigOperators
+
+/-- Finite coefficient budget from a geometric norm majorant. -/
+theorem inverse_moment_geometric_sum_bound (b : ℕ → ℂ) (K : ℕ) (A g : ℝ)
+    (hA : 0 ≤ A) (hg : 1 ≤ g)
+    (hb : ∀ k : ℕ, k ≤ K → ‖b k‖ ≤ A * g^k) :
+    (∑ k ∈ Finset.range (K+1), ‖b k‖) ≤
+      ((K : ℝ)+1) * (A * g^K) := by
+  calc
+    (∑ k ∈ Finset.range (K+1), ‖b k‖) ≤
+        ∑ _k ∈ Finset.range (K+1), A * g^K := by
+      apply Finset.sum_le_sum
+      intro k hk
+      have hkle : k ≤ K := Nat.le_of_lt_succ (Finset.mem_range.mp hk)
+      exact (hb k hkle).trans
+        (mul_le_mul_of_nonneg_left (pow_le_pow_right₀ hg hkle) hA)
+    _ = ((K : ℝ)+1) * (A * g^K) := by
+      simp [nsmul_eq_mul]
+
+#print axioms inverse_moment_geometric_sum_bound
+
 end IRHR
