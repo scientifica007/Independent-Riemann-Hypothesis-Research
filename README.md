@@ -130,3 +130,6 @@ Current checkpoint: 014O PAPER-PROVED Taylor algebra and reuse of verified Euler
 
 
 Current checkpoint (2026-12-03): FV-014-13 FORMAL-VERIFIED, 292 accepted after independent raw logs, SHA256 and graph checks. Taylor product, EM summand coefficients, automatic correction and actual zeta modulus accepted at 58de9cfba7d6177ebffc81fb0be5d9e4d2ca2ae9. Complete EM Taylor assembly, remainder, geometry and numerical bounds OPEN. FV-014-13 archive pending. RH OPEN.
+
+
+Archive checkpoint (2026-12-03): FV-014-13 external archive COMPLETE; both stored Drive ZIPs independently rehashed and matched. D-068. 292 accepted; RH OPEN.
