@@ -39,7 +39,7 @@ theorem normalized_log_rat_cast (u : ℚ) :
     (normalizedLogRat u : ℝ) = normalizedLog (u : ℝ) := by
   have h (f : ℕ → ℚ) :
       ((∑ j ∈ range 16, f j : ℚ) : ℝ) = ∑ j ∈ range 16, (f j : ℝ) :=
-    (Rat.castHom ℝ).map_sum f _
+    map_sum (Rat.castHom ℝ) f (range 16)
   simp [normalizedLogRat, normalizedLog, h]
 
 theorem normalized_log_nonneg (u : ℝ) (hu : 1 ≤ u) : 0 ≤ normalizedLog u := by
