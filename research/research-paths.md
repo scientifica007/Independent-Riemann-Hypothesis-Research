@@ -183,3 +183,6 @@ FV-014-10 accepted (280). 014D analytic factor construction and order-based disk
 
 
 RP-016 EXPLORING (014M): actual prime 2 cross-packet arithmetic distinguishes ideal 014L lattice from actual zeros even at every height; forces spacing-scale deformation, not horizontal exclusion. RP-016b3a remains suspended; require additional horizontal-sensitive independent input. 014D FV-014-11 integrated Taylor/order approximate certificate pending.
+
+
+FV-014-11 accepted (282). 014D generic approximate Taylor residual certificate and coefficient-order bridge FORMAL-VERIFIED under stated hypotheses. Next construct actual finite EM approximant and its Taylor coefficients, prove concrete coefficient convolution and analytic error, certify bounds. D-057/D-060 unchanged; no new exclusion.

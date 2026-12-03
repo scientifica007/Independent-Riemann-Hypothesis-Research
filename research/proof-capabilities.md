@@ -113,3 +113,6 @@ PC-041 FORMAL-VERIFIED FV-014-10 (280): analytic_residual_factor_of_order and ze
 
 
 PC-042 candidate FV-014-11: power_series_order_of_zero_coefficients and zeta_disk_approx_taylor_residual_certificate. Generic analytic coefficient cancellation and actual-zeta approximate Taylor norm-budget integration; finite EM coefficient instantiation and numeric bounds OPEN. Pending verification.
+
+
+PC-042 FORMAL-VERIFIED FV-014-11 (282): power_series_order_of_zero_coefficients and zeta_disk_approx_taylor_residual_certificate. Generic coefficient cancellation gives analytic order; integrated approximate Taylor budget implies actual zeta nonvanishing under stated hypotheses. Concrete EM series and bounds OPEN.

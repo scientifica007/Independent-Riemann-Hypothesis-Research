@@ -265,3 +265,6 @@ D-059 (2026-12-03): FV-014-10 external archive COMPLETE; independently downloade
 
 
 D-060 (2026-12-03): 014M PAPER-PROVED, independently isolate prime 2 via complex cross-packet explicit formula; actual trace modulus tends to log(2)/sqrt(2) uniformly, forces weighted deformation and max >=c/log T for local matching to either ideal 014L grid. No horizontal-only constraint or actual zero exclusion. Phase-only suspension retained. FV-014-11 coefficient-to-order and approximate Taylor residual integrated candidates, 282 pending, 280 accepted. RH OPEN.
+
+
+D-061 (2026-12-03): independently accept FV-014-11 at 8b49f94a978b654d101a539ac2ce954bb15d22e8 after exact raw-log checks, actual ZIP rehash and complete graph traversal. 282 accepted. Coefficient-to-order bridge and integrated generic approximate Taylor residual certificate verified at stated hypotheses. Concrete EM instantiation, convolution and numerical certification remain OPEN. FV-014-11 external archive pending; D-057/D-060 remain in force. RH OPEN.
