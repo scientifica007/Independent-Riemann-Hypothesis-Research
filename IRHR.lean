@@ -50,3 +50,5 @@ import IRHR.TranscendentalEnclosures
 import IRHR.ArgumentReduction
 
 import IRHR.RationalInput
+
+import IRHR.RationalComplex

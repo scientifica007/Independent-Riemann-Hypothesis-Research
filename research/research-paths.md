@@ -237,3 +237,6 @@ D-088 (2026-12-03): 014V PAPER-PROVED, FV-014-20 PENDING: six new candidates, 34
 
 
 D-089 / 014V: six rational-input declarations accepted, 344 total. Next focus rational-coordinate evaluation and rounding for height-14 coefficient data, without changing RP-016 priorities. No new high-height exclusion; RH OPEN.
+
+
+D-091 (2026-12-03): 014W PAPER-PROVED, FV-014-21 PENDING: eleven new candidates, 355 targets, 344 accepted. Computable rational-coordinate addition, multiplication, scaling, power and Taylor polynomial; floor-grid error, rounded repeated squaring, concrete executable rational-coordinate Dirichlet approximation with uniform error <=10^-12. External Python Fraction checked all 128 inputs, 1024 rounding steps and exact error budgets; max final denominator bit length 60. This is not a Lean build or verification of numerical output against zeta. Actual coefficient recurrence, data/residual verification and disk/rectangle exclusion OPEN. No new zero-free region. RH OPEN.

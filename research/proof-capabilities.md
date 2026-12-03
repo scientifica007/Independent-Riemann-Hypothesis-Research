@@ -170,3 +170,6 @@ PC-051 candidate FV-014-20: complex_exp_left_nonexpansive, normalized_log_rat_ca
 
 
 PC-051 FORMAL-VERIFIED FV-014-20 (344): complex_exp_left_nonexpansive, normalized_log_rat_cast, normalized_log_nonneg, calibration_log_rat_enclosure, calibration_exp_real_input_enclosure, calibration_dirichlet_rat_input_enclosure. Actual rational-log input verified; executable rational complex arithmetic and concrete Taylor data OPEN.
+
+
+PC-052 candidate FV-014-21: rc_embed_add, rc_embed_mul, rc_embed_scale, rc_embed_pow, rc_embed_taylor, rc_round_scalar_error, rc_round_error, rc_rounded_square_error, rc_rounded_exp_enclosure, calibration_rat_argument_cast, calibration_dirichlet_computable_enclosure. D-091 (2026-12-03): 014W PAPER-PROVED, FV-014-21 PENDING: eleven new candidates, 355 targets, 344 accepted. Computable rational-coordinate addition, multiplication, scaling, power and Taylor polynomial; floor-grid error, rounded repeated squaring, concrete executable rational-coordinate Dirichlet approximation with uniform error <=10^-12. External Python Fraction checked all 128 inputs, 1024 rounding steps and exact error budgets; max final denominator bit length 60. This is not a Lean build or verification of numerical output against zeta. Actual coefficient recurrence, data/residual verification and disk/rectangle exclusion OPEN. No new zero-free region. RH OPEN.
