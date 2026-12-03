@@ -48,3 +48,5 @@ import IRHR.CalibrationNumerics
 import IRHR.TranscendentalEnclosures
 
 import IRHR.ArgumentReduction
+
+import IRHR.RationalInput

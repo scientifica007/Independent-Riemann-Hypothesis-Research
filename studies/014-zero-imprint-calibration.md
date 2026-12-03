@@ -576,3 +576,14 @@ D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and e
 
 
 014U formal verification checkpoint: FV-014-19 FORMAL-VERIFIED at 73aad49bc3890fdde5444e64bc41c9764bee5dd0. All six candidates accepted; 338 total. The actual log input in the exponential truncation remains to be replaced by a certified rational approximation; no full Taylor coefficient or zero exclusion claim.
+
+
+## 014V — Certified input perturbation (2026-12-03)
+
+PAPER-PROVED; FV-014-20 PENDING. For z,v in the closed left half-plane, the segment lies there. The exponential derivative exp(w) has modulus exp(Re(w))<=1 along it; the mean-value inequality on a convex set gives |exp(z)-exp(v)|<=|z-v|. This removes any exponential error amplification when the log input stays nonnegative. Uses pinned Mathlib MeanValue and ExpDeriv, no new axioms or post-cutoff literature.
+
+Precision refinement: use the same 16-term normalized rational sum at u=2 rather than the 12-decimal lower endpoint of log 2. Define L_Q(u)=2 sum_{j<16} ((u-1)/(u+1))^(2j+1)/(2j+1) over Q. Its real cast equals normalizedLog u. Define k=Nat.log 2 n and u=n/2^k, so 1<=u<2, k<=7 for 1<=n<=128. A_Q(n)=k L_Q(2)+L_Q(u). Both sums nonnegative. From FV-014-19, 0<=log(n)-A_Q(n)<=(k+1)*10^-15<=8*10^-15. Normalization is now specified by a computable integer function, not supplied as an unchecked witness. This improves the previous 7.001*10^-12 bound by a factor about 875, without more series terms.
+
+For s0=5/4+14i, |s0|<=16 and both real log and rational log input belong to [0,5]. Nonexpansiveness yields |exp(-s0 log(n))-exp(-s0 A_Q(n))|<=128/10^15. Use w=-s0 A_Q(n)/128 and the verified 24-term truncation plus seven squarings, error <=10^-20. The triangle inequality gives the uniform error <=128/10^15+10^-20<10^-12. The finite polynomial/power at a rational real input and rational complex center is mathematically rational in both coordinates; its Lean expression is complex-valued, not yet a certified fixed-point algorithm. Next verify rational complex arithmetic/rounding and propagate to the actual coefficients and residual. No coefficient-data completion or zero exclusion claim.
+
+D-088 (2026-12-03): 014V PAPER-PROVED, FV-014-20 PENDING: six new candidates, 344 targets, 338 accepted. Left-half-plane actual complex exponential nonexpansiveness, rational normalized log cast/nonnegativity, computable Nat.log dyadic normalization and refined uniform log bound 8/10^15 for 1<=n<=128, scaled exponential with real input and concrete Dirichlet factor error <=10^-12 using a rational log input. Exact rational complex evaluation/rounding and all coefficient and residual verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.

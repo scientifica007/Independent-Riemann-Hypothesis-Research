@@ -444,3 +444,6 @@ FV-014-19 candidates: FV-014-18 actual log tail and log 2 -> normalized and dyad
 
 
 FV-014-19 accepted at 73aad49bc3890fdde5444e64bc41c9764bee5dd0, audited closure 53850, zero unresolved inside. New direct occurrence counts 315,252,190,225,123,391. Normalized and dyadic logs use FV-014-18; dyadic exponential uses controlled squaring and verified exponential tail; concrete Dirichlet bound uses calibration center geometry and actual log bound. Rational input and full coefficient verification OPEN.
+
+
+FV-014-20 candidates: pinned convex mean-value theorem + exp derivative/norm -> nonexpansiveness; FV-014-19 normalized log -> rational cast and Nat.log normalization; FV-014-19 dyadic exp -> real-input truncation; nonexpansiveness + rational log + truncation -> concrete Dirichlet enclosure. D-088 (2026-12-03): 014V PAPER-PROVED, FV-014-20 PENDING: six new candidates, 344 targets, 338 accepted. Left-half-plane actual complex exponential nonexpansiveness, rational normalized log cast/nonnegativity, computable Nat.log dyadic normalization and refined uniform log bound 8/10^15 for 1<=n<=128, scaled exponential with real input and concrete Dirichlet factor error <=10^-12 using a rational log input. Exact rational complex evaluation/rounding and all coefficient and residual verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.

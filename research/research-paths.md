@@ -231,3 +231,6 @@ D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and e
 
 
 D-086 / 014U: six argument reduction declarations accepted, 338 total. Next focus concrete rational input propagation and evaluation for height-14 data, without changing RP-016 priorities. No new high-height exclusion; RH OPEN.
+
+
+D-088 (2026-12-03): 014V PAPER-PROVED, FV-014-20 PENDING: six new candidates, 344 targets, 338 accepted. Left-half-plane actual complex exponential nonexpansiveness, rational normalized log cast/nonnegativity, computable Nat.log dyadic normalization and refined uniform log bound 8/10^15 for 1<=n<=128, scaled exponential with real input and concrete Dirichlet factor error <=10^-12 using a rational log input. Exact rational complex evaluation/rounding and all coefficient and residual verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.
