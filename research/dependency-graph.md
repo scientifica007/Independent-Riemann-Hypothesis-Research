@@ -438,3 +438,6 @@ FV-014-18 candidates: pinned Real.hasSum_log_sub_log_of_abs_lt_one + shifted Has
 
 
 FV-014-18 accepted at d71c8ed54d1b43d7ef6c6d45ad8dae1b5d29f16c, audited closure 53838, zero unresolved inside. New direct occurrence counts 354, 290, 256. Pinned logarithmic series and shifted geometric majorant -> log enclosure -> actual rational log 2; pinned complex exponential remainder -> unit disk error. Concrete EM coefficient verification OPEN.
+
+
+FV-014-19 candidates: FV-014-18 actual log tail and log 2 -> normalized and dyadic log; complex factorization and norm triangle -> square and dyadic power error -> actual exponential via FV-014-18; FV-014-16 center geometry -> uniform calibration Dirichlet factors. D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and error bound, controlled complex squaring, dyadic actual exponential and concrete uniform height-14 Dirichlet factor truncation for 1<=n<=128. FV-014-19 PENDING, six candidates, 338 targets, 332 accepted. True logarithms still occur in the exponential input: rational input perturbation and coefficient recurrence/data verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.

@@ -172,3 +172,8 @@ FV-014-18 PENDING (2026-12-03): 014T actual log/exp enclosure candidates and a c
 
 
 D-083 (2026-12-03): FV-014-18 FORMAL-VERIFIED at d71c8ed54d1b43d7ef6c6d45ad8dae1b5d29f16c after independent raw-log parsing, original ZIP SHA256 and full graph traversal. 332 accepted. Actual log/exp bounds and concrete rational log 2 enclosure verified. Next: dyadic log reduction and actual exponential argument reduction with certified propagation, followed by concrete Taylor data. No new zero-free region. FV-014-17 archive COMPLETE (D-082); FV-014-18 archive PENDING. RH OPEN.
+
+
+D-084 (2026-12-03): FV-014-18 external archive COMPLETE. Both ZIPs independently downloaded from https://drive.google.com/drive/folders/1duNjtOxnBq8ACDZJpQurfQHWUD1TLjXx and locally SHA256-rehashed, matching GitHub originals: graph file 1bjVove32h2QcJQLxvm7quu5vI2e7dc-Q, 11773026 bytes, 172ddb003556fbf08c0c4059a56b64beab6eddd7b3b51634e19c0bcdca65240a; validation file 1AGCkA-SMU_Rz6eX7VDp0OabbIZyeVzvO, 13013 bytes, 7fea36c1f021b5f24b71659458ec8e0ddcd8b78ca7121788c15f68bd1a404254. 332 accepted; local rebuild and Git Bundle pending.
+
+D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and error bound, controlled complex squaring, dyadic actual exponential and concrete uniform height-14 Dirichlet factor truncation for 1<=n<=128. FV-014-19 PENDING, six candidates, 338 targets, 332 accepted. True logarithms still occur in the exponential input: rational input perturbation and coefficient recurrence/data verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.

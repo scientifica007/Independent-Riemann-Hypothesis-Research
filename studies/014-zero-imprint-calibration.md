@@ -564,3 +564,12 @@ Concrete first instantiation: x=1/3, m=16, giving log 2. The rational partial su
 
 
 014T formal verification checkpoint: FV-014-18 FORMAL-VERIFIED at d71c8ed54d1b43d7ef6c6d45ad8dae1b5d29f16c. All three candidates accepted including actual rational log 2 enclosure; 332 accepted. Full coefficient enclosures, exact rational residual and disk/rectangle instantiation remain OPEN.
+
+
+## 014U — Certified argument reduction (2026-12-03)
+
+PAPER-PROVED; FV-014-19 candidates PENDING. For 1<=u<=2 put x=(u-1)/(u+1), so 0<=x<=1/3. FV-014-18 gives the 16-term normalized log approximation L(u) with 0<=log(u)-L(u)<=2*(1/3)^33/(33*(1-1/9))<10^-15. With n=2^k*u, log(n)=k log(2)+log(u). Taking the verified lower endpoint ell=693147180559/10^12 for log 2 yields 0<=log(n)-(k*ell+L(u))<=k/10^12+10^-15. For n<=128 one can choose k<=7; exact normalization data still require verification.
+
+For complex a,b with |a|<=1 and |a-b|<=d<=1, |b|<=1+d<=2 and |a^2-b^2|=|a-b||a+b|<=3d. Iterating gives |a^(2^k)-b^(2^k)|<=3^k*d provided 3^k*d<=1. If Re(w)<=0 and |w|<=1, a=exp(w) has norm <=1, and b is the m-term Taylor approximation. Thus |exp(2^k*w)-b^(2^k)|<=3^k*2/m!. For actual calibration center s0=5/4+14i, 1<=n<=128, |s0|<=16, 0<=log(n)<=5, hence w=-s0*log(n)/128 has norm <=80/128 and Re(w)<=0. With k=7,m=24 the uniform truncation error is 4374/24!<10^-20. This is a bound on actual Dirichlet factors in emThreeSeries, not yet a rational approximation: w still uses the actual log. Next prove input perturbation for rational log approximants and fixed-point repeated squaring, then certify coefficient recurrences and residuals. No novelty claim or zero-free exclusion.
+
+D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and error bound, controlled complex squaring, dyadic actual exponential and concrete uniform height-14 Dirichlet factor truncation for 1<=n<=128. FV-014-19 PENDING, six candidates, 338 targets, 332 accepted. True logarithms still occur in the exponential input: rational input perturbation and coefficient recurrence/data verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.

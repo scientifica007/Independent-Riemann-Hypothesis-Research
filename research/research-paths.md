@@ -225,3 +225,6 @@ D-080 (2026-12-03): FV-014-17 FORMAL-VERIFIED at b0e5ec8bb35daf0034086604eb21cff
 
 
 D-083 / 014T: accepted actual transcendental enclosure tools, 332 formal declarations. RP-016 priorities unchanged; next concrete coefficient-data step uses dyadic logarithm reduction and complex exponential scaling. No new high-height exclusion; RH OPEN.
+
+
+D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and error bound, controlled complex squaring, dyadic actual exponential and concrete uniform height-14 Dirichlet factor truncation for 1<=n<=128. FV-014-19 PENDING, six candidates, 338 targets, 332 accepted. True logarithms still occur in the exponential input: rational input perturbation and coefficient recurrence/data verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.
