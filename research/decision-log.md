@@ -325,3 +325,6 @@ D-075 (2026-12-03): 014R PAPER-PROVED uniform calibration disk budgets and integ
 
 
 D-076 (2026-12-03): independently accept FV-014-16 at 014358b92b52990134115f21b3afebd64f5042c2 after exact raw-log checks, actual ZIP rehash and complete graph traversal. 322 accepted. Uniform disk analytic/geometry budgets and integrated conditional certificate verified. Concrete numerical enclosure and rectangle embedding remain OPEN. Prioritize certified coefficient calculations; no new zero-free region. External archive pending. RH OPEN.
+
+
+D-077: 014S exact-integer numerical enclosure, COMPUTATIONALLY-CHECKED; use coarse rational bounds for Lean bridge, then certify transcendental enclosure. FV-014-16 archive PENDING, not blocking research. RH OPEN.
