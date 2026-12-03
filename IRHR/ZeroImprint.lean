@@ -466,7 +466,8 @@ theorem zeta_disk_em_three_taylor_certificate
       (closure (Metric.ball (0 : ℂ) 1)) := by
     intro w hw
     have ha : AnalyticAt ℂ (fun v : ℂ => a + (R : ℂ) * v) w := by fun_prop
-    exact (em_three_analyticAt N _ (hpole w hw)).comp ha
+    exact AnalyticAt.comp' (f := fun v : ℂ => a + (R : ℂ) * v)
+      (g := emThree N) (x := w) (em_three_analyticAt N _ (hpole w hw)) ha
   have hP : AnalyticOnNhd ℂ (diskPolynomial k b)
       (closure (Metric.ball (0 : ℂ) 1)) :=
     fun w _ => disk_polynomial_analyticAt k b w
