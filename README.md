@@ -151,3 +151,6 @@ Current checkpoint (2026-12-03): FV-014-15 FORMAL-VERIFIED, 315 accepted after i
 
 
 Archive checkpoint (2026-12-03): FV-014-15 external archive COMPLETE; both stored ZIPs independently rehashed and matched. D-074. 315 accepted; RH OPEN.
+
+
+Current checkpoint: 014R PAPER-PROVED uniform calibration disk budgets and integrated certificate, FV-014-16 seven candidates pending, 315 accepted, FV-014-15 external archive complete. D-075. Numerical enclosures OPEN; RH OPEN.

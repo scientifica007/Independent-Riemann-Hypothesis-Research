@@ -210,3 +210,6 @@ FV-014-14 accepted (301). 014D full explicit EM Taylor series and integrated aut
 
 
 FV-014-15 accepted (315). 014D actual sixth-order EM remainder FORMAL-VERIFIED. Next uniform disk geometry/bound and integrated actual-error specialization, then concrete numerical inequalities. D-063/D-066/D-069/D-072 retained; no new exclusion.
+
+
+FV-014-16 PENDING: 014R uniform calibration disk geometry, pole avoidance, actual zeta modulus, sixth-order actual EM error and boundary budget, integrated explicit-series certificate with only finite coefficient budget inequality remaining (besides parameter domain and point membership). Seven candidates, 322 targets, 315 accepted. Numerical enclosures and concrete rectangle embedding OPEN. RH OPEN.

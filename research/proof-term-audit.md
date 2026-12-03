@@ -352,3 +352,6 @@ Scope: actual sixth-order Euler-Maclaurin remainder for emThree FORMAL-VERIFIED 
 
 
 FV-014-15 external archive COMPLETE (2026-12-03): https://drive.google.com/drive/folders/1b9MgJrRZAHeocoda29QoARDuoDCV8RgS . Both stored ZIP copies independently retrieved from Drive and rehashed using sha256sum, matching GitHub originals at baa83d3f6df4bc79e3ac54825737eb618e02d715: graph file 1YTP0wXUgl_gazeG1qhxQ1D8_TmD077Zt, 11731695 bytes, SHA256 ca11ed01e22fc3d870c7f34f9b57a391a2eb91060c0b4bb03064ed3129695d10; validation file 12_hUH9rPQ6LTtUHSZ3S9gSocIz2_Fxrn, 12337 bytes, SHA256 9c17428972731559e27ba57634dd187f4c887fa02f77bc35a26adf62d2930edb. Local Lean rebuild and Git Bundle pending. 315 accepted; RH OPEN.
+
+
+FV-014-16 PENDING: 014R uniform calibration disk geometry, pole avoidance, actual zeta modulus, sixth-order actual EM error and boundary budget, integrated explicit-series certificate with only finite coefficient budget inequality remaining (besides parameter domain and point membership). Seven candidates, 322 targets, 315 accepted. Numerical enclosures and concrete rectangle embedding OPEN. RH OPEN.

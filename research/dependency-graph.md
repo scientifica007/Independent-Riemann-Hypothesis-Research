@@ -420,3 +420,6 @@ FV-014-15 candidates: weighted_cell_parts + trapezoid_kernel_identity -> sixth c
 
 
 FV-014-15 accepted at baa83d3f6df4bc79e3ac54825737eb618e02d715, audited closure 53781, zero unresolved inside. Actual error directly uses sixth_endpoint_eq_em_three and sixth_endpoint_error, latter uses convergence, telescoping and prior limit bound. Uniform disk specialization and numerical links OPEN.
+
+
+FV-014-16 candidates: actual EM error FV-014-15 + modulus FV-014-13 + geometry -> uniform disk budgets -> explicit-series certificate FV-014-14. Numerical instantiation remains open.

@@ -319,3 +319,6 @@ D-073 (2026-12-03): independently accept FV-014-15 at baa83d3f6df4bc79e3ac548257
 
 
 D-074 (2026-12-03): FV-014-15 external archive COMPLETE, independently retrieved both Drive ZIPs and recomputed SHA256, identical to originals. 315 accepted, RH OPEN.
+
+
+D-075 (2026-12-03): 014R PAPER-PROVED uniform calibration disk budgets and integrated certificate; FV-014-16 seven pending. Prioritize concrete rigorous coefficient enclosure and rectangle embedding. No new independent high-height discriminator, no new region. RH OPEN.
