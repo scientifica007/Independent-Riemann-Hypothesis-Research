@@ -69,24 +69,40 @@ theorem rc_round_scalar_error (q : ℚ) :
       (q : ℝ) - (rcRoundScalar q : ℝ) ≤ 1 / 10^18 := by
   have h1 := Int.floor_le (q * (10^18 : ℚ))
   have h2 := Int.lt_floor_add_one (q * (10^18 : ℚ))
-  have hl : 0 ≤ q - rcRoundScalar q := by
+  have hD : (0 : ℚ) < 10^18 := by norm_num
+  have hlow : rcRoundScalar q ≤ q := by
     unfold rcRoundScalar
-    linarith only [h1]
+    exact (div_le_iff₀ hD).2 h1
+  have he : rcRoundScalar q * (10^18 : ℚ) = (⌊q * (10^18 : ℚ)⌋ : ℤ) := by
+    unfold rcRoundScalar
+    exact div_mul_cancel₀ _ hD.ne'
   have hu : q - rcRoundScalar q ≤ 1 / (10^18 : ℚ) := by
-    unfold rcRoundScalar
+    apply (le_div_iff₀ hD).2
+    rw [sub_mul, he]
     linarith only [h2]
+  have hlowR : (rcRoundScalar q : ℝ) ≤ (q : ℝ) := by
+    exact_mod_cast hlow
+  have huR : ((q - rcRoundScalar q : ℚ) : ℝ) ≤
+      ((1 / (10^18 : ℚ) : ℚ) : ℝ) := by
+    exact_mod_cast hu
   constructor
-  · exact_mod_cast hl
-  · exact_mod_cast hu
+  · exact sub_nonneg.mpr hlowR
+  · push_cast at huR
+    exact huR
 
 theorem rc_round_error (a : RatComplex) :
     ‖rcEmbed a - rcEmbed (rcRound a)‖ ≤ 2 / 10^18 := by
   have h := Complex.norm_le_abs_re_add_abs_im (rcEmbed a - rcEmbed (rcRound a))
   have hr := rc_round_scalar_error a.1
   have hi := rc_round_scalar_error a.2
-  simp only [Complex.sub_re, Complex.sub_im, rcEmbed, rcRound] at h
+  change ‖rcEmbed a - rcEmbed (rcRound a)‖ ≤
+    |(a.1 : ℝ) - (rcRoundScalar a.1 : ℝ)| +
+    |(a.2 : ℝ) - (rcRoundScalar a.2 : ℝ)| at h
   rw [abs_of_nonneg hr.1, abs_of_nonneg hi.1] at h
-  linarith only [h, hr.2, hi.2]
+  calc
+    _ ≤ _ := h
+    _ ≤ 1 / (10^18 : ℝ) + 1 / (10^18 : ℝ) := add_le_add hr.2 hi.2
+    _ = _ := by ring
 
 def rcRoundedSquares (b : RatComplex) : ℕ → RatComplex
   | 0 => b
@@ -152,8 +168,9 @@ theorem rc_rounded_exp_enclosure (w : RatComplex) (hw : ‖rcEmbed w‖ ≤ 1)
   have h := rc_rounded_square_error (Complex.exp (rcEmbed w))
     (rcRound (rcTaylor w 24)) (3 / 10^18) ha hb (by norm_num) 7 (by norm_num)
   rw [show (128 : ℂ) = ((2^7 : ℕ) : ℂ) by norm_num, Complex.exp_nat_mul]
-  norm_num at h
-  exact h
+  change ‖Complex.exp (rcEmbed w)^((2 : ℕ)^7) -
+    rcEmbed (rcRoundedSquares (rcRound (rcTaylor w 24)) 7)‖ ≤ 49152 / 10^18
+  exact h.trans (by norm_num)
 
 def calibrationRatArgument (n : ℕ) : RatComplex :=
   (-(5 / 512 : ℚ) * calibrationLogRat n, -(14 / 128 : ℚ) * calibrationLogRat n)
