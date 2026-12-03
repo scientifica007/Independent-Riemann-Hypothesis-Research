@@ -507,7 +507,7 @@ theorem disk_polynomial_hasFPowerSeriesAt (k : ℕ) (b : ℕ → ℂ) :
   apply hasFPowerSeriesAt_iff.mpr
   refine Eventually.of_forall fun z => ?_
   simp only [zero_add, FormalMultilinearSeries.coeff_ofScalars]
-  apply (hasSum_nat_add_iff' k).2
+  apply (hasSum_nat_add_iff' k).1
   have hsum : (∑ j ∈ Finset.range k, z ^ j • (if j < k then b j else 0)) =
       diskPolynomial k b z := by
     unfold diskPolynomial
@@ -639,8 +639,10 @@ theorem zeta_disk_em_three_convolution_certificate
       (fun w => emThree N (a + (R : ℂ) * w) * diskPolynomial k b w) pp 0 :=
     scalar_power_series_product_at_zero _ _ p pb hp hb
   have h1 : HasFPowerSeriesAt (fun _ : ℂ => (1 : ℂ)) p1 0 := by
-    simpa only [diskPolynomial, Finset.range_one, Finset.sum_singleton, pow_zero, mul_one]
-      using disk_polynomial_hasFPowerSeriesAt 1 (fun _ => (1 : ℂ))
+    have he : diskPolynomial 1 (fun _ => (1 : ℂ)) = (fun _ : ℂ => (1 : ℂ)) := by
+      funext w
+      simp [diskPolynomial]
+    simpa only [he] using disk_polynomial_hasFPowerSeriesAt 1 (fun _ => (1 : ℂ))
   have hc : HasFPowerSeriesAt (diskPolynomial k (diskTaylorCorrection k p b)) pc 0 :=
     disk_polynomial_hasFPowerSeriesAt k (diskTaylorCorrection k p b)
   have hr : HasFPowerSeriesAt
@@ -661,7 +663,7 @@ theorem riemann_zeta_norm_bound_from_euler {s : ℂ}
     ‖riemannZeta s‖ ≤ ‖s‖ / s.re + ‖s‖ / ‖s - 1‖ := by
   have he : correctedApprox 1 s = s / (s - 1) := by
     simp [correctedApprox, finiteZeta, dirichletWeight, eulerCorrection]
-    field_simp [sub_ne_zero.mpr h1] <;> ring
+    field_simp [sub_ne_zero.mpr h1]
   have h := riemann_zeta_euler_error_bound hs h1 (N := 1) (by decide)
   rw [he] at h
   have hb : ‖riemannZeta s - s / (s - 1)‖ ≤ ‖s‖ / s.re := by
