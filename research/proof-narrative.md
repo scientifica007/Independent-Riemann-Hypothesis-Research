@@ -213,3 +213,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014N: after 014M breaks the perfect grid, allow arithmetic modulation of density using inverse cosh. Contour shifting matches every retained prime frequency, then centroid discretization turns unit masses into a local paired model. Error and positivity thresholds both locate the c<4 range. This is a stronger insufficiency result, not a RH proof. FV-014-12 concretizes EM/polynomial parts of integrated disk certificate.
+
+
+014O: replace separate assumptions on residual Taylor cancellation by explicit Cauchy product and finite truncation. Reuse N=1 corrected approximation error to recover the 014D outer modulus bound. This closes meaningful analytic obligations if formal candidates pass, without claiming a new zero-free region.

@@ -1,6 +1,8 @@
 import IRHR.FiniteConvolution
+import IRHR.EulerIdentification
 import Mathlib.Analysis.Complex.AbsMax
 import Mathlib.Analysis.Analytic.Order
+import Mathlib.Analysis.Normed.Ring.InfiniteSum
 import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 set_option warningAsError true
@@ -495,5 +497,188 @@ theorem zeta_disk_em_three_taylor_certificate
 #print axioms disk_polynomial_analyticAt
 #print axioms disk_polynomial_norm_le
 #print axioms zeta_disk_em_three_taylor_certificate
+
+
+
+/-- The exact Taylor series of a finite coefficient polynomial. -/
+theorem disk_polynomial_hasFPowerSeriesAt (k : ℕ) (b : ℕ → ℂ) :
+    HasFPowerSeriesAt (diskPolynomial k b)
+      (FormalMultilinearSeries.ofScalars ℂ (fun j => if j < k then b j else 0)) 0 := by
+  apply hasFPowerSeriesAt_iff.mpr
+  refine Eventually.of_forall fun z => ?_
+  simp only [zero_add, FormalMultilinearSeries.coeff_ofScalars]
+  apply (hasSum_nat_add_iff' k).2
+  have hsum : (∑ j ∈ Finset.range k, z ^ j • (if j < k then b j else 0)) =
+      diskPolynomial k b z := by
+    unfold diskPolynomial
+    apply Finset.sum_congr rfl
+    intro j hj
+    rw [if_pos (Finset.mem_range.mp hj), smul_eq_mul, mul_comm]
+  rw [hsum, sub_self]
+  have htail : (fun n : ℕ => z ^ (n + k) • (if n + k < k then b (n + k) else 0)) =
+      fun _ => (0 : ℂ) := by
+    funext n
+    simp [show ¬ n + k < k by omega]
+  rw [htail]
+  exact hasSum_zero
+
+/-- Cauchy product of two genuine complex Taylor series, with explicit
+    scalar coefficients. Absolute convergence is supplied by their radii. -/
+theorem scalar_power_series_product_at_zero
+    (f g : ℂ → ℂ) (p q : FormalMultilinearSeries ℂ ℂ ℂ)
+    (hp : HasFPowerSeriesAt f p 0) (hq : HasFPowerSeriesAt g q 0) :
+    HasFPowerSeriesAt (fun z => f z * g z)
+      (FormalMultilinearSeries.ofScalars ℂ
+        (fun n => ∑ j ∈ Finset.range (n + 1), p.coeff j * q.coeff (n - j))) 0 := by
+  obtain ⟨r, hr⟩ := hp
+  obtain ⟨s, hs⟩ := hq
+  apply hasFPowerSeriesAt_iff.mpr
+  filter_upwards [EMetric.ball_mem_nhds (0 : ℂ) hr.r_pos,
+    EMetric.ball_mem_nhds (0 : ℂ) hs.r_pos] with z hz hw
+  have hpn := p.summable_norm_apply (EMetric.ball_subset_ball hr.r_le hz)
+  have hqn := q.summable_norm_apply (EMetric.ball_subset_ball hs.r_le hw)
+  have h := hasSum_sum_range_mul_of_summable_norm hpn hqn
+  rw [(hr.hasSum hz).tsum_eq, (hs.hasSum hw).tsum_eq] at h
+  have he : (fun n : ℕ => z ^ n •
+      (FormalMultilinearSeries.ofScalars ℂ
+        (fun m => ∑ j ∈ Finset.range (m + 1), p.coeff j * q.coeff (m - j))).coeff n) =
+      (fun n : ℕ => ∑ j ∈ Finset.range (n + 1),
+        (p j fun _ => z) * (q (n - j) fun _ => z)) := by
+    funext n
+    simp only [FormalMultilinearSeries.coeff_ofScalars, smul_eq_mul, Finset.mul_sum]
+    apply Finset.sum_congr rfl
+    intro j hj
+    have hj' : j ≤ n := Nat.lt_succ_iff.mp (Finset.mem_range.mp hj)
+    rw [FormalMultilinearSeries.apply_eq_pow_smul_coeff,
+      FormalMultilinearSeries.apply_eq_pow_smul_coeff]
+    simp only [smul_eq_mul]
+    calc
+      z ^ n * (p.coeff j * q.coeff (n - j)) =
+          z ^ (j + (n - j)) * (p.coeff j * q.coeff (n - j)) := by
+            rw [Nat.add_sub_of_le hj']
+      _ = (z ^ j * p.coeff j) * (z ^ (n - j) * q.coeff (n - j)) := by
+        rw [pow_add]
+        ring
+  rw [he]
+  exact h
+
+/-- Exact exponential Taylor coefficients for an affine argument. -/
+theorem affine_exponential_hasFPowerSeriesAt (u v : ℂ) :
+    HasFPowerSeriesAt (fun z : ℂ => Complex.exp (u + v * z))
+      (FormalMultilinearSeries.ofScalars ℂ
+        (fun n => Complex.exp u * v ^ n / (n.factorial : ℂ))) 0 := by
+  apply hasFPowerSeriesAt_iff.mpr
+  refine Eventually.of_forall fun z => ?_
+  simp only [zero_add]
+  have h := (NormedSpace.expSeries_div_hasSum_exp ℂ (v * z)).mul_left (Complex.exp u)
+  rw [← Complex.exp_eq_exp_ℂ, ← Complex.exp_add] at h
+  have he : (fun n : ℕ => z ^ n •
+      (FormalMultilinearSeries.ofScalars ℂ
+        (fun j => Complex.exp u * v ^ j / (j.factorial : ℂ))).coeff n) =
+      fun n : ℕ => Complex.exp u * ((v * z) ^ n / (n.factorial : ℂ)) := by
+    funext n
+    rw [FormalMultilinearSeries.coeff_ofScalars, smul_eq_mul, mul_pow]
+    ring
+  rw [he]
+  exact h
+
+/-- The elementary exponential series used for each actual EM Dirichlet term. -/
+theorem em_dirichlet_hasFPowerSeriesAt (n : ℕ) (a : ℂ) (R : ℝ) :
+    HasFPowerSeriesAt (fun z : ℂ => emDirichletTerm n (a + (R : ℂ) * z))
+      (FormalMultilinearSeries.ofScalars ℂ
+        (fun j => emDirichletTerm n a *
+          (-(R : ℂ) * (Real.log (n : ℝ) : ℂ)) ^ j / (j.factorial : ℂ))) 0 := by
+  have he : (fun z : ℂ => emDirichletTerm n (a + (R : ℂ) * z)) =
+      fun z : ℂ => Complex.exp
+        (-a * (Real.log (n : ℝ) : ℂ) +
+          (-(R : ℂ) * (Real.log (n : ℝ) : ℂ)) * z) := by
+    funext z
+    unfold emDirichletTerm
+    congr 1
+    ring
+  rw [he]
+  exact affine_exponential_hasFPowerSeriesAt
+    (-a * (Real.log (n : ℝ) : ℂ)) (-(R : ℂ) * (Real.log (n : ℝ) : ℂ))
+
+/-- Computable finite convolution for the Taylor correction of 1 - Z P.
+    p is the true Taylor series of Z; b is the chosen polynomial. -/
+noncomputable def diskTaylorCorrection (k : ℕ)
+    (p : FormalMultilinearSeries ℂ ℂ ℂ) (b : ℕ → ℂ) (j : ℕ) : ℂ :=
+  (if j < 1 then 1 else 0) -
+    ∑ i ∈ Finset.range (j + 1), p.coeff i * (if j - i < k then b (j - i) else 0)
+
+/-- Automatic cancellation of the first k residual coefficients for the
+    concrete EM certificate. Only a true EM Taylor series and bounds remain
+    to be supplied; the residual series and its zero coefficients are derived. -/
+theorem zeta_disk_em_three_convolution_certificate
+    (N k : ℕ) (a : ℂ) (R : ℝ) (b : ℕ → ℂ)
+    (p : FormalMultilinearSeries ℂ ℂ ℂ)
+    (q err Bz : ℝ)
+    (hq : 0 ≤ q) (hq1 : q < 1) (herr : 0 ≤ err) (hBz : 0 ≤ Bz)
+    (hpole : ∀ w ∈ closure (Metric.ball (0 : ℂ) 1), a + (R : ℂ) * w ≠ 1)
+    (hp : HasFPowerSeriesAt (fun w => emThree N (a + (R : ℂ) * w)) p 0)
+    (hZb : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1),
+      ‖emThree N (a + (R : ℂ) * w)‖ ≤ Bz)
+    (herror : ∀ w : ℂ, ‖w‖ ≤ q →
+      ‖emThree N (a + (R : ℂ) * w) - riemannZeta (a + (R : ℂ) * w)‖ ≤ err)
+    (hsmall : (err * diskCoeffBudget k b q +
+      diskCoeffBudget k (diskTaylorCorrection k p b) q) +
+      q ^ k * (1 + Bz * diskCoeffBudget k b 1 +
+        diskCoeffBudget k (diskTaylorCorrection k p b) 1) < 1)
+    (z : ℂ) (hz : ‖z‖ ≤ q) :
+    riemannZeta (a + (R : ℂ) * z) ≠ 0 := by
+  let pb := FormalMultilinearSeries.ofScalars ℂ (fun j => if j < k then b j else 0)
+  let pp := FormalMultilinearSeries.ofScalars ℂ
+    (fun n => ∑ j ∈ Finset.range (n + 1), p.coeff j * pb.coeff (n - j))
+  let p1 := FormalMultilinearSeries.ofScalars ℂ (fun j => if j < 1 then (1 : ℂ) else 0)
+  let pc := FormalMultilinearSeries.ofScalars ℂ
+    (fun j => if j < k then diskTaylorCorrection k p b j else 0)
+  have hb : HasFPowerSeriesAt (diskPolynomial k b) pb 0 :=
+    disk_polynomial_hasFPowerSeriesAt k b
+  have hprod : HasFPowerSeriesAt
+      (fun w => emThree N (a + (R : ℂ) * w) * diskPolynomial k b w) pp 0 :=
+    scalar_power_series_product_at_zero _ _ p pb hp hb
+  have h1 : HasFPowerSeriesAt (fun _ : ℂ => (1 : ℂ)) p1 0 := by
+    simpa only [diskPolynomial, Finset.range_one, Finset.sum_singleton, pow_zero, mul_one]
+      using disk_polynomial_hasFPowerSeriesAt 1 (fun _ => (1 : ℂ))
+  have hc : HasFPowerSeriesAt (diskPolynomial k (diskTaylorCorrection k p b)) pc 0 :=
+    disk_polynomial_hasFPowerSeriesAt k (diskTaylorCorrection k p b)
+  have hr : HasFPowerSeriesAt
+      (fun w => 1 - emThree N (a + (R : ℂ) * w) * diskPolynomial k b w -
+        diskPolynomial k (diskTaylorCorrection k p b) w) (p1 - pp - pc) 0 :=
+    (h1.sub hprod).sub hc
+  have hzero : ∀ j < k, (p1 - pp - pc).coeff j = 0 := by
+    intro j hj
+    change p1.coeff j - pp.coeff j - pc.coeff j = 0
+    simp [p1, pp, pc, pb, diskTaylorCorrection, hj]
+  exact zeta_disk_em_three_taylor_certificate N k a R b (diskTaylorCorrection k p b)
+    (p1 - pp - pc) q err Bz hq hq1 herr hBz hpole hr hzero hZb herror hsmall z hz
+
+/-- A concrete zeta modulus bound from the previously verified Euler
+    approximation at N=1, rather than a new assumed analytic estimate. -/
+theorem riemann_zeta_norm_bound_from_euler {s : ℂ}
+    (hs : 0 < s.re) (h1 : s ≠ 1) :
+    ‖riemannZeta s‖ ≤ ‖s‖ / s.re + ‖s‖ / ‖s - 1‖ := by
+  have he : correctedApprox 1 s = s / (s - 1) := by
+    simp [correctedApprox, finiteZeta, dirichletWeight, eulerCorrection]
+    field_simp [sub_ne_zero.mpr h1] <;> ring
+  have h := riemann_zeta_euler_error_bound hs h1 (N := 1) (by decide)
+  rw [he] at h
+  have hb : ‖riemannZeta s - s / (s - 1)‖ ≤ ‖s‖ / s.re := by
+    simpa [eulerErrorBound] using h
+  calc
+    ‖riemannZeta s‖ =
+        ‖(riemannZeta s - s / (s - 1)) + s / (s - 1)‖ := by rw [sub_add_cancel]
+    _ ≤ ‖riemannZeta s - s / (s - 1)‖ + ‖s / (s - 1)‖ := norm_add_le _ _
+    _ ≤ ‖s‖ / s.re + ‖s‖ / ‖s - 1‖ := by
+      rw [norm_div]
+      exact add_le_add_right hb _
+
+#print axioms disk_polynomial_hasFPowerSeriesAt
+#print axioms scalar_power_series_product_at_zero
+#print axioms affine_exponential_hasFPowerSeriesAt
+#print axioms em_dirichlet_hasFPowerSeriesAt
+#print axioms zeta_disk_em_three_convolution_certificate
+#print axioms riemann_zeta_norm_bound_from_euler
 
 end IRHR

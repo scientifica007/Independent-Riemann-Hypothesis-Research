@@ -402,3 +402,6 @@ FV-014-11 accepted at 8b49f94a978b654d101a539ac2ce954bb15d22e8, audited closure 
 
 
 FV-014-12 accepted at 53476a15d5269985eb039eae246a5eaf4b54e4f6, audited closure 53710, zero unresolved inside. New direct occurrence counts 124, 50, 82, 240 respectively for em_three_analyticAt, disk_polynomial_analyticAt, disk_polynomial_norm_le, zeta_disk_em_three_taylor_certificate. Last depends directly on the three supporting results and prior approximate Taylor certificate. Actual EM remainder, Taylor cancellation and numerical links OPEN.
+
+
+FV-014-13 candidates: Mathlib finite/absolute HasSum and exponential -> polynomial and Dirichlet-term series + Cauchy convolution -> exact correction -> FV-014-12 certificate; earlier riemann_zeta_euler_error_bound -> N=1 modulus estimate. Concrete EM remainder/series assembly OPEN.

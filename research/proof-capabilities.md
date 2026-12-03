@@ -122,3 +122,6 @@ PC-043 candidate FV-014-12: em_three_analyticAt, disk_polynomial_analyticAt, dis
 
 
 PC-043 FORMAL-VERIFIED FV-014-12 (286): em_three_analyticAt, disk_polynomial_analyticAt, disk_polynomial_norm_le, zeta_disk_em_three_taylor_certificate. Concrete three-correction approximation and coefficient budgets with integrated analytic disk propagation. Actual approximation error, residual series and numeric bounds OPEN.
+
+
+PC-044 candidate FV-014-13: exact polynomial, product, affine exponential, EM summand Taylor series; zeta_disk_em_three_convolution_certificate removes residual-cancellation input; riemann_zeta_norm_bound_from_euler gives concrete modulus control. Pending strict and dependency checks.

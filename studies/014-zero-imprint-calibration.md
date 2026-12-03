@@ -474,3 +474,25 @@ Define emDirichletTerm, emThree, diskPolynomial and diskCoeffBudget. emThree is 
 
 
 FV-014-12 acceptance (2026-12-03): em_three_analyticAt, disk_polynomial_analyticAt, disk_polynomial_norm_le, zeta_disk_em_three_taylor_certificate FORMAL-VERIFIED at 53476a15d5269985eb039eae246a5eaf4b54e4f6 after independent raw logs, actual ZIP hashes and graph traversal. Concrete finite approximation and polynomial specialization verified at stated hypotheses, not the actual EM remainder, coefficient cancellation, boundary or numerical enclosures. 014N PAPER-PROVED. No new exclusion. RH OPEN.
+
+
+## 014O — Exact Taylor convolution, automatic residual cancellation and independent outer modulus bound (PAPER-PROVED; formal candidates FV-014-13)
+Date 2026-12-03. D-065 verifies FV-014-12 archive. D-063 remains in force. This iteration prioritizes closing substantive 014D obligations rather than another phase-only countermodel or merely equivalent high-height criterion.
+
+### A. Exact scalar Taylor algebra for the actual approximant
+For a fixed center a and scale R, each EM summand D_n(z)=exp(-(a+Rz)log n) has entire Taylor series with coefficient
+ d_(n,j)=exp(-a log n)(-R log n)^j/j!.
+Proof: split the exponent into a constant plus a linear term, use the complex exponential series. The finite polynomial P=sum_(j<k)b_j z^j has coefficients b'_j=b_j for j<k and 0 otherwise. For a genuine Taylor series Z(z)=sum z_j z^j in a neighborhood of zero, the Cauchy product with P has coefficient sum_(i=0)^j z_i b'_(j-i). This is justified by absolute convergence in the common smaller radius, not by a formal multiplication of divergent series. Define c_j=1_(j=0)-sum_(i=0)^j z_i b'_(j-i) and C=sum_(j<k)c_j z^j. Then every coefficient below k of 1-ZP-C vanishes exactly. The choice of b is arbitrary; approximate reciprocal recurrence is not assumed correct. The cancellation depends on the EXACT Taylor coefficients of Z, not rounded estimates; interval bounds enclose those exact coefficients and c_j. For Z=emThree(N,a+Rz), FV-014-12 now requires no separately supplied residual power series or cancellation proof if this bridge passes. The actual entire sum, rational pole component and Bernoulli polynomial multiplication series of emThree still need to be assembled; the exponential summand series is submitted explicitly.
+
+### B. Reuse independently formalized zeta estimate, not an assumed boundary budget
+At N=1 the previously verified correctedApprox is 1+1/(s-1)=s/(s-1). The already FORMAL-VERIFIED riemann_zeta_euler_error_bound states
+ |zeta(s)-correctedApprox(1,s)| <= |s|/sigma, sigma=Re s>0, s!=1.
+Thus directly, without another analytic continuation or Euler--Maclaurin remainder assumption,
+ |zeta(s)| <= |s|/sigma + |s|/|s-1|.
+This is the same bound used in 014D's paper derivation, now connected to the earlier actual-zeta theorem. On the calibration disk a=5/4+it, R=37/50, T=|t|>=2, we have sigma>=51/100, |s|<=T+2, |s-1|>=T-37/50. Therefore |zeta(s)| <= (T+2)(100/51+1/(T-37/50)) < 3(T+2), since 100/51+50/63<3. If the actual EM approximation error is bounded uniformly on the outer disk by E, triangle inequality gives Bz=3(T+2)+E; no dependence on unknown zeros. Geometry and explicit uniform EM remainder still need to be linked in Lean. This is a genuine reuse of the project's verified analytic machinery, not a new zero-free region. At this stage the three-correction remainder is NOT proved in Lean.
+
+### C. Research decision and scope
+D-066: prioritize actual finite arithmetic Taylor and remainder obligations. No new independent high-height horizontal discriminator proved in this iteration; 014N only bounds the class already studied, not all approaches. Do not claim novelty for Cauchy multiplication, exponential series, or the classical zeta modulus bound. Pinned Mathlib source checked: Analysis/Analytic/Basic.lean, OfScalars.lean, Calculus/FormalMultilinearSeries.lean, Analysis/Normed/Ring/InfiniteSum.lean, Analysis/Normed/Algebra/Exponential.lean and Analysis/SpecialFunctions/Exponential.lean. No external post-cutoff or excluded solution used. RH OPEN.
+
+## FV-014-13 — explicit Taylor algebra and outer modulus bridge (PENDING)
+Six candidates: disk_polynomial_hasFPowerSeriesAt, scalar_power_series_product_at_zero, affine_exponential_hasFPowerSeriesAt, em_dirichlet_hasFPowerSeriesAt, zeta_disk_em_three_convolution_certificate, riemann_zeta_norm_bound_from_euler. The integrated candidate consumes a genuine Taylor series of the actual finite emThree function, constructs exact correction coefficients by convolution and derives cancellation, linking to FV-014-12. The independent modulus candidate consumes riemann_zeta_euler_error_bound at N=1. All source-level proofs pending remote Lean build, exact 292-name gate. 286 accepted. No local Lean/Lake, no new axioms or pin changes. Remaining: pole component series and assembled EM coefficients, remainder and boundary geometry, rational/interval certificate. No new high-height exclusion. RH OPEN.

@@ -124,3 +124,6 @@ Current checkpoint (2026-12-03): FV-014-12 FORMAL-VERIFIED, 286 accepted after i
 
 
 Archive checkpoint (2026-12-03): FV-014-12 external archive COMPLETE, both Drive ZIPs independently rehashed and matched. D-065. 286 accepted, no change to proof scope. RH OPEN.
+
+
+Current checkpoint: 014O PAPER-PROVED Taylor algebra and reuse of verified Euler error for outer zeta modulus; FV-014-13 six candidates pending, 286 accepted, FV-014-12 archive complete. D-066. Full EM Taylor assembly, remainder and numeric bounds OPEN; RH OPEN.

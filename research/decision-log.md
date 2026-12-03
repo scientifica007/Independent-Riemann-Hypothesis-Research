@@ -283,3 +283,6 @@ D-064 (2026-12-03): independently accept FV-014-12 at 53476a15d5269985eb039eae24
 
 
 D-065 (2026-12-03): FV-014-12 external archive COMPLETE; independently downloaded and SHA256-rehashed both Drive ZIPs, identical to original artifacts. No new mathematical claim or Lean declaration. D-063/D-064 remain in force; 286 accepted. RH OPEN.
+
+
+D-066 (2026-12-03): 014O paper Taylor convolution/cancellation and explicit modulus bound from already verified Euler error. Prioritize actual coefficient and EM remainder links; do not continue phase-only improvements. FV-014-13 six pending, 286 accepted. No new independent horizontal discriminator or high-height region. RH OPEN.

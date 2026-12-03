@@ -718,3 +718,6 @@ Scope: concrete three-correction EM finite approximant holomorphy away from s=1,
 
 
 FV-014-12 external archive COMPLETE (2026-12-03): https://drive.google.com/drive/folders/1v9dCPME3gMzKHPGJfKjwc5TjF17aTFjg . Both stored ZIP copies independently retrieved from Drive and rehashed with sha256sum, matching GitHub originals at 53476a15d5269985eb039eae246a5eaf4b54e4f6: graph file 1mx74-v91XO_2gAfC2x_vfqqptTcgT3eB, 11668566 bytes, SHA256 fb36ee45808b305fe51ca4ea98a73f408a9c4f0f11059731c6886cfba14e635a; validation file 1TROOkCwP3qVqRTmHzvcDRg6jSzh-sLxt, 11126 bytes, SHA256 be5c5d8305c6888ab92101cdbea203d124ab7724b9c5a06be084759015ebca43. No additional external archive action required for FV-014-12. Local Lean rebuild and Git Bundle remain pending. 286 accepted; RH OPEN.
+
+
+014O PAPER-PROVED: exact Cauchy product produces the true correction of 1-ZP, and prior verified Euler error at N=1 yields |zeta(s)|<=|s|/sigma+|s|/|s-1|, supplying the 014D paper outer modulus bound independently of zeros. FV-014-13 six candidates, 292 target gate pending, 286 accepted. No new zero-free region; D-066.

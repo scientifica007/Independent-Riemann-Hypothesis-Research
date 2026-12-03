@@ -192,3 +192,6 @@ RP-016 (014N): actual low-band arithmetic can be absorbed in positive displaced 
 
 
 FV-014-12 accepted (286). 014D concrete EM function/polynomial specialization FORMAL-VERIFIED at stated hypotheses. Next derive actual Taylor cancellation and EM remainder; certify concrete boundary and numerical bounds. D-063 unchanged; no new exclusion.
+
+
+014D FV-014-13: explicit polynomial/Dirichlet-term Taylor series, Cauchy product and automatic residual cancellation, outer zeta bound from verified Euler error. Pending. Pole component/complete emThree series, remainder and numeric enclosure OPEN. D-063 retained, no new high-height exclusion.
