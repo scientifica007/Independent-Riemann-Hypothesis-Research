@@ -381,3 +381,6 @@ FV-014-08 accepted at 051dfc83fbfd2563865bbf13205df44991181a12, audited closure 
 
 
 014K paper: Ingham + finite ascent -> local rightmost selection; 014J + smooth averaged phases + strip decay + RvM -> annular constraint; unique factorization + finite Cauchy-Schwarz + elementary mean value + separated sampling -> discrete arithmetic exception count; disjoint scales -> simultaneous clusters. FV-014-09 candidate actual-zeta max-modulus residual propagation (conditional on holomorphic factor and certified bounds), pending strict/dependency gates.
+
+
+FV-014-09 accepted at 9d955b85c0e6109af74d759c0b14bef366bc131b, audited closure 53654 kernel declarations, no unresolved within. New target has 176 direct occurrences, including value edges to IRHR.inverse_residual_nonzero and propext. Concrete 014D EM/factorization and numeric verification links still OPEN.

@@ -357,3 +357,6 @@ Pre-cutoff metadata/abstracts inspected: Maynard-Pratt, Half-Isolated Zeros and 
 
 ## FV-014-09 — analytic bridge candidate (PENDING)
 First integrated 014D step submitted: zeta_disk_factored_residual_certificate, using the actual riemannZeta, Complex maximum modulus on the unit disk and inverse_residual_nonzero. If residual=E+z^k G, G differentiable on the open disk and continuous on its closure (DiffContOnCl), frontier norm <=B, error norm <=A on |z|<=q<1, and A+q^k B<1, conclude actual zeta nonvanishing at a+Rz. This proves the analytic propagation interface if accepted, not existence of the holomorphic factor or numeric bounds. Remaining: construct E/G from EM and truncated convolution, justify removable quotient and concrete boundary/interval estimates. No local Lean build in this session; 278-name gate pending, 277 accepted. RH OPEN.
+
+
+FV-014-09 acceptance (2026-12-03): zeta_disk_factored_residual_certificate FORMAL-VERIFIED at 9d955b85c0e6109af74d759c0b14bef366bc131b after independent raw logs, ZIP hash and graph audit. The conditional analytic propagation interface is verified, not the full concrete 014D disk certificate. 014K analytical results remain PAPER-PROVED; no new exclusion. RH OPEN.

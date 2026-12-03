@@ -101,3 +101,6 @@ PC-039 FORMAL-VERIFIED FV-014-08 (277). 014I-J paper-only; source-level Mathlib 
 
 
 PC-040 candidate FV-014-09: zeta_disk_factored_residual_certificate (actual zeta, Mathlib complex maximum modulus, norm estimate, nonvanishing implication). Requires supplied factor and error/bound data; not integrated proof of 014D yet. 014K paper-only.
+
+
+PC-040 FORMAL-VERIFIED FV-014-09 (278 accepted): zeta_disk_factored_residual_certificate. Actual zeta and maximum modulus propagation with supplied analytic factorization and norm bounds; concrete 014D certificate remains open.

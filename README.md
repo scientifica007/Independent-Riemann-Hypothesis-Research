@@ -94,3 +94,6 @@ Current checkpoint (2026-12-03): FV-014-08 FORMAL-VERIFIED, 277 accepted after i
 
 
 Current checkpoint (2026-12-03): 014K PAPER-PROVED multi-scale compensation at locally rightmost zeros; either arithmetic exception (count O_epsilon(T^(1/2+epsilon)) for fixed tests) or any fixed number of distinct near-maximal neighbors in shrinking disjoint annuli. No new region, not a global density estimate. D-055. FV-014-09 analytic 014D residual propagation interface pending; 277 accepted. RH OPEN.
+
+
+Current checkpoint (2026-12-03): FV-014-09 FORMAL-VERIFIED, 278 accepted, independent raw-log, SHA256 and graph checks complete. Actual-zeta factored residual disk certificate accepted at 9d955b85c0e6109af74d759c0b14bef366bc131b; concrete 014D factorization and numerical bounds still OPEN. 014K PAPER-PROVED; FV-014-09 external archive pending. RH OPEN.
