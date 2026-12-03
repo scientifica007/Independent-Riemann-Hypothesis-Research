@@ -331,3 +331,9 @@ D-077: 014S exact-integer numerical enclosure, COMPUTATIONALLY-CHECKED; use coar
 
 
 D-078 (2026-12-03): submit FV-014-17 rational error propagation and specialized height-14 certificate. Prioritize verifying actual coefficient enclosures, not further generic conditional statements. 322 accepted, 329 targets. No local Lean/Lake; archive 16 pending. RH OPEN.
+
+
+D-079 (2026-12-03): FV-014-16 external archive COMPLETE. Both ZIPs independently downloaded from https://drive.google.com/drive/folders/1ZA046s9xY3u8vkFv8yYRN3xPBY6r-nW_ and SHA256 recomputed using sha256sum, identical to original artifacts: graph file 1N0bvyxQj1UmA907Y8uMreFkoIfO1-GmO, 11744674 bytes, e0a052c8e2cd29dd1fa78599cece34154701350094df7370593fcd15b7108e0f; validation file 1RqwhbA92rBZ_ZrQ5ajXx9RXXqYzwMQUs, 12724 bytes, 6974821e69a2f3bd5a0a9b39378cd3f0fc842668afcb498a110d8131227c0662. Earlier pending status superseded. Local rebuild and Git Bundle pending.
+
+
+D-080 (2026-12-03): FV-014-17 FORMAL-VERIFIED at b0e5ec8bb35daf0034086604eb21cff7090f7b7f after independent raw log, actual SHA256 and full graph checks. 329 accepted. Error propagation and specialized conditional height-14 certificate verified; true Taylor coefficient enclosure and actual rational data proofs OPEN. 014S external computation remains COMPUTATIONALLY-CHECKED. Prioritize log/exp enclosures and finite computation bridge, no further generic conditional layers without concrete instantiation. No new zero-free region. FV-014-17 archive pending. RH OPEN.

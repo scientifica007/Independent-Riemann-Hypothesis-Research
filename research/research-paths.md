@@ -219,3 +219,6 @@ FV-014-16 accepted (322). 014D all analytic and geometric budgets discharged in 
 
 
 FV-014-17 PENDING: 014S certified-inequality bridge from true Taylor coefficient enclosures, inverse polynomial budget, approximate convolution residuals to the height-14 concrete calibration disk certificate. Seven source candidates, 329 exact targets, 322 accepted. Exact integer computation already PASS outside Lean; actual transcendental/finite arithmetic enclosure proofs OPEN. FV-014-16 external archive still PENDING. No new region; RH OPEN.
+
+
+D-080 (2026-12-03): FV-014-17 FORMAL-VERIFIED at b0e5ec8bb35daf0034086604eb21cff7090f7b7f after independent raw log, actual SHA256 and full graph checks. 329 accepted. Error propagation and specialized conditional height-14 certificate verified; true Taylor coefficient enclosure and actual rational data proofs OPEN. 014S external computation remains COMPUTATIONALLY-CHECKED. Prioritize log/exp enclosures and finite computation bridge, no further generic conditional layers without concrete instantiation. No new zero-free region. FV-014-17 archive pending. RH OPEN.

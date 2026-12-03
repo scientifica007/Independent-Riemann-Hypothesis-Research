@@ -429,3 +429,6 @@ FV-014-16 accepted at 014358b92b52990134115f21b3afebd64f5042c2, audited closure 
 
 
 FV-014-17 candidates: finite convolution difference + uniform error -> exact correction budget; FV-014-16 + monotone coefficient budgets and exact rational inequalities -> specialized height-14 certificate. True coefficient enclosure and concrete rational budgets remain OPEN.
+
+
+FV-014-17 accepted at b0e5ec8bb35daf0034086604eb21cff7090f7b7f, audited closure 53816, zero unresolved inside. Seven direct occurrence counts 325,85,57,59,178,157,417. Correction budget uses uniform pointwise convolution bound; height-14 conditional certificate directly uses FV-014-16 integrated certificate, error majorant, monotonicity, nonnegative budgets and correction budget. Concrete numerical input links OPEN.

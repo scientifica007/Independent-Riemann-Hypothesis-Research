@@ -163,3 +163,6 @@ Current checkpoint (2026-12-03): FV-014-16 FORMAL-VERIFIED, 322 accepted after i
 
 
 FV-014-17 PENDING: 014S certified-inequality bridge from true Taylor coefficient enclosures, inverse polynomial budget, approximate convolution residuals to the height-14 concrete calibration disk certificate. Seven source candidates, 329 exact targets, 322 accepted. Exact integer computation already PASS outside Lean; actual transcendental/finite arithmetic enclosure proofs OPEN. FV-014-16 external archive still PENDING. No new region; RH OPEN.
+
+
+Current checkpoint: FV-014-16 archive COMPLETE (D-079), FV-014-17 FORMAL-VERIFIED (D-080), 329 accepted. Height-14 conditional certificate and error propagation verified; actual rational coefficient enclosure and data proofs OPEN. FV-014-17 archive pending. RH OPEN.

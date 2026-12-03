@@ -149,3 +149,6 @@ PC-047 FORMAL-VERIFIED FV-014-16 (322): calibration_disk_geometry, calibration_d
 
 
 PC-048 candidate FV-014-17: propagate actual Taylor coefficient approximation errors to correction budget and specialize disk certificate at height 14; remaining concrete coefficient and residual proofs OPEN.
+
+
+PC-048 FORMAL-VERIFIED FV-014-17 (329): uniform convolution correction error bound, coefficient budgets and monotonicity, rational error majorant, specialized height-14 conditional certificate. Actual coefficient and rational residual proofs remain OPEN.
