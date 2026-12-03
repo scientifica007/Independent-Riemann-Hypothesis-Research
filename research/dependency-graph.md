@@ -465,3 +465,6 @@ FV-014-22 accepted at 72a862699deeb9edc264d9acd0bcf7134666fff2, audited closure 
 
 
 FV-014-23: rational pair operations -> convolution cast and weighted error; actual scalarSeriesMul coefficient and constant coefficient -> pole series; exact inverse -> geometric mass; FV-014-22 coefficient bound -> pole correction and partial EM sum enclosure. D-097 (2026-12-03): 014Y-A PAPER-PROVED, FV-014-23 PENDING: eleven candidates, 375 targets, 364 accepted. Exact rational reciprocal of s0-1; exact rational reciprocal coefficients, geometric finite mass <=1/8, generic rational convolution embedding and weighted error, actual pole correction enclosure <=4*10^-11 at every order, combined Dirichlet plus pole enclosure <=3.575*10^-10. Remaining 6.425*10^-10 in full 10^-9 coefficient budget. Bernoulli polynomial correction and full coefficient/residual certification OPEN. No new zero-free region. RH OPEN.
+
+
+FV-014-23 accepted at 280822d2dbe913e70c6fde5bdc56bc751461590e, audited closure 53987, zero unresolved inside. New direct occurrence counts 121,165,154,206,195,150,184,284,259,314,275. 37 unresolved outside audited closure, every immediate incoming source ends ._cstage2; preserve prior 25 and twelve new in proof-term audit. Exact reciprocal series + convolution error + FV-014-22 -> actual pole and partial EM coefficient enclosure. Bernoulli correction OPEN.

@@ -252,3 +252,6 @@ D-095 / 014X: nine declarations accepted, 364 total. Next focus actual EM ration
 
 
 D-097 (2026-12-03): 014Y-A PAPER-PROVED, FV-014-23 PENDING: eleven candidates, 375 targets, 364 accepted. Exact rational reciprocal of s0-1; exact rational reciprocal coefficients, geometric finite mass <=1/8, generic rational convolution embedding and weighted error, actual pole correction enclosure <=4*10^-11 at every order, combined Dirichlet plus pole enclosure <=3.575*10^-10. Remaining 6.425*10^-10 in full 10^-9 coefficient budget. Bernoulli polynomial correction and full coefficient/residual certification OPEN. No new zero-free region. RH OPEN.
+
+
+D-098 / 014Y-A: eleven declarations accepted, 375 total. Next focus exact degree-five Bernoulli polynomial coefficients and finite coefficient mass, actual convolution and full EM coefficient enclosure; then data and inverse residual. RP-016 priorities unchanged. No new high-height exclusion; RH OPEN.

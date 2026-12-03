@@ -185,3 +185,6 @@ PC-053 FORMAL-VERIFIED FV-014-22 (364): sharp Dirichlet factor, exact zero and s
 
 
 PC-054 candidate FV-014-23: rc_convolution_partial_cast, rc_convolution_error, scalar_series_mul_coeff, scalar_const_mul_coeff, calibration_pole_inverse_cast, calibration_pole_inverse_norm, calibration_reciprocal_cast, calibration_reciprocal_norm, calibration_reciprocal_budget, calibration_pole_correction_enclosure, calibration_dirichlet_pole_sum_enclosure. D-097 (2026-12-03): 014Y-A PAPER-PROVED, FV-014-23 PENDING: eleven candidates, 375 targets, 364 accepted. Exact rational reciprocal of s0-1; exact rational reciprocal coefficients, geometric finite mass <=1/8, generic rational convolution embedding and weighted error, actual pole correction enclosure <=4*10^-11 at every order, combined Dirichlet plus pole enclosure <=3.575*10^-10. Remaining 6.425*10^-10 in full 10^-9 coefficient budget. Bernoulli polynomial correction and full coefficient/residual certification OPEN. No new zero-free region. RH OPEN.
+
+
+PC-054 FORMAL-VERIFIED FV-014-23 (375): exact reciprocal coefficients and geometric budget, generic convolution cast and error, actual pole correction and combined Dirichlet-pole enclosure. Bernoulli correction and full coefficient verification OPEN.
