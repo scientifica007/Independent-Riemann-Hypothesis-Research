@@ -154,3 +154,6 @@ Archive checkpoint (2026-12-03): FV-014-15 external archive COMPLETE; both store
 
 
 Current checkpoint: 014R PAPER-PROVED uniform calibration disk budgets and integrated certificate, FV-014-16 seven candidates pending, 315 accepted, FV-014-15 external archive complete. D-075. Numerical enclosures OPEN; RH OPEN.
+
+
+Current checkpoint (2026-12-03): FV-014-16 FORMAL-VERIFIED, 322 accepted after independent raw logs, SHA256 and graph checks at 014358b92b52990134115f21b3afebd64f5042c2. Integrated calibration disk certificate with derived analytic/geometry budgets verified; explicit finite coefficient inequality remains the substantive hypothesis. Concrete numerical enclosure and rectangle embedding OPEN. FV-014-16 archive pending. RH OPEN.

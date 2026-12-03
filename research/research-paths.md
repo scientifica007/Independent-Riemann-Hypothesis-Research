@@ -213,3 +213,6 @@ FV-014-15 accepted (315). 014D actual sixth-order EM remainder FORMAL-VERIFIED. 
 
 
 FV-014-16 PENDING: 014R uniform calibration disk geometry, pole avoidance, actual zeta modulus, sixth-order actual EM error and boundary budget, integrated explicit-series certificate with only finite coefficient budget inequality remaining (besides parameter domain and point membership). Seven candidates, 322 targets, 315 accepted. Numerical enclosures and concrete rectangle embedding OPEN. RH OPEN.
+
+
+FV-014-16 accepted (322). 014D all analytic and geometric budgets discharged in integrated conditional certificate; next rigorous finite numerical enclosures and rectangle embedding. No independent high-height discriminator, no new exclusion. RH OPEN.

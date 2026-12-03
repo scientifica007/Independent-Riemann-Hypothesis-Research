@@ -143,3 +143,6 @@ PC-046 FORMAL-VERIFIED FV-014-15 (315): actual sixth-order Euler-Maclaurin error
 
 
 PC-047 candidate FV-014-16: integrated calibration disk certificate with derived analytic budgets, explicit finite coefficient inequality as remaining substantive hypothesis. Pending.
+
+
+PC-047 FORMAL-VERIFIED FV-014-16 (322): calibration_disk_geometry, calibration_disk_pole_avoided, calibration_disk_zeta_bound, calibration_disk_error_budget, calibration_disk_actual_error, calibration_disk_em_bound, calibration_disk_certificate. Derived analytic and geometric budgets; conditional certificate with explicit finite coefficient inequality. Concrete instantiation OPEN.

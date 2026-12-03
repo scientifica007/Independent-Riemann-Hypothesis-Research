@@ -423,3 +423,6 @@ FV-014-15 accepted at baa83d3f6df4bc79e3ac54825737eb618e02d715, audited closure 
 
 
 FV-014-16 candidates: actual EM error FV-014-15 + modulus FV-014-13 + geometry -> uniform disk budgets -> explicit-series certificate FV-014-14. Numerical instantiation remains open.
+
+
+FV-014-16 accepted at 014358b92b52990134115f21b3afebd64f5042c2, audited closure 53805, zero unresolved inside. New direct occurrence counts 307, 225, 294, 311, 231, 169, 203. Actual error uses FV-014-15 remainder; boundary uses actual error and modulus; integrated certificate directly uses explicit-series certificate, actual error, boundary and pole avoidance. Numerical link OPEN.
