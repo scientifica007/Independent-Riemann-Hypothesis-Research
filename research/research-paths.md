@@ -240,3 +240,6 @@ D-089 / 014V: six rational-input declarations accepted, 344 total. Next focus ra
 
 
 D-091 (2026-12-03): 014W PAPER-PROVED, FV-014-21 PENDING: eleven new candidates, 355 targets, 344 accepted. Computable rational-coordinate addition, multiplication, scaling, power and Taylor polynomial; floor-grid error, rounded repeated squaring, concrete executable rational-coordinate Dirichlet approximation with uniform error <=10^-12. External Python Fraction checked all 128 inputs, 1024 rounding steps and exact error budgets; max final denominator bit length 60. This is not a Lean build or verification of numerical output against zeta. Actual coefficient recurrence, data/residual verification and disk/rectangle exclusion OPEN. No new zero-free region. RH OPEN.
+
+
+D-092 / 014W: eleven rational-complex declarations accepted, 355 total. Next focus actual Dirichlet Taylor coefficient recurrence and error propagation, EM correction terms and residual. RP-016 priorities unchanged. No new high-height exclusion; RH OPEN.
