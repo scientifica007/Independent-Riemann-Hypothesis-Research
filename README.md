@@ -169,3 +169,6 @@ Current checkpoint: FV-014-16 archive COMPLETE (D-079), FV-014-17 FORMAL-VERIFIE
 
 
 FV-014-18 PENDING (2026-12-03): 014T actual log/exp enclosure candidates and a concrete rational enclosure of log 2. Three exact new targets, 332 submitted, 329 accepted. Reuse of pinned Mathlib series and exponential remainder; no further generic conditional certificate layer. Concrete full EM coefficient and rational residual proofs OPEN; no new zero-free region. RH OPEN. FV-014-17 archive files and Drive-reported SHA256 match recorded originals; independent local ZIP rehash not repeated.
+
+
+D-083 (2026-12-03): FV-014-18 FORMAL-VERIFIED at d71c8ed54d1b43d7ef6c6d45ad8dae1b5d29f16c after independent raw-log parsing, original ZIP SHA256 and full graph traversal. 332 accepted. Actual log/exp bounds and concrete rational log 2 enclosure verified. Next: dyadic log reduction and actual exponential argument reduction with certified propagation, followed by concrete Taylor data. No new zero-free region. FV-014-17 archive COMPLETE (D-082); FV-014-18 archive PENDING. RH OPEN.

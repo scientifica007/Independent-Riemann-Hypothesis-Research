@@ -435,3 +435,6 @@ FV-014-17 accepted at b0e5ec8bb35daf0034086604eb21cff7090f7b7f, audited closure 
 
 
 FV-014-18 candidates: pinned Real.hasSum_log_sub_log_of_abs_lt_one + shifted HasSum and geometric comparison -> logarithm tail -> concrete log 2; pinned Complex.exp_bound' -> unit exponential error. FV-014-18 PENDING (2026-12-03): 014T actual log/exp enclosure candidates and a concrete rational enclosure of log 2. Three exact new targets, 332 submitted, 329 accepted. Reuse of pinned Mathlib series and exponential remainder; no further generic conditional certificate layer. Concrete full EM coefficient and rational residual proofs OPEN; no new zero-free region. RH OPEN. FV-014-17 archive files and Drive-reported SHA256 match recorded originals; independent local ZIP rehash not repeated.
+
+
+FV-014-18 accepted at d71c8ed54d1b43d7ef6c6d45ad8dae1b5d29f16c, audited closure 53838, zero unresolved inside. New direct occurrence counts 354, 290, 256. Pinned logarithmic series and shifted geometric majorant -> log enclosure -> actual rational log 2; pinned complex exponential remainder -> unit disk error. Concrete EM coefficient verification OPEN.

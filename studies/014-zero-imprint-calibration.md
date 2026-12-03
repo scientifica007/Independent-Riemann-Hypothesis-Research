@@ -561,3 +561,6 @@ PAPER-PROVED; Lean candidates FV-014-18 PENDING. For 0 <= x < 1 and m >= 0 the p
 For |z|<=1 and m>=1, |z|/(m+1)<=1/2. Pinned Complex.exp_bound' (Mathlib/Data/Complex/Exponential.lean, same revision) yields |exp(z)-sum_{j<m} z^j/j!| <= 2*|z|^m/m! <= 2/m!, stronger than the proposed 3/m!. No reproof of existing analytic results or novelty claim.
 
 Concrete first instantiation: x=1/3, m=16, giving log 2. The rational partial sum and remainder certify 693147180559/10^12 <= log 2 <= 693147180560/10^12. The candidate uses exact rational arithmetic in Lean (norm_num, linarith), not floating-point assumptions. Future coefficient work should use dyadic reduction n=2^k*u, 1<=u<2 to ensure x=(u-1)/(u+1)<=1/3, and complex argument halving with explicit squaring-error propagation. These are proposed implementation steps, not accepted declarations. Full EM coefficient enclosures, data recurrence verification, disk instantiation and rectangle embedding remain OPEN. No new zero-free region; RH OPEN.
+
+
+014T formal verification checkpoint: FV-014-18 FORMAL-VERIFIED at d71c8ed54d1b43d7ef6c6d45ad8dae1b5d29f16c. All three candidates accepted including actual rational log 2 enclosure; 332 accepted. Full coefficient enclosures, exact rational residual and disk/rectangle instantiation remain OPEN.
