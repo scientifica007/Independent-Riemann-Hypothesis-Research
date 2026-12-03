@@ -56,3 +56,5 @@ import IRHR.RationalComplex
 import IRHR.DirichletCoefficients
 
 import IRHR.PoleCorrection
+
+import IRHR.BernoulliCorrection

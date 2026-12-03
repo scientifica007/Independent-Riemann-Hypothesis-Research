@@ -255,3 +255,6 @@ D-097 (2026-12-03): 014Y-A PAPER-PROVED, FV-014-23 PENDING: eleven candidates, 3
 
 
 D-098 / 014Y-A: eleven declarations accepted, 375 total. Next focus exact degree-five Bernoulli polynomial coefficients and finite coefficient mass, actual convolution and full EM coefficient enclosure; then data and inverse residual. RP-016 priorities unchanged. No new high-height exclusion; RH OPEN.
+
+
+D-100 (2026-12-03 UTC): 014Y-B PAPER-PROVED, FV-014-24 PENDING: fifteen candidates, 390 targets, 375 accepted. Exact rational affine/product Bernoulli coefficients tied to actual emBernoulliSeries; support j<=5; six rational L1 checks <=1 each, uniform mass <=6; Bernoulli correction enclosure <=1.5*10^-11; full actual emThreeSeries 128 coefficient enclosure <=3.725*10^-10 at every natural order. Remaining 6.275*10^-10 of 10^-9 allowance for further rounding/data. Complete numerical coefficient data, inverse residual and disk/rectangle instantiation OPEN. No new zero-free region. RH OPEN.

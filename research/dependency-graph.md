@@ -468,3 +468,6 @@ FV-014-23: rational pair operations -> convolution cast and weighted error; actu
 
 
 FV-014-23 accepted at 280822d2dbe913e70c6fde5bdc56bc751461590e, audited closure 53987, zero unresolved inside. New direct occurrence counts 121,165,154,206,195,150,184,284,259,314,275. 37 unresolved outside audited closure, every immediate incoming source ends ._cstage2; preserve prior 25 and twelve new in proof-term audit. Exact reciprocal series + convolution error + FV-014-22 -> actual pole and partial EM coefficient enclosure. Bernoulli correction OPEN.
+
+
+FV-014-24: scalar coefficient add/sub/sum, rational affine/constant and convolution cast/support -> exact Bernoulli coefficient embedding/support -> L1 mass -> weighted convolution error -> full emThreeSeries coefficient enclosure. D-100 (2026-12-03 UTC): 014Y-B PAPER-PROVED, FV-014-24 PENDING: fifteen candidates, 390 targets, 375 accepted. Exact rational affine/product Bernoulli coefficients tied to actual emBernoulliSeries; support j<=5; six rational L1 checks <=1 each, uniform mass <=6; Bernoulli correction enclosure <=1.5*10^-11; full actual emThreeSeries 128 coefficient enclosure <=3.725*10^-10 at every natural order. Remaining 6.275*10^-10 of 10^-9 allowance for further rounding/data. Complete numerical coefficient data, inverse residual and disk/rectangle instantiation OPEN. No new zero-free region. RH OPEN.
