@@ -42,7 +42,10 @@ theorem rc_affine_cast (u v : RatComplex) (j : ℕ) :
       (scalarAffineSeries (rcEmbed u) (rcEmbed v)).coeff j := by
   simp only [rcAffine, scalarAffineSeries, FormalMultilinearSeries.coeff_ofScalars]
   by_cases hj : j < 2
-  · by_cases h0 : j = 0 <;> simp only [hj, h0, if_true, if_false]
+  · by_cases h0 : j = 0
+    · subst j
+      norm_num
+    · simp only [hj, h0, if_true, if_false]
   · simp only [hj, if_false]
     apply Complex.ext <;> norm_num [rcEmbed]
 
@@ -176,9 +179,22 @@ theorem calibration_bernoulli_support (j : ℕ) (hj : 5 < j) :
 theorem calibration_bernoulli_small_norm (j : ℕ) (hj : j < 6) :
     ‖rcEmbed (calibrationBernoulliRat j)‖ ≤ 1 := by
   let b := calibrationBernoulliRat j
-  have hq : |b.1| + |b.2| ≤ (1 : ℚ) := by
+  have hre : |b.1| ≤ (3 / 4 : ℚ) := by
+    rw [abs_le]
     dsimp only [b]
-    interval_cases j <;> decide
+    interval_cases j <;>
+      norm_num [calibrationBernoulliRat, calibrationBernoulliP03,
+        calibrationBernoulliP05, calibrationBernoulliAffineRat, rcPolyMul,
+        rcConvolutionPartial, rcAffine, rcConstCoeff, rcAdd, rcScale, rcMul]
+  have him : |b.2| ≤ (1 / 4 : ℚ) := by
+    rw [abs_le]
+    dsimp only [b]
+    interval_cases j <;>
+      norm_num [calibrationBernoulliRat, calibrationBernoulliP03,
+        calibrationBernoulliP05, calibrationBernoulliAffineRat, rcPolyMul,
+        rcConvolutionPartial, rcAffine, rcConstCoeff, rcAdd, rcScale, rcMul]
+  have hq : |b.1| + |b.2| ≤ (1 : ℚ) := by
+    linarith only [hre, him]
   have hr : ((|b.1| + |b.2| : ℚ) : ℝ) ≤ ((1 : ℚ) : ℝ) := by
     exact_mod_cast hq
   push_cast at hr
