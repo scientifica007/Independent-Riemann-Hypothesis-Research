@@ -136,3 +136,6 @@ Archive checkpoint (2026-12-03): FV-014-13 external archive COMPLETE; both store
 
 
 Current checkpoint: 014P PAPER-PROVED complete explicit EM Taylor assembly, FV-014-14 nine candidates pending, 292 accepted, FV-014-13 archive complete. D-069. Remainder, geometry and numerical certificate OPEN; RH OPEN.
+
+
+Current checkpoint (2026-12-03): FV-014-14 FORMAL-VERIFIED, 301 accepted after independent raw logs, SHA256 and graph checks at 072bace7d979a8922648c0ef0cc468e870647ac7. Complete EM Taylor assembly and integrated automatic correction certified under remaining geometric/approximation/numerical hypotheses. Actual remainder, geometry and numerical enclosure OPEN. FV-014-14 archive pending. RH OPEN.

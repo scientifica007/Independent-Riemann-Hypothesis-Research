@@ -131,3 +131,6 @@ PC-044 FORMAL-VERIFIED FV-014-13 (292): disk_polynomial_hasFPowerSeriesAt, scala
 
 
 PC-045 candidate FV-014-14: explicit complete EM Taylor coefficient assembly and specialized actual-zeta disk certificate without power-series input. Nine targets; pending strict/dependency checks. Actual approximation and numerical budgets OPEN.
+
+
+PC-045 FORMAL-VERIFIED FV-014-14 (301): scalar_series_mul_at_zero, scalar_const_series_at_zero, scalar_series_finset_sum_at_zero, scalar_affine_series_at_zero, scalar_shifted_affine_series_at_zero, scalar_reciprocal_series_at_zero, em_bernoulli_series_at_zero, em_three_hasFPowerSeriesAt, zeta_disk_em_three_explicit_series_certificate. Complete explicit EM series; integrated actual-zeta certificate with no supplied series. Remaining actual approximation and numerical budgets OPEN.

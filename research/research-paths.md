@@ -201,3 +201,6 @@ FV-014-13 accepted (292). 014D actual EM summand Taylor series, exact product an
 
 
 014D FV-014-14: complete explicit emThreeSeries constructed from finite sums, reciprocal geometric series, affine factors and verified Cauchy product. Integrated certificate without series input pending. Actual EM remainder, disk geometry and numerical enclosure next; D-063 retained.
+
+
+FV-014-14 accepted (301). 014D full explicit EM Taylor series and integrated automatic correction certificate FORMAL-VERIFIED at stated hypotheses. Next actual sixth-derivative EM remainder, disk geometry/bound and concrete numerical inequalities. D-063/D-066/D-069 retained; no new exclusion.

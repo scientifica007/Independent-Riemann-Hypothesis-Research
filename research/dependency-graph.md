@@ -411,3 +411,6 @@ FV-014-13 accepted at 58de9cfba7d6177ebffc81fb0be5d9e4d2ca2ae9, audited closure 
 
 
 FV-014-14 candidates: FV-014-13 Taylor polynomial and Cauchy product + Mathlib geometric/constant series -> reciprocal and affine expansions + finite sums -> Bernoulli and complete emThreeSeries -> integrated FV-014-13 certificate with no supplied series. Actual remainder and numerical links OPEN.
+
+
+FV-014-14 accepted at 072bace7d979a8922648c0ef0cc468e870647ac7, audited closure 53752, zero unresolved inside. Nine direct occurrence counts in submission order 117, 87, 192, 114, 79, 292, 181, 240, 144. Full EM series directly uses Bernoulli, Dirichlet, reciprocal, finite sum, constant and product Taylor results. Integrated certificate directly uses full EM series and FV-014-13 convolution certificate. Remainder/geometry/numeric links OPEN.
