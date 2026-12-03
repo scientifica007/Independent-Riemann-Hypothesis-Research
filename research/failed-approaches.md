@@ -113,3 +113,5 @@ D-046 literature screen: fixed-polynomial uniform positive residual margins on f
 014E: moment-budget slope improvement without independent arithmetic input is an equivalent high-height boundary formulation when all radii are tested. Not an obstruction to proving the arithmetic estimate; no claim of impossibility. D-050 suspends refinements pragmatically.
 
 014F PAPER-PROVED scoped obstruction: fixed finite-bandwidth real-pair test vanishing at all distinct simple critical ordinates is identically zero, by Jensen and unconditional density. Adaptive cumulative annihilation through t at polynomial normalization cannot have A=o(log t). Finite interpolation possible at arbitrary positive bandwidth, so no bandwidth-only impossibility for finite sets. Does not reject approximate, localized, nonlinear, or general signed tests.
+
+014G: total prime-gap cancellation cannot be identified with critical-line cancellation; low band admits equal observations on real and displaced lattice models (not zeta). Actual negative-part mean >>log T prevents uniform small absolute-only background budget. No impossibility claim for signed remainder or general explicit-formula methods.

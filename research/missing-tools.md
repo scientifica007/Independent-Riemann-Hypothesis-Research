@@ -85,3 +85,5 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 014E: independent pointwise signed arithmetic control still OPEN. Uniform asymptotic slope zero across all radii equivalent to Theta=1/2 (not bounded-height RH). Seek an independently controlled zero detector, not a mere germ reparametrization.
 
 014F MT-001/004 still OPEN: local or approximate critical-background suppression with pointwise independently bounded prime sum and signed remainder. Cumulative exact annihilation is costly and not a substitute for that input.
+
+014G MT-001/004 OPEN: independent signed remainder bound or higher-frequency discriminator. Total prime-gap cancellation already rapid. Negative-part mean is not signed bound.

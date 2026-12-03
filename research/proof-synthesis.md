@@ -101,3 +101,5 @@ PS-014 014D: combine safe-center inverse Euler arithmetic, local Taylor convolut
 PS-015 014E: combine actual zero-imprint inequality with classical zero-free disk logarithm and Cauchy estimates to recover exact asymptotic slope. Diagnostic of circularity, not a new independent input. Reciprocal/log derivative germs triangularly equivalent.
 
 PS-016 014F: combine analytic identity/reflection, Fourier support, Jensen and unconditional distinct simple-zero density; exact suppression yields quantitative normalization/bandwidth tradeoff. Finite interpolation demonstrates scope; no independent prime-side contradiction.
+
+PS-017 014G: combine gap test, cosh response and exact gamma spectral representation; independent total cancellation but no isolated signed background. Negative-part mass and periodic ambiguity clarify limits.

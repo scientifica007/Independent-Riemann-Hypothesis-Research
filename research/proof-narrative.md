@@ -194,3 +194,5 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 014E: compare inverse moments with classical log derivatives via G'=HG. Use hypothetical zeros for lower slope and the converse zero-free disk for upper slope using Borel–Caratheodory then Cauchy. The resulting exact asymptotic slope recovers the zero boundary, rather than supplying a separate mechanism. No new exclusion.
 
 014F: change coordinates to real critical ordinates; symmetrize the test to preserve real pair signal. Identity theorem blocks continuum annihilation. Jensen centered at target bounds the number of suppressed actual simple critical zeros using Fourier L1 norm and bandwidth, giving a cumulative high-height tradeoff. Finite interpolation is possible but requires the ordinates and may cost superpolynomial norm. No zero exclusion.
+
+014G: signed prime-gap test has positive horizontal response while explicit formula/digamma transform yields rapid total cancellation. Other zeros may compensate; negative-part mean and periodic models distinguish total and background cancellation.

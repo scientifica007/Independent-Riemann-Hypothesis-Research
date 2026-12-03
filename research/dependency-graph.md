@@ -371,3 +371,5 @@ FV-014-04 accepted. 014E paper: 014D zero budget -> lower slope; eventual zero-f
 FV-014-05 accepted at a9eee7157dc26f23b290fc4d0b8bc965ec16c3fe; independent closure 53582 declarations, zero unresolved within audited closure. 014E analytic dependencies remain paper-only.
 
 014F paper: real analytic symmetrization -> identity obstruction; Fourier support -> exponential growth -> Jensen disk distance and log budget -> simple critical-zero density (BCY 2011) + Riemann–von Mangoldt -> asymptotic bandwidth lower bound. FV-014-06 two finite statements pending; analytic links not formally verified.
+
+FV-014-06 accepted at 3cdebf1a88cb5f3258bf00de53e7024dfbe26927, 53584 audited closure nodes, no unresolved inside. 014G paper: modulation -> prime-free support and response -> explicit formula/digamma -> rapid total -> remainder; BCY/counting -> negative-part mean; periodization -> ambiguity. FV-014-07 scalar response pending.

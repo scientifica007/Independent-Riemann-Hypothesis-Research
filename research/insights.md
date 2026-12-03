@@ -144,3 +144,5 @@ I-049 PAPER-PROVED: exact reciprocal Taylor coefficients at safe center are weig
 I-050 PAPER-PROVED: finite triangular reciprocal/logarithmic-derivative coefficient equivalence, and exact limit lim_(C->infty) L(C)/C=max(0,log(R/(a-Theta))) via 014D detector lower bound and zero-free-disk logarithm/Cauchy upper bound. Precise distinction between high-height boundary and bounded-height obligation.
 
 I-051 PAPER-PROVED: combine real symmetrization, Jensen and distinct simple critical-zero density to quantify the bandwidth/normalization cost of exact suppression: m log(4/3)<=log(M/eta)+A(2t+1/2). Finite real-even polynomial times a Fourier bump construction shows the distinction between existence and normalization cost.
+
+I-052 PAPER-PROVED: H=W(cos(z/2)-cos(z/4)) has prime-free support, H(0)=0, H(i delta)>=3 delta^2/32. Exact gamma/pole transform gives O_N(t^-N) total. Necessary compensating remainder, actual negative-part mean and equal-band abstract ambiguity clarify missing signed information.

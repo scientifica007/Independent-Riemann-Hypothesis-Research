@@ -155,4 +155,20 @@ theorem critical_line_annihilation_log_budget (M eta X : ℝ) (m : ℕ)
 #print axioms critical_line_annihilation_distance_bound
 #print axioms critical_line_annihilation_log_budget
 
+
+/-- Polynomial lower bound for the signed two-frequency imaginary-axis response. -/
+theorem prime_gap_quadratic_response_bound (w c d : ℝ)
+    (hw : 1 ≤ w) (hc : 1+d^2/32 ≤ c) :
+    3*d^2/32 ≤ w*(2*c^2-1-c) := by
+  have hg : 3*d^2/32 ≤ 2*c^2-1-c := by
+    nlinarith only [hc, sq_nonneg (c-1)]
+  have hg0 : 0 ≤ 2*c^2-1-c :=
+    le_trans (by positivity) hg
+  calc
+    3*d^2/32 ≤ 2*c^2-1-c := hg
+    _ ≤ w*(2*c^2-1-c) := by
+      nlinarith only [mul_nonneg (sub_nonneg.mpr hw) hg0]
+
+#print axioms prime_gap_quadratic_response_bound
+
 end IRHR
