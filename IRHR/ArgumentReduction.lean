@@ -91,8 +91,10 @@ theorem dyadic_power_error (a b : ℂ) (d : ℝ) (ha : ‖a‖ ≤ 1)
       exact pow_le_one₀ (norm_nonneg _) ha
     have hstep := unit_square_error (a^((2 : ℕ)^k)) (b^((2 : ℕ)^k))
       ((3 : ℝ)^k * d) hpow (ih hprev) hprev
-    simpa only [pow_succ (2 : ℕ) k, pow_mul, pow_succ (3 : ℝ) k,
-      mul_assoc, mul_left_comm, mul_comm] using hstep
+    have he (c : ℂ) : c^((2 : ℕ)^(k+1)) = (c^((2 : ℕ)^k))^2 := by
+      rw [pow_succ (2 : ℕ) k, pow_mul]
+    rw [he a, he b, pow_succ (3 : ℝ) k]
+    simpa only [mul_assoc, mul_left_comm, mul_comm] using hstep
 
 theorem complex_exp_dyadic_enclosure (w : ℂ) (m k : ℕ)
     (hw : ‖w‖ ≤ 1) (hre : w.re ≤ 0) (hm : 1 ≤ m)
@@ -126,11 +128,14 @@ theorem calibration_dirichlet_exp_enclosure (n : ℕ) (hn : 1 ≤ n) (hn128 : n 
     linarith [log_two_rational_enclosure.2]
   have hcenter : ‖calibrationCenter 14‖ ≤ 16 := by
     have h := (calibration_disk_geometry 14 0 (by simp)).2.1
-    simpa [calibrationPoint] using h
+    simp [calibrationPoint] at h
+    linarith only [h]
   have hz : ‖z‖ ≤ 80 := by
     dsimp [z]
     rw [norm_mul, norm_neg, Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg hl0]
-    exact mul_le_mul hcenter hl5 hl0 (by norm_num)
+    calc
+      _ ≤ (16 : ℝ) * 5 := mul_le_mul hcenter hl5 hl0 (by norm_num)
+      _ = 80 := by norm_num
   have hw : ‖w‖ ≤ 1 := by
     dsimp [w]
     rw [norm_mul, Complex.norm_of_nonneg (by norm_num : (0 : ℝ) ≤ 1 / 128)]
