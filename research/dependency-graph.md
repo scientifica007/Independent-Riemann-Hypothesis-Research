@@ -432,3 +432,6 @@ FV-014-17 candidates: finite convolution difference + uniform error -> exact cor
 
 
 FV-014-17 accepted at b0e5ec8bb35daf0034086604eb21cff7090f7b7f, audited closure 53816, zero unresolved inside. Seven direct occurrence counts 325,85,57,59,178,157,417. Correction budget uses uniform pointwise convolution bound; height-14 conditional certificate directly uses FV-014-16 integrated certificate, error majorant, monotonicity, nonnegative budgets and correction budget. Concrete numerical input links OPEN.
+
+
+FV-014-18 candidates: pinned Real.hasSum_log_sub_log_of_abs_lt_one + shifted HasSum and geometric comparison -> logarithm tail -> concrete log 2; pinned Complex.exp_bound' -> unit exponential error. FV-014-18 PENDING (2026-12-03): 014T actual log/exp enclosure candidates and a concrete rational enclosure of log 2. Three exact new targets, 332 submitted, 329 accepted. Reuse of pinned Mathlib series and exponential remainder; no further generic conditional certificate layer. Concrete full EM coefficient and rational residual proofs OPEN; no new zero-free region. RH OPEN. FV-014-17 archive files and Drive-reported SHA256 match recorded originals; independent local ZIP rehash not repeated.

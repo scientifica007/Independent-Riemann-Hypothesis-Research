@@ -337,3 +337,6 @@ D-079 (2026-12-03): FV-014-16 external archive COMPLETE. Both ZIPs independently
 
 
 D-080 (2026-12-03): FV-014-17 FORMAL-VERIFIED at b0e5ec8bb35daf0034086604eb21cff7090f7b7f after independent raw log, actual SHA256 and full graph checks. 329 accepted. Error propagation and specialized conditional height-14 certificate verified; true Taylor coefficient enclosure and actual rational data proofs OPEN. 014S external computation remains COMPUTATIONALLY-CHECKED. Prioritize log/exp enclosures and finite computation bridge, no further generic conditional layers without concrete instantiation. No new zero-free region. FV-014-17 archive pending. RH OPEN.
+
+
+D-081 (2026-12-03): FV-014-18 PENDING (2026-12-03): 014T actual log/exp enclosure candidates and a concrete rational enclosure of log 2. Three exact new targets, 332 submitted, 329 accepted. Reuse of pinned Mathlib series and exponential remainder; no further generic conditional certificate layer. Concrete full EM coefficient and rational residual proofs OPEN; no new zero-free region. RH OPEN. FV-014-17 archive files and Drive-reported SHA256 match recorded originals; independent local ZIP rehash not repeated.

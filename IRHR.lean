@@ -44,3 +44,5 @@ import IRHR.SixthEndpoint
 import IRHR.CalibrationDisk
 
 import IRHR.CalibrationNumerics
+
+import IRHR.TranscendentalEnclosures

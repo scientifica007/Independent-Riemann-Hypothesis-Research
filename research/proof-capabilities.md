@@ -152,3 +152,6 @@ PC-048 candidate FV-014-17: propagate actual Taylor coefficient approximation er
 
 
 PC-048 FORMAL-VERIFIED FV-014-17 (329): uniform convolution correction error bound, coefficient budgets and monotonicity, rational error majorant, specialized height-14 conditional certificate. Actual coefficient and rational residual proofs remain OPEN.
+
+
+PC-049 candidate FV-014-18: log_odd_series_enclosure, complex_exp_unit_enclosure, log_two_rational_enclosure. FV-014-18 PENDING (2026-12-03): 014T actual log/exp enclosure candidates and a concrete rational enclosure of log 2. Three exact new targets, 332 submitted, 329 accepted. Reuse of pinned Mathlib series and exponential remainder; no further generic conditional certificate layer. Concrete full EM coefficient and rational residual proofs OPEN; no new zero-free region. RH OPEN. FV-014-17 archive files and Drive-reported SHA256 match recorded originals; independent local ZIP rehash not repeated.

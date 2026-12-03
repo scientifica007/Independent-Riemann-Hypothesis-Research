@@ -552,3 +552,12 @@ Computed scaled bounds (denominator D): {"maxCoefficientError":"371958","sumInve
 
 
 D-080 (2026-12-03): FV-014-17 FORMAL-VERIFIED at b0e5ec8bb35daf0034086604eb21cff7090f7b7f after independent raw log, actual SHA256 and full graph checks. 329 accepted. Error propagation and specialized conditional height-14 certificate verified; true Taylor coefficient enclosure and actual rational data proofs OPEN. 014S external computation remains COMPUTATIONALLY-CHECKED. Prioritize log/exp enclosures and finite computation bridge, no further generic conditional layers without concrete instantiation. No new zero-free region. FV-014-17 archive pending. RH OPEN.
+
+
+## 014T — Transcendental enclosures for certified Taylor data (2026-12-03)
+
+PAPER-PROVED; Lean candidates FV-014-18 PENDING. For 0 <= x < 1 and m >= 0 the pinned Mathlib Real.hasSum_log_sub_log_of_abs_lt_one gives the odd logarithmic series. Subtract its initial m terms. The remaining term at j+m is nonnegative and at most 2*x^(2*m+1)/(2*m+1)*(x^2)^j since the denominator is >=2*m+1. Summing the geometric series gives the exact one-sided remainder bound 2*x^(2*m+1)/((2*m+1)*(1-x^2)). This uses actual Real.log, not a supplied approximation hypothesis. Pinned source Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean at c44e0c8ee63ca166450922a373c7409c5d26b00b.
+
+For |z|<=1 and m>=1, |z|/(m+1)<=1/2. Pinned Complex.exp_bound' (Mathlib/Data/Complex/Exponential.lean, same revision) yields |exp(z)-sum_{j<m} z^j/j!| <= 2*|z|^m/m! <= 2/m!, stronger than the proposed 3/m!. No reproof of existing analytic results or novelty claim.
+
+Concrete first instantiation: x=1/3, m=16, giving log 2. The rational partial sum and remainder certify 693147180559/10^12 <= log 2 <= 693147180560/10^12. The candidate uses exact rational arithmetic in Lean (norm_num, linarith), not floating-point assumptions. Future coefficient work should use dyadic reduction n=2^k*u, 1<=u<2 to ensure x=(u-1)/(u+1)<=1/3, and complex argument halving with explicit squaring-error propagation. These are proposed implementation steps, not accepted declarations. Full EM coefficient enclosures, data recurrence verification, disk instantiation and rectangle embedding remain OPEN. No new zero-free region; RH OPEN.
