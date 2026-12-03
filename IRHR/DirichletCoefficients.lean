@@ -102,7 +102,8 @@ theorem calibration_dirichlet_coeff_succ (n j : ℕ) :
     exact_mod_cast (Nat.succ_ne_zero j)
   have hf : (j.factorial : ℂ) ≠ 0 := by
     exact_mod_cast (Nat.factorial_ne_zero j)
-  field_simp <;> ring
+  field_simp
+  ring
 
 def rcCoefficient (b : RatComplex) (y : ℚ) : ℕ → RatComplex
   | 0 => b
@@ -121,6 +122,7 @@ theorem rc_coefficient_step_bound (c : ℂ) (b : RatComplex) (x : ℝ) (y : ℚ)
     dsimp [v]
     rw [rc_embed_scale, hJj]
     push_cast
+    rfl
   have he : ((-x / J : ℝ) : ℂ) * c - rcEmbed v =
       ((-(y : ℝ) / J : ℝ) : ℂ) * (c - rcEmbed b) +
       ((((y : ℝ) - x) / J : ℝ) : ℂ) * c := by
@@ -158,7 +160,7 @@ def coeffNormBudget : ℕ → ℝ
   | 2 => 8
   | _ => 16
 
-def coeffErrorBudget : ℕ → ℝ
+noncomputable def coeffErrorBudget : ℕ → ℝ
   | 0 => 200 / 10^15
   | 1 => 820 / 10^15
   | 2 => 1700 / 10^15
