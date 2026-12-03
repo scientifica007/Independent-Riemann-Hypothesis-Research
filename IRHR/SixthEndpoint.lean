@@ -438,6 +438,7 @@ theorem sixth_endpoint_eq_em_three {N : ℕ} (hN : 0 < N) (s : ℂ) :
   unfold endpointDerivative endpointThirdDerivative endpointFifthDerivative dirichletWeight emThree
   simp only [Complex.ofReal_natCast, Complex.real_smul]
   rw [hpole, hp1, hp3, hp5, em_dirichlet_eq_cpow hN]
+  simp only [Complex.ofReal_div, Complex.ofReal_one, Complex.ofReal_ofNat]
   ring
 
 theorem riemann_zeta_em_three_error {N : ℕ} (hN : 0 < N) {s : ℂ}
