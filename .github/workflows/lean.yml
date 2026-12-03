@@ -81,6 +81,7 @@ jobs:
           lake env lean -DwarningAsError=true IRHR/LocalMertensTransfer.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/ThetaVariance.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/ZeroImprint.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/SixthEndpoint.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
