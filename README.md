@@ -112,3 +112,6 @@ Current checkpoint (2026-12-03): 014M PAPER-PROVED actual prime-frequency cross 
 
 
 Current checkpoint (2026-12-03): FV-014-11 FORMAL-VERIFIED, 282 accepted after independent raw logs, SHA256 and graph checks. Taylor coefficient cancellation to order and actual-zeta approximate residual certificate accepted at 8b49f94a978b654d101a539ac2ce954bb15d22e8. Concrete EM instantiation and numerical certification OPEN. 014M PAPER-PROVED; FV-014-11 archive pending. RH OPEN.
+
+
+Archive checkpoint (2026-12-03): FV-014-11 external archive COMPLETE, both Drive ZIPs independently rehashed and matched. D-062. 282 accepted, no change to proof scope. RH OPEN.
