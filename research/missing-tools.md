@@ -101,3 +101,6 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 
 
 014M OPEN: independent horizontal-sensitive constraint that cannot be met by spacing-scale deformation, beyond breaking ideal lattice. 014D FV-014-11 candidates connect Taylor cancellation/order and approximate residual budget; prove actual EM holomorphy, series coefficient convolution, remainder and concrete numerical bounds next.
+
+
+014N OPEN: independent information at larger bandwidth or horizontal-sensitive invariant not absorbed by arithmetic density modulation; no claim at c>=4. 014D: FV-014-12 concrete EM/polynomial candidate; next derive actual Taylor correction/cancellation and EM remainder, certify concrete bounds.

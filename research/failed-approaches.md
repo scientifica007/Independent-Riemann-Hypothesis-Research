@@ -129,3 +129,6 @@ D-046 literature screen: fixed-polynomial uniform positive residual margins on f
 
 
 014M: exact lattice aliasing is broken by actual fixed prime cross trace, but both displaced and real grids are broken. Spacing-scale deformations and localized clusters remain possible under this constraint; do not claim that discriminating ideal grids distinguishes RH from its negation.
+
+
+014N extends 014L/M: low-band fixed-prime discrimination alone insufficient even with all actual prime coefficients through exp L, in approximate test model with L<c loglog T (c<4) and poly(L) derivative bounds. Finite reflected all-displaced model, no assertion of exact global or larger-scale matching. D-063.

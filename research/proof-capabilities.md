@@ -116,3 +116,6 @@ PC-042 candidate FV-014-11: power_series_order_of_zero_coefficients and zeta_dis
 
 
 PC-042 FORMAL-VERIFIED FV-014-11 (282): power_series_order_of_zero_coefficients and zeta_disk_approx_taylor_residual_certificate. Generic coefficient cancellation gives analytic order; integrated approximate Taylor budget implies actual zeta nonvanishing under stated hypotheses. Concrete EM series and bounds OPEN.
+
+
+PC-043 candidate FV-014-12: em_three_analyticAt, disk_polynomial_analyticAt, disk_polynomial_norm_le, zeta_disk_em_three_taylor_certificate. Concrete three-correction approximant and polynomial coefficient-budget specialization. Pending verification; actual remainder and residual series still OPEN.

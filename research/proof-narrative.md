@@ -210,3 +210,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014M: use complex polarized explicit formula and disjoint packets to isolate a single nonzero prime coefficient rather than signed cosine with exceptional heights. Compare with exact cross-Parseval lattice identity; control tails and segment derivative to quantify minimum deformation. This is actual arithmetic information but not yet an off-line-specific constraint. 014D: extract order from zero coefficients and assemble analytic residual from approximant, multiplier, Taylor correction and approximation error.
+
+
+014N: after 014M breaks the perfect grid, allow arithmetic modulation of density using inverse cosh. Contour shifting matches every retained prime frequency, then centroid discretization turns unit masses into a local paired model. Error and positivity thresholds both locate the c<4 range. This is a stronger insufficiency result, not a RH proof. FV-014-12 concretizes EM/polynomial parts of integrated disk certificate.

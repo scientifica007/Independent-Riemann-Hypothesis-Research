@@ -396,3 +396,6 @@ FV-014-10 accepted at 8e669a6685a83ef61f80745ee156b425c0554704, audited closure 
 
 
 FV-014-11 accepted at 8b49f94a978b654d101a539ac2ce954bb15d22e8, audited closure 53690, zero unresolved inside. Coefficient-order theorem 233 direct occurrences; approximate Taylor certificate 305, direct value edges to coefficient-order theorem and prior zeta order certificate. Concrete EM, convolution and numerical links OPEN.
+
+
+014N paper: polarized explicit formula + strip Fourier contour translation -> arithmetic density identity; elementary positivity + centroid quadrature + tails -> finite displaced test model. FV-014-12 candidate: explicit emThree + analytic finite sums/exp/quotient; diskPolynomial + finite norm sum -> zeta_disk_approx_taylor_residual_certificate specialization. Series/EM error and numerical bounds OPEN.

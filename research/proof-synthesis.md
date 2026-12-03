@@ -117,3 +117,6 @@ PS-021 014L: cross-Parseval + finite grid truncation + packet reciprocal-spacing
 
 
 PS-022 014M: complex cross-packet prime isolation + exact lattice cross-Parseval + derivative-weighted comparison gives genuine arithmetic discrimination of ideal models. Same trace constraint on both real/off-line grids, so no off-line-specific contradiction. D-060.
+
+
+PS-023 014N: inverse-cosh arithmetic modulation + contour shift + unit-mass centroid sampling gives simultaneous approximate full-band actual-arithmetic compatibility with displaced pairs below c loglog T, c<4. No actual-zero inference. D-063.

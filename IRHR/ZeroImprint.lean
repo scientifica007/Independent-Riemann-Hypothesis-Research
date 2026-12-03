@@ -1,11 +1,12 @@
 import IRHR.FiniteConvolution
 import Mathlib.Analysis.Complex.AbsMax
 import Mathlib.Analysis.Analytic.Order
+import Mathlib.Analysis.SpecialFunctions.Complex.Analytic
 
 set_option warningAsError true
 
 open Set Filter
-open scoped Topology
+open scoped Topology BigOperators
 
 namespace IRHR
 
@@ -371,5 +372,127 @@ theorem zeta_disk_approx_taylor_residual_certificate
 
 #print axioms power_series_order_of_zero_coefficients
 #print axioms zeta_disk_approx_taylor_residual_certificate
+
+
+
+/-- The finite Dirichlet summand, with a real logarithm of the integer base. -/
+noncomputable def emDirichletTerm (n : ℕ) (s : ℂ) : ℂ :=
+  Complex.exp (-s * (Real.log (n : ℝ) : ℂ))
+
+/-- Three-correction Euler--Maclaurin approximant, for positive N.
+    This definition does not yet assert the approximation error. -/
+noncomputable def emThree (N : ℕ) (s : ℂ) : ℂ :=
+  (∑ n ∈ Finset.range (N - 1), emDirichletTerm (n + 1) s) +
+  (N : ℂ) * emDirichletTerm N s / (s - 1) +
+  emDirichletTerm N s *
+    ((1 / 2 : ℂ) + (1 / (12 * (N : ℂ))) * s -
+      (1 / (720 * (N : ℂ)^3)) * (s * (s + 1) * (s + 2)) +
+      (1 / (30240 * (N : ℂ)^5)) * (s * (s + 1) * (s + 2) * (s + 3) * (s + 4)))
+
+/-- Holomorphy of the concrete three-correction approximation away from its pole. -/
+theorem em_three_analyticAt (N : ℕ) (s : ℂ) (hs : s ≠ 1) :
+    AnalyticAt ℂ (emThree N) s := by
+  have ht (n : ℕ) : AnalyticAt ℂ (emDirichletTerm n) s := by
+    unfold emDirichletTerm
+    have hl : AnalyticAt ℂ (fun z : ℂ => -z * (Real.log (n : ℝ) : ℂ)) s := by
+      fun_prop
+    exact hl.cexp
+  have hsum : AnalyticAt ℂ
+      (fun z : ℂ => ∑ n ∈ Finset.range (N - 1), emDirichletTerm (n + 1) z) s :=
+    (Finset.range (N - 1)).analyticAt_sum (fun n _ => ht (n + 1))
+  have hn : AnalyticAt ℂ (fun z : ℂ => (N : ℂ) * emDirichletTerm N z) s :=
+    (analyticAt_const : AnalyticAt ℂ (fun _ : ℂ => (N : ℂ)) s).fun_mul (ht N)
+  have hd : AnalyticAt ℂ (fun z : ℂ => z - 1) s := by fun_prop
+  have hquot := hn.fun_div hd (sub_ne_zero.mpr hs)
+  have hpoly : AnalyticAt ℂ (fun z : ℂ =>
+      (1 / 2 : ℂ) + (1 / (12 * (N : ℂ))) * z -
+      (1 / (720 * (N : ℂ)^3)) * (z * (z + 1) * (z + 2)) +
+      (1 / (30240 * (N : ℂ)^5)) * (z * (z + 1) * (z + 2) * (z + 3) * (z + 4))) s := by
+    fun_prop
+  unfold emThree
+  exact (hsum.fun_add hquot).fun_add ((ht N).fun_mul hpoly)
+
+/-- A finite polynomial of k coefficients. -/
+noncomputable def diskPolynomial (k : ℕ) (b : ℕ → ℂ) (z : ℂ) : ℂ :=
+  ∑ j ∈ Finset.range k, b j * z ^ j
+
+/-- Absolute coefficient budget for the polynomial on a disk of radius r. -/
+noncomputable def diskCoeffBudget (k : ℕ) (b : ℕ → ℂ) (r : ℝ) : ℝ :=
+  ∑ j ∈ Finset.range k, ‖b j‖ * r ^ j
+
+theorem disk_polynomial_analyticAt (k : ℕ) (b : ℕ → ℂ) (z : ℂ) :
+    AnalyticAt ℂ (diskPolynomial k b) z := by
+  unfold diskPolynomial
+  apply Finset.analyticAt_sum
+  intro j _
+  fun_prop
+
+theorem disk_polynomial_norm_le (k : ℕ) (b : ℕ → ℂ) (r : ℝ)
+    (z : ℂ) (hz : ‖z‖ ≤ r) :
+    ‖diskPolynomial k b z‖ ≤ diskCoeffBudget k b r := by
+  unfold diskPolynomial diskCoeffBudget
+  calc
+    ‖∑ j ∈ Finset.range k, b j * z ^ j‖ ≤
+        ∑ j ∈ Finset.range k, ‖b j * z ^ j‖ := norm_sum_le _ _
+    _ ≤ ∑ j ∈ Finset.range k, ‖b j‖ * r ^ j := by
+      apply Finset.sum_le_sum
+      intro j _
+      rw [norm_mul, norm_pow]
+      exact mul_le_mul_of_nonneg_left
+        (pow_le_pow_left₀ (norm_nonneg _) hz j) (norm_nonneg _)
+
+/-- 014D specialized to the concrete finite EM approximant and explicit
+    polynomials. Analyticity and polynomial norm budgets are derived,
+    not supplied as hypotheses. Series cancellation and EM error remain inputs. -/
+theorem zeta_disk_em_three_taylor_certificate
+    (N k : ℕ) (a : ℂ) (R : ℝ) (b c : ℕ → ℂ)
+    (p : FormalMultilinearSeries ℂ ℂ ℂ)
+    (q err Bz : ℝ)
+    (hq : 0 ≤ q) (hq1 : q < 1) (herr : 0 ≤ err) (hBz : 0 ≤ Bz)
+    (hpole : ∀ w ∈ closure (Metric.ball (0 : ℂ) 1), a + (R : ℂ) * w ≠ 1)
+    (hp : HasFPowerSeriesAt
+      (fun w => 1 - emThree N (a + (R : ℂ) * w) * diskPolynomial k b w -
+        diskPolynomial k c w) p 0)
+    (hzero : ∀ j < k, p.coeff j = 0)
+    (hZb : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1),
+      ‖emThree N (a + (R : ℂ) * w)‖ ≤ Bz)
+    (herror : ∀ w : ℂ, ‖w‖ ≤ q →
+      ‖emThree N (a + (R : ℂ) * w) - riemannZeta (a + (R : ℂ) * w)‖ ≤ err)
+    (hsmall : (err * diskCoeffBudget k b q + diskCoeffBudget k c q) +
+      q ^ k * (1 + Bz * diskCoeffBudget k b 1 + diskCoeffBudget k c 1) < 1)
+    (z : ℂ) (hz : ‖z‖ ≤ q) :
+    riemannZeta (a + (R : ℂ) * z) ≠ 0 := by
+  have hZ : AnalyticOnNhd ℂ (fun w : ℂ => emThree N (a + (R : ℂ) * w))
+      (closure (Metric.ball (0 : ℂ) 1)) := by
+    intro w hw
+    have ha : AnalyticAt ℂ (fun v : ℂ => a + (R : ℂ) * v) w := by fun_prop
+    exact (em_three_analyticAt N _ (hpole w hw)).comp ha
+  have hP : AnalyticOnNhd ℂ (diskPolynomial k b)
+      (closure (Metric.ball (0 : ℂ) 1)) :=
+    fun w _ => disk_polynomial_analyticAt k b w
+  have hC : AnalyticOnNhd ℂ (diskPolynomial k c)
+      (closure (Metric.ball (0 : ℂ) 1)) :=
+    fun w _ => disk_polynomial_analyticAt k c w
+  have hbd : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1), ‖w‖ ≤ 1 := by
+    intro w hw
+    have hw' : w ∈ closure (Metric.ball (0 : ℂ) 1) \ Metric.ball (0 : ℂ) 1 := by
+      simpa only [frontier, Metric.isOpen_ball.interior_eq] using hw
+    have hc := Metric.closure_ball_subset_closedBall hw'.1
+    simpa only [Metric.mem_closedBall, dist_zero_right] using hc
+  exact zeta_disk_approx_taylor_residual_certificate a R
+    (fun w => emThree N (a + (R : ℂ) * w)) (diskPolynomial k b) (diskPolynomial k c)
+    p k q err Bz (diskCoeffBudget k b 1) (diskCoeffBudget k b q)
+    (diskCoeffBudget k c 1) (diskCoeffBudget k c q)
+    hq hq1 herr hBz hZ hP hC hp hzero hZb
+    (fun w hw => disk_polynomial_norm_le k b 1 w (hbd w hw))
+    (fun w hw => disk_polynomial_norm_le k c 1 w (hbd w hw))
+    (fun w hw => disk_polynomial_norm_le k b q w hw)
+    (fun w hw => disk_polynomial_norm_le k c q w hw)
+    herror hsmall z hz
+
+#print axioms em_three_analyticAt
+#print axioms disk_polynomial_analyticAt
+#print axioms disk_polynomial_norm_le
+#print axioms zeta_disk_em_three_taylor_certificate
 
 end IRHR

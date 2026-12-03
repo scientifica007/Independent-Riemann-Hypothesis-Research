@@ -160,3 +160,6 @@ I-056 PAPER-PROVED: cross-Parseval for g exp(+-eta u) gives identical complete q
 
 
 I-057 PAPER-PROVED: cross-Parseval zero trace versus complex Guinand-Weil trace at d=log 2, with prime coefficient magnitude fixed at every height; derivative envelope turns constant trace gap into a weighted displacement lower bound and max c/log T. Both ideal grids affected. No horizontal-only estimate.
+
+
+I-058 PAPER-PROVED: contour shift gives cosh(delta log n) multiplier; reciprocal cosh in vertical density matches actual prime coefficients. Density positive and centroid quadrature uniform o(1) below c loglog T, c<4 at delta=1/4. This is a scoped model, not actual zeta zeros.

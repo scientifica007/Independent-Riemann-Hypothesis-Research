@@ -430,3 +430,44 @@ Candidates power_series_order_of_zero_coefficients and zeta_disk_approx_taylor_r
 
 
 FV-014-11 acceptance (2026-12-03): power_series_order_of_zero_coefficients and zeta_disk_approx_taylor_residual_certificate FORMAL-VERIFIED at 8b49f94a978b654d101a539ac2ce954bb15d22e8 after independent raw logs, actual ZIP hashes and graph traversal. Generic analytic residual construction and coefficient-to-order integrated certificate verified; actual finite EM Taylor coefficients, approximation remainder and numerical enclosure remain OPEN. 014M PAPER-PROVED. No new exclusion. RH OPEN.
+
+
+## 014N — Arithmetic-aware displaced-pair model below the logarithmic-logarithmic signal scale (PAPER-PROVED, 2026-12-03)
+The 014L ideal grid omits arithmetic; 014M distinguishes it with prime 2. Test whether actual low-band prime information forces horizontal, rather than vertical, deformation. The construction below incorporates ALL actual prime-power frequencies in its bandwidth, not merely a fixed finite list of phases. It is a local countermodel to sufficiency of approximate test constraints, not a model of all zeta zeros and not a counterexample to RH. Classical tools (contour translation, Fourier inversion and centroid quadrature); no novelty claim, no new external literature search or prohibited source. Uses the explicit formula already screened in 014H/M.
+
+### A. Continuous density with the actual arithmetic trace
+Let t in [T,2T], delta=1/4, and L>=1. Let g,h be smooth complex functions supported in a common interval of length L, both of L2 norm 1. Translate both supports to be centered at zero; the cross test K(z)=F_g(z)F_h#(z) is invariant under that common translation. Write c(v)=integral g(u+v)conj(h(u))du, so K(z)=integral c(v)exp(ivz)dv, c supported in [-L,L]. Define the real density on the ordinate variable x
+ m_(t,L)(x)=log(t/(2pi))/(4pi)
+   -(1/(2pi)) sum_(2<=n<=exp L) Lambda(n)/(sqrt(n) cosh(delta log n)) cos((t+x)log n).
+Use the SAME density on the lines z=x+i delta and z=x-i delta. For lambda real, absolute convergence and contour translation (vertical sides tend to zero by strip decay) give
+ integral K(x+i eta) exp(i lambda x) dx
+ = exp(lambda eta) integral K(x) exp(i lambda x) dx.
+Adding eta=delta,-delta gives factor 2 cosh(lambda delta). Fourier inversion gives integral K(x)exp(i lambda x)dx=2pi c(-lambda). Hence EXACTLY
+ sum_(eta=+-delta) integral K(x+i eta)m_(t,L)(x)dx
+ = log(t/(2pi)) c(0)
+ - sum_(2<=n<=exp L) Lambda(n)/sqrt(n)
+       [exp(-it log n)c(log n)+exp(it log n)c(-log n)].
+This is the full prime side of the polarized Guinand-Weil identity for this K, plus its leading archimedean term. No arithmetic coefficient is replaced by an artificial one. Division by cosh is the mechanism by which changing vertical density absorbs the horizontal displacement. It is an identity for all tests in the class, not a statement that a positive continuous measure is an actual zero multiset.
+
+### B. Positivity and comparison with actual zeros
+Fix 0<c_*<4 and set L=c_* log log T for T sufficiently large. Since Lambda(n)<=log n<=L and cosh(delta log n)>=n^delta/2,
+ sum_(2<=n<=exp L) Lambda(n)/(sqrt(n) cosh(delta log n))
+ <= 2L sum_(n<=exp L) n^(-3/4) = O(L exp(L/4))=o(log T).
+Thus uniformly in x and t, m_(t,L)(x)=(log T)/(4pi)+o(log T), positive and bounded above and below by positive absolute multiples of log T. The main-term replacement log t by log T only in this asymptotic density estimate; the exact identity retains log(t/(2pi)).
+For fixed K0>=0 restrict ||g'||2,||h'||2<= (1+L)^K0. For j=0,1,2, integration by parts of u^j g(u)exp(-eta u) and Cauchy-Schwarz give
+ |F_g^(j)(x+i eta)| <= C_j L^(j+1/2) exp(|eta|L/2)(1+||g'||2)/(1+|x|), |eta|<=1/2.
+Same for F_h#, so K and its first two derivatives bounded by C L^3(1+||g'||2)(1+||h'||2) exp(|eta|L)/(1+|x|)^2 (L>=1). Put M=C(1+L)^(3+2K0).
+For actual zeta zeros, the polarized explicit formula of 014M applies. The archimedean weight minus log(t/(2pi)) is O((1+|x|)/T) for |x|<=T/2 in centered variable x (using standard digamma asymptotic); integrate against M/(1+|x|)^2 to get O(M log T/T). Outside |x|<=T/2, use the weight bound O(log(2+|t+x|)+log T) and the same envelope to obtain O(M log T/T). Pole contributions O(M exp(L/2)/T^2). Thus the continuous-model trace differs from the ACTUAL zero trace by o(1) uniformly over this test family and t in [T,2T]. This is a stronger scoped obstruction than 014L/M, including the actual low-band arithmetic rather than just the main spectral density.
+
+### C. Discretization preserving unit masses
+For each t,T form a partition of R into consecutive cells I_j=[b_j,b_(j+1)] by integral_0^b_j m(x)dx=j for j in Z (signed integral when b_j<0). Strict positivity and bounds imply existence/uniqueness and lengths comparable to 1/log T. Each cell has mass 1. Define its centroid x_j=integral_(I_j) x m(x)dx. Place one point x_j+i delta and one x_j-i delta, both with unit multiplicity. By Taylor's formula along each horizontal line about the centroid, the first-order term integrates to zero and
+ |K(x_j+i eta)-integral_(I_j) K(x+i eta)m(x)dx|
+ <= (1/2)|I_j|^2 sup_(x in I_j)|K''(x+i eta)|.
+The sum of sup_(I_j)(1+|x|)^(-2) is O(log T) by uniform lower cell-length bound. Hence total discretization error on both lines is O(M exp(delta L)/log T)=o(1) for c_*<4, uniformly for the entire test family. The model is independent of the choice of g,h. Every point is in a reflected pair with beta=3/4 and 1/4. Each unit interval has O(log T) points. For a finite local version truncate at |x_j|<=T^(1/5); model and actual centered zero tails beyond this window are O(M exp(L/2) log T/T^(1/5))=o(1), using unit-interval counts (for actual zeros O(log(2+|gamma|))) and the strip envelope. The finite model contains O(T^(1/5) log T) points, compatible with the numerical magnitude of the classical total density bound used at beta=3/4; no assertion of compatibility with every local/global counting theorem. It depends on reference t and T; it is not one global multiset matching all heights, nor is the matching exact after discretization.
+
+### D. Result and research decision
+Uniformly for each t in [T,2T], an abstract finite all-displaced paired multiset realizes the ACTUAL complex quadratic and cross test values of zeta with error o(1), for every smooth normalized common-support test of length <= c_* log log T with the stated derivative bound. For shorter supports place them in the common length-L interval and use the same proof. This includes the fixed prime cross trace of 014M. Both positivity and the discretization estimate cease to give o(1) at the boundary c_*=4. This is a limitation of this construction/estimate, not a proof of impossibility of matching at c_*=4 or larger. It aligns with the signal-growth threshold in 014J for delta=1/4 (exp(delta d) must exceed log T), but does not cover 014K's larger d=(log T)^alpha. D-063: phase-only suspension remains; do not keep refining fixed/low-frequency prime traces in the tested smooth class as if they force RH. Focus on a genuinely new invariant sensitive to horizontal displacement, or independent arithmetic at scales beyond this model's range. No unconditional actual-zero exclusion, no claim of new result in literature. Continue integrated 014D with finite EM function and polynomial norm budget. RH OPEN.
+
+
+## FV-014-12 — concrete finite EM approximant and polynomial budgets (PENDING)
+Define emDirichletTerm, emThree, diskPolynomial and diskCoeffBudget. emThree is the exact finite three-correction approximant of 014C/D for N>=1, written via real logs and complex exponentials. Submit em_three_analyticAt (holomorphic away from s=1), disk_polynomial_analyticAt, disk_polynomial_norm_le, and zeta_disk_em_three_taylor_certificate. The latter instantiates FV-014-11 with concrete EM function and finite coefficient polynomials, deriving all three analytic hypotheses from pole avoidance and all four polynomial norm hypotheses from coefficient budgets. No assertion of the EM remainder theorem; explicit residual series/cancellation, actual boundary and approximation bounds, and concrete numerical certificate still OPEN. No local Lean build; exact 286-target gates pending, 282 accepted. No new axioms or pin changes. RH OPEN.

@@ -186,3 +186,6 @@ RP-016 EXPLORING (014M): actual prime 2 cross-packet arithmetic distinguishes id
 
 
 FV-014-11 accepted (282). 014D generic approximate Taylor residual certificate and coefficient-order bridge FORMAL-VERIFIED under stated hypotheses. Next construct actual finite EM approximant and its Taylor coefficients, prove concrete coefficient convolution and analytic error, certify bounds. D-057/D-060 unchanged; no new exclusion.
+
+
+RP-016 (014N): actual low-band arithmetic can be absorbed in positive displaced density and discretized to o(1) for L=c loglog T, c<4, stated smooth family. D-063 retains RP-016b3a suspension; do not treat these traces as independent horizontal exclusion. Beyond-model scale/invariant OPEN. FV-014-12 concrete EM/polynomial specialization pending.

@@ -271,3 +271,6 @@ D-061 (2026-12-03): independently accept FV-014-11 at 8b49f94a978b654d101a539ac2
 
 
 D-062 (2026-12-03): FV-014-11 external archive COMPLETE; independently downloaded and SHA256-rehashed both Drive ZIPs, identical to original artifacts. No new mathematical claim or Lean declaration. D-057/D-060/D-061 remain in force; 282 accepted. RH OPEN.
+
+
+D-063 (2026-12-03): 014N PAPER-PROVED arithmetic-aware finite all-displaced local model for L=c loglog T, c<4, with uniform o(1) trace matching to actual zeta on stated smooth family. Incorporates all prime powers within band. Construction/estimate does not establish matching at c>=4. Low-band phase-only suspension retained; independent horizontal-sensitive or resolving-scale arithmetic needed. FV-014-12 specializes integrated 014D to concrete EM approximant/polynomials, 286 pending, 282 accepted. RH OPEN.

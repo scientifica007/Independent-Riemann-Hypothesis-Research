@@ -115,3 +115,6 @@ Current checkpoint (2026-12-03): FV-014-11 FORMAL-VERIFIED, 282 accepted after i
 
 
 Archive checkpoint (2026-12-03): FV-014-11 external archive COMPLETE, both Drive ZIPs independently rehashed and matched. D-062. 282 accepted, no change to proof scope. RH OPEN.
+
+
+Current checkpoint (2026-12-03): 014N PAPER-PROVED arithmetic-aware displaced-pair model below c loglog T, c<4, with uniform o(1) matching of actual test values under stated hypotheses. Not actual zeros. D-063. FV-014-12 concrete EM/polynomial certificate candidates pending (282 accepted); FV-014-11 archive complete. RH OPEN.
