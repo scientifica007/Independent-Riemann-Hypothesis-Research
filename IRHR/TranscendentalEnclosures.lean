@@ -57,7 +57,7 @@ theorem log_odd_series_enclosure (x : ℝ) (m : ℕ) (hx : 0 ≤ x) (hx1 : x < 1
       2 * x ^ (2 * m + 1) / ((2 * (m : ℝ) + 1) * (1 - x ^ 2)) := by
     dsimp [C]
     field_simp [show (2 * (m : ℝ) + 1) ≠ 0 by positivity,
-      show 1 - x ^ 2 ≠ 0 by linarith] <;> ring
+      show 1 - x ^ 2 ≠ 0 by linarith]
   rw [← hsum, Real.log_div (by positivity : 1 + x ≠ 0)
     (by linarith : 1 - x ≠ 0)]
   exact ⟨hl, hu.trans_eq hC⟩
