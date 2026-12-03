@@ -39,7 +39,8 @@ theorem log_odd_series_enclosure (x : ℝ) (m : ℕ) (hx : 0 ≤ x) (hx1 : x < 1
         apply mul_le_mul_of_nonneg_left _ (by norm_num)
         apply one_div_le_one_div_of_le (by positivity)
         push_cast
-        linarith [Nat.cast_nonneg j]
+        have hj : (0 : ℝ) ≤ (j : ℝ) := Nat.cast_nonneg j
+        linarith
       _ = C * (x ^ 2) ^ j := by
         dsimp [C]
         rw [show 2 * (j + m) + 1 = (2 * m + 1) + 2 * j by omega,
