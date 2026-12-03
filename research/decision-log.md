@@ -301,3 +301,6 @@ D-069 (2026-12-03): 014P PAPER-PROVED complete explicit finite EM Taylor assembl
 
 
 D-070 (2026-12-03): independently accept FV-014-14 at 072bace7d979a8922648c0ef0cc468e870647ac7 after exact raw-log checks, actual ZIP rehash and complete graph traversal. 301 accepted. Explicit full EM Taylor series and integrated certificate without externally supplied series verified at stated hypotheses. Actual EM remainder, geometry, boundary and numerical certification OPEN. External archive pending. D-063/D-066/D-069 unchanged. RH OPEN.
+
+
+D-071 (2026-12-03): FV-014-14 external archive COMPLETE; both Drive ZIPs retrieved and independently SHA256-rehashed, identical to originals. 301 accepted. D-063/D-066/D-069/D-070 unchanged; RH OPEN.
