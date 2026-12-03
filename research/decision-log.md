@@ -280,3 +280,6 @@ FV-014-12 attempt 1 (2026-12-03) FAILED at 757491444c57256d18e79f353ab3a091e18c9
 
 
 D-064 (2026-12-03): independently accept FV-014-12 at 53476a15d5269985eb039eae246a5eaf4b54e4f6 after exact raw-log checks, actual ZIP rehash and complete graph traversal. 286 accepted. Concrete EM approximant holomorphy, polynomial norm budgets, specialized disk certificate verified at stated hypotheses. Actual EM error, coefficient cancellation and numerical certification OPEN. FV-014-12 external archive pending. D-063 remains in force; RH OPEN.
+
+
+D-065 (2026-12-03): FV-014-12 external archive COMPLETE; independently downloaded and SHA256-rehashed both Drive ZIPs, identical to original artifacts. No new mathematical claim or Lean declaration. D-063/D-064 remain in force; 286 accepted. RH OPEN.

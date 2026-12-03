@@ -121,3 +121,6 @@ Current checkpoint (2026-12-03): 014N PAPER-PROVED arithmetic-aware displaced-pa
 
 
 Current checkpoint (2026-12-03): FV-014-12 FORMAL-VERIFIED, 286 accepted after independent raw logs, SHA256 and graph checks. Concrete EM/polynomial specialization accepted at 53476a15d5269985eb039eae246a5eaf4b54e4f6. Actual Taylor series cancellation, EM remainder, boundary and numerical bounds remain OPEN. 014N PAPER-PROVED; FV-014-12 archive pending. RH OPEN.
+
+
+Archive checkpoint (2026-12-03): FV-014-12 external archive COMPLETE, both Drive ZIPs independently rehashed and matched. D-065. 286 accepted, no change to proof scope. RH OPEN.
