@@ -53,9 +53,15 @@ theorem scalar_const_mul_coeff (z : ℂ) (p : FormalMultilinearSeries ℂ ℂ �
     (scalarSeriesMul (constFormalMultilinearSeries ℂ ℂ z) p).coeff j =
       z * p.coeff j := by
   rw [scalar_series_mul_coeff, Finset.sum_eq_single 0]
-  · simp [FormalMultilinearSeries.coeff, constFormalMultilinearSeries]
+  · have h0 : (constFormalMultilinearSeries ℂ ℂ z).coeff 0 = z := by
+      simp only [FormalMultilinearSeries.coeff, constFormalMultilinearSeries,
+        ContinuousMultilinearMap.uncurry0_apply]
+    rw [h0, Nat.sub_zero]
   · intro i _ hi
-    simp [FormalMultilinearSeries.coeff, constFormalMultilinearSeries_apply hi]
+    have hz : (constFormalMultilinearSeries ℂ ℂ z).coeff i = 0 := by
+      unfold FormalMultilinearSeries.coeff
+      rw [constFormalMultilinearSeries_apply hi, ContinuousMultilinearMap.zero_apply]
+    rw [hz, zero_mul]
   · intro h
     exact (h (Finset.mem_range.mpr (Nat.zero_lt_succ j))).elim
 
@@ -75,7 +81,11 @@ theorem calibration_pole_inverse_norm :
   calc
     _ ≤ |(rcEmbed calibrationPoleInverseRat).re| +
         |(rcEmbed calibrationPoleInverseRat).im| := Complex.norm_le_abs_re_add_abs_im _
-    _ ≤ _ := by norm_num [rcEmbed, calibrationPoleInverseRat]
+    _ ≤ _ := by
+      norm_num [rcEmbed, calibrationPoleInverseRat]
+      rw [abs_of_nonneg (by norm_num : (0 : ℝ) ≤ 4 / 3137),
+        abs_of_nonneg (by norm_num : (0 : ℝ) ≤ 224 / 3137)]
+      norm_num
 
 def calibrationReciprocalRat (j : ℕ) : RatComplex :=
   rcMul calibrationPoleInverseRat
@@ -139,7 +149,7 @@ theorem calibration_pole_correction_enclosure (j : ℕ) :
       (128 : ℂ) * ∑ i ∈ range (j+1), calibrationDirichletCoeff 128 i *
         rcEmbed (calibrationReciprocalRat (j-i)) := by
     rw [scalar_series_mul_coeff]
-    simp only [scalar_const_mul_coeff, ← calibrationDirichletCoeff,
+    simp only [scalar_const_mul_coeff, calibrationDirichletCoeff,
       ← calibration_reciprocal_cast, mul_assoc, Finset.mul_sum]
   have hc : (((128 : ℚ) : ℝ) : ℂ) = (128 : ℂ) := by norm_num
   rw [hactual, calibrationPoleCorrectionRat, rc_embed_scale, hc, ← mul_sub, norm_mul]
