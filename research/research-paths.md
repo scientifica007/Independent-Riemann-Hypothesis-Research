@@ -207,3 +207,6 @@ FV-014-14 accepted (301). 014D full explicit EM Taylor series and integrated aut
 
 
 014D FV-014-15: actual sixth-order error, unit-cell kernel and telescoping to zeta, bridge sixthEndpoint=emThree pending. Geometry and numerical inequalities OPEN. D-072.
+
+
+FV-014-15 accepted (315). 014D actual sixth-order EM remainder FORMAL-VERIFIED. Next uniform disk geometry/bound and integrated actual-error specialization, then concrete numerical inequalities. D-063/D-066/D-069/D-072 retained; no new exclusion.

@@ -137,3 +137,6 @@ PC-045 FORMAL-VERIFIED FV-014-14 (301): scalar_series_mul_at_zero, scalar_const_
 
 
 PC-046 candidate FV-014-15: sixth-order actual Euler-Maclaurin remainder and equality to explicit emThree. Fourteen targets pending. Geometry and numerical certification OPEN.
+
+
+PC-046 FORMAL-VERIFIED FV-014-15 (315): actual sixth-order Euler-Maclaurin error for concrete emThree (N>=1, Re(s)>0, s!=1), from unit-cell integration by parts, derivative norms, telescoping, convergence and exact identity. Remaining disk geometry and numerical budgets OPEN.

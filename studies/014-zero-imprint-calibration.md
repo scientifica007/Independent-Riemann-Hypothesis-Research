@@ -528,3 +528,6 @@ Specialize to f(x)=x^(-s), Re s=sigma>0. f^(6)=s(s+1)...(s+5)x^(-s-6), and f^(j)
 The finite sum identity finiteZeta(N,w)=sum_(j=0)^(N-1) w(j+1), cpow identities for positive integer base, and endpoint signs give sixthEndpoint=emThree exactly for N>=1. Thus this is a bound for the concrete function already used in FV-014-14, not a different approximant.
 
 Fourteen source-level candidates in new IRHR/SixthEndpoint.lean including actual local error, telescoping, limit, equality to emThree and riemann_zeta_em_three_error. All PENDING remote strict build, exact 315 targets; 301 accepted. No new axioms or pins. Paper proof is classical, no novelty claim; no excluded source used. If verified, remaining essentials are uniform disk geometry/budget, concrete numerical enclosures and final integrated specialization. D-072: prioritize actual remainder and its bridge over new equivalent high-height formulations. No independent horizontal discriminator, no new zero-free region. RH OPEN.
+
+
+FV-014-15 acceptance (2026-12-03): all fourteen 014Q declarations FORMAL-VERIFIED at baa83d3f6df4bc79e3ac54825737eb618e02d715 after independent raw logs, actual ZIP hashes and graph traversal. Actual error for emThree verified, rather than supplied as a hypothesis. Uniform disk geometry and numerical enclosure remain OPEN. No new exclusion. RH OPEN.
