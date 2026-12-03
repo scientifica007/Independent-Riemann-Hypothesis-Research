@@ -405,3 +405,6 @@ FV-014-12 accepted at 53476a15d5269985eb039eae246a5eaf4b54e4f6, audited closure 
 
 
 FV-014-13 candidates: Mathlib finite/absolute HasSum and exponential -> polynomial and Dirichlet-term series + Cauchy convolution -> exact correction -> FV-014-12 certificate; earlier riemann_zeta_euler_error_bound -> N=1 modulus estimate. Concrete EM remainder/series assembly OPEN.
+
+
+FV-014-13 accepted at 58de9cfba7d6177ebffc81fb0be5d9e4d2ca2ae9, audited closure 53731, zero unresolved inside. New direct occurrence counts 181, 284, 231, 171, 283, 203 in submission order. EM summand series directly uses affine exponential; integrated convolution certificate directly uses polynomial series, Cauchy product and FV-014-12 certificate. Modulus bound directly uses earlier riemann_zeta_euler_error_bound. Complete EM assembly and numerical links OPEN.

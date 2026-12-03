@@ -125,3 +125,6 @@ PC-043 FORMAL-VERIFIED FV-014-12 (286): em_three_analyticAt, disk_polynomial_ana
 
 
 PC-044 candidate FV-014-13: exact polynomial, product, affine exponential, EM summand Taylor series; zeta_disk_em_three_convolution_certificate removes residual-cancellation input; riemann_zeta_norm_bound_from_euler gives concrete modulus control. Pending strict and dependency checks.
+
+
+PC-044 FORMAL-VERIFIED FV-014-13 (292): disk_polynomial_hasFPowerSeriesAt, scalar_power_series_product_at_zero, affine_exponential_hasFPowerSeriesAt, em_dirichlet_hasFPowerSeriesAt, zeta_disk_em_three_convolution_certificate, riemann_zeta_norm_bound_from_euler. Exact coefficient algebra and residual cancellation from genuine EM Taylor series; independent zeta modulus bound. Full EM series, remainder and numerical bounds OPEN.

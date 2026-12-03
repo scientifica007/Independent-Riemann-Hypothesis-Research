@@ -195,3 +195,6 @@ FV-014-12 accepted (286). 014D concrete EM function/polynomial specialization FO
 
 
 014D FV-014-13: explicit polynomial/Dirichlet-term Taylor series, Cauchy product and automatic residual cancellation, outer zeta bound from verified Euler error. Pending. Pole component/complete emThree series, remainder and numeric enclosure OPEN. D-063 retained, no new high-height exclusion.
+
+
+FV-014-13 accepted (292). 014D actual EM summand Taylor series, exact product and automatic residual cancellation (given genuine full EM series), actual-zeta modulus from Euler error FORMAL-VERIFIED. Next assemble complete EM coefficients, derive remainder, link geometry and certify numerical bounds. D-063/D-066 unchanged; no new exclusion.
