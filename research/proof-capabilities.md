@@ -119,3 +119,6 @@ PC-042 FORMAL-VERIFIED FV-014-11 (282): power_series_order_of_zero_coefficients 
 
 
 PC-043 candidate FV-014-12: em_three_analyticAt, disk_polynomial_analyticAt, disk_polynomial_norm_le, zeta_disk_em_three_taylor_certificate. Concrete three-correction approximant and polynomial coefficient-budget specialization. Pending verification; actual remainder and residual series still OPEN.
+
+
+PC-043 FORMAL-VERIFIED FV-014-12 (286): em_three_analyticAt, disk_polynomial_analyticAt, disk_polynomial_norm_le, zeta_disk_em_three_taylor_certificate. Concrete three-correction approximation and coefficient budgets with integrated analytic disk propagation. Actual approximation error, residual series and numeric bounds OPEN.

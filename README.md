@@ -118,3 +118,6 @@ Archive checkpoint (2026-12-03): FV-014-11 external archive COMPLETE, both Drive
 
 
 Current checkpoint (2026-12-03): 014N PAPER-PROVED arithmetic-aware displaced-pair model below c loglog T, c<4, with uniform o(1) matching of actual test values under stated hypotheses. Not actual zeros. D-063. FV-014-12 concrete EM/polynomial certificate candidates pending (282 accepted); FV-014-11 archive complete. RH OPEN.
+
+
+Current checkpoint (2026-12-03): FV-014-12 FORMAL-VERIFIED, 286 accepted after independent raw logs, SHA256 and graph checks. Concrete EM/polynomial specialization accepted at 53476a15d5269985eb039eae246a5eaf4b54e4f6. Actual Taylor series cancellation, EM remainder, boundary and numerical bounds remain OPEN. 014N PAPER-PROVED; FV-014-12 archive pending. RH OPEN.

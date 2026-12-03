@@ -189,3 +189,6 @@ FV-014-11 accepted (282). 014D generic approximate Taylor residual certificate a
 
 
 RP-016 (014N): actual low-band arithmetic can be absorbed in positive displaced density and discretized to o(1) for L=c loglog T, c<4, stated smooth family. D-063 retains RP-016b3a suspension; do not treat these traces as independent horizontal exclusion. Beyond-model scale/invariant OPEN. FV-014-12 concrete EM/polynomial specialization pending.
+
+
+FV-014-12 accepted (286). 014D concrete EM function/polynomial specialization FORMAL-VERIFIED at stated hypotheses. Next derive actual Taylor cancellation and EM remainder; certify concrete boundary and numerical bounds. D-063 unchanged; no new exclusion.
