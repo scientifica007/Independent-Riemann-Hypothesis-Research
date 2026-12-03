@@ -456,3 +456,6 @@ FV-014-21 candidates: rational embedding operations -> Taylor bridge; floor scal
 
 
 FV-014-21 accepted at 99b412490600cb2eb9a7c70a2e1d61b48dce20a2, audited closure 53918, zero unresolved inside. New direct occurrence counts 45,60,77,87,182,257,169,301,291,231,371. 19 unresolved outside audited closure, every immediate incoming source ends ._cstage2; preserve full list in proof-term audit. Rounded Taylor and repeated squaring -> executable rational-coordinate factor theorem. Coefficient recurrence and data OPEN.
+
+
+FV-014-22: FV-014-21 sharpen factor bound; emDirichletSeries -> exact recurrence; rational grid error + log enclosure -> step budget -> induction -> actual coefficient enclosure -> finite Dirichlet sum enclosure. D-094 (2026-12-03): 014X PAPER-PROVED, FV-014-22 PENDING: nine new candidates, 364 targets, 355 accepted. Sharpen existing concrete Dirichlet factor to 2/10^13 using unchanged error analysis; exact emDirichletSeries coefficient recurrence; rational rounded recurrence with piecewise error and norm budgets; uniform actual coefficient error <=2500/10^15 for n=1..128, all j; finite sum of first 127 Dirichlet terms error <=317500/10^15, leaving room in 10^-9 total coefficient budget. Euler--Maclaurin corrections, complete coefficient data, residual and disk/rectangle certification OPEN. No new zero-free region. RH OPEN.

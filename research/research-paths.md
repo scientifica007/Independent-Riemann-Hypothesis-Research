@@ -243,3 +243,6 @@ D-091 (2026-12-03): 014W PAPER-PROVED, FV-014-21 PENDING: eleven new candidates,
 
 
 D-092 / 014W: eleven rational-complex declarations accepted, 355 total. Next focus actual Dirichlet Taylor coefficient recurrence and error propagation, EM correction terms and residual. RP-016 priorities unchanged. No new high-height exclusion; RH OPEN.
+
+
+D-094 (2026-12-03): 014X PAPER-PROVED, FV-014-22 PENDING: nine new candidates, 364 targets, 355 accepted. Sharpen existing concrete Dirichlet factor to 2/10^13 using unchanged error analysis; exact emDirichletSeries coefficient recurrence; rational rounded recurrence with piecewise error and norm budgets; uniform actual coefficient error <=2500/10^15 for n=1..128, all j; finite sum of first 127 Dirichlet terms error <=317500/10^15, leaving room in 10^-9 total coefficient budget. Euler--Maclaurin corrections, complete coefficient data, residual and disk/rectangle certification OPEN. No new zero-free region. RH OPEN.

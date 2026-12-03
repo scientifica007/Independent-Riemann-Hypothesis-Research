@@ -52,3 +52,5 @@ import IRHR.ArgumentReduction
 import IRHR.RationalInput
 
 import IRHR.RationalComplex
+
+import IRHR.DirichletCoefficients

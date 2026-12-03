@@ -176,3 +176,6 @@ PC-052 candidate FV-014-21: rc_embed_add, rc_embed_mul, rc_embed_scale, rc_embed
 
 
 PC-052 FORMAL-VERIFIED FV-014-21 (355): rational-coordinate embedding for add/mul/scale/pow/Taylor, rational and complex rounding bounds, rounded squaring and exp enclosure, concrete argument cast and computable Dirichlet enclosure. Coefficient verification OPEN.
+
+
+PC-053 candidate FV-014-22: calibration_dirichlet_computable_sharp, calibration_dirichlet_coeff_zero, calibration_dirichlet_coeff_succ, rc_coefficient_step_bound, coefficient_budget_step, rc_coefficient_recurrence_bound, calibration_dirichlet_coeff_enclosure, rc_dirichlet_sum_cast, calibration_dirichlet_sum_enclosure. D-094 (2026-12-03): 014X PAPER-PROVED, FV-014-22 PENDING: nine new candidates, 364 targets, 355 accepted. Sharpen existing concrete Dirichlet factor to 2/10^13 using unchanged error analysis; exact emDirichletSeries coefficient recurrence; rational rounded recurrence with piecewise error and norm budgets; uniform actual coefficient error <=2500/10^15 for n=1..128, all j; finite sum of first 127 Dirichlet terms error <=317500/10^15, leaving room in 10^-9 total coefficient budget. Euler--Maclaurin corrections, complete coefficient data, residual and disk/rectangle certification OPEN. No new zero-free region. RH OPEN.
