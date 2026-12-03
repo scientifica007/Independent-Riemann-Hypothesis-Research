@@ -191,3 +191,6 @@ PC-054 FORMAL-VERIFIED FV-014-23 (375): exact reciprocal coefficients and geomet
 
 
 PC-055 candidate FV-014-24: scalar_add_coeff, scalar_sub_coeff, scalar_sum_coeff, rc_affine_cast, rc_const_coeff_cast, rc_poly_mul_cast, rc_poly_mul_support, calibration_bernoulli_affine_cast, calibration_bernoulli_affine_support, calibration_bernoulli_cast, calibration_bernoulli_support, calibration_bernoulli_small_norm, calibration_bernoulli_budget, calibration_bernoulli_correction_enclosure, calibration_em_three_coeff_enclosure. D-100 (2026-12-03 UTC): 014Y-B PAPER-PROVED, FV-014-24 PENDING: fifteen candidates, 390 targets, 375 accepted. Exact rational affine/product Bernoulli coefficients tied to actual emBernoulliSeries; support j<=5; six rational L1 checks <=1 each, uniform mass <=6; Bernoulli correction enclosure <=1.5*10^-11; full actual emThreeSeries 128 coefficient enclosure <=3.725*10^-10 at every natural order. Remaining 6.275*10^-10 of 10^-9 allowance for further rounding/data. Complete numerical coefficient data, inverse residual and disk/rectangle instantiation OPEN. No new zero-free region. RH OPEN.
+
+
+PC-055 FORMAL-VERIFIED FV-014-24 (390): exact Bernoulli coefficients and support, structural norm budget, actual Bernoulli correction and complete actual emThreeSeries coefficient enclosure. Finite data and inverse residual OPEN.
