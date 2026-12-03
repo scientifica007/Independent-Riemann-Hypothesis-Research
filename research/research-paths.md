@@ -165,3 +165,6 @@ RP-016b EXPLORING (014F): signed explicit-formula local detector. RP-016b1 exact
 FV-014-06 accepted (275). RP-016b2 fixed prime-gap collective cancellation ALONE INSUFFICIENT (014G paper): actual total small, off-line pair needs compensation, abstract equal-band ambiguity. No obstruction to higher-frequency zeta-specific or nonlinear discriminators. RP-016b EXPLORING; test nontrivial prime-frequency information/independent signed remainder. FV-014-07 pending. RH OPEN.
 
 FV-014-07 accepted (276). RP-016b3 EXPLORING Weil quadratic discrimination; 014H paper scoped limitation: localized family L<=(2-epsilon)log log t, D<=t^(1-alpha) eventually positive unconditionally, hence cannot witness off-line pair by negative total within that regime; not a restriction on all tests or quantitative values of Q. Explore competing signed prime interactions or independent spectral constraints. FV-014-08 pending. RH OPEN.
+
+
+RP-016b3 EXPLORING, D-054/014I-J: abstract unlocalized prime spectrum refinement SUSPENDED (unitary modulation); separated-packet actual-zeta constraint controls critical-line background O(log T) uniformly in separation and forces signed prime/off-line compensation. Gate on independent pointwise arithmetic at hypothetical zero ordinates and a cluster constraint, not measure alone. Intermediate fixed Re>=3/4 at high heights, RH OPEN.

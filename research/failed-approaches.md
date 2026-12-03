@@ -117,3 +117,6 @@ D-046 literature screen: fixed-polynomial uniform positive residual margins on f
 014G: total prime-gap cancellation cannot be identified with critical-line cancellation; low band admits equal observations on real and displaced lattice models (not zeta). Actual negative-part mean >>log T prevents uniform small absolute-only background budget. No impossibility claim for signed remainder or general explicit-formula methods.
 
 014H paper: eventual positivity of localized low/slow-growing-band Weil forms is unconditional, not independent evidence of zero exclusion; negative centered pair can be masked by positive aggregate. Scope L<=(2-epsilon)log log t and D<=t^(1-alpha), not all Weil tests or high-frequency mechanisms.
+
+
+014I: unlocalized prime-side operator spectra independent of t by modulation; does not extend to derivative-constrained subspaces. 014J: independent mean-square exceptional-set smallness does not exclude all hypothetical zero ordinates, and no bound preventing off-line cluster compensation established. Do not replace pointwise exclusion by measure estimate.

@@ -95,3 +95,6 @@ PC-037 candidate FV-014-06: critical_line_annihilation_distance_bound and critic
 PC-037 FORMAL-VERIFIED FV-014-06 (275 roots); PC-038 candidate FV-014-07 prime_gap_quadratic_response_bound. Full analytical 014G results paper only.
 
 PC-038 FORMAL-VERIFIED FV-014-07 (276 roots); PC-039 candidate FV-014-08 weil_reflected_pair_decomposition. 014H growing-band positivity PAPER-PROVED.
+
+
+PC-039 FORMAL-VERIFIED FV-014-08 (277). 014I-J paper-only; source-level Mathlib max modulus and zeta differentiability available at pinned revision, integrated 014D residual certificate prioritized before new auxiliary algebra gates.

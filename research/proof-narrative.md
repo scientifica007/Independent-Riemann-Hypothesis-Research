@@ -198,3 +198,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 014G: signed prime-gap test has positive horizontal response while explicit formula/digamma transform yields rapid total cancellation. Other zeros may compensate; negative-part mean and periodic models distinguish total and background cancellation.
 
 014H: move from signed linear test to Weil quadratic test. Pair decomposes into even positive and odd negative directions, but actual archimedean mass grows log t; prime and pole budgets are smaller for the stated localized growing bands. Positivity then cannot act as a negative witness of the hypothetical pair.
+
+
+014I-J: recognize modulation removes abstract prime spectral dependence; solve reflected pair extremal problem via parity. Replace full-band extremizer with two narrow separated packets, keeping real-axis envelope and derivative cost fixed while increasing imaginary response. Autocorrelation isolates prime frequencies near separation. Classical counting and explicit formula then give a signed alternative; elementary Dirichlet polynomial mean-square controls only ordinary-height exceptions. Weakly displaced and distant pairs can be bounded, leaving nearby off-line clusters or exceptional arithmetic. No zero exclusion.

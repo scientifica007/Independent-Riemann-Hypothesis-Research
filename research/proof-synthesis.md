@@ -105,3 +105,6 @@ PS-016 014F: combine analytic identity/reflection, Fourier support, Jensen and u
 PS-017 014G: combine gap test, cosh response and exact gamma spectral representation; independent total cancellation but no isolated signed background. Negative-part mass and periodic ambiguity clarify limits.
 
 PS-018 014H: quadratic reflection yields negative target direction; frequency differences activate actual primes, but Plancherel localization gives unconditional dominant archimedean term in slowly growing bands. Next test genuine competing signed prime information or independent remainder.
+
+
+PS-019 014I-J: combine reflection parity, separated frequency packets, zero counting, exact explicit formula and elementary arithmetic mean-square. Real-zero background bounded independently even with large separation, target grows exponentially; remaining actual compensation is signed prime anomaly or off-line cluster. No general exclusion; gate on independent pointwise control.
