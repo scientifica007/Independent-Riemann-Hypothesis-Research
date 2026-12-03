@@ -196,3 +196,5 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 014F: change coordinates to real critical ordinates; symmetrize the test to preserve real pair signal. Identity theorem blocks continuum annihilation. Jensen centered at target bounds the number of suppressed actual simple critical zeros using Fourier L1 norm and bandwidth, giving a cumulative high-height tradeoff. Finite interpolation is possible but requires the ordinates and may cost superpolynomial norm. No zero exclusion.
 
 014G: signed prime-gap test has positive horizontal response while explicit formula/digamma transform yields rapid total cancellation. Other zeros may compensate; negative-part mean and periodic models distinguish total and background cancellation.
+
+014H: move from signed linear test to Weil quadratic test. Pair decomposes into even positive and odd negative directions, but actual archimedean mass grows log t; prime and pole budgets are smaller for the stated localized growing bands. Positivity then cannot act as a negative witness of the hypothetical pair.

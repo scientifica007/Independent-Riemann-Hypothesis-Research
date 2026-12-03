@@ -171,4 +171,15 @@ theorem prime_gap_quadratic_response_bound (w c d : ℝ)
 
 #print axioms prime_gap_quadratic_response_bound
 
+
+/-- The real response of a reflected pair splits into symmetric and antisymmetric squares. -/
+theorem weil_reflected_pair_decomposition (a b : ℂ) :
+    2 * (a * star b).re =
+      (Complex.normSq (a+b) - Complex.normSq (a-b))/2 := by
+  simp only [Complex.star_def, Complex.mul_re, Complex.conj_re, Complex.conj_im,
+    Complex.normSq_apply, Complex.add_re, Complex.add_im, Complex.sub_re, Complex.sub_im]
+  ring
+
+#print axioms weil_reflected_pair_decomposition
+
 end IRHR

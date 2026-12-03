@@ -93,3 +93,5 @@ PC-036 FORMAL-VERIFIED FV-014-05: inverse_moment_geometric_sum_bound; 273 accept
 PC-037 candidate FV-014-06: critical_line_annihilation_distance_bound and critical_line_annihilation_log_budget, scalar inputs to Jensen bandwidth obstruction. Full analytic and literature specialization PAPER-PROVED.
 
 PC-037 FORMAL-VERIFIED FV-014-06 (275 roots); PC-038 candidate FV-014-07 prime_gap_quadratic_response_bound. Full analytical 014G results paper only.
+
+PC-038 FORMAL-VERIFIED FV-014-07 (276 roots); PC-039 candidate FV-014-08 weil_reflected_pair_decomposition. 014H growing-band positivity PAPER-PROVED.

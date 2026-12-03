@@ -87,3 +87,5 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 014F MT-001/004 still OPEN: local or approximate critical-background suppression with pointwise independently bounded prime sum and signed remainder. Cumulative exact annihilation is costly and not a substitute for that input.
 
 014G MT-001/004 OPEN: independent signed remainder bound or higher-frequency discriminator. Total prime-gap cancellation already rapid. Negative-part mean is not signed bound.
+
+014H MT-001/004 OPEN: independent discrimination of negative pair against positive background; localized class positive without RH. Need nontrivial signed prime estimates or different spectral resolution, not positivity of more matrices in the same class.

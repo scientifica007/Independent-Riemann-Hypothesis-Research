@@ -146,3 +146,5 @@ I-050 PAPER-PROVED: finite triangular reciprocal/logarithmic-derivative coeffici
 I-051 PAPER-PROVED: combine real symmetrization, Jensen and distinct simple critical-zero density to quantify the bandwidth/normalization cost of exact suppression: m log(4/3)<=log(M/eta)+A(2t+1/2). Finite real-even polynomial times a Fourier bump construction shows the distinction between existence and normalization cost.
 
 I-052 PAPER-PROVED: H=W(cos(z/2)-cos(z/4)) has prime-free support, H(0)=0, H(i delta)>=3 delta^2/32. Exact gamma/pole transform gives O_N(t^-N) total. Necessary compensating remainder, actual negative-part mean and equal-band abstract ambiguity clarify missing signed information.
+
+I-053 PAPER-PROVED: exact reflected-pair norm decomposition and negative sine-bump response; explicit formula plus Plancherel localization, Cauchy–Schwarz autocorrelation and pole integration by parts yields uniform independent Q/M lower bound and eventual positivity on growing support L<=(2-epsilon)log log t under D<=t^(1-alpha).
