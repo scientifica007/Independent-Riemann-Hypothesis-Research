@@ -1,9 +1,11 @@
 import IRHR.FiniteConvolution
 import Mathlib.Analysis.Complex.AbsMax
+import Mathlib.Analysis.Analytic.Order
 
 set_option warningAsError true
 
-open Set
+open Set Filter
+open scoped Topology
 
 namespace IRHR
 
@@ -215,5 +217,83 @@ theorem zeta_disk_factored_residual_certificate
     _ < 1 := hsmall
 
 #print axioms zeta_disk_factored_residual_certificate
+
+
+
+/-- A residual of sufficient analytic vanishing order has a factor on the
+    entire analytic domain, obtained by extending the quotient at zero. -/
+theorem analytic_residual_factor_of_order
+    (f : ℂ → ℂ) (U : Set ℂ) (k : ℕ)
+    (hf0 : AnalyticAt ℂ f 0) (hf : AnalyticOnNhd ℂ f U)
+    (hk : (k : ENat) ≤ hf0.order) :
+    ∃ G : ℂ → ℂ, AnalyticOnNhd ℂ G U ∧
+      (∀ z ∈ U, f z = z ^ k * G z) := by
+  obtain ⟨g, hg, hfg⟩ := (hf0.natCast_le_order_iff).mp hk
+  let G : ℂ → ℂ := fun z => if z = 0 then g 0 else f z / z ^ k
+  have hnear : G =ᶠ[𝓝 (0 : ℂ)] g := by
+    filter_upwards [hfg] with w hw
+    by_cases hw0 : w = 0
+    · subst w
+      simp [G]
+    · simp only [G, if_neg hw0]
+      apply (div_eq_iff (pow_ne_zero k hw0)).2
+      simpa [sub_zero, smul_eq_mul, mul_comm] using hw
+  refine ⟨G, ?_, ?_⟩
+  · intro z hz
+    by_cases hz0 : z = 0
+    · subst z
+      exact hg.congr hnear.symm
+    · have hpow : AnalyticAt ℂ (fun w : ℂ => w ^ k) z :=
+        (analyticAt_id : AnalyticAt ℂ (fun w : ℂ => w) z).fun_pow k
+      have hquot := (hf z hz).fun_div hpow (pow_ne_zero k hz0)
+      have hn : ∀ᶠ w : ℂ in 𝓝 z, w ≠ 0 :=
+        (isOpen_compl_singleton : IsOpen ({(0 : ℂ)}ᶜ)).mem_nhds (by simpa using hz0)
+      apply hquot.congr
+      filter_upwards [hn] with w hw
+      simp [G, hw]
+  · intro z hz
+    by_cases hz0 : z = 0
+    · subst z
+      simpa [G, smul_eq_mul] using hfg.self_of_nhds
+    · simp only [G, if_neg hz0]
+      rw [mul_comm (z ^ k), div_mul_cancel₀ _ (pow_ne_zero k hz0)]
+
+/-- The actual zeta disk certificate with the analytic factor constructed
+    from the order of the residual and a boundary bound on the residual. -/
+theorem zeta_disk_order_residual_certificate
+    (a : ℂ) (R : ℝ) (P E f : ℂ → ℂ) (k : ℕ) (q A B : ℝ)
+    (hq : 0 ≤ q) (hq1 : q < 1)
+    (hf0 : AnalyticAt ℂ f 0)
+    (hf : AnalyticOnNhd ℂ f (closure (Metric.ball (0 : ℂ) 1)))
+    (hk : (k : ENat) ≤ hf0.order)
+    (hboundary : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1), ‖f w‖ ≤ B)
+    (hres : ∀ w ∈ Metric.ball (0 : ℂ) 1,
+      1 - riemannZeta (a + (R : ℂ) * w) * P w = E w + f w)
+    (hE : ∀ w : ℂ, ‖w‖ ≤ q → ‖E w‖ ≤ A)
+    (hsmall : A + q ^ k * B < 1) (z : ℂ) (hz : ‖z‖ ≤ q) :
+    riemannZeta (a + (R : ℂ) * z) ≠ 0 := by
+  obtain ⟨G, hG, hfactor⟩ := analytic_residual_factor_of_order f _ k hf0 hf hk
+  have hd : DifferentiableOn ℂ G (closure (Metric.ball (0 : ℂ) 1)) :=
+    fun w hw => (hG w hw).differentiableAt.differentiableWithinAt
+  have hb : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1), ‖G w‖ ≤ B := by
+    intro w hw
+    have hw' : w ∈ closure (Metric.ball (0 : ℂ) 1) \ Metric.ball (0 : ℂ) 1 := by
+      simpa only [frontier, Metric.isOpen_ball.interior_eq] using hw
+    have hcl := Metric.closure_ball_subset_closedBall hw'.1
+    have hle : ‖w‖ ≤ 1 := by
+      simpa only [Metric.mem_closedBall, dist_zero_right] using hcl
+    have hn : ¬ ‖w‖ < 1 := by
+      simpa only [Metric.mem_ball, dist_zero_right] using hw'.2
+    have hw1 : ‖w‖ = 1 := le_antisymm hle (le_of_not_gt hn)
+    have hh := hboundary w hw
+    rw [hfactor w hw'.1, norm_mul, norm_pow, hw1, one_pow, one_mul] at hh
+    exact hh
+  apply zeta_disk_factored_residual_certificate a R P E G k q A B hq hq1
+    hd.diffContOnCl hb _ hE hsmall z hz
+  intro w hw
+  rw [hres w hw, hfactor w (subset_closure hw)]
+
+#print axioms analytic_residual_factor_of_order
+#print axioms zeta_disk_order_residual_certificate
 
 end IRHR

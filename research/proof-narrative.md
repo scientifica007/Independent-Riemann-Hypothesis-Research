@@ -204,3 +204,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014K: select local horizontal maxima via independent density and strict ascent; average normalized packet identities to remove vertical phase at distances large relative to 1/D while near-centered pairs have negative sign. Use elementary prime polynomial high moments and separated sampling rather than ordinary-height measure; choose disjoint shrinking annuli for joint constraints. Remaining exceptions/clusters not ruled out. 014D first analytic bridge submitted using actual zeta and max modulus; factor construction and numerical verification open.
+
+
+014L: replace attempt to exclude joint phases by testing model feasibility. Fourier basis cross-Parseval realizes all low-band forms on displaced and real lattices identically; truncate at T^1/5 using uniform derivative-based tail estimate. At reciprocal spacing, sin samples on displaced line become imaginary hyperbolic values and reveal the pair-grid signal. This diagnoses missing arithmetic information rather than proving RH. 014D analytic factor construction from vanishing order submitted.

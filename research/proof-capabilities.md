@@ -104,3 +104,6 @@ PC-040 candidate FV-014-09: zeta_disk_factored_residual_certificate (actual zeta
 
 
 PC-040 FORMAL-VERIFIED FV-014-09 (278 accepted): zeta_disk_factored_residual_certificate. Actual zeta and maximum modulus propagation with supplied analytic factorization and norm bounds; concrete 014D certificate remains open.
+
+
+PC-041 candidate FV-014-10: analytic_residual_factor_of_order and zeta_disk_order_residual_certificate, construct global analytic factor from vanishing order and propagate boundary residual bound. Actual 014D order and error data remain OPEN; no claim of verified build yet.

@@ -360,3 +360,37 @@ First integrated 014D step submitted: zeta_disk_factored_residual_certificate, u
 
 
 FV-014-09 acceptance (2026-12-03): zeta_disk_factored_residual_certificate FORMAL-VERIFIED at 9d955b85c0e6109af74d759c0b14bef366bc131b after independent raw logs, ZIP hash and graph audit. The conditional analytic propagation interface is verified, not the full concrete 014D disk certificate. 014K analytical results remain PAPER-PROVED; no new exclusion. RH OPEN.
+
+
+## 014L — A simultaneous Weil sampling obstruction and the bandwidth threshold (PAPER-PROVED, 2026-12-03)
+
+### A. Exact whole-family model (extension of 014G, not a new Poisson/Parseval theorem)
+The 014K gate asks whether all compensation phases can coexist. Fix a>0 and 0<delta<1/2. In centered spectral coordinates compare the two abstract multisets
+ S_off={ja+i delta,ja-i delta:j in Z}, S_real={ja/2:j in Z}.
+For any g in L2 with support in an interval I of length L<=2pi/a, let F(z)=integral g(u)exp(iuz)du, F#(z)=conj(F(conj z)). For any real shift tau and eta=+delta or -delta, the two functions g(u)exp(-eta u-i tau u) and g(u)exp(eta u-i tau u), extended by zero on an interval of length 2pi/a containing I, have Fourier samples at ja. Parseval for the orthonormal Fourier basis exp(-ijau)/sqrt(2pi/a) gives exactly
+ sum_(j in Z) F(ja-tau+i eta) F#(ja-tau+i eta) = (2pi/a)||g||2^2.
+Absolute convergence follows by discrete Cauchy-Schwarz on the two square-summable coefficient sequences. Adding both lines and applying the same argument to the real grid of spacing a/2 proves
+ Q_off(g,tau)=Q_real(g,tau)=(4pi/a)||g||2^2.
+This is exact for EVERY test in the stated class, all real shifts, and by complex polarization also for the corresponding sesquilinear forms. It strengthens the periodic low-band linear model of 014G to full quadratic packet compatibility; no claim that these are zeta zeros or that they satisfy the actual explicit formula. The mathematics is classical Fourier series Parseval / exact bandlimited quadrature, not claimed original. Pre-cutoff reference metadata/abstract and retrieved excerpt: Trefethen-Weideman, The Exponentially Convergent Trapezoidal Rule, SIAM Review 56 (2014), doi:10.1137/130932132; Bombieri (2000), retrieved abstract/excerpts on finite support and truncations, previously screened. No full paper review or prohibited material used.
+
+### B. Finite local model at the actual target scale
+Set delta=1/4, a=4pi/log T, and R=T^(1/5). Truncate both grids at |ja|<=R and |ja/2|<=R respectively, center at height T (and add the conjugate-height mirror if global reflection is desired; not needed for the local claim). Both configurations have O(R log T) zeros and O(log T) points per unit interval, consistent with the numerical size of the unconditional local count and Ingham's upper density bound at beta=3/4. This is not a claim of compatibility with the full Riemann-von Mangoldt formula or all density/spacing information. Every pair in the displaced grid is locally horizontally maximal within this model. The central pair is at beta=3/4 and 1/4.
+
+For smooth g centered in [-L/2,L/2], ||g||2=1, derivative norm D_g=||g'||2, integration by parts in u gives for |x|>0,
+ |F(x+i eta)| <= sqrt(L) exp(|eta| L/2)(D_g+|eta|)/|x|.
+Centering the support does not change F F#. For |tau|<=R/2, summing tails of the two grids beyond R yields, with absolute constants for a<=1 and R>=2,
+ |Q_off^finite(g,tau)-log T| + |Q_real^finite(g,tau)-log T|
+ <= C L exp(delta L)(D_g+1)^2/(a R).
+In particular uniformly over all smooth tests with L<=c log T, fixed 0<c<1/2, and D_g<=(log T)^K for fixed K>=0, the bound is O((log T)^(2+2K) T^(c/4-1/5))=o(1). This is a quantitative finite-model extension: the entire family of localized quadratic tests below the threshold can be matched to o(1), despite an actual displaced pair in the model. It includes every fixed family of scales in 014K, and all the annuli can contain many other equally displaced grid points (spacing a~1/log T much smaller than 1/D_j). No new exclusion of actual zeros. Actual prime-side values need not equal the model's Q; the model only refutes sufficiency of spectral phase constraints plus these coarse counting/scale bounds, not the full arithmetic information.
+
+### C. Exact resolution threshold for this model
+For the 014J fixed smooth packet h, normalized ||h||2=1, width w<log 2, choose d=2pi/a=(1/2)log T, and tau=0. At x=ja, sin(d(x+i eta)/2)=(-1)^j i sinh(d eta/2). Since F_d(z)=sqrt(2)i H(z)sin(dz/2), H#=H and F_d#=-F_d, the pair-grid response is
+ Q_off(g_d,0)=-(8pi/a)sinh^2(d delta/2)=(4pi/a)(1-cosh(d delta)).
+Here the sampled H(z)^2 sums on each displaced line equal 2pi/a by part A for h (width w). The real grid has spacing a/2, and g_d support hull d+w<4pi/a for large T, so Q_real(g_d,0)=4pi/a=log T. Thus at this particular scale the whole-family blindness of A fails dramatically. For delta=1/4, Q_off is negative of order (log T)T^(1/8). The finite truncation bound from B applies directly to these packets, including this slightly wider hull, since L=d+w and D_g=||h'||2 fixed; its o(1) error follows from c/4-1/5<0 with any fixed c just above 1/2. This use of the tail estimate does not assert whole-family equality beyond threshold. The corresponding prime band is n~exp d=sqrt T. Elementary absolute prime bound O(d exp(d/2)) is of order (log T)T^(1/4), larger than the signal. No proof that actual prime sums or actual zeta clusters obey the model. This exact threshold is model-specific, not a universal lower bound on required bandwidth.
+
+### D. Gate and decision
+D-057: suspend phase-only refinements RP-016b3a of the 014J-K detectors. The model supplies simultaneous compensation even with arbitrarily many low-band tests, at the correct coarse local population and a permissible density scale. This is a scoped obstruction, not an impossibility theorem for Weil or a counterexample to RH. Reopen if an independent pointwise arithmetic constraint distinguishes the grid-like compensating configurations, or a test at a genuinely resolving scale comes with an independent signed prime bound. Do not just add more low-band phase averages, refine fixed-m counting, or assume prime terms negligible. Keep RP-016 active with alternative structural input and integrated 014D formalization. Specific new work: derive an actual-zeta analytic certificate from the order of the vanishing residual, rather than supplying an unexplained global factor. Further arithmetic/analytic exclusion OPEN. RH OPEN.
+
+
+## FV-014-10 — analytic factor construction (PENDING)
+Candidates analytic_residual_factor_of_order and zeta_disk_order_residual_certificate construct an analytic extension of f/z^k at zero using pinned Mathlib Analysis/Analytic/Order.lean (AnalyticAt.natCast_le_order_iff), then use FV-014-09 to propagate a boundary bound on f itself, without assuming a supplied global G. Analyticity and vanishing order of actual residual, EM uniform remainder and concrete numeric bounds are still obligations. Source-level proof written, not locally compiled; strict 280-name and dependency gates pending, 278 accepted. No new axiom or pin change. RH OPEN.

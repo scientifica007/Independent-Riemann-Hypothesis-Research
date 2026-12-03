@@ -253,3 +253,6 @@ D-055 (2026-12-03): 014K PAPER-PROVED, select locally rightmost targets without 
 
 
 D-056 (2026-12-03): FV-014-09 accepted at 9d955b85c0e6109af74d759c0b14bef366bc131b after independent exact raw-log name check, actual ZIP rehash and complete independent graph traversal/axiom checks. 278 accepted, analytic zeta disk residual propagation only, not concrete 014D exclusion. FV-014-09 external archive pending. D-055 research gate remains active; RH OPEN.
+
+
+D-057 (2026-12-03): FV-014-09 external archive rehashed COMPLETE. 014L PAPER-PROVED whole-family quadratic aliasing by Parseval, finite near-maximal lattice at beta=3/4, and model-specific resolving threshold d=(log T)/2. Extends 014G, not a novel sampling theorem. Suspend RP-016b3a phase-only low-band refinement; actual signed arithmetic or different structural input needed. FV-014-10 constructs analytic factor from vanishing order and actual-zeta propagation candidate; 280 pending, 278 accepted. RH OPEN.

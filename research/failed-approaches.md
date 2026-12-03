@@ -123,3 +123,6 @@ D-046 literature screen: fixed-polynomial uniform positive residual margins on f
 
 
 014K: high moments and separated sampling count arithmetic exceptions, but even O(T^(1/2+epsilon)) can contain every locally rightmost target. For fixed m, disjoint annuli requiring m neighbors still fit O(log T) local zero count. No extrapolation to growing m or pointwise exclusion. Do not claim global density improvement.
+
+
+014L PAPER-PROVED scoped model obstruction: exact full-family Weil sampling aliasing for L<=2pi/a; finite truncated displaced and real grids near T match uniformly to o(1) for L<c log T, c<1/2, polylog derivative norm, while displaced grid has beta=3/4 pairs and permissible coarse population. Does NOT match all actual prime-side data or global zero constraints; resolving-scale witness exists for the model. D-057 suspends phase-only refinement, not general Weil tests.

@@ -95,3 +95,6 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 
 
 014K OPEN: independent exclusion of near-maximal clusters or pointwise arithmetic anomalies at locally rightmost zeros; fixed m counts insufficient. 014D FV-014-09 candidate first analytic propagation interface; construct actual holomorphic factor from Taylor/EM, bound remainder and certify arithmetic still OPEN.
+
+
+014L: independent arithmetic information discriminating actual grid-like clusters at low bands, or signed pointwise control at resolving scales, remains OPEN. 014D: analytic order/factor interface candidate FV-014-10; still must derive analytic vanishing order from concrete Taylor convolution and certify EM/interval bounds.

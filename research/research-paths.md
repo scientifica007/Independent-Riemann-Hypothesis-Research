@@ -174,3 +174,6 @@ RP-016b3 EXPLORING (014K): local rightmost selection + averaged normalized packe
 
 
 FV-014-09 accepted (278). 014D analytic residual propagation interface FORMAL-VERIFIED, concrete analytic factor construction and numerical bounds OPEN. RP-016b3 retains D-055 gate; no new exclusion.
+
+
+RP-016b3a SUSPENDED (014L): phase-only refinements of separated packets and multiscale compensation cannot exclude abstract grid-like clusters compatible with coarse bounds; no global Weil obstruction. Reopen with actual arithmetic discrimination or independently controlled resolving-scale tests. RP-016 active. 014D analytic order/factor construction FV-014-10 pending.
