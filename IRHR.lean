@@ -54,3 +54,5 @@ import IRHR.RationalInput
 import IRHR.RationalComplex
 
 import IRHR.DirichletCoefficients
+
+import IRHR.PoleCorrection

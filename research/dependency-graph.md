@@ -462,3 +462,6 @@ FV-014-22: FV-014-21 sharpen factor bound; emDirichletSeries -> exact recurrence
 
 
 FV-014-22 accepted at 72a862699deeb9edc264d9acd0bcf7134666fff2, audited closure 53953, zero unresolved inside. New direct occurrence counts 369,105,229,326,285,357,322,113,192. 25 unresolved outside audited closure, every immediate incoming source ends ._cstage2; preserve prior 19 and six new in proof-term audit. Exact series recurrence + rational grid and sharp factor -> coefficient error budget -> finite Dirichlet sum. EM corrections OPEN.
+
+
+FV-014-23: rational pair operations -> convolution cast and weighted error; actual scalarSeriesMul coefficient and constant coefficient -> pole series; exact inverse -> geometric mass; FV-014-22 coefficient bound -> pole correction and partial EM sum enclosure. D-097 (2026-12-03): 014Y-A PAPER-PROVED, FV-014-23 PENDING: eleven candidates, 375 targets, 364 accepted. Exact rational reciprocal of s0-1; exact rational reciprocal coefficients, geometric finite mass <=1/8, generic rational convolution embedding and weighted error, actual pole correction enclosure <=4*10^-11 at every order, combined Dirichlet plus pole enclosure <=3.575*10^-10. Remaining 6.425*10^-10 in full 10^-9 coefficient budget. Bernoulli polynomial correction and full coefficient/residual certification OPEN. No new zero-free region. RH OPEN.
