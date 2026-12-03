@@ -316,3 +316,6 @@ FV-014-15 attempt 2 (2026-12-03) PARTIAL PASS at 6ffd876d877711461f7489b1072975b
 
 
 D-073 (2026-12-03): independently accept FV-014-15 at baa83d3f6df4bc79e3ac54825737eb618e02d715 after exact raw-log checks, actual ZIP rehash and complete graph traversal. 315 accepted. Actual sixth-order EM remainder for emThree verified. Uniform disk geometry/bound, integrated actual error specialization and numerical certification OPEN. External archive pending; no new zero-free region. RH OPEN.
+
+
+D-074 (2026-12-03): FV-014-15 external archive COMPLETE, independently retrieved both Drive ZIPs and recomputed SHA256, identical to originals. 315 accepted, RH OPEN.

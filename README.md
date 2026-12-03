@@ -148,3 +148,6 @@ Current checkpoint: 014Q PAPER-PROVED actual sixth-order EM remainder via local 
 
 
 Current checkpoint (2026-12-03): FV-014-15 FORMAL-VERIFIED, 315 accepted after independent raw logs, SHA256 and graph checks at baa83d3f6df4bc79e3ac54825737eb618e02d715. Actual sixth-order EM remainder for concrete emThree verified. Uniform disk geometry, error specialization and concrete numerical enclosure OPEN. FV-014-15 archive pending. RH OPEN.
+
+
+Archive checkpoint (2026-12-03): FV-014-15 external archive COMPLETE; both stored ZIPs independently rehashed and matched. D-074. 315 accepted; RH OPEN.
