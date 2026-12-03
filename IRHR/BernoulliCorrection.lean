@@ -175,30 +175,119 @@ theorem calibration_bernoulli_support (j : ℕ) (hj : 5 < j) :
     calibration_bernoulli_affine_support 0 j (by omega : 1 < j), h3 j (by omega : 3 < j),
     h5, mul_zero, add_zero]
 
-/-- A conservative rational L1 check for each of the six possible coefficients. -/
+/-- Bound a finite convolution without expanding its rational arithmetic. -/
+private theorem rc_poly_mul_norm_bound_six (a b : ℕ → RatComplex) (M K : ℝ)
+    (hM : 0 ≤ M) (hK : 0 ≤ K)
+    (ha : ∀ i < 6, ‖rcEmbed (a i)‖ ≤ M)
+    (hb : ∀ i < 6, ‖rcEmbed (b i)‖ ≤ K)
+    (j : ℕ) (hj : j < 6) :
+    ‖rcEmbed (rcPolyMul a b j)‖ ≤ 6*M*K := by
+  rw [rcPolyMul, rc_convolution_partial_cast]
+  have hJ : ((j+1 : ℕ) : ℝ) ≤ 6 := by
+    exact_mod_cast (show j+1 ≤ 6 by omega)
+  calc
+    _ ≤ ∑ i ∈ range (j+1), ‖rcEmbed (a i) * rcEmbed (b (j-i))‖ := norm_sum_le _ _
+    _ ≤ ∑ _i ∈ range (j+1), M*K := by
+      apply Finset.sum_le_sum
+      intro i hi
+      have hi' := Finset.mem_range.mp hi
+      rw [norm_mul]
+      exact mul_le_mul (ha i (by omega)) (hb (j-i) (by omega)) (norm_nonneg _) hM
+    _ = ((j+1 : ℕ) : ℝ) * (M*K) := by simp [nsmul_eq_mul]
+    _ ≤ 6*(M*K) := mul_le_mul_of_nonneg_right hJ (mul_nonneg hM hK)
+    _ = _ := by ring
+
+/-- Every affine factor has coefficient norm at most twenty. -/
+private theorem calibration_affine_norm_twenty (k : ℕ) (hk : k ≤ 4) (j : ℕ) :
+    ‖rcEmbed (calibrationBernoulliAffineRat k j)‖ ≤ 20 := by
+  have hc : ‖calibrationCenter 14‖ ≤ 16 := by
+    have h := (calibration_disk_geometry 14 0 (by simp)).2.1
+    simp [calibrationPoint] at h
+    linarith only [h]
+  have hk' : ‖(k : ℂ)‖ ≤ 4 := by
+    rw [Complex.norm_natCast]
+    exact_mod_cast hk
+  rw [calibration_bernoulli_affine_cast]
+  simp only [scalarAffineSeries, FormalMultilinearSeries.coeff_ofScalars]
+  by_cases hi : j < 2
+  · rw [if_pos hi]
+    by_cases h0 : j = 0
+    · rw [if_pos h0]
+      exact (norm_add_le _ _).trans (by linarith only [hc, hk'])
+    · rw [if_neg h0, Complex.norm_of_nonneg (by norm_num [calibrationRadius] :
+        0 ≤ calibrationRadius)]
+      norm_num [calibrationRadius]
+  · rw [if_neg hi, norm_zero]
+    norm_num
+
+/-- Scaling bound, keeping the numerical proof separate from polynomial expansion. -/
+private theorem rc_scale_norm_bound (t : ℚ) (a : RatComplex) (M : ℝ)
+    (ha : ‖rcEmbed a‖ ≤ M) :
+    ‖rcEmbed (rcScale t a)‖ ≤ |(t : ℝ)| * M := by
+  rw [rc_embed_scale, norm_mul, Complex.norm_real, Real.norm_eq_abs]
+  exact mul_le_mul_of_nonneg_left ha (abs_nonneg _)
+
+/-- A conservative bound for each coefficient, via analytic norm budgets
+    rather than reduction of nested rational polynomial computations. -/
 theorem calibration_bernoulli_small_norm (j : ℕ) (hj : j < 6) :
     ‖rcEmbed (calibrationBernoulliRat j)‖ ≤ 1 := by
-  let b := calibrationBernoulliRat j
-  have hre : |b.1| ≤ (3 / 4 : ℚ) := by
-    rw [abs_le]
-    dsimp only [b]
-    interval_cases j <;>
-      norm_num [calibrationBernoulliRat, calibrationBernoulliP03,
-        calibrationBernoulliP05, calibrationBernoulliAffineRat, rcPolyMul,
-        rcConvolutionPartial, rcAffine, rcConstCoeff, rcAdd, rcScale, rcMul]
-  have him : |b.2| ≤ (1 / 4 : ℚ) := by
-    rw [abs_le]
-    dsimp only [b]
-    interval_cases j <;>
-      norm_num [calibrationBernoulliRat, calibrationBernoulliP03,
-        calibrationBernoulliP05, calibrationBernoulliAffineRat, rcPolyMul,
-        rcConvolutionPartial, rcAffine, rcConstCoeff, rcAdd, rcScale, rcMul]
-  have hq : |b.1| + |b.2| ≤ (1 : ℚ) := by
-    linarith only [hre, him]
-  have hr : ((|b.1| + |b.2| : ℚ) : ℝ) ≤ ((1 : ℚ) : ℝ) := by
-    exact_mod_cast hq
-  push_cast at hr
-  exact (Complex.norm_le_abs_re_add_abs_im (rcEmbed b)).trans hr
+  have hA (k : ℕ) (hk : k ≤ 4) : ∀ i < 6,
+      ‖rcEmbed (calibrationBernoulliAffineRat k i)‖ ≤ 20 := by
+    intro i _
+    exact calibration_affine_norm_twenty k hk i
+  have h2 : ∀ i < 6, ‖rcEmbed (rcPolyMul (calibrationBernoulliAffineRat 0)
+      (calibrationBernoulliAffineRat 1) i)‖ ≤ 2400 := by
+    intro i hi
+    exact (rc_poly_mul_norm_bound_six _ _ 20 20 (by norm_num) (by norm_num)
+      (hA 0 (by omega)) (hA 1 (by omega)) i hi).trans (by norm_num)
+  have h3 : ∀ i < 6, ‖rcEmbed (calibrationBernoulliP03 i)‖ ≤ 288000 := by
+    intro i hi
+    unfold calibrationBernoulliP03
+    exact (rc_poly_mul_norm_bound_six _ _ 2400 20 (by norm_num) (by norm_num)
+      h2 (hA 2 (by omega)) i hi).trans (by norm_num)
+  have h4 : ∀ i < 6, ‖rcEmbed (rcPolyMul calibrationBernoulliP03
+      (calibrationBernoulliAffineRat 3) i)‖ ≤ 34560000 := by
+    intro i hi
+    exact (rc_poly_mul_norm_bound_six _ _ 288000 20 (by norm_num) (by norm_num)
+      h3 (hA 3 (by omega)) i hi).trans (by norm_num)
+  have h5 : ∀ i < 6, ‖rcEmbed (calibrationBernoulliP05 i)‖ ≤ 4147200000 := by
+    intro i hi
+    unfold calibrationBernoulliP05
+    exact (rc_poly_mul_norm_bound_six _ _ 34560000 20 (by norm_num) (by norm_num)
+      h4 (hA 4 (by omega)) i hi).trans (by norm_num)
+  have hconst : ‖rcEmbed (rcConstCoeff (1/2) j)‖ ≤ 1/2 := by
+    rw [rc_const_coeff_cast]
+    by_cases hj0 : j = 0
+    · rw [hj0]
+      simp only [FormalMultilinearSeries.coeff, constFormalMultilinearSeries,
+        ContinuousMultilinearMap.uncurry0_apply]
+      rw [Complex.norm_real, Real.norm_eq_abs, abs_of_nonneg (by norm_num)]
+      norm_num
+    · simp only [FormalMultilinearSeries.coeff, constFormalMultilinearSeries_apply hj0,
+        ContinuousMultilinearMap.zero_apply, norm_zero]
+      norm_num
+  have h1 : ‖rcEmbed (rcScale (1 / (12 * 128 : ℚ))
+      (calibrationBernoulliAffineRat 0 j))‖ ≤ 1/10 := by
+    refine (rc_scale_norm_bound _ _ _ (hA 0 (by omega) j hj)).trans ?_
+    rw [abs_of_nonneg (by norm_num)]
+    norm_num
+  have h3' : ‖rcEmbed (rcScale (-1 / (720 * 128^3 : ℚ))
+      (calibrationBernoulliP03 j))‖ ≤ 1/10 := by
+    refine (rc_scale_norm_bound _ _ _ (h3 j hj)).trans ?_
+    rw [abs_of_nonpos (by norm_num)]
+    norm_num
+  have h5' : ‖rcEmbed (rcScale (1 / (30240 * 128^5 : ℚ))
+      (calibrationBernoulliP05 j))‖ ≤ 1/10 := by
+    refine (rc_scale_norm_bound _ _ _ (h5 j hj)).trans ?_
+    rw [abs_of_nonneg (by norm_num)]
+    norm_num
+  simp only [calibrationBernoulliRat, rc_embed_add]
+  calc
+    _ ≤ _ := norm_add_le _ _
+    _ ≤ (1/2 + 1/10 : ℝ) + (1/10 + 1/10) :=
+      add_le_add ((norm_add_le _ _).trans (add_le_add hconst h1))
+        ((norm_add_le _ _).trans (add_le_add h3' h5'))
+    _ ≤ _ := by norm_num
 
 theorem calibration_bernoulli_budget (m : ℕ) :
     ∑ i ∈ range m, ‖rcEmbed (calibrationBernoulliRat i)‖ ≤ 6 := by
