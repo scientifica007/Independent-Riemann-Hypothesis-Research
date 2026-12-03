@@ -167,3 +167,6 @@ PC-050 FORMAL-VERIFIED FV-014-19 (338): normalized_log_enclosure, dyadic_log_enc
 
 
 PC-051 candidate FV-014-20: complex_exp_left_nonexpansive, normalized_log_rat_cast, normalized_log_nonneg, calibration_log_rat_enclosure, calibration_exp_real_input_enclosure, calibration_dirichlet_rat_input_enclosure. D-088 (2026-12-03): 014V PAPER-PROVED, FV-014-20 PENDING: six new candidates, 344 targets, 338 accepted. Left-half-plane actual complex exponential nonexpansiveness, rational normalized log cast/nonnegativity, computable Nat.log dyadic normalization and refined uniform log bound 8/10^15 for 1<=n<=128, scaled exponential with real input and concrete Dirichlet factor error <=10^-12 using a rational log input. Exact rational complex evaluation/rounding and all coefficient and residual verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.
+
+
+PC-051 FORMAL-VERIFIED FV-014-20 (344): complex_exp_left_nonexpansive, normalized_log_rat_cast, normalized_log_nonneg, calibration_log_rat_enclosure, calibration_exp_real_input_enclosure, calibration_dirichlet_rat_input_enclosure. Actual rational-log input verified; executable rational complex arithmetic and concrete Taylor data OPEN.
