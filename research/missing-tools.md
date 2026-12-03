@@ -107,3 +107,6 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 
 
 014O remaining after FV-014-13 submission: exact pole-term geometric/quotient Taylor series, assemble complete EM Taylor series with finite sums and Bernoulli factors, formal sixth-derivative remainder, geometry and numerical bounds. No new horizontal-sensitive discriminator proved; D-063 remains in force.
+
+
+014P remaining after FV-014-14 submission: formal actual EM sixth-derivative error, disk geometry, outer modulus budget and certified numerical inequalities. Full EM Taylor series and automatic cancellation now integrated candidates, awaiting verification. No independent horizontal-sensitive bound proved.

@@ -320,3 +320,6 @@ Scope: exact polynomial Taylor series, analytic Cauchy product, affine exponenti
 
 
 FV-014-13 external archive COMPLETE (2026-12-03): https://drive.google.com/drive/folders/1gb843vlwlDsnEJON725qKZsGYl2GLwm- . Both stored ZIP copies independently retrieved from Drive and rehashed with sha256sum in the container, matching GitHub originals at 58de9cfba7d6177ebffc81fb0be5d9e4d2ca2ae9: graph file 1UBPTdpV-4GGoKjFNgqwcFSS2_VhcwuTO, 11690448 bytes, SHA256 f11f14257f66b3c59f1f3c544a7503796b75ac52506b91a2a226abd2c6658cf2; validation file 1o7TZov2w4UWiK8e024sk_r2AUvzcA4bA, 11325 bytes, SHA256 cd35c34129e38414d49ccff438a177a18c567325cd90e60d52e52fb201c2994b. No additional archive action required for FV-014-13. Local Lean rebuild and Git Bundle remain pending. 292 accepted; RH OPEN.
+
+
+FV-014-14 PENDING (014P): explicit reciprocal geometric series, finite sum/affine/constant/product Taylor operations, Bernoulli and complete emThreeSeries, integrated actual-zeta certificate removing externally supplied series input. Nine new targets, 301 expected, 292 accepted. Actual EM remainder, disk geometry, outer modulus and numerical inequalities still OPEN. No local build; no new region; RH OPEN.

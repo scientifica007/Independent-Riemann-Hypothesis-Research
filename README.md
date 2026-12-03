@@ -133,3 +133,6 @@ Current checkpoint (2026-12-03): FV-014-13 FORMAL-VERIFIED, 292 accepted after i
 
 
 Archive checkpoint (2026-12-03): FV-014-13 external archive COMPLETE; both stored Drive ZIPs independently rehashed and matched. D-068. 292 accepted; RH OPEN.
+
+
+Current checkpoint: 014P PAPER-PROVED complete explicit EM Taylor assembly, FV-014-14 nine candidates pending, 292 accepted, FV-014-13 archive complete. D-069. Remainder, geometry and numerical certificate OPEN; RH OPEN.

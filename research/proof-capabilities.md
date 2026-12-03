@@ -128,3 +128,6 @@ PC-044 candidate FV-014-13: exact polynomial, product, affine exponential, EM su
 
 
 PC-044 FORMAL-VERIFIED FV-014-13 (292): disk_polynomial_hasFPowerSeriesAt, scalar_power_series_product_at_zero, affine_exponential_hasFPowerSeriesAt, em_dirichlet_hasFPowerSeriesAt, zeta_disk_em_three_convolution_certificate, riemann_zeta_norm_bound_from_euler. Exact coefficient algebra and residual cancellation from genuine EM Taylor series; independent zeta modulus bound. Full EM series, remainder and numerical bounds OPEN.
+
+
+PC-045 candidate FV-014-14: explicit complete EM Taylor coefficient assembly and specialized actual-zeta disk certificate without power-series input. Nine targets; pending strict/dependency checks. Actual approximation and numerical budgets OPEN.

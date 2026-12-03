@@ -408,3 +408,6 @@ FV-014-13 candidates: Mathlib finite/absolute HasSum and exponential -> polynomi
 
 
 FV-014-13 accepted at 58de9cfba7d6177ebffc81fb0be5d9e4d2ca2ae9, audited closure 53731, zero unresolved inside. New direct occurrence counts 181, 284, 231, 171, 283, 203 in submission order. EM summand series directly uses affine exponential; integrated convolution certificate directly uses polynomial series, Cauchy product and FV-014-12 certificate. Modulus bound directly uses earlier riemann_zeta_euler_error_bound. Complete EM assembly and numerical links OPEN.
+
+
+FV-014-14 candidates: FV-014-13 Taylor polynomial and Cauchy product + Mathlib geometric/constant series -> reciprocal and affine expansions + finite sums -> Bernoulli and complete emThreeSeries -> integrated FV-014-13 certificate with no supplied series. Actual remainder and numerical links OPEN.

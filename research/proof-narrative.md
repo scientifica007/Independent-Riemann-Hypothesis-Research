@@ -216,3 +216,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014O: replace separate assumptions on residual Taylor cancellation by explicit Cauchy product and finite truncation. Reuse N=1 corrected approximation error to recover the 014D outer modulus bound. This closes meaningful analytic obligations if formal candidates pass, without claiming a new zero-free region.
+
+
+014P: isolate the geometric series of the reciprocal pole factor and finite affine products for Bernoulli polynomial, combine them with accepted Dirichlet exponential series and convolution. The complete series is explicitly specified, not selected by existence. D-069 retains remainder and concrete numeric obligations.

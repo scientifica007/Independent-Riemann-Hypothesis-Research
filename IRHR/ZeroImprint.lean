@@ -683,4 +683,208 @@ theorem riemann_zeta_norm_bound_from_euler {s : ℂ}
 #print axioms zeta_disk_em_three_convolution_certificate
 #print axioms riemann_zeta_norm_bound_from_euler
 
+
+
+/-- Explicit coefficient convolution, in the representation already verified above. -/
+noncomputable def scalarSeriesMul
+    (p q : FormalMultilinearSeries ℂ ℂ ℂ) : FormalMultilinearSeries ℂ ℂ ℂ :=
+  FormalMultilinearSeries.ofScalars ℂ
+    (fun n => ∑ j ∈ Finset.range (n + 1), p.coeff j * q.coeff (n - j))
+
+theorem scalar_series_mul_at_zero
+    {f g : ℂ → ℂ} {p q : FormalMultilinearSeries ℂ ℂ ℂ}
+    (hp : HasFPowerSeriesAt f p 0) (hq : HasFPowerSeriesAt g q 0) :
+    HasFPowerSeriesAt (fun z => f z * g z) (scalarSeriesMul p q) 0 :=
+  scalar_power_series_product_at_zero f g p q hp hq
+
+/-- Constant coefficient series, with all higher terms zero. -/
+theorem scalar_const_series_at_zero (c : ℂ) :
+    HasFPowerSeriesAt (fun _ : ℂ => c) (constFormalMultilinearSeries ℂ ℂ c) 0 :=
+  hasFPowerSeriesAt_const
+
+/-- A finite sum of actual Taylor expansions. -/
+theorem scalar_series_finset_sum_at_zero {ι : Type*} (I : Finset ι)
+    (f : ι → ℂ → ℂ) (p : ι → FormalMultilinearSeries ℂ ℂ ℂ)
+    (h : ∀ i, HasFPowerSeriesAt (f i) (p i) 0) :
+    HasFPowerSeriesAt (fun z => ∑ i ∈ I, f i z) (∑ i ∈ I, p i) 0 := by
+  classical
+  induction I using Finset.induction_on with
+  | empty =>
+    simpa only [Finset.sum_empty, constFormalMultilinearSeries_zero]
+      using scalar_const_series_at_zero 0
+  | insert i I hi ih =>
+    simp only [Finset.sum_insert hi]
+    exact (h i).add ih
+
+/-- Explicit affine Taylor series. -/
+noncomputable def scalarAffineSeries (u v : ℂ) : FormalMultilinearSeries ℂ ℂ ℂ :=
+  FormalMultilinearSeries.ofScalars ℂ
+    (fun j => if j < 2 then (if j = 0 then u else v) else 0)
+
+theorem scalar_affine_series_at_zero (u v : ℂ) :
+    HasFPowerSeriesAt (fun z : ℂ => u + v * z) (scalarAffineSeries u v) 0 := by
+  have he : diskPolynomial 2 (fun j => if j = 0 then u else v) =
+      (fun z : ℂ => u + v * z) := by
+    funext z
+    simp [diskPolynomial, Finset.sum_range_succ]
+  simpa only [scalarAffineSeries, he] using
+    disk_polynomial_hasFPowerSeriesAt 2 (fun j => if j = 0 then u else v)
+
+theorem scalar_shifted_affine_series_at_zero (u v j : ℂ) :
+    HasFPowerSeriesAt (fun z : ℂ => u + v * z + j)
+      (scalarAffineSeries (u + j) v) 0 := by
+  have he : (fun z : ℂ => u + v * z + j) = (fun z : ℂ => u + j + v * z) := by
+    funext z
+    ring
+  rw [he]
+  exact scalar_affine_series_at_zero (u + j) v
+
+/-- Exact Taylor series of the reciprocal of a nonzero-centered affine map.
+    The geometric series converges on a neighborhood of zero. -/
+noncomputable def scalarReciprocalSeries (A B : ℂ) : FormalMultilinearSeries ℂ ℂ ℂ :=
+  FormalMultilinearSeries.ofScalars ℂ (fun n => A⁻¹ * (-B / A) ^ n)
+
+theorem scalar_reciprocal_series_at_zero (A B : ℂ) (hA : A ≠ 0) :
+    HasFPowerSeriesAt (fun z : ℂ => (A + B * z)⁻¹) (scalarReciprocalSeries A B) 0 := by
+  let v : ℂ := -B / A
+  have hopen : IsOpen {z : ℂ | ‖v * z‖ < 1} :=
+    isOpen_lt (continuous_const.mul continuous_id).norm continuous_const
+  have hnear : ∀ᶠ z : ℂ in 𝓝 0, ‖v * z‖ < 1 :=
+    hopen.mem_nhds (by simp)
+  apply hasFPowerSeriesAt_iff.mpr
+  filter_upwards [hnear] with z hz
+  have h := (hasSum_geometric_of_norm_lt_one hz).mul_left A⁻¹
+  have hvA : v * A = -B := div_mul_cancel₀ _ hA
+  have he : (1 - v * z) * A = A + B * z := by
+    calc
+      (1 - v * z) * A = A - (v * A) * z := by ring
+      _ = A + B * z := by rw [hvA]; ring
+  have hval : A⁻¹ * (1 - v * z)⁻¹ = (A + B * z)⁻¹ := by
+    rw [← he, mul_inv_rev]
+  rw [hval] at h
+  have hterms : (fun n : ℕ => z ^ n • (scalarReciprocalSeries A B).coeff n) =
+      (fun n : ℕ => A⁻¹ * (v * z) ^ n) := by
+    funext n
+    simp only [scalarReciprocalSeries, FormalMultilinearSeries.coeff_ofScalars,
+      smul_eq_mul, mul_pow, v]
+    ring
+  simpa only [zero_add, hterms] using h
+
+/-- Explicit Dirichlet-term Taylor series. -/
+noncomputable def emDirichletSeries (n : ℕ) (a : ℂ) (R : ℝ) :
+    FormalMultilinearSeries ℂ ℂ ℂ :=
+  FormalMultilinearSeries.ofScalars ℂ
+    (fun j => emDirichletTerm n a *
+      (-(R : ℂ) * (Real.log (n : ℝ) : ℂ)) ^ j / (j.factorial : ℂ))
+
+/-- Coefficients of the Bernoulli correction polynomial, obtained by
+    finite convolutions of affine factors. -/
+noncomputable def emBernoulliSeries (N : ℕ) (a : ℂ) (R : ℝ) :
+    FormalMultilinearSeries ℂ ℂ ℂ :=
+  let p0 := scalarAffineSeries a (R : ℂ)
+  let p1 := scalarAffineSeries (a + 1) (R : ℂ)
+  let p2 := scalarAffineSeries (a + 2) (R : ℂ)
+  let p3 := scalarAffineSeries (a + 3) (R : ℂ)
+  let p4 := scalarAffineSeries (a + 4) (R : ℂ)
+  let p03 := scalarSeriesMul (scalarSeriesMul p0 p1) p2
+  let p05 := scalarSeriesMul (scalarSeriesMul p03 p3) p4
+  constFormalMultilinearSeries ℂ ℂ (1 / 2 : ℂ) +
+    scalarSeriesMul (constFormalMultilinearSeries ℂ ℂ (1 / (12 * (N : ℂ)))) p0 -
+    scalarSeriesMul (constFormalMultilinearSeries ℂ ℂ (1 / (720 * (N : ℂ)^3))) p03 +
+    scalarSeriesMul (constFormalMultilinearSeries ℂ ℂ (1 / (30240 * (N : ℂ)^5))) p05
+
+theorem em_bernoulli_series_at_zero (N : ℕ) (a : ℂ) (R : ℝ) :
+    HasFPowerSeriesAt (fun z : ℂ =>
+      (1 / 2 : ℂ) + (1 / (12 * (N : ℂ))) * (a + (R : ℂ) * z) -
+      (1 / (720 * (N : ℂ)^3)) *
+        ((a + (R : ℂ) * z) * (a + (R : ℂ) * z + 1) * (a + (R : ℂ) * z + 2)) +
+      (1 / (30240 * (N : ℂ)^5)) *
+        ((a + (R : ℂ) * z) * (a + (R : ℂ) * z + 1) * (a + (R : ℂ) * z + 2) *
+          (a + (R : ℂ) * z + 3) * (a + (R : ℂ) * z + 4)))
+      (emBernoulliSeries N a R) 0 := by
+  have h0 := scalar_affine_series_at_zero a (R : ℂ)
+  have h1 := scalar_shifted_affine_series_at_zero a (R : ℂ) 1
+  have h2 := scalar_shifted_affine_series_at_zero a (R : ℂ) 2
+  have h3 := scalar_shifted_affine_series_at_zero a (R : ℂ) 3
+  have h4 := scalar_shifted_affine_series_at_zero a (R : ℂ) 4
+  have h03 := scalar_series_mul_at_zero (scalar_series_mul_at_zero h0 h1) h2
+  have h05 := scalar_series_mul_at_zero (scalar_series_mul_at_zero h03 h3) h4
+  have hlin := scalar_series_mul_at_zero
+    (scalar_const_series_at_zero (1 / (12 * (N : ℂ)))) h0
+  have hcub := scalar_series_mul_at_zero
+    (scalar_const_series_at_zero (1 / (720 * (N : ℂ)^3))) h03
+  have hfifth := scalar_series_mul_at_zero
+    (scalar_const_series_at_zero (1 / (30240 * (N : ℂ)^5))) h05
+  exact (((scalar_const_series_at_zero (1 / 2)).add hlin).sub hcub).add hfifth
+
+/-- The complete, explicit Taylor series of emThree at the scaled center.
+    No choice of an abstract series is used. -/
+noncomputable def emThreeSeries (N : ℕ) (a : ℂ) (R : ℝ) :
+    FormalMultilinearSeries ℂ ℂ ℂ :=
+  (∑ n ∈ Finset.range (N - 1), emDirichletSeries (n + 1) a R) +
+  scalarSeriesMul
+    (scalarSeriesMul (constFormalMultilinearSeries ℂ ℂ (N : ℂ)) (emDirichletSeries N a R))
+    (scalarReciprocalSeries (a - 1) (R : ℂ)) +
+  scalarSeriesMul (emDirichletSeries N a R) (emBernoulliSeries N a R)
+
+theorem em_three_hasFPowerSeriesAt (N : ℕ) (a : ℂ) (R : ℝ) (ha : a ≠ 1) :
+    HasFPowerSeriesAt (fun z : ℂ => emThree N (a + (R : ℂ) * z))
+      (emThreeSeries N a R) 0 := by
+  have hd (n : ℕ) : HasFPowerSeriesAt
+      (fun z : ℂ => emDirichletTerm n (a + (R : ℂ) * z))
+      (emDirichletSeries n a R) 0 :=
+    em_dirichlet_hasFPowerSeriesAt n a R
+  have hsum := scalar_series_finset_sum_at_zero (Finset.range (N - 1))
+    (fun n z => emDirichletTerm (n + 1) (a + (R : ℂ) * z))
+    (fun n => emDirichletSeries (n + 1) a R) (fun n => hd (n + 1))
+  have hrec : HasFPowerSeriesAt (fun z : ℂ => (a + (R : ℂ) * z - 1)⁻¹)
+      (scalarReciprocalSeries (a - 1) (R : ℂ)) 0 := by
+    have he : (fun z : ℂ => (a + (R : ℂ) * z - 1)⁻¹) =
+        (fun z : ℂ => ((a - 1) + (R : ℂ) * z)⁻¹) := by
+      funext z
+      congr 1
+      ring
+    rw [he]
+    exact scalar_reciprocal_series_at_zero (a - 1) (R : ℂ) (sub_ne_zero.mpr ha)
+  have hpole := scalar_series_mul_at_zero
+    (scalar_series_mul_at_zero (scalar_const_series_at_zero (N : ℂ)) (hd N)) hrec
+  have hcorr := scalar_series_mul_at_zero (hd N) (em_bernoulli_series_at_zero N a R)
+  unfold emThreeSeries emThree
+  simpa only [div_eq_mul_inv] using (hsum.add hpole).add hcorr
+
+/-- Fully instantiated Taylor coefficient certificate, with no supplied
+    power series or cancellation hypothesis. The remaining hypotheses are
+    geometric, approximation and numerical norm budgets. -/
+theorem zeta_disk_em_three_explicit_series_certificate
+    (N k : ℕ) (a : ℂ) (R : ℝ) (b : ℕ → ℂ) (q err Bz : ℝ)
+    (hq : 0 ≤ q) (hq1 : q < 1) (herr : 0 ≤ err) (hBz : 0 ≤ Bz)
+    (hpole : ∀ w ∈ closure (Metric.ball (0 : ℂ) 1), a + (R : ℂ) * w ≠ 1)
+    (hZb : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1),
+      ‖emThree N (a + (R : ℂ) * w)‖ ≤ Bz)
+    (herror : ∀ w : ℂ, ‖w‖ ≤ q →
+      ‖emThree N (a + (R : ℂ) * w) - riemannZeta (a + (R : ℂ) * w)‖ ≤ err)
+    (hsmall : (err * diskCoeffBudget k b q +
+      diskCoeffBudget k (diskTaylorCorrection k (emThreeSeries N a R) b) q) +
+      q ^ k * (1 + Bz * diskCoeffBudget k b 1 +
+        diskCoeffBudget k (diskTaylorCorrection k (emThreeSeries N a R) b) 1) < 1)
+    (z : ℂ) (hz : ‖z‖ ≤ q) :
+    riemannZeta (a + (R : ℂ) * z) ≠ 0 := by
+  have hcenter : (0 : ℂ) ∈ closure (Metric.ball (0 : ℂ) 1) :=
+    subset_closure (by simp)
+  have ha : a ≠ 1 := by
+    simpa using hpole 0 hcenter
+  exact zeta_disk_em_three_convolution_certificate N k a R b (emThreeSeries N a R)
+    q err Bz hq hq1 herr hBz hpole (em_three_hasFPowerSeriesAt N a R ha)
+    hZb herror hsmall z hz
+
+#print axioms scalar_series_mul_at_zero
+#print axioms scalar_const_series_at_zero
+#print axioms scalar_series_finset_sum_at_zero
+#print axioms scalar_affine_series_at_zero
+#print axioms scalar_shifted_affine_series_at_zero
+#print axioms scalar_reciprocal_series_at_zero
+#print axioms em_bernoulli_series_at_zero
+#print axioms em_three_hasFPowerSeriesAt
+#print axioms zeta_disk_em_three_explicit_series_certificate
+
 end IRHR

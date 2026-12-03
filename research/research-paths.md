@@ -198,3 +198,6 @@ FV-014-12 accepted (286). 014D concrete EM function/polynomial specialization FO
 
 
 FV-014-13 accepted (292). 014D actual EM summand Taylor series, exact product and automatic residual cancellation (given genuine full EM series), actual-zeta modulus from Euler error FORMAL-VERIFIED. Next assemble complete EM coefficients, derive remainder, link geometry and certify numerical bounds. D-063/D-066 unchanged; no new exclusion.
+
+
+014D FV-014-14: complete explicit emThreeSeries constructed from finite sums, reciprocal geometric series, affine factors and verified Cauchy product. Integrated certificate without series input pending. Actual EM remainder, disk geometry and numerical enclosure next; D-063 retained.
