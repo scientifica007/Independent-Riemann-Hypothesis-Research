@@ -98,3 +98,6 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 
 
 014L: independent arithmetic information discriminating actual grid-like clusters at low bands, or signed pointwise control at resolving scales, remains OPEN. 014D: analytic order/factor interface candidate FV-014-10; still must derive analytic vanishing order from concrete Taylor convolution and certify EM/interval bounds.
+
+
+014M OPEN: independent horizontal-sensitive constraint that cannot be met by spacing-scale deformation, beyond breaking ideal lattice. 014D FV-014-11 candidates connect Taylor cancellation/order and approximate residual budget; prove actual EM holomorphy, series coefficient convolution, remainder and concrete numerical bounds next.

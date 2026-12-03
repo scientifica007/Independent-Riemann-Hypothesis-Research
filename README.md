@@ -106,3 +106,6 @@ Current checkpoint (2026-12-03): FV-014-10 FORMAL-VERIFIED, 280 accepted after i
 
 
 Archive checkpoint (2026-12-03): FV-014-10 external archive COMPLETE, both Drive ZIPs independently rehashed and matched. D-059. 280 accepted, no change to proof scope. RH OPEN.
+
+
+Current checkpoint (2026-12-03): 014M PAPER-PROVED actual prime-frequency cross trace and quantitative lattice-deformation constraint (both ideal grids; not an off-line-zero exclusion). D-060. FV-014-11 Taylor coefficient/order and integrated approximate residual candidates pending, 280 accepted, FV-014-10 archive complete. RH OPEN.

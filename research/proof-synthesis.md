@@ -114,3 +114,6 @@ PS-020 014K: combine local rightmost ascent via classical density, normalized mu
 
 
 PS-021 014L: cross-Parseval + finite grid truncation + packet reciprocal-spacing sample gives scoped countermodel to phase-only compensation exclusion and identifies a model-specific resolving scale. Reopen with arithmetic discrimination, not more low-band tests.
+
+
+PS-022 014M: complex cross-packet prime isolation + exact lattice cross-Parseval + derivative-weighted comparison gives genuine arithmetic discrimination of ideal models. Same trace constraint on both real/off-line grids, so no off-line-specific contradiction. D-060.

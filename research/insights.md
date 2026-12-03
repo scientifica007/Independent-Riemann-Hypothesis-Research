@@ -157,3 +157,6 @@ I-055 PAPER-PROVED: Ingham density ensures arbitrarily high locally rightmost ta
 
 
 I-056 PAPER-PROVED: cross-Parseval for g exp(+-eta u) gives identical complete quadratic sampling on real and displaced grids below reciprocal spacing; finite tail estimate makes ambiguity quantitative in height. A packet at reciprocal spacing resolves this model, requiring prime scale sqrt(T), where absolute prime budget exceeds target. No actual zeta exclusion.
+
+
+I-057 PAPER-PROVED: cross-Parseval zero trace versus complex Guinand-Weil trace at d=log 2, with prime coefficient magnitude fixed at every height; derivative envelope turns constant trace gap into a weighted displacement lower bound and max c/log T. Both ideal grids affected. No horizontal-only estimate.

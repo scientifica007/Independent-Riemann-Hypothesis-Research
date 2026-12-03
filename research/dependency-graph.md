@@ -390,3 +390,6 @@ FV-014-09 accepted at 9d955b85c0e6109af74d759c0b14bef366bc131b, audited closure 
 
 
 FV-014-10 accepted at 8e669a6685a83ef61f80745ee156b425c0554704, audited closure 53688, zero unresolved inside. Factor theorem 211 direct occurrences; order certificate 207, direct value edges to factor theorem, prior factored certificate and two generated own proof auxiliaries. Actual Taylor/EM and numerical links still OPEN.
+
+
+014M paper: 014H polarized explicit formula + isolated prime frequency + disjoint-support Plancherel + digamma/strip decay -> actual nonzero cross trace; 014L cross-Parseval + tails + derivative -> weighted deformation bound. FV-014-11 candidate: HasSum shifted coefficient series + analytic order characterization -> power_series_order_of_zero_coefficients -> FV-014-10 actual zeta order certificate with constructed residual/error. Concrete EM and convolution links OPEN.

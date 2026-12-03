@@ -180,3 +180,6 @@ RP-016b3a SUSPENDED (014L): phase-only refinements of separated packets and mult
 
 
 FV-014-10 accepted (280). 014D analytic factor construction and order-based disk certificate FORMAL-VERIFIED under stated hypotheses; Taylor-convolution order and concrete bounds OPEN. D-057 phase-only suspension unchanged.
+
+
+RP-016 EXPLORING (014M): actual prime 2 cross-packet arithmetic distinguishes ideal 014L lattice from actual zeros even at every height; forces spacing-scale deformation, not horizontal exclusion. RP-016b3a remains suspended; require additional horizontal-sensitive independent input. 014D FV-014-11 integrated Taylor/order approximate certificate pending.

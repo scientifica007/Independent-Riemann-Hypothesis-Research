@@ -207,3 +207,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014L: replace attempt to exclude joint phases by testing model feasibility. Fourier basis cross-Parseval realizes all low-band forms on displaced and real lattices identically; truncate at T^1/5 using uniform derivative-based tail estimate. At reciprocal spacing, sin samples on displaced line become imaginary hyperbolic values and reveal the pair-grid signal. This diagnoses missing arithmetic information rather than proving RH. 014D analytic factor construction from vanishing order submitted.
+
+
+014M: use complex polarized explicit formula and disjoint packets to isolate a single nonzero prime coefficient rather than signed cosine with exceptional heights. Compare with exact cross-Parseval lattice identity; control tails and segment derivative to quantify minimum deformation. This is actual arithmetic information but not yet an off-line-specific constraint. 014D: extract order from zero coefficients and assemble analytic residual from approximant, multiplier, Taylor correction and approximation error.

@@ -126,3 +126,6 @@ D-046 literature screen: fixed-polynomial uniform positive residual margins on f
 
 
 014L PAPER-PROVED scoped model obstruction: exact full-family Weil sampling aliasing for L<=2pi/a; finite truncated displaced and real grids near T match uniformly to o(1) for L<c log T, c<1/2, polylog derivative norm, while displaced grid has beta=3/4 pairs and permissible coarse population. Does NOT match all actual prime-side data or global zero constraints; resolving-scale witness exists for the model. D-057 suspends phase-only refinement, not general Weil tests.
+
+
+014M: exact lattice aliasing is broken by actual fixed prime cross trace, but both displaced and real grids are broken. Spacing-scale deformations and localized clusters remain possible under this constraint; do not claim that discriminating ideal grids distinguishes RH from its negation.

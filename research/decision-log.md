@@ -262,3 +262,6 @@ D-058 (2026-12-03): independently accept FV-014-10 at 8e669a6685a83ef61f80745ee1
 
 
 D-059 (2026-12-03): FV-014-10 external archive COMPLETE; independently downloaded and SHA256-rehashed both Drive ZIPs, identical to original artifacts. No new mathematical claim or Lean declaration. D-057/D-058 remain in force; 280 accepted. RH OPEN.
+
+
+D-060 (2026-12-03): 014M PAPER-PROVED, independently isolate prime 2 via complex cross-packet explicit formula; actual trace modulus tends to log(2)/sqrt(2) uniformly, forces weighted deformation and max >=c/log T for local matching to either ideal 014L grid. No horizontal-only constraint or actual zero exclusion. Phase-only suspension retained. FV-014-11 coefficient-to-order and approximate Taylor residual integrated candidates, 282 pending, 280 accepted. RH OPEN.

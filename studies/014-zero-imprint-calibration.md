@@ -397,3 +397,33 @@ Candidates analytic_residual_factor_of_order and zeta_disk_order_residual_certif
 
 
 FV-014-10 acceptance (2026-12-03): analytic_residual_factor_of_order and zeta_disk_order_residual_certificate FORMAL-VERIFIED at 8e669a6685a83ef61f80745ee156b425c0554704 after independent raw logs, ZIP hash and graph checks. This verifies the analytic order-to-factor and disk propagation interfaces, not the concrete 014D order, EM and interval bounds. 014L PAPER-PROVED. RH OPEN.
+
+
+## 014M — Actual prime-frequency trace and a quantitative lattice-deformation constraint (PAPER-PROVED)
+2026-12-03. The 014L model intentionally ignored actual arithmetic. Here isolate a single known prime power at every height, without taking only its real part. This gives an independent constraint against the exact model, not an exclusion of off-line zeros.
+
+### A. Complex cross-packet identity
+Fix a real even h in C_c^infinity((-w/2,w/2)), ||h||_2=1, with 0<w<log(3/2), and let H(z)=integral h(u) exp(iuz)du. Put d=log 2, g_+(u)=h(u-d/2), g_-(u)=h(u+d/2). Their supports are disjoint. Polarize the 014H explicit quadratic formula using the form linear in the first argument and conjugate-linear in the second. For c_+-(v)=integral g_+(u+v)overline(g_-(u))du=c_h(v-d), its support is inside [d-w,d+w], and c_+-(d)=1. The only positive log n in that interval for integers n>=2 is log 2, while no negative log n is in it. The polarized spectral test is K(z)=F_+(z) F_-#(z)=exp(idz) H(z)^2. Hence exactly
+ C_t=sum_rho K(z_rho-t)
+ = (1/(2pi)) integral_R K(x-t) [Re psi(1/4+ix/2)-log pi] dx
+   + K(i/2-t)+K(-i/2-t) - (log 2)/sqrt(2) exp(-it log 2).
+The cross form is Hermitian on the actual reflected zero multiset (not termwise), and the formula follows from complex polarization of the full quadratic identity, not just the real part of one test. Strip decay of K and its derivative is rapid, uniformly |Im z|<=1/2, by compact smooth support. All sums absolutely converge. Plancherel and disjoint supports give integral_R K(x)dx=0. Subtract log(t/(2pi)) in the archimedean integral; for |x-t|<=t/2 the resulting difference is O((1+|x-t|)/t) by the usual uniform digamma asymptotic, and on the complementary region the Schwartz envelope and O(log(2+|x|)+log t) give O_h(t^-1). Pole terms O_(h,N)(t^-N). Thus uniformly t->+infinity,
+ C_t=-(log 2)/sqrt(2) exp(-it log 2)+O_h(t^-1),
+ |C_t|=(log 2)/sqrt(2)+O_h(t^-1).
+No exceptional heights. This is an elementary use of the classical Guinand-Weil formula, not a new explicit formula. Literature screen: Bombieri (2000), prior retrieved excerpts/abstract; Fourier Optimization and Quadratic Forms (QJM 73, 2022, pp. 539ff, https://academic.oup.com/qjmath/article/73/2/539/6378791), search excerpt confirming Guinand-Weil framework; no full-paper review or novelty claim. Search also surfaced an unrelated potentially post-cutoff Claude result; not opened, cited or used. Independence maintained.
+
+### B. Quantitative obstruction to exact or sub-spacing lattice approximation
+At t in [T,2T] let a=4pi/log T and consider either model S_off or S_real of 014L, with arbitrary fixed-in-the-comparison real shift tau, reduced modulo the lattice spacing to |tau|<=a, and delta=1/4 for the displaced lattice. For large T the hull d+w<2pi/a, so by cross-Parseval in 014L, sum_(v in model) K(v)=0 exactly for either grid and every shift. Set R=T^(1/5). Discard model and actual centered spectral points outside |Re z|<=R. Using K strip decay and the unconditional O(log(2+|gamma|)) unit-interval zero count, the actual tail is O_(h,N)(log T R^(1-N)), for N>2; same bound for model (spacing a or a/2). Hence finite actual cross sum differs from finite model cross sum in modulus by at least (log 2)/(2 sqrt 2) for all sufficiently large T.
+
+Suppose the two retained finite multisets admit a bijection z_j<->v_j (multiplicities included), with |z_j-v_j|<=1. Along the straight segment the imaginary part stays within [-1/2,1/2], and |Re z| differs from |Re v_j| by at most 1. Thus
+ |K(z_j)-K(v_j)|<=C_(h,N)|z_j-v_j| (1+|Re v_j|)^(-N).
+Summing,
+ sum_j |z_j-v_j|(1+|Re v_j|)^(-N) >= c_(h,N)>0.
+The weight sum over the model is O_N(1/a)=O_N(log T). Consequently max_j |z_j-v_j| >= c_h/log T (fix N=3). If no such bijection exists, the premise of a uniformly sub-spacing matching already fails. This rules out o(1/log T) matching to either ideal grid in this polynomial window, unconditionally and uniformly at every sufficiently large height. It includes horizontal and vertical deformation; it is not a lower bound on the horizontal deformation alone. The same constraint holds for both models, including the on-line grid. It neither excludes O(1/log T) deformations nor rules out small clusters of off-line zeros. It gives an actual independent prime-frequency discriminator of perfect lattice aliasing, but not a RH discriminator. No claim that the grid was a viable global model before this test. Do not use an assumed lattice description of actual zeros.
+
+### C. Next gate
+D-060: RP-016b3a remains SUSPENDED. The actual arithmetic cross trace rules out the exact grid and uniform sub-spacing approximation, but at the scale of the ordinary spacing the bound permits perturbation. Because the same obstruction applies to the critical-line model, it cannot exclude off-line zeros alone. The next viable question is whether many independent prime frequencies plus an actual additional horizontal-sensitive bound force an incompatibility specific to off-line zeros, not whether more low-band matrices differ from a perfect lattice. Do not mistake the classical explicit formula or the deformation bound for a new zero-free region. Keep priority on integrated 014D. RH OPEN.
+
+
+## FV-014-11 — Taylor coefficient to actual-zeta certificate (PENDING)
+Candidates power_series_order_of_zero_coefficients and zeta_disk_approx_taylor_residual_certificate. First uses Mathlib HasFPowerSeriesAt.has_fpower_series_iterate_dslope_fslope, HasSum.exists_hasSum_smul_of_apply_eq_zero and AnalyticAt.natCast_le_order_iff (pinned IsolatedZeros.lean and Order.lean) to derive order >=k from p.coeff j=0 for j<k. Second constructs f=1-ZP-C and E=(Z-F)P+C (F actual scaled riemannZeta), derives residual analyticity from Z,P,C, combines the coefficient-order bridge with FV-014-10 and norm budgets to conclude actual zeta nonvanishing if err*Uq+Lq+q^k*(1+Bz*U+L)<1. This is exactly the analytical budget structure of 014D with Bz=B+err as one permissible bound. Still requires identification of the actual finite EM approximant and Taylor correction series, coefficient convolution and analytic/certified remainder and concrete numeric bounds. No local Lean build, 282-name gate pending, 280 accepted. RH OPEN.

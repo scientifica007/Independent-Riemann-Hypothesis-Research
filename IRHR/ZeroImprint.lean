@@ -296,4 +296,80 @@ theorem zeta_disk_order_residual_certificate
 #print axioms analytic_residual_factor_of_order
 #print axioms zeta_disk_order_residual_certificate
 
+
+
+/-- Vanishing of the first k power-series coefficients gives analytic order at least k. -/
+theorem power_series_order_of_zero_coefficients
+    (f : ℂ → ℂ) (p : FormalMultilinearSeries ℂ ℂ ℂ) (k : ℕ)
+    (hp : HasFPowerSeriesAt f p 0)
+    (hzero : ∀ j < k, p.coeff j = 0) :
+    (k : ENat) ≤ hp.analyticAt.order := by
+  apply (hp.analyticAt.natCast_le_order_iff).2
+  have hq := HasFPowerSeriesAt.has_fpower_series_iterate_dslope_fslope k hp
+  refine ⟨_, hq.analyticAt, ?_⟩
+  filter_upwards [hasFPowerSeriesAt_iff'.mp hq, hasFPowerSeriesAt_iff'.mp hp] with z hz1 hz2
+  obtain ⟨s, hs1, hs2⟩ := HasSum.exists_hasSum_smul_of_apply_eq_zero hz2 hzero
+  convert hs1.symm
+  simp only [FormalMultilinearSeries.coeff_iterate_fslope] at hz1
+  exact hz1.unique hs2
+
+/-- Integrated approximate Taylor residual certificate for actual zeta.
+    The approximant, multiplier and Taylor correction are separately analytic;
+    cancellation of the initial coefficients supplies the order condition. -/
+theorem zeta_disk_approx_taylor_residual_certificate
+    (a : ℂ) (R : ℝ) (Z P C : ℂ → ℂ)
+    (p : FormalMultilinearSeries ℂ ℂ ℂ) (k : ℕ)
+    (q err Bz U Uq L Lq : ℝ)
+    (hq : 0 ≤ q) (hq1 : q < 1) (herr : 0 ≤ err) (hBz : 0 ≤ Bz)
+    (hZ : AnalyticOnNhd ℂ Z (closure (Metric.ball (0 : ℂ) 1)))
+    (hP : AnalyticOnNhd ℂ P (closure (Metric.ball (0 : ℂ) 1)))
+    (hC : AnalyticOnNhd ℂ C (closure (Metric.ball (0 : ℂ) 1)))
+    (hp : HasFPowerSeriesAt (fun w => 1 - Z w * P w - C w) p 0)
+    (hzero : ∀ j < k, p.coeff j = 0)
+    (hZb : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1), ‖Z w‖ ≤ Bz)
+    (hPb : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1), ‖P w‖ ≤ U)
+    (hCb : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1), ‖C w‖ ≤ L)
+    (hPq : ∀ w : ℂ, ‖w‖ ≤ q → ‖P w‖ ≤ Uq)
+    (hCq : ∀ w : ℂ, ‖w‖ ≤ q → ‖C w‖ ≤ Lq)
+    (herror : ∀ w : ℂ, ‖w‖ ≤ q →
+      ‖Z w - riemannZeta (a + (R : ℂ) * w)‖ ≤ err)
+    (hsmall : (err * Uq + Lq) + q ^ k * (1 + Bz * U + L) < 1)
+    (z : ℂ) (hz : ‖z‖ ≤ q) :
+    riemannZeta (a + (R : ℂ) * z) ≠ 0 := by
+  let f : ℂ → ℂ := fun w => 1 - Z w * P w - C w
+  let E : ℂ → ℂ := fun w => (Z w - riemannZeta (a + (R : ℂ) * w)) * P w + C w
+  have hf : AnalyticOnNhd ℂ f (closure (Metric.ball (0 : ℂ) 1)) := by
+    intro w hw
+    exact ((analyticAt_const : AnalyticAt ℂ (fun _ : ℂ => (1 : ℂ)) w).fun_sub
+      ((hZ w hw).fun_mul (hP w hw))).fun_sub (hC w hw)
+  have hk : (k : ENat) ≤ hp.analyticAt.order :=
+    power_series_order_of_zero_coefficients _ p k hp hzero
+  refine zeta_disk_order_residual_certificate a R P E f k q
+    (err * Uq + Lq) (1 + Bz * U + L) hq hq1 hp.analyticAt hf hk ?_ ?_ ?_ hsmall z hz
+  · intro w hw
+    change ‖1 - Z w * P w - C w‖ ≤ _
+    calc
+      ‖1 - Z w * P w - C w‖ ≤ ‖1 - Z w * P w‖ + ‖C w‖ := norm_sub_le _ _
+      _ ≤ (‖(1 : ℂ)‖ + ‖Z w * P w‖) + ‖C w‖ :=
+        add_le_add_right (norm_sub_le _ _) _
+      _ ≤ 1 + Bz * U + L := by
+        rw [norm_one, norm_mul]
+        exact add_le_add (add_le_add_left
+          (mul_le_mul (hZb w hw) (hPb w hw) (norm_nonneg _) hBz) _) (hCb w hw)
+  · intro w _
+    dsimp [E, f]
+    ring
+  · intro w hw
+    change ‖(Z w - riemannZeta (a + (R : ℂ) * w)) * P w + C w‖ ≤ _
+    calc
+      _ ≤ ‖(Z w - riemannZeta (a + (R : ℂ) * w)) * P w‖ + ‖C w‖ :=
+        norm_add_le _ _
+      _ ≤ err * Uq + Lq := by
+        rw [norm_mul]
+        exact add_le_add
+          (mul_le_mul (herror w hw) (hPq w hw) (norm_nonneg _) herr) (hCq w hw)
+
+#print axioms power_series_order_of_zero_coefficients
+#print axioms zeta_disk_approx_taylor_residual_certificate
+
 end IRHR

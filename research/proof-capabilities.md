@@ -110,3 +110,6 @@ PC-041 candidate FV-014-10: analytic_residual_factor_of_order and zeta_disk_orde
 
 
 PC-041 FORMAL-VERIFIED FV-014-10 (280): analytic_residual_factor_of_order and zeta_disk_order_residual_certificate. Construct analytic factor from supplied vanishing order and propagate residual boundary bound to actual zeta. Concrete 014D order and numeric data remain OPEN.
+
+
+PC-042 candidate FV-014-11: power_series_order_of_zero_coefficients and zeta_disk_approx_taylor_residual_certificate. Generic analytic coefficient cancellation and actual-zeta approximate Taylor norm-budget integration; finite EM coefficient instantiation and numeric bounds OPEN. Pending verification.
