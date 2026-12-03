@@ -168,3 +168,6 @@ FV-014-07 accepted (276). RP-016b3 EXPLORING Weil quadratic discrimination; 014H
 
 
 RP-016b3 EXPLORING, D-054/014I-J: abstract unlocalized prime spectrum refinement SUSPENDED (unitary modulation); separated-packet actual-zeta constraint controls critical-line background O(log T) uniformly in separation and forces signed prime/off-line compensation. Gate on independent pointwise arithmetic at hypothetical zero ordinates and a cluster constraint, not measure alone. Intermediate fixed Re>=3/4 at high heights, RH OPEN.
+
+
+RP-016b3 EXPLORING (014K): local rightmost selection + averaged normalized packet tests + discrete arithmetic high moments impose simultaneous near-maximal cluster constraint. Gate on independent exclusion of cluster or exceptional-ordinate alternatives; ordinary density or moment-only refinement insufficient. No loss for existence of arbitrarily high counterexamples by local maximum selection. FV-014-09 analytic 014D bridge pending.

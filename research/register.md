@@ -649,3 +649,10 @@ Exact verified commit 051dfc83fbfd2563865bbf13205df44991181a12. Strict run 47042
 External archive COMPLETE with actual Drive-copy SHA256 rehash, 2026-12-03: FV-014-07 folder https://drive.google.com/drive/folders/1L8mLrJ8JlzfDuHUkxNnMs2ZWmbzcRKFT graph 11612086 bytes SHA256 1536ad51fa8dd1586b76841542c8b64c5d2ccfb67247c20b650d38134a0411dd and validation 10725 bytes SHA256 8711336fb4bb92e15515956ffda4d59e8ae5a1213d159e96f476e07185b016e5; FV-014-08 folder https://drive.google.com/drive/folders/1OPAw0JYoPjTjbTNsN1rBdUmG2Hvmd-10 graph and validation both byte sizes and SHA256 match original values above. All four archive ZIPs actually downloaded from Drive and hashed independently, not inferred from metadata. RH OPEN.
 
 014I and 014J PAPER-PROVED: exact prime modulation, sharp pair norm, separated packets and signed prime-or-off-line alternative with independent critical-line bound and prime mean-square; no new exclusion. D-054. 014D integrated formalization priority; no new Lean submissions.
+
+
+014K PAPER-PROVED: local rightmost selection via Ingham, smooth multi-distance averages, independent discrete prime high moments, and simultaneous disjoint near-maximal annuli outside sparse arithmetic exceptional set. D-055, no new exclusion.
+
+
+## FV-014-09 — analytic bridge candidate (PENDING)
+First integrated 014D step submitted: zeta_disk_factored_residual_certificate, using the actual riemannZeta, Complex maximum modulus on the unit disk and inverse_residual_nonzero. If residual=E+z^k G, G differentiable on the open disk and continuous on its closure (DiffContOnCl), frontier norm <=B, error norm <=A on |z|<=q<1, and A+q^k B<1, conclude actual zeta nonvanishing at a+Rz. This proves the analytic propagation interface if accepted, not existence of the holomorphic factor or numeric bounds. Remaining: construct E/G from EM and truncated convolution, justify removable quotient and concrete boundary/interval estimates. No local Lean build in this session; 278-name gate pending, 277 accepted. RH OPEN.

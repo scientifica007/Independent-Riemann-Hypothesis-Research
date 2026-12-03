@@ -378,3 +378,6 @@ FV-014-07 accepted at 11896e71d3364bb38bc652cafc96e5bd58c35ded, closure 53585, n
 
 
 FV-014-08 accepted at 051dfc83fbfd2563865bbf13205df44991181a12, audited closure 53586, no unresolved inside; 014H full analysis paper only. 014I-J paper: parity/Cauchy-Schwarz -> sharp pair bound; disjoint packets -> constant derivative and real envelope -> classical local zero counting + explicit formula -> signed compensation; arithmetic frequency spacing -> mean square -> exceptional set; strip decay -> weak/distant pair restriction. Integrated 014D analytic and interval links still OPEN.
+
+
+014K paper: Ingham + finite ascent -> local rightmost selection; 014J + smooth averaged phases + strip decay + RvM -> annular constraint; unique factorization + finite Cauchy-Schwarz + elementary mean value + separated sampling -> discrete arithmetic exception count; disjoint scales -> simultaneous clusters. FV-014-09 candidate actual-zeta max-modulus residual propagation (conditional on holomorphic factor and certified bounds), pending strict/dependency gates.

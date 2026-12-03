@@ -1,6 +1,9 @@
 import IRHR.FiniteConvolution
+import Mathlib.Analysis.Complex.AbsMax
 
 set_option warningAsError true
+
+open Set
 
 namespace IRHR
 
@@ -181,5 +184,36 @@ theorem weil_reflected_pair_decomposition (a b : ℂ) :
   ring
 
 #print axioms weil_reflected_pair_decomposition
+
+
+/-- Analytic disk certificate for the actual zeta function, with a supplied
+    holomorphic factored remainder and a separately bounded error. -/
+theorem zeta_disk_factored_residual_certificate
+    (a : ℂ) (R : ℝ) (P E G : ℂ → ℂ) (k : ℕ) (q A B : ℝ)
+    (hq : 0 ≤ q) (hq1 : q < 1)
+    (hG : DiffContOnCl ℂ G (Metric.ball (0 : ℂ) 1))
+    (hboundary : ∀ w ∈ frontier (Metric.ball (0 : ℂ) 1), ‖G w‖ ≤ B)
+    (hfactor : ∀ w ∈ Metric.ball (0 : ℂ) 1,
+      1 - riemannZeta (a + (R : ℂ) * w) * P w = E w + w ^ k * G w)
+    (hE : ∀ w : ℂ, ‖w‖ ≤ q → ‖E w‖ ≤ A)
+    (hsmall : A + q ^ k * B < 1) (z : ℂ) (hz : ‖z‖ ≤ q) :
+    riemannZeta (a + (R : ℂ) * z) ≠ 0 := by
+  have hzball : z ∈ Metric.ball (0 : ℂ) 1 := by
+    rw [Metric.mem_ball, dist_zero_right]
+    exact lt_of_le_of_lt hz hq1
+  have hGz : ‖G z‖ ≤ B :=
+    Complex.norm_le_of_forall_mem_frontier_norm_le
+      Metric.isBounded_ball hG hboundary (subset_closure hzball)
+  have hp : ‖z‖ ^ k ≤ q ^ k := pow_le_pow_left₀ (norm_nonneg _) hz k
+  apply inverse_residual_nonzero (m := P z)
+  rw [hfactor z hzball]
+  calc
+    ‖E z + z ^ k * G z‖ ≤ ‖E z‖ + ‖z ^ k * G z‖ := norm_add_le _ _
+    _ ≤ A + q ^ k * B := by
+      rw [norm_mul, norm_pow]
+      exact add_le_add (hE z hz) (mul_le_mul hp hGz (norm_nonneg _) (pow_nonneg hq _))
+    _ < 1 := hsmall
+
+#print axioms zeta_disk_factored_residual_certificate
 
 end IRHR

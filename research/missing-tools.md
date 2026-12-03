@@ -92,3 +92,6 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 
 
 014J MT-001/004 OPEN: pointwise bound on signed localized prime polynomial at hypothetical zero ordinates and independent exclusion of compensating off-line clusters, or a joint constraint. Mean-square and zero density alone insufficient. 014D integrated certificate needs removable Taylor quotient, max modulus specialization, EM uniform remainder, coefficient enclosure and verified numerical evaluation; source-level feasibility only.
+
+
+014K OPEN: independent exclusion of near-maximal clusters or pointwise arithmetic anomalies at locally rightmost zeros; fixed m counts insufficient. 014D FV-014-09 candidate first analytic propagation interface; construct actual holomorphic factor from Taylor/EM, bound remainder and certify arithmetic still OPEN.

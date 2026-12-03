@@ -91,3 +91,6 @@ Current checkpoint (2026-12-03): FV-014-07 FORMAL-VERIFIED, 276 accepted; FV-014
 
 
 Current checkpoint (2026-12-03): FV-014-08 FORMAL-VERIFIED, 277 accepted after independent logs, original ZIP SHA256 and graph traversal. FV-014-07/08 external archives independently rehashed, COMPLETE. D-054 owner anti-compensation priority: fixed substrip Re>=3/4 at large heights. 014I/014J PAPER-PROVED sharp pair response, separated-packet signed prime/off-line compensation constraint and independent mean-square estimate; pointwise exceptional heights and off-line clusters OPEN. 014D integrated verification priority; no new exclusion. RH OPEN.
+
+
+Current checkpoint (2026-12-03): 014K PAPER-PROVED multi-scale compensation at locally rightmost zeros; either arithmetic exception (count O_epsilon(T^(1/2+epsilon)) for fixed tests) or any fixed number of distinct near-maximal neighbors in shrinking disjoint annuli. No new region, not a global density estimate. D-055. FV-014-09 analytic 014D residual propagation interface pending; 277 accepted. RH OPEN.

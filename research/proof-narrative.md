@@ -201,3 +201,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014I-J: recognize modulation removes abstract prime spectral dependence; solve reflected pair extremal problem via parity. Replace full-band extremizer with two narrow separated packets, keeping real-axis envelope and derivative cost fixed while increasing imaginary response. Autocorrelation isolates prime frequencies near separation. Classical counting and explicit formula then give a signed alternative; elementary Dirichlet polynomial mean-square controls only ordinary-height exceptions. Weakly displaced and distant pairs can be bounded, leaving nearby off-line clusters or exceptional arithmetic. No zero exclusion.
+
+
+014K: select local horizontal maxima via independent density and strict ascent; average normalized packet identities to remove vertical phase at distances large relative to 1/D while near-centered pairs have negative sign. Use elementary prime polynomial high moments and separated sampling rather than ordinary-height measure; choose disjoint shrinking annuli for joint constraints. Remaining exceptions/clusters not ruled out. 014D first analytic bridge submitted using actual zeta and max modulus; factor construction and numerical verification open.

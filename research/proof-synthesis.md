@@ -108,3 +108,6 @@ PS-018 014H: quadratic reflection yields negative target direction; frequency di
 
 
 PS-019 014I-J: combine reflection parity, separated frequency packets, zero counting, exact explicit formula and elementary arithmetic mean-square. Real-zero background bounded independently even with large separation, target grows exponentially; remaining actual compensation is signed prime anomaly or off-line cluster. No general exclusion; gate on independent pointwise control.
+
+
+PS-020 014K: combine local rightmost ascent via classical density, normalized multiple packet separations, phase averaging, prime high moments with discrete sampling. Joint annulus constraint beyond single detector; exceptional ordinates and near-maximal clusters remain.

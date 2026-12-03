@@ -120,3 +120,6 @@ D-046 literature screen: fixed-polynomial uniform positive residual margins on f
 
 
 014I: unlocalized prime-side operator spectra independent of t by modulation; does not extend to derivative-constrained subspaces. 014J: independent mean-square exceptional-set smallness does not exclude all hypothetical zero ordinates, and no bound preventing off-line cluster compensation established. Do not replace pointwise exclusion by measure estimate.
+
+
+014K: high moments and separated sampling count arithmetic exceptions, but even O(T^(1/2+epsilon)) can contain every locally rightmost target. For fixed m, disjoint annuli requiring m neighbors still fit O(log T) local zero count. No extrapolation to growing m or pointwise exclusion. Do not claim global density improvement.
