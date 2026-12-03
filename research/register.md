@@ -779,3 +779,6 @@ Scope: the calibration disk geometry and uniform error and boundary budgets, plu
 
 
 014S COMPUTATIONALLY-CHECKED: exact integer outward interval check at t=14,N=128,k=221,q=35/37 with rational centers and inverse coefficients. Coarse budget <0.054. Paper enclosure proof; actual Lean coefficient enclosures OPEN. FV-014-16 external archive PENDING, one upload incomplete per user; work continues. 322 accepted; RH OPEN.
+
+
+FV-014-17 PENDING: 014S certified-inequality bridge from true Taylor coefficient enclosures, inverse polynomial budget, approximate convolution residuals to the height-14 concrete calibration disk certificate. Seven source candidates, 329 exact targets, 322 accepted. Exact integer computation already PASS outside Lean; actual transcendental/finite arithmetic enclosure proofs OPEN. FV-014-16 external archive still PENDING. No new region; RH OPEN.

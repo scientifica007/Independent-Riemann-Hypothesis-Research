@@ -116,3 +116,6 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 
 
 014R next: rigorous numerical enclosures for concrete Taylor coefficients and correction, verify finite inequality inside Lean, rectangle embedding. No uniform high-height bound proved.
+
+
+014S: exact integer interval script and coefficient data available; need Lean proof of log and exp enclosures, coefficient recurrence bridge, finite rational budget and residual check, rectangle embedding. FV-014-17 pending.

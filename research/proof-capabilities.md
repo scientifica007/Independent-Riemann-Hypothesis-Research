@@ -146,3 +146,6 @@ PC-047 candidate FV-014-16: integrated calibration disk certificate with derived
 
 
 PC-047 FORMAL-VERIFIED FV-014-16 (322): calibration_disk_geometry, calibration_disk_pole_avoided, calibration_disk_zeta_bound, calibration_disk_error_budget, calibration_disk_actual_error, calibration_disk_em_bound, calibration_disk_certificate. Derived analytic and geometric budgets; conditional certificate with explicit finite coefficient inequality. Concrete instantiation OPEN.
+
+
+PC-048 candidate FV-014-17: propagate actual Taylor coefficient approximation errors to correction budget and specialize disk certificate at height 14; remaining concrete coefficient and residual proofs OPEN.

@@ -216,3 +216,6 @@ FV-014-16 PENDING: 014R uniform calibration disk geometry, pole avoidance, actua
 
 
 FV-014-16 accepted (322). 014D all analytic and geometric budgets discharged in integrated conditional certificate; next rigorous finite numerical enclosures and rectangle embedding. No independent high-height discriminator, no new exclusion. RH OPEN.
+
+
+FV-014-17 PENDING: 014S certified-inequality bridge from true Taylor coefficient enclosures, inverse polynomial budget, approximate convolution residuals to the height-14 concrete calibration disk certificate. Seven source candidates, 329 exact targets, 322 accepted. Exact integer computation already PASS outside Lean; actual transcendental/finite arithmetic enclosure proofs OPEN. FV-014-16 external archive still PENDING. No new region; RH OPEN.

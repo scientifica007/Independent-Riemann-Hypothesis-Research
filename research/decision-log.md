@@ -328,3 +328,6 @@ D-076 (2026-12-03): independently accept FV-014-16 at 014358b92b52990134115f21b3
 
 
 D-077: 014S exact-integer numerical enclosure, COMPUTATIONALLY-CHECKED; use coarse rational bounds for Lean bridge, then certify transcendental enclosure. FV-014-16 archive PENDING, not blocking research. RH OPEN.
+
+
+D-078 (2026-12-03): submit FV-014-17 rational error propagation and specialized height-14 certificate. Prioritize verifying actual coefficient enclosures, not further generic conditional statements. 322 accepted, 329 targets. No local Lean/Lake; archive 16 pending. RH OPEN.

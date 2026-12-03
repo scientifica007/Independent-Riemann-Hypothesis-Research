@@ -426,3 +426,6 @@ FV-014-16 candidates: actual EM error FV-014-15 + modulus FV-014-13 + geometry -
 
 
 FV-014-16 accepted at 014358b92b52990134115f21b3afebd64f5042c2, audited closure 53805, zero unresolved inside. New direct occurrence counts 307, 225, 294, 311, 231, 169, 203. Actual error uses FV-014-15 remainder; boundary uses actual error and modulus; integrated certificate directly uses explicit-series certificate, actual error, boundary and pole avoidance. Numerical link OPEN.
+
+
+FV-014-17 candidates: finite convolution difference + uniform error -> exact correction budget; FV-014-16 + monotone coefficient budgets and exact rational inequalities -> specialized height-14 certificate. True coefficient enclosure and concrete rational budgets remain OPEN.
