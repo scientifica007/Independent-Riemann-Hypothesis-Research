@@ -394,3 +394,6 @@ D-057: suspend phase-only refinements RP-016b3a of the 014J-K detectors. The mod
 
 ## FV-014-10 — analytic factor construction (PENDING)
 Candidates analytic_residual_factor_of_order and zeta_disk_order_residual_certificate construct an analytic extension of f/z^k at zero using pinned Mathlib Analysis/Analytic/Order.lean (AnalyticAt.natCast_le_order_iff), then use FV-014-09 to propagate a boundary bound on f itself, without assuming a supplied global G. Analyticity and vanishing order of actual residual, EM uniform remainder and concrete numeric bounds are still obligations. Source-level proof written, not locally compiled; strict 280-name and dependency gates pending, 278 accepted. No new axiom or pin change. RH OPEN.
+
+
+FV-014-10 acceptance (2026-12-03): analytic_residual_factor_of_order and zeta_disk_order_residual_certificate FORMAL-VERIFIED at 8e669a6685a83ef61f80745ee156b425c0554704 after independent raw logs, ZIP hash and graph checks. This verifies the analytic order-to-factor and disk propagation interfaces, not the concrete 014D order, EM and interval bounds. 014L PAPER-PROVED. RH OPEN.

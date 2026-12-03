@@ -177,3 +177,6 @@ FV-014-09 accepted (278). 014D analytic residual propagation interface FORMAL-VE
 
 
 RP-016b3a SUSPENDED (014L): phase-only refinements of separated packets and multiscale compensation cannot exclude abstract grid-like clusters compatible with coarse bounds; no global Weil obstruction. Reopen with actual arithmetic discrimination or independently controlled resolving-scale tests. RP-016 active. 014D analytic order/factor construction FV-014-10 pending.
+
+
+FV-014-10 accepted (280). 014D analytic factor construction and order-based disk certificate FORMAL-VERIFIED under stated hypotheses; Taylor-convolution order and concrete bounds OPEN. D-057 phase-only suspension unchanged.

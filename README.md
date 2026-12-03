@@ -100,3 +100,6 @@ Current checkpoint (2026-12-03): FV-014-09 FORMAL-VERIFIED, 278 accepted, indepe
 
 
 Current checkpoint (2026-12-03): FV-014-09 archive COMPLETE with Drive SHA256 rehash. 014L PAPER-PROVED abstract full quadratic sampling ambiguity and finite local approximation, exact model resolving threshold. Phase-only refinements suspended D-057; actual zeta constraints remain OPEN. FV-014-10 analytic order/factor certificate candidates pending (278 accepted). RH OPEN.
+
+
+Current checkpoint (2026-12-03): FV-014-10 FORMAL-VERIFIED, 280 accepted after independent logs, SHA256 and graph checks. Analytic residual factor from vanishing order and actual-zeta disk order certificate accepted. Concrete Taylor/EM and numerical bounds remain OPEN; 014L PAPER-PROVED, phase-only refinement suspended. FV-014-10 archive pending. RH OPEN.

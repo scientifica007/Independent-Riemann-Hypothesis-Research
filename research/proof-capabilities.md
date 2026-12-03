@@ -107,3 +107,6 @@ PC-040 FORMAL-VERIFIED FV-014-09 (278 accepted): zeta_disk_factored_residual_cer
 
 
 PC-041 candidate FV-014-10: analytic_residual_factor_of_order and zeta_disk_order_residual_certificate, construct global analytic factor from vanishing order and propagate boundary residual bound. Actual 014D order and error data remain OPEN; no claim of verified build yet.
+
+
+PC-041 FORMAL-VERIFIED FV-014-10 (280): analytic_residual_factor_of_order and zeta_disk_order_residual_certificate. Construct analytic factor from supplied vanishing order and propagate residual boundary bound to actual zeta. Concrete 014D order and numeric data remain OPEN.
