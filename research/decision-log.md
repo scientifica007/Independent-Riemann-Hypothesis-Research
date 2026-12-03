@@ -259,3 +259,6 @@ D-057 (2026-12-03): FV-014-09 external archive rehashed COMPLETE. 014L PAPER-PRO
 
 
 D-058 (2026-12-03): independently accept FV-014-10 at 8e669a6685a83ef61f80745ee156b425c0554704 after exact raw-log name checks, ZIP rehash and complete graph traversal. 280 accepted. Analytic factor construction from order and actual-zeta residual certificate verified at stated hypotheses, not concrete 014D exclusion. FV-014-10 external archive pending. D-057 remains in force. RH OPEN.
+
+
+D-059 (2026-12-03): FV-014-10 external archive COMPLETE; independently downloaded and SHA256-rehashed both Drive ZIPs, identical to original artifacts. No new mathematical claim or Lean declaration. D-057/D-058 remain in force; 280 accepted. RH OPEN.

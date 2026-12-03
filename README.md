@@ -103,3 +103,6 @@ Current checkpoint (2026-12-03): FV-014-09 archive COMPLETE with Drive SHA256 re
 
 
 Current checkpoint (2026-12-03): FV-014-10 FORMAL-VERIFIED, 280 accepted after independent logs, SHA256 and graph checks. Analytic residual factor from vanishing order and actual-zeta disk order certificate accepted. Concrete Taylor/EM and numerical bounds remain OPEN; 014L PAPER-PROVED, phase-only refinement suspended. FV-014-10 archive pending. RH OPEN.
+
+
+Archive checkpoint (2026-12-03): FV-014-10 external archive COMPLETE, both Drive ZIPs independently rehashed and matched. D-059. 280 accepted, no change to proof scope. RH OPEN.
