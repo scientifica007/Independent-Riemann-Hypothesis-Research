@@ -204,3 +204,6 @@ FV-014-13 accepted (292). 014D actual EM summand Taylor series, exact product an
 
 
 FV-014-14 accepted (301). 014D full explicit EM Taylor series and integrated automatic correction certificate FORMAL-VERIFIED at stated hypotheses. Next actual sixth-derivative EM remainder, disk geometry/bound and concrete numerical inequalities. D-063/D-066/D-069 retained; no new exclusion.
+
+
+014D FV-014-15: actual sixth-order error, unit-cell kernel and telescoping to zeta, bridge sixthEndpoint=emThree pending. Geometry and numerical inequalities OPEN. D-072.

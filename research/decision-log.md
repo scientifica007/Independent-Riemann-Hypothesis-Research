@@ -304,3 +304,6 @@ D-070 (2026-12-03): independently accept FV-014-14 at 072bace7d979a8922648c0ef0c
 
 
 D-071 (2026-12-03): FV-014-14 external archive COMPLETE; both Drive ZIPs retrieved and independently SHA256-rehashed, identical to originals. 301 accepted. D-063/D-066/D-069/D-070 unchanged; RH OPEN.
+
+
+D-072 (2026-12-03): 014Q PAPER-PROVED sixth-order actual EM remainder via unit-cell kernel, telescoping and limit. FV-014-15 fourteen pending, 315 target names, 301 accepted. Geometry and rigorous numerical certification next after acceptance. D-063/D-066 unchanged. RH OPEN.

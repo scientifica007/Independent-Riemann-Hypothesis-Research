@@ -142,3 +142,6 @@ Current checkpoint (2026-12-03): FV-014-14 FORMAL-VERIFIED, 301 accepted after i
 
 
 Archive checkpoint (2026-12-03): FV-014-14 external archive COMPLETE; both Drive ZIPs independently rehashed and matched. D-071. 301 accepted; RH OPEN.
+
+
+Current checkpoint: 014Q PAPER-PROVED actual sixth-order EM remainder via local kernel; FV-014-15 fourteen candidates pending, 301 accepted, FV-014-14 archive complete. D-072. No new zero-free region; RH OPEN.

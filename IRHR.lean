@@ -38,3 +38,5 @@ import IRHR.ParityLocal
 import IRHR.LocalMertensTransfer
 import IRHR.ThetaVariance
 import IRHR.ZeroImprint
+
+import IRHR.SixthEndpoint

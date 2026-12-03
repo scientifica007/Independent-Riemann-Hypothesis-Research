@@ -110,3 +110,6 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 
 
 014P remaining after FV-014-14 submission: formal actual EM sixth-derivative error, disk geometry, outer modulus budget and certified numerical inequalities. Full EM Taylor series and automatic cancellation now integrated candidates, awaiting verification. No independent horizontal-sensitive bound proved.
+
+
+014Q remaining: confirm FV-014-15, then uniform disk geometry and actual numerical coefficient enclosures for 014D. Independent high-height discriminator OPEN.

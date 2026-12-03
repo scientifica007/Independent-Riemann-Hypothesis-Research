@@ -514,3 +514,17 @@ D-069: next prioritize formalizing the actual sixth-derivative EM remainder usin
 
 
 FV-014-14 acceptance (2026-12-03): nine 014P declarations FORMAL-VERIFIED at 072bace7d979a8922648c0ef0cc468e870647ac7 after independent raw logs, actual ZIP hashes and graph traversal. Explicit full EM Taylor series and integrated certificate without externally supplied series verified. Actual EM remainder, outer disk geometry and numerical enclosure remain OPEN. No new exclusion. RH OPEN.
+
+
+## 014Q — Actual sixth-order EM error by unit-cell integration by parts (PAPER-PROVED; FV-014-15 PENDING)
+2026-12-03. D-071 confirms external FV-014-14 archive. Aim: prove the actual error of emThree, not merely an abstract remainder hypothesis.
+
+For a unit cell [a,a+1], put u=x-a, y=u(1-u). Write Delta f^(j)=f^(j)(a+1)-f^(j)(a), T=(f(a)+f(a+1))/2. From the existing trapezoid identity, T-int f=int q f''/4, q=2u(1-u). Set b2=q/4-1/12, p3=u^2/4-u^3/6-u/12, v4=u^3/12-u^4/24-u^2/24. Then p3'=b2, v4'=p3, both vanish at the endpoints. Two integrations by parts give T-int f-Delta f'/12=int v4 f^(4). Put b4=v4+1/720, w5=-u^5/120+u^4/48-u^3/72+u/720, p6=-u^6/720+u^5/240-u^4/288+u^2/1440. w5'=b4, p6'=w5; both vanish at both endpoints. Another two integrations by parts give T-int f-Delta f'/12+Delta f'''/720=int p6 f^(6). Subtract Delta f^(5)/30240 using FTC. Exact kernel K6=p6-1/30240=-B6(u)/720. Factor p6=y^2(1+2y)/1440. Since 0<=y<=1/4, 0<=p6<=1/15360<2/30240, so |K6|<=1/30240. Hence
+ |T-int f-Delta f'/12+Delta f'''/720-Delta f^(5)/30240| <= (1/30240) int |f^(6)|.
+No periodic Bernoulli machinery required; reuse weighted_cell_parts and trapezoid_kernel_identity.
+
+Specialize to f(x)=x^(-s), Re s=sigma>0. f^(6)=s(s+1)...(s+5)x^(-s-6), and f^(j) for j=1,3,5 has negative sign. Integrating the absolute derivative gives the cell bound with coefficient |s(s+1)...(s+5)|/[30240(sigma+5)] times (a^(-sigma-5)-(a+1)^(-sigma-5)). Define sixthEndpoint=meanEndpoint+Delta endpoint correction of order three (the value f'''(N)/720, not a difference of endpoints) minus f^(5)(N)/30240. Its one-step difference equals the cell residual. The endpoint corrections tend to zero for sigma>0; earlier verified correctedApprox tends to actual zeta for s!=1. Summing the step budgets telescopes and passing to the limit yields
+ |zeta(s)-sixthEndpoint(N,s)| <= |s(s+1)...(s+5)|/[30240(sigma+5)] N^(-sigma-5).
+The finite sum identity finiteZeta(N,w)=sum_(j=0)^(N-1) w(j+1), cpow identities for positive integer base, and endpoint signs give sixthEndpoint=emThree exactly for N>=1. Thus this is a bound for the concrete function already used in FV-014-14, not a different approximant.
+
+Fourteen source-level candidates in new IRHR/SixthEndpoint.lean including actual local error, telescoping, limit, equality to emThree and riemann_zeta_em_three_error. All PENDING remote strict build, exact 315 targets; 301 accepted. No new axioms or pins. Paper proof is classical, no novelty claim; no excluded source used. If verified, remaining essentials are uniform disk geometry/budget, concrete numerical enclosures and final integrated specialization. D-072: prioritize actual remainder and its bridge over new equivalent high-height formulations. No independent horizontal discriminator, no new zero-free region. RH OPEN.

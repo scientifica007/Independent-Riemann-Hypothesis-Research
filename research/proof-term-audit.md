@@ -333,3 +333,6 @@ Scope: explicit full EM Taylor series and integrated actual-zeta certificate wit
 
 
 FV-014-14 external archive COMPLETE (2026-12-03): https://drive.google.com/drive/folders/1ZV2irSfq9OdnEBC4NyV-PXyt4VrLu16y . Both stored ZIP copies independently downloaded from Drive and rehashed with sha256sum, matching GitHub originals at 072bace7d979a8922648c0ef0cc468e870647ac7: graph file 19k7XI6oWZPUykwt6JpeEs_OYuHe9KXKG, 11710301 bytes, SHA256 8164069b5d74cb326c11bb4f9816c0b5aae0280fd64b0970ab69098cfd209e4a; validation file 13U5nWm9SMXjHHy-V_9dfEueqyy7KP6rW, 11792 bytes, SHA256 47bf870a48f13ed6816e20012e1767e910d8808ffd41b3b1eca1295909b88c40. Local Lean rebuild and Git Bundle remain pending. 301 accepted; RH OPEN.
+
+
+FV-014-15 PENDING: 014Q sixth-order unit-cell kernel bound 1/30240, specialized actual derivative, telescoping limit and equality with emThree. Fourteen candidates in SixthEndpoint.lean, 315 targets, 301 accepted. Actual error theorem pending strict verification, disk geometry/numerical certificate OPEN. No local Lean build. No new region; RH OPEN.

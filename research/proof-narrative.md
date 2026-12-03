@@ -219,3 +219,6 @@ Study 013A: change object from reciprocal/Moebius to completed xi Fourier kernel
 
 
 014P: isolate the geometric series of the reciprocal pole factor and finite affine products for Bernoulli polynomial, combine them with accepted Dirichlet exponential series and convolution. The complete series is explicitly specified, not selected by existence. D-069 retains remainder and concrete numeric obligations.
+
+
+014Q: factor the sixth-order endpoint kernel in y=u(1-u), bound by 1/30240, use previous integration by parts and telescoping machinery, then identify actual emThree with endpoint derivative approximation. D-072. Formal pending.

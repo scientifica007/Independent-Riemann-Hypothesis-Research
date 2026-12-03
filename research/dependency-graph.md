@@ -414,3 +414,6 @@ FV-014-14 candidates: FV-014-13 Taylor polynomial and Cauchy product + Mathlib g
 
 
 FV-014-14 accepted at 072bace7d979a8922648c0ef0cc468e870647ac7, audited closure 53752, zero unresolved inside. Nine direct occurrence counts in submission order 117, 87, 192, 114, 79, 292, 181, 240, 144. Full EM series directly uses Bernoulli, Dirichlet, reciprocal, finite sum, constant and product Taylor results. Integrated certificate directly uses full EM series and FV-014-13 convolution certificate. Remainder/geometry/numeric links OPEN.
+
+
+FV-014-15 candidates: weighted_cell_parts + trapezoid_kernel_identity -> sixth cell bound; prior four derivatives + fifth/sixth -> zeta cell error; endpoint_step_identity -> telescoping + actual zeta limit -> sixth endpoint error; cpow and finite sum bridge -> riemann_zeta_em_three_error for actual emThree. Pending strict build.
