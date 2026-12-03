@@ -441,3 +441,6 @@ FV-014-18 accepted at d71c8ed54d1b43d7ef6c6d45ad8dae1b5d29f16c, audited closure 
 
 
 FV-014-19 candidates: FV-014-18 actual log tail and log 2 -> normalized and dyadic log; complex factorization and norm triangle -> square and dyadic power error -> actual exponential via FV-014-18; FV-014-16 center geometry -> uniform calibration Dirichlet factors. D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and error bound, controlled complex squaring, dyadic actual exponential and concrete uniform height-14 Dirichlet factor truncation for 1<=n<=128. FV-014-19 PENDING, six candidates, 338 targets, 332 accepted. True logarithms still occur in the exponential input: rational input perturbation and coefficient recurrence/data verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.
+
+
+FV-014-19 accepted at 73aad49bc3890fdde5444e64bc41c9764bee5dd0, audited closure 53850, zero unresolved inside. New direct occurrence counts 315,252,190,225,123,391. Normalized and dyadic logs use FV-014-18; dyadic exponential uses controlled squaring and verified exponential tail; concrete Dirichlet bound uses calibration center geometry and actual log bound. Rational input and full coefficient verification OPEN.

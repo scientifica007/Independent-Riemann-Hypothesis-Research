@@ -228,3 +228,6 @@ D-083 / 014T: accepted actual transcendental enclosure tools, 332 formal declara
 
 
 D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and error bound, controlled complex squaring, dyadic actual exponential and concrete uniform height-14 Dirichlet factor truncation for 1<=n<=128. FV-014-19 PENDING, six candidates, 338 targets, 332 accepted. True logarithms still occur in the exponential input: rational input perturbation and coefficient recurrence/data verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.
+
+
+D-086 / 014U: six argument reduction declarations accepted, 338 total. Next focus concrete rational input propagation and evaluation for height-14 data, without changing RP-016 priorities. No new high-height exclusion; RH OPEN.

@@ -161,3 +161,6 @@ PC-049 FORMAL-VERIFIED FV-014-18 (332): log_odd_series_enclosure, complex_exp_un
 
 
 PC-050 candidate FV-014-19: normalized_log_enclosure, dyadic_log_enclosure, unit_square_error, dyadic_power_error, complex_exp_dyadic_enclosure, calibration_dirichlet_exp_enclosure. D-085 (2026-12-03): 014U PAPER-PROVED. Dyadic normalized log approximation and error bound, controlled complex squaring, dyadic actual exponential and concrete uniform height-14 Dirichlet factor truncation for 1<=n<=128. FV-014-19 PENDING, six candidates, 338 targets, 332 accepted. True logarithms still occur in the exponential input: rational input perturbation and coefficient recurrence/data verification remain OPEN. No new disk exclusion or zero-free region. RH OPEN.
+
+
+PC-050 FORMAL-VERIFIED FV-014-19 (338): normalized_log_enclosure, dyadic_log_enclosure, unit_square_error, dyadic_power_error, complex_exp_dyadic_enclosure, calibration_dirichlet_exp_enclosure. Rational-input perturbation and concrete Taylor data remain OPEN.
