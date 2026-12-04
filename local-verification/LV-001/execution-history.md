@@ -24,7 +24,7 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 09B initial | FAIL — procedural | 2026-12-04 02:02:48; all preflight hashes passed; incorrect grep searched for a terminal-only stage marker outside the saved 08E log; comparison not executed |
 | 09BR1 | PASS | 2026-12-04 02:08:20–02:08:22; corrected log marker, unchanged criteria; all three extracted CI files match local SHA-256, normalized comparisons pass |
 | 10A | PREFLIGHT COMPLETE — isolation unavailable via unshare | 2026-12-04 08:36:03–08:36:05 UTC+01:00; pinned reference, tools, 9 dependencies, 96 project artifacts and prior evidence passed; unprivileged network namespace probe rejected at uid_map |
-| 10AR1 | PENDING | Test installed Bubblewrap as alternative without weakening security |
+| 10AR1 | PASS — isolation capability | 2026-12-04 08:40:11 UTC+01:00; Bubblewrap 0.11.1 created a distinct network namespace with loopback only; UID/GID and host namespace unchanged; evidence hashes verified |
 | 10B–10E | PENDING | Separate workspace, offline build, audit and comparison |
 | 11 | PENDING | Final report |
 | 12 | PENDING | Archival |
