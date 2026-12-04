@@ -1,0 +1,29 @@
+{
+  "verification_id": "LV-001-10CR1",
+  "reference": "FV-014-21",
+  "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+  "status": "PASS",
+  "initial_wrapper_status": "FAIL_PARSER_PREFIX",
+  "rebuild_executed_in_retry": false,
+  "original_build_log_sha256": "b0d14672d09d9f978abf32d5476ccb7e8a05bad80239f91e88952cd971d489d0",
+  "original_verification_log_sha256": "254e89b4813eb2dce3ffebc6e8208d8a6e899243c2fe5542336493c649e6cf92",
+  "network_namespace_isolation": "PASS_FROM_PRESERVED_BUILD_LOG",
+  "clean_project_build": "PASS_FROM_PRESERVED_BUILD_LOG",
+  "build_wall_seconds": 292.99,
+  "built_modules": 48,
+  "build_axiom_reports": 355,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "axiom_tsv_sha256": "cfabfc09f377657e816439c5adf900b1ba36c4621dc741946fd25d04ad9b8995",
+  "olean_files": 48,
+  "ilean_files": 48,
+  "matching_original_artifact_hashes": 96,
+  "different_original_artifact_hashes": [],
+  "artifact_manifest_sha256": "39657351d7d477be230551eadfb61922e609e3fcbd084bc0cb1d3dcd6454750b",
+  "dependency_changes_since_copy": 0,
+  "original_repository_integrity": "PASS",
+  "offline_dependency_audit": "PENDING"
+}
