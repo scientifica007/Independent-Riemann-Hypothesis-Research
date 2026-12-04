@@ -1798,6 +1798,7 @@ theorem grid_dirichlet_sum_zero_tail (j m : ℕ) (hm : m ≤ 128) (hj : 31 ≤ j
   | succ m ih =>
     rw [gridDirichletSum, ih (by omega),
       calibration_coeff_grid_zero_tail (m+1) j (by omega) hm hj]
+    rfl
 
 /-- The analytic coefficients need not vanish. Only the rounded sum is zero;
     the previously established analytic error still bounds the true sum. -/
