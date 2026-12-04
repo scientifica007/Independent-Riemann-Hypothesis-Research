@@ -1,0 +1,26 @@
+{
+  "source": "reconstructed from operator console results; not original local JSON",
+  "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+  "reference": "FV-014-21",
+  "status": "PASS",
+  "stage": "07",
+  "strict_source_files": 47,
+  "warning_as_error": true,
+  "expected_declarations": 355,
+  "explicit_reports": 355,
+  "missing": 0,
+  "unexpected": 0,
+  "duplicates": 0,
+  "forbidden_axioms": 0,
+  "build_explicit_differences": 0,
+  "axiom_profile": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "profile_count": 355,
+  "original_validator": "PASS",
+  "wall_seconds": 390.5,
+  "normalized_tsv_sha256": "cfabfc09f377657e816439c5adf900b1ba36c4621dc741946fd25d04ad9b8995",
+  "post_integrity": "PASS"
+}

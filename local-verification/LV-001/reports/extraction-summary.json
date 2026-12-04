@@ -1,0 +1,71 @@
+{
+  "source": "reconstructed from operator console results; not original local JSON",
+  "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+  "reference": "FV-014-21",
+  "status": "PASS",
+  "stage": "08C",
+  "graph_sha256": "02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac",
+  "graph_bytes": 152538031,
+  "jsonl_records": 2101637,
+  "project_roots": 795,
+  "kernel_nodes": 54079,
+  "reachable_records": 54098,
+  "edge_occurrences": 2046743,
+  "module_wide_unresolved": {
+    "IRHR.calibrationRatArgument._closed_1": "absent",
+    "IRHR.calibrationRatArgument._closed_2": "absent",
+    "IRHR.calibrationRatArgument._closed_3": "absent",
+    "IRHR.calibrationRatArgument._closed_5": "absent",
+    "IRHR.calibrationRatArgument._closed_6": "absent",
+    "IRHR.calibrationRatArgument._closed_7": "absent",
+    "IRHR.normalizedLogRat._closed_1": "absent",
+    "IRHR.normalizedLogRat._lambda_1": "absent",
+    "IRHR.rcPow._closed_1": "absent",
+    "IRHR.rcPow._closed_2": "absent",
+    "IRHR.rcRoundScalar._closed_1": "absent",
+    "IRHR.rcRoundScalar._closed_2": "absent",
+    "IRHR.rcRoundScalar._closed_3": "absent",
+    "List.reverse._rarg": "absent",
+    "Multiset.product._rarg": "absent",
+    "_neutral": "absent",
+    "_obj": "absent",
+    "_private.IRHR.GeometricPartition.0.IRHR.partitionExact.match_1.splitter._rarg": "absent",
+    "_private.IRHR.RationalComplex.0.IRHR.rcPow.match_1.splitter._rarg": "absent"
+  },
+  "declaration_kinds": {
+    "axiom": 17,
+    "constructor": 908,
+    "definition": 9616,
+    "inductive": 848,
+    "opaque": 48,
+    "quotient": 4,
+    "recursor": 231,
+    "theorem": 42407
+  },
+  "edge_labels": {
+    "constructor.inductive": 908,
+    "inductive.constructor": 908,
+    "inductive.mutual": 848,
+    "recursor.constructor": 283,
+    "recursor.inductive": 231,
+    "recursor.rule": 3110,
+    "type": 712579,
+    "type.projection": 60,
+    "value": 1325349,
+    "value.projection": 2467
+  },
+  "node_value_availability": {
+    "no-value": 2008,
+    "value": 52071
+  },
+  "completion_footer": [
+    795,
+    54098
+  ],
+  "schema_check": "PASS",
+  "copy_integrity": "PASS",
+  "post_integrity": "PASS",
+  "extract_wall_seconds": 38.63,
+  "stage_seconds": 44,
+  "audited_proof_closure_validation": "PENDING"
+}

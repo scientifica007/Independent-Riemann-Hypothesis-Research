@@ -1,0 +1,25 @@
+{
+  "source": "reconstructed from operator console results; not original local JSON",
+  "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+  "reference": "FV-014-21",
+  "status": "PASS",
+  "stage": "06B/06C",
+  "build_wall_seconds": 359.87,
+  "source_modules": 48,
+  "olean": {
+    "count": 48,
+    "bytes": 25920272
+  },
+  "ilean": {
+    "count": 48,
+    "bytes": 563315
+  },
+  "artifact_fingerprints": 96,
+  "expected_declarations": 355,
+  "build_axiom_reports": 355,
+  "missing": 0,
+  "unexpected": 0,
+  "duplicates": 0,
+  "forbidden_axioms": 0,
+  "post_integrity": "PASS"
+}

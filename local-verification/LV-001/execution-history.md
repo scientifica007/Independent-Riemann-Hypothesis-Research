@@ -1,0 +1,28 @@
+# Execution history
+
+Times UTC+01:00. Early setup is summarized from the handoff; later results come from operator console output. Original early setup logs not supplied for this snapshot.
+
+| Stage | Result | Evidence / description |
+|---|---|---|
+| 01 | PASS | Hardware and OS inventory |
+| 02A | PASS | Base tools |
+| 02B | PASS | Elan |
+| 02C | PASS | Lean/Lake smoke checks |
+| 03 | PASS | Clone and Git integrity |
+| 04 | PASS after retries | Pinned dependencies and cache; 04R6 completed 2026-12-03 23:42:38 |
+| 05 | PASS | Pinned detached reference |
+| 06A | PASS | 2026-12-03 23:58:23 preflight |
+| 06B | PASS | 2026-12-04 00:06:40–00:12:40 strict build |
+| 06C | PASS | 00:21:33 artifact registration |
+| 07 | PASS | 00:26:41–00:33:12 explicit axiom audit |
+| 08A | PASS | 00:46:18 original audit source review |
+| 08B | PASS | 01:01:30–01:01:33 diagnostic |
+| 08C | PASS | 01:10:10–01:10:54 graph extraction, preservation, schema/footer checks |
+| 08D | PENDING | Original closure validator |
+| 08E | PENDING | Supplemental checks and evidence |
+| 09 | PENDING | Same-commit CI comparison |
+| 10 | PENDING | Offline reproduction |
+| 11 | PENDING | Final report |
+| 12 | PENDING | Archival |
+
+Earlier dependency acquisition failed with HTTP/1.1 curl 56, HTTP/2 curl 92 and clone exit 128. Targeted shallow fetch and a change of network connection enabled acquisition. No TLS weakening or substituted revision reported.
