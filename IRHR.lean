@@ -78,3 +78,5 @@ import IRHR.DirichletTail
 import IRHR.DirichletSumTable
 
 import IRHR.PoleFast
+
+import IRHR.PoleGridTable
