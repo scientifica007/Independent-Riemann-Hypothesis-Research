@@ -90,3 +90,5 @@ import IRHR.EMInteger
 import IRHR.EMGridTable
 
 import IRHR.EMInverseTable
+
+import IRHR.EMResidualTable
