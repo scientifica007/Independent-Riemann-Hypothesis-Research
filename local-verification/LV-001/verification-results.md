@@ -1,4 +1,4 @@
-# Results through 08C
+# Results through 08D
 
 ## Build and axioms
 
@@ -23,4 +23,10 @@
 
 Graph SHA-256: `02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac`. Preserved graph matched original byte-for-byte. Schema, footer, post-integrity and both pipeline exits passed. All 19 unresolved names are classified absent. See [extraction summary](reports/extraction-summary.json).
 
-The 17 axioms and 19 unresolved names are module-wide counts, NOT audited-proof-closure counts. Original closure validation, CI comparison, offline reproduction and RH proof remain unestablished.
+The 17 axioms and 19 unresolved names are module-wide counts, NOT audited-proof-closure counts. Original closure validation is now complete (08D); CI comparison, offline reproduction and RH proof remain unestablished.
+
+## Audited proof closure (08D)
+
+Original `python3 scripts/check-dependency-audit.py` passed on the unchanged 08C graph, wall time 5.30 s, peak RSS 76,612 KiB; total stage 6 s. 355 audited roots, 53,918 reachable kernel declarations, zero missing roots or unresolved names in the audited closure; 355/355 per-declaration direct-edge entries. Axiom set exactly Classical.choice, Quot.sound, propext. All 19 unresolved names and the other 14 module-wide axiom nodes lie outside the audited closure. 161 resolved node records are outside it. Post-integrity and both exit codes passed; originals preserved locally.
+
+Console diagnostic analysis: 127 incoming edge occurrences to the 19 unresolved names (56 type, 71 value), from 54 distinct definitions with names ending in ._cstage2; every recorded source outside the audited closure. This is graph-derived provenance, not a global unsafe/partial inspection. See [reconstructed closure report](reports/dependency-audit-summary.json). 08E remains pending.

@@ -4,6 +4,6 @@ Permanent reproducibility track for IRHR, separate from mathematical development
 
 - [Methodology](methodology.md)
 - [Verification register](verification-register.md)
-- [LV-001](LV-001/README.md): FV-014-21 reproduction, in progress through 08C.
+- [LV-001](LV-001/README.md): FV-014-21 reproduction, in progress through 08D.
 
 Records are based on operator-executed local commands and supplied console logs, not independent execution by the documentation author. No RH proof is claimed.

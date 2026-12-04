@@ -18,7 +18,7 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 08A | PASS | 00:46:18 original audit source review |
 | 08B | PASS | 01:01:30–01:01:33 diagnostic |
 | 08C | PASS | 01:10:10–01:10:54 graph extraction, preservation, schema/footer checks |
-| 08D | PENDING | Original closure validator |
+| 08D | PASS | 01:25:48–01:25:54 original closure validator, preserved outputs, supplemental consistency checks |
 | 08E | PENDING | Supplemental checks and evidence |
 | 09 | PENDING | Same-commit CI comparison |
 | 10 | PENDING | Offline reproduction |
