@@ -264,3 +264,6 @@ D-101 / 014Y-B: fifteen declarations accepted, 390 total. Next 014Z: efficient c
 
 
 D-103 (2026-12-04): 014Z-A PAPER-PROVED / FV-014-25 PENDING: 14 candidates, 404 targets, 390 accepted. Integer grid D=10^18; exact embedding of gridEncode into rcRound, full EM coefficient enclosure <=372500002/10^18; integer pair convolution and residual numerator at denominator D^2, integer budget <=100D and residual L1 <=10^28 imply actual calibration_height14_certificate conditional on table equality to calibrationEMGrid. Exact Python Fraction experiment on 221 coefficients and inverse coefficients PASS: inverse L1 numerator 73197024329532704704, max residual L1 numerator 873608409741845611 at j=22; output SHA256 23ff5a568e99ebd7930b3f2834c46a5748a636f8bd69c17ea799a33ff8a44bc1. Data equality and finite integer inequalities remain unverified in Lean. No native_decide; no new zero-free region. FV-014-24 archive COMPLETE D-102; RH OPEN.
+
+
+D-104 / 014Z-A: fourteen declarations accepted, 404 total. Next 014Z-B efficient finite evaluator and coefficient data certification; then 014Z-C integer residual/mass; 014Z-D unconditional instantiation. RP-016 priorities unchanged; RH OPEN.
