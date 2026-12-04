@@ -52,7 +52,9 @@ theorem grid_convolution_zero_left (b : ℕ → GridComplex) (j m : ℕ) :
     gridConvolution (fun _ => (0,0)) b j m = (0,0) := by
   induction m with
   | zero => rfl
-  | succ m ih => simp [gridConvolution, ih, gridAdd, gridMul]
+  | succ m ih =>
+    rw [gridConvolution, ih]
+    simp [gridAdd, gridMul]
 
 /-- Shift the first index, separating the constant term. -/
 theorem grid_convolution_shift (a b : ℕ → GridComplex) (j m : ℕ)
