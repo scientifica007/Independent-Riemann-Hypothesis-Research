@@ -50,7 +50,7 @@ theorem rc_convolution_cutoff (a b : ℕ → RatComplex) (j L m : ℕ)
     (ha : ∀ i, L ≤ i → a i = (0,0)) :
     rcConvolutionPartial a b j m = rcConvolutionPartial a b j (min m L) := by
   induction m with
-  | zero => rfl
+  | zero => rw [min_eq_left (Nat.zero_le L)]
   | succ m ih =>
     by_cases h : m < L
     · rw [min_eq_left (show m+1 ≤ L by omega)]
@@ -75,7 +75,7 @@ def poleRatioRat : RatComplex :=
 
 theorem pole_ratio_exact :
     poleRatioRat = intPairRat (-148,8288) 156850 := by
-  decide
+  apply Prod.ext <;> norm_num [poleRatioRat, rcScale, calibrationPoleInverseRat, intPairRat]
 
 theorem calibration_reciprocal_zero :
     calibrationReciprocalRat 0 = calibrationPoleInverseRat := by
@@ -144,29 +144,94 @@ theorem calibration_pole_fast_enclosure (j : ℕ) :
   rw [← calibration_pole_fast_eq j]
   exact calibration_pole_correction_enclosure j
 
+/-- Exact Gaussian-integer recurrence, with no rational normalization. -/
+def poleIntNumerator : ℕ → GridComplex
+  | 0 => gridMul (poleInputGrid 0) (4,-224)
+  | j+1 => gridAdd (gridMul (poleIntNumerator j) (-148,8288))
+      (intPairScale ((156850 : ℤ)^(j+1)) (gridMul (poleInputGrid (j+1)) (4,-224)))
+
+def poleIntDenom (j : ℕ) : ℤ :=
+  (10^18 * 3137 : ℤ) * 156850^j
+
+theorem pole_int_denom_pos (j : ℕ) : 0 < poleIntDenom j := by
+  unfold poleIntDenom
+  positivity
+
+theorem pole_int_denom_succ (j : ℕ) :
+    poleIntDenom (j+1) = poleIntDenom j * 156850 := by
+  simp only [poleIntDenom, pow_succ, mul_assoc]
+
+theorem pole_inverse_exact :
+    calibrationPoleInverseRat = intPairRat (4,-224) 3137 := by
+  apply Prod.ext <;> norm_num [calibrationPoleInverseRat, intPairRat]
+
+/-- Multiplying both numerator and denominator by a nonzero integer
+    preserves the exact rational pair. -/
+theorem pole_int_pair_rescale (a : GridComplex) (d k : ℤ)
+    (hd : d ≠ 0) (hk : k ≠ 0) :
+    intPairRat (intPairScale k a) (d*k) = intPairRat a d := by
+  have hd' : (d : ℚ) ≠ 0 := by exact_mod_cast hd
+  have hk' : (k : ℚ) ≠ 0 := by exact_mod_cast hk
+  apply Prod.ext <;> simp only [intPairRat, intPairScale, Int.cast_mul] <;>
+    field_simp [hd', hk'] <;> ring
+
+theorem pole_int_decode (j : ℕ) :
+    poleConvolutionFast j = intPairRat (poleIntNumerator j) (poleIntDenom j) := by
+  induction j with
+  | zero =>
+    rw [poleConvolutionFast, poleInputRat, pole_inverse_exact]
+    simpa only [poleIntNumerator, poleIntDenom, pow_zero, mul_one] using
+      (int_pair_rat_mul (poleInputGrid 0) (4,-224) (10^18) 3137
+        (by norm_num) (by norm_num)).symm
+  | succ j ih =>
+    rw [poleConvolutionFast, ih, pole_ratio_exact, poleInputRat, pole_inverse_exact]
+    rw [← int_pair_rat_mul (poleIntNumerator j) (-148,8288)
+      (poleIntDenom j) 156850 (pole_int_denom_pos j).ne' (by norm_num),
+      ← int_pair_rat_mul (poleInputGrid (j+1)) (4,-224) (10^18) 3137
+        (by norm_num) (by norm_num), ← pole_int_denom_succ j]
+    have hs := pole_int_pair_rescale (gridMul (poleInputGrid (j+1)) (4,-224))
+      (10^18 * 3137) (156850^(j+1)) (by norm_num) (by positivity)
+    change intPairRat
+      (intPairScale (156850^(j+1)) (gridMul (poleInputGrid (j+1)) (4,-224)))
+      (poleIntDenom (j+1)) =
+      intPairRat (gridMul (poleInputGrid (j+1)) (4,-224)) (10^18 * 3137) at hs
+    rw [← hs, ← int_pair_rat_add]
+    rfl
+
+theorem pole_int_scaled_eq (j : ℕ) :
+    calibrationPoleFastRat j =
+      intPairRat (intPairScale 128 (poleIntNumerator j)) (poleIntDenom j) := by
+  rw [calibrationPoleFastRat, pole_int_decode]
+  apply Prod.ext <;> simp only [rcScale, intPairRat, intPairScale, Int.cast_mul,
+    Int.cast_ofNat] <;> ring
+
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 5000000 in
 theorem calibration_pole_fast_pilot_0 :
     gridEncode (calibrationPoleFastRat 0) = (19823671875714469,-7605211060061762) := by
-  decide
+  rw [pole_int_scaled_eq]
+  apply grid_encode_integer_certificate <;> decide
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 5000000 in
 theorem calibration_pole_fast_pilot_1 :
     gridEncode (calibrationPoleFastRat 1) = (-70793784924789780,28361193263287910) := by
-  decide
+  rw [pole_int_scaled_eq]
+  apply grid_encode_integer_certificate <;> decide
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 5000000 in
 theorem calibration_pole_fast_pilot_30 :
     gridEncode (calibrationPoleFastRat 30) = (-2,-2) := by
-  decide
+  rw [pole_int_scaled_eq]
+  apply grid_encode_integer_certificate <;> decide
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 5000000 in
 theorem calibration_pole_fast_pilot_31 :
     gridEncode (calibrationPoleFastRat 31) = (0,-1) := by
-  decide
+  rw [pole_int_scaled_eq]
+  apply grid_encode_integer_certificate <;> decide
 
 #print axioms pole_input_data_eq
 #print axioms pole_input_grid_eq
@@ -182,6 +247,12 @@ theorem calibration_pole_fast_pilot_31 :
 #print axioms pole_convolution_fast_eq
 #print axioms calibration_pole_fast_eq
 #print axioms calibration_pole_fast_enclosure
+#print axioms pole_int_denom_pos
+#print axioms pole_int_denom_succ
+#print axioms pole_inverse_exact
+#print axioms pole_int_pair_rescale
+#print axioms pole_int_decode
+#print axioms pole_int_scaled_eq
 #print axioms calibration_pole_fast_pilot_0
 #print axioms calibration_pole_fast_pilot_1
 #print axioms calibration_pole_fast_pilot_30
