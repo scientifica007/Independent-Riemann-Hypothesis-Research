@@ -88,3 +88,5 @@ import IRHR.BernoulliCorrectionTable
 import IRHR.EMInteger
 
 import IRHR.EMGridTable
+
+import IRHR.EMInverseTable
