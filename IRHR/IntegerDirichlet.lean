@@ -18,7 +18,8 @@ theorem grid_coeff_scalar_floor (u p : ℤ) (q j : ℕ) (hq : q ≠ 0) :
       ((u : ℚ)/((10^18 : ℤ) : ℚ)))*10^18 =
       ((-p*u : ℤ) : ℚ)/((q*(j+1) : ℕ) : ℚ) := by
     push_cast
-    field_simp [hq', hj] <;> ring
+    field_simp [hq', hj]
+    ring
   rw [h, Rat.floor_intCast_div_natCast]
 
 def gridCoeffStep (a : GridComplex) (p : ℤ) (q j : ℕ) : GridComplex :=
@@ -98,7 +99,7 @@ theorem calibration_coeff_ratio (n : ℕ) (hl : 1 ≤ n) (hu : n ≤ 128) :
   rw [hc, ← log_table_full_ratio n hl hu]
   unfold calibrationCoeffNumerator
   push_cast
-  field_simp [hd] <;> ring
+  field_simp [hd]
 
 def calibrationCoeffGrid (n j : ℕ) : GridComplex :=
   gridCoefficient (expTablePair n) (calibrationCoeffNumerator n)
@@ -149,7 +150,8 @@ theorem calibration_coeff_grid_pilot_1_220 :
   have hp : logTablePair 1 = (0,9690758392253408870400) := by rfl
   have he : expTablePair 1 = (1000000000000000000,0) := by rfl
   simp only [calibrationCoeffGrid, calibrationCoeffNumerator, calibrationCoeffDenominator,
-    logTableFullNumerator, logTableFullDenominator, hk, hp, he] <;> decide
+    logTableFullNumerator, logTableFullDenominator, hk, hp, he]
+  decide
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 5000000 in
@@ -160,7 +162,8 @@ theorem calibration_coeff_grid_pilot_2_1 :
   have hp : logTablePair 2 = (0,20810745184082965421442151219200) := by rfl
   have he : expTablePair 2 = (-404157293324745390,115903311208319458) := by rfl
   simp only [calibrationCoeffGrid, calibrationCoeffNumerator, calibrationCoeffDenominator,
-    logTableFullNumerator, logTableFullDenominator, hk, hp, he] <;> decide
+    logTableFullNumerator, logTableFullDenominator, hk, hp, he]
+  decide
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 5000000 in
@@ -171,7 +174,8 @@ theorem calibration_coeff_grid_pilot_127_3 :
   have hp : logTablePair 127 = (159347609903371655272866029891402133197622897157062975584047061962350600763693650432,232521055156262979188372277784808565523669290939188858232183170519881845749686893675) := by rfl
   have he : expTablePair 127 = (635521737725229,2257816086952463) := by rfl
   simp only [calibrationCoeffGrid, calibrationCoeffNumerator, calibrationCoeffDenominator,
-    logTableFullNumerator, logTableFullDenominator, hk, hp, he] <;> decide
+    logTableFullNumerator, logTableFullDenominator, hk, hp, he]
+  decide
 
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 5000000 in
@@ -182,7 +186,8 @@ theorem calibration_coeff_grid_pilot_128_220 :
   have hp : logTablePair 128 = (0,2041111948589018616791448607165077753567431037400645519994818275114788708119435070668800) := by rfl
   have he : expTablePair 128 = (870538068826510,2153360183554587) := by rfl
   simp only [calibrationCoeffGrid, calibrationCoeffNumerator, calibrationCoeffDenominator,
-    logTableFullNumerator, logTableFullDenominator, hk, hp, he] <;> decide
+    logTableFullNumerator, logTableFullDenominator, hk, hp, he]
+  decide
 
 #print axioms grid_coeff_scalar_floor
 #print axioms grid_coeff_step_encode
