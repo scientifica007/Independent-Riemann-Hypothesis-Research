@@ -2,7 +2,7 @@
 
 **Result:** PASS — technical verification completed 4 December 2026, 09:58:59 UTC+01:00.  
 **Reference:** FV-014-21, commit `99b412490600cb2eb9a7c70a2e1d61b48dce20a2` (detached local HEAD).  
-**Scope:** independent local reproduction of pinned IRHR formal verification, not a proof of the Riemann hypothesis. Stage 12 external archival is pending.
+**Scope:** independent local reproduction of pinned IRHR formal verification, not a proof of the Riemann hypothesis. Stage 12 external archival subsequently passed by provider SHA-256 verification; see section 8.
 
 ## 1. Objective and evidence provenance
 
@@ -72,4 +72,4 @@ PASS_WITH_PINNED_PRECOMPILED_DEPENDENCIES is justified for the specified referen
 
 ## 8. Archival and next steps
 
-Stage 11 completes this report. Stage 12 must preserve raw evidence, manifests, failed attempts, original CI ZIPs and enough pinned source/toolchain provenance to locate and reproduce the experiment. Verify the external archive after copying; keep original local evidence and do not delete it. No external archive is claimed yet. For future milestones, allocate a fresh LV identifier and immutable reference; do not reinterpret this PASS as applying to an advanced main branch. Reuse tested wrappers where possible, preserve all failures, and keep mathematical evaluation separate from reproduction.
+Stage 11 completes this report. Stage 12 must preserve raw evidence, manifests, failed attempts, original CI ZIPs and enough pinned source/toolchain provenance to locate and reproduce the experiment. Verify the external archive after copying; keep original local evidence and do not delete it. Stage 12A created and locally tested four archives totaling 3,838,368,383 bytes. On 4 December 2026, 12B–12C verified their presence and exact sizes in private Google Drive and matched provider SHA-256 content checksums for all seven manifest entries. The uploaded manifest itself was downloaded and independently rehashed. 12D registers closure. Full archive redownload, independent hashing of downloaded large archives and restoration on another machine were not performed. See [archive inventory](archive-inventory.md) and [verification record](reports/archive-verification.json). For future milestones, allocate a fresh LV identifier and immutable reference; do not reinterpret this PASS as applying to an advanced main branch. Reuse tested wrappers where possible, preserve all failures, and keep mathematical evaluation separate from reproduction.
