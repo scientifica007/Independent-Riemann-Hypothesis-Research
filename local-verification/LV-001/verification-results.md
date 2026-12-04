@@ -1,4 +1,4 @@
-# Results through 09B
+# Results through 10ER1
 
 ## Build and axioms
 
@@ -74,3 +74,7 @@ Original diagnostic, extractor and validator ran under Bubblewrap, loopback-only
 | irhr-dependency-diagnostic.json | 37151 | `5bdb9f36714b6651d60d60d429b0065516bdbf3b1f60cc380d598d4df65e0447` |
 
 All 96 project artifacts and dependency inputs preserved under registered index exception. Diagnostic/extraction/validation 1.925/33.269/5.522 s; total stage 105 s. All ten evidence files verified. [Offline dependency audit summary](reports/offline-dependency-audit-summary.json) reconstructed from complete printed JSON with matching SHA-256. Direct three-environment comparison (10E), final report and archival remain pending.
+
+## Final direct comparison (10ER1) — PASS
+
+Five preserved copies of each graph/report artifact matched by SHA-256 and direct byte comparison. Both CI ZIP hashes/sizes and all three decompressed members matched. 96/96 local/offline project artifacts, raw explicit axiom report and four normalized axiom tables matched directly. 2,101,637 graph records and sorted multiset hash matched. Qualified name set 355/355, no missing/unexpected entries; 19 diagnostic entries and 127 incoming edges confirmed. Final dependency, source, artifact and prior evidence integrity gates passed. Both exits zero; all three new evidence hashes verified; 34 s total. Initial qualified-name wrapper failure retained. [Exact reconstructed final JSON](reports/three-environment-comparison.json), SHA-256 `8f335d16b347fe318e645c52908ae8a71f698b0d0207b874fe7b500ce55244bd`. Stage 10 PASS; stage 11 report completed; stage 12 pending.

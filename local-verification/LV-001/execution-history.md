@@ -32,12 +32,13 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 10D1 | PASS | 2026-12-04 09:23:41–09:30:52 UTC+01:00; 47/47 strict source checks, 355/355 axiom profiles, original CI validator passed inside isolated namespace; raw report and normalized TSV match 07 bytewise; all inputs preserved |
 | 10D2 | PASS | 2026-12-04 09:37:14–09:38:59 UTC+01:00; original diagnostic, extractor and validator succeeded under Bubblewrap; all three output SHA-256 fingerprints equal local/CI references; 355 roots, closure 53,918, zero unresolved inside |
 | 10E initial | BYTE COMPARISONS PASS; WRAPPER FAIL | 2026-12-04 09:51:10–09:51:12 UTC+01:00; all 15 graph/report copies, CI ZIP members, 96 compilation artifacts, raw axiom report and four normalized tables matched; sorted graph multiset matched; root-name comparison failed because reference names were unqualified and graph keys qualified |
-| 10ER1 | PENDING | Preserve failed log; repeat comparisons with exactly one IRHR. prefix on reference names; retain all acceptance criteria and complete final integrity checks |
-| 11 | PENDING | Final report |
+| 10ER1 | PASS | 2026-12-04 09:58:25–09:58:59; exact qualified names 355/355; all byte comparisons and final integrity checks passed; both exits zero |
+| 10 overall | PASS | Offline reproducibility with pinned precompiled dependencies |
+| 11 | COMPLETE | [Final scientific report](final-report.md) and exact reconstructed comparison JSON; external archive remains pending |
 | 12 | PENDING | Archival |
 
 Earlier dependency acquisition failed with HTTP/1.1 curl 56, HTTP/2 curl 92 and clone exit 128. Targeted shallow fetch and a change of network connection enabled acquisition. No TLS weakening or substituted revision reported.
 
 The initial 09B attempt exited 1 before ZIP extraction or comparison. The saved 08E log contains the stage PASS marker, whereas the overall PASS marker was printed outside the tee pipeline. This is a wrapper error, not a mathematical or artifact mismatch. The failed log remains preserved; retry created a new evidence directory and verified the failed log fingerprint. No comparison criteria were changed.
 
-10B copied 5.1 GiB of dependencies in 16.20 s. The index mismatch may reflect filesystem-dependent cache metadata; this interpretation remains unconfirmed. No completed copy audit or offline build is claimed. The failed attempt is retained; its log hash has not yet been supplied. The retry will check clean worktrees and logical index equivalence without rewriting indexes or recopying dependencies.
+10B copied 5.1 GiB of dependencies in 16.20 s. The index mismatch may reflect filesystem-dependent cache metadata; this interpretation remains unconfirmed. No completed copy audit or offline build is claimed. The failed attempt is retained; its log hash was subsequently registered in 10BR1. The retry checked clean worktrees and logical index equivalence without rewriting indexes or recopying dependencies.

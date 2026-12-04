@@ -1,6 +1,6 @@
 # Reported external local evidence hashes; NOT checksums of repository files.
 # Paths relative to local evidence root, or REPO/ or TOOLCHAIN/.
-# Original files remain local. Reconstructed reports have different bytes.
+# Original files remain local. Some reconstructed reports are byte-identical by SHA-256; see final report.
 74109587a4f319ee2ff1327cd5616099dcca45ce2fdaab6a8d3a596371c799f1  LV-001-06A-20261203-235823-S6ykLa.log
 34ae57df2afca33ccc69e9799765101bfc38e78de2f340e58ec2a4908d81cd74  LV-001-06B-20261204-000640-ODjbe9.log
 f4b43294c70d3f5c8ddefd3c88f713586cb51fc58129c1ffd06633f48b8b1362  LV-001-06C-20261204-002133-kUahXP/verification.log
@@ -92,3 +92,6 @@ d216d4c8a4c35dc32f77476c124c9cfaf41e9336b94bf7748e23b06faa0f3679  LV-001-10D2-20
 b5a93e2f606e5825a062da8a76cdad0edc8d8237ee36ce5f0906c1a9a742ea7e  LV-001-10D2-20261204-093714-HlP7X3/verification.log
 60b7c08b9d74f196db620e30d159e659dfa64f46c416595f763ae8b02b88e9a1  LV-001-10D2-20261204-093714-HlP7X3/workspace-path.txt
 89c951a6913494f6e82f900214901d346091265708b34c21df66978a0a0be175  LV-001-10E-20261204-095110-ADIeBv/verification.log
+daa767c8e49be482305afdc4128fca205a7b4fc1eb57d9fd01a45dd36d2e2769  LV-001-10ER1-20261204-095825-FFovK7/verification.log
+8f335d16b347fe318e645c52908ae8a71f698b0d0207b874fe7b500ce55244bd  LV-001-10ER1-20261204-095825-FFovK7/three-environment-comparison.json
+a0b39af9852bba77cf822fa5eda040e4ac546e13823ee8995b032c3e8da4c10a  LV-001-10ER1-20261204-095825-FFovK7/failed-attempt.sha256
