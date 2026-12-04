@@ -19,8 +19,9 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 08B | PASS | 01:01:30–01:01:33 diagnostic |
 | 08C | PASS | 01:10:10–01:10:54 graph extraction, preservation, schema/footer checks |
 | 08D | PASS | 01:25:48–01:25:54 original closure validator, preserved outputs, supplemental consistency checks |
-| 08E | PENDING | Supplemental checks and evidence |
-| 09 | PENDING | Same-commit CI comparison |
+| 08E | PASS | 01:34:10–01:34:17 independent DFS, exact direct-edge and diagnostic agreement, fingerprints |
+| 09A | PASS | Same-commit CI run/job metadata and logs compared read-only |
+| 09B | PENDING | Raw CI artifact and graph fingerprint comparison |
 | 10 | PENDING | Offline reproduction |
 | 11 | PENDING | Final report |
 | 12 | PENDING | Archival |

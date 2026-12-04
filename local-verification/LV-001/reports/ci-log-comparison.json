@@ -1,0 +1,59 @@
+{
+  "stage": "09A",
+  "reference": "FV-014-21",
+  "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+  "status": "PASS",
+  "scope": "GitHub connector read-only job/run metadata and logs; original artifact ZIP contents not yet compared",
+  "lean": {
+    "run_id": 47193522284,
+    "job_id": 144565203562,
+    "conclusion": "success",
+    "expected_names": 355,
+    "log_axiom_reports": 710,
+    "each_name_occurrences": 2,
+    "exact_expected_set": true,
+    "all_profiles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "original_explicit_gate": "PASS"
+  },
+  "dependency": {
+    "run_id": 47193522414,
+    "extract_job_id": 144565203453,
+    "validate_job_id": 144570000234,
+    "conclusion": "success",
+    "summary_non_note_fields_compared": 14,
+    "all_match": true,
+    "audited_roots": 355,
+    "project_roots": 795,
+    "project_module_reachable_records": 54098,
+    "audited_kernel_declarations": 53918,
+    "edge_occurrences": 2046743,
+    "edge_source_declarations": 54036,
+    "audited_unresolved": 0,
+    "outside_unresolved": 19,
+    "exact_unresolved_names_match": true,
+    "exact_axiom_set_match": true,
+    "edge_kind_counts_match": true,
+    "diagnostic_trust_level": 1025
+  },
+  "artifacts": [
+    {
+      "id": 15768274114,
+      "name": "irhr-kernel-dependency-graph-99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+      "bytes": 11825774,
+      "expired": false,
+      "reported_zip_sha256": "7b7b082aacd09bfa67b84fe7447677d949c6849c19630c42c73e5078c57f2b00"
+    },
+    {
+      "id": 15769761317,
+      "name": "irhr-kernel-dependency-validation-99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+      "bytes": 14799,
+      "expired": false,
+      "reported_zip_sha256": "f22358c976fd1b8ad16c364b5c11c47d4a672491dabbde1b556fe0fae4b216e4"
+    }
+  ],
+  "raw_artifact_comparison": "PENDING"
+}

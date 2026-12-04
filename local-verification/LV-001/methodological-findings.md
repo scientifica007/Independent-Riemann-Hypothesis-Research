@@ -9,3 +9,6 @@
 - No full Mathlib source rebuild, independent proof-kernel audit, mathematical novelty or RH proof established. Original evidence hashes are reported; raw original files not uploaded.
 
 - 08D console diagnostic analysis: all 127 incoming edge occurrences originate from 54 distinct definitions named with suffix ._cstage2; 56 type and 71 value. The suffix supports a compiler-related interpretation but does not independently establish safety metadata for all 54 definitions. The original graph contains no unsafe/partial field.
+
+- 08E independent iterative DFS confirms closure and direct-edge diagnostics using the same input graph; this is not independent extraction or a recheck of Lean's kernel. The fourteen outside-scope axiom-classified names are preserved in the supplemental report, without inferring safety or logical meaning from names alone.
+- 09A exact-commit CI logs match local reports; raw byte and order-independent graph fingerprint comparison remains a separate pending test.

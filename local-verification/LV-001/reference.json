@@ -4,8 +4,8 @@
   "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
   "local_head": "detached",
   "status": "IN_PROGRESS",
-  "latest_completed_stage": "08D",
-  "snapshot": "2026-12-04T01:25:54+01:00",
+  "latest_completed_stage": "09A",
+  "snapshot": "2026-12-04T01:34:17+01:00",
   "lean": "4.19.0",
   "lean_commit": "6caaee842e94",
   "lake": "5.0.0-6caaee8",
@@ -28,6 +28,7 @@
   "ci_runs_for_later_comparison": {
     "lean": 47193522284,
     "dependency_audit": 47193522414,
-    "status": "comparison pending"
-  }
+    "status": "09A log comparison PASS; raw artifacts pending"
+  },
+  "latest_completed_local_stage": "08E"
 }
