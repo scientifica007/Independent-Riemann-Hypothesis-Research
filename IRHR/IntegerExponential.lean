@@ -31,8 +31,10 @@ theorem grid_square_encode (a : GridComplex) :
       gridSquare a := by
   rw [← int_pair_rat_mul a a (10^18) (10^18) (by norm_num) (by norm_num)]
   apply Prod.ext
-  · exact grid_square_floor (gridMul a a).1
-  · exact grid_square_floor (gridMul a a).2
+  · simpa only [gridEncode, intPairRat, gridSquare, Int.cast_mul] using
+      (grid_square_floor (gridMul a a).1)
+  · simpa only [gridEncode, intPairRat, gridSquare, Int.cast_mul] using
+      (grid_square_floor (gridMul a a).2)
 
 theorem grid_square_round (a : GridComplex) :
     rcRound (rcMul (intPairRat a (10^18)) (intPairRat a (10^18))) =
