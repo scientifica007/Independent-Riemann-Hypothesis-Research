@@ -24,10 +24,8 @@ theorem int_pair_rat_mul (a c : GridComplex) (b d : ℤ)
   apply Prod.ext
   · simp only [intPairRat, gridMul, rcMul, Int.cast_mul, Int.cast_sub]
     field_simp [hb', hd']
-    ring
   · simp only [intPairRat, gridMul, rcMul, Int.cast_mul, Int.cast_add]
     field_simp [hb', hd']
-    ring
 
 theorem int_pair_pow_eq (a : GridComplex) (b : ℤ) (hb : b ≠ 0) (k : ℕ) :
     rcPow (intPairRat a b) k = intPairRat (intPairPow a k) (b^k) := by
@@ -173,9 +171,9 @@ theorem calibration_initial_grid_certificate (n : ℕ) (hl : 1 ≤ n) (hu : n �
   exact integer_taylor_grid_certificate _ _ _
     (calibration_argument_denominator_pos n hl hu) hrl hru hil hiu
 
-/-- Small signed, non-real pilot at w = -1/4 - i/2. -/
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 2000000 in
+/-- Small signed, non-real pilot at w = -1/4 - i/2. -/
 theorem integer_taylor_pilot :
     gridEncode (rcTaylor (intPairRat (-1,-2) 4) 24) =
       (683461986410031898,-373376984889383342) := by
