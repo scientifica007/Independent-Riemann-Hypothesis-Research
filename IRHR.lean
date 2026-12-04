@@ -74,3 +74,5 @@ import IRHR.ExponentialTable
 import IRHR.IntegerDirichlet
 
 import IRHR.DirichletTail
+
+import IRHR.DirichletSumTable
