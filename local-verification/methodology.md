@@ -11,3 +11,7 @@
 PASS refers only to stated stage criteria. PENDING means not established. Extraction success is not closure validation. Trust remains in Lean, imported artifacts and extractor correctness; checksums establish byte identity, not mathematical validity or provenance on their own.
 
 No source edits, dependency updates, deletion of evidence or weakening of TLS within LV. Remote documentation additions require authorization and must leave the local reference unchanged.
+
+## Milestone-driven execution (2026-12-04)
+
+Use the [LV milestone policy](../verification-assurance/lv-milestone-policy.md) to decide whether a new immutable research checkpoint warrants a local run. A new theorem count, elapsed time, or CI success alone does not justify a run. Technical exceptions (suspected integrity or trust-boundary defects) can trigger a targeted LV even without mathematical novelty. Select a reproducibility profile in advance; document untested layers. VA experiments on the existing LV-001 reference do not allocate LV-002 by themselves. Preserve previous results and archives.
