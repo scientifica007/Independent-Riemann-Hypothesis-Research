@@ -34,6 +34,7 @@ theorem log_numerator_cast (a b : ℤ) (m : ℕ) :
   | succ m ih =>
     rw [logNumeratorPartial, Int.cast_add, ih, Finset.sum_range_succ]
     push_cast
+    rfl
 
 theorem log_integer_ratio_sum (a b : ℤ) (hb : b ≠ 0) :
     2 * (∑ j ∈ range 16, ((a : ℚ)/(b : ℚ))^(2*j+1) / (2*(j : ℚ)+1)) =
@@ -52,7 +53,8 @@ theorem log_integer_ratio_sum (a b : ℤ) (hb : b ≠ 0) :
   have hp : (b : ℚ)^31 = (b : ℚ)^(2*j+1) * (b : ℚ)^(31-(2*j+1)) := by
     rw [← pow_add, he]
   rw [hw, div_pow, hp]
-  field_simp [hb', hn] <;> ring
+  field_simp [hb', hn]
+  ring
 
 theorem normalized_log_integer_ratio (n d : ℤ) (hd : d ≠ 0)
     (hnd : n+d ≠ 0) :
@@ -60,14 +62,14 @@ theorem normalized_log_integer_ratio (n d : ℤ) (hd : d ≠ 0)
   have hd' : (d : ℚ) ≠ 0 := by exact_mod_cast hd
   have hnd' : (n : ℚ)+(d : ℚ) ≠ 0 := by exact_mod_cast hnd
   have hplus : (n : ℚ)/(d : ℚ)+1 = ((n : ℚ)+(d : ℚ))/(d : ℚ) := by
-    field_simp [hd'] <;> ring
+    field_simp [hd']
   have hminus : (n : ℚ)/(d : ℚ)-1 = ((n : ℚ)-(d : ℚ))/(d : ℚ) := by
-    field_simp [hd'] <;> ring
+    field_simp [hd']
   have he : (((n : ℚ)/(d : ℚ)-1)/((n : ℚ)/(d : ℚ)+1)) =
       ((n-d : ℤ) : ℚ)/((n+d : ℤ) : ℚ) := by
     rw [hplus, hminus]
     push_cast
-    field_simp [hd', hnd'] <;> ring
+    field_simp [hd', hnd']
   unfold normalizedLogRat
   rw [he]
   exact log_integer_ratio_sum (n-d) (n+d) hnd
