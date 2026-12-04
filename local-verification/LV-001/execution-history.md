@@ -27,7 +27,9 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 10AR1 | PASS — isolation capability | 2026-12-04 08:40:11 UTC+01:00; Bubblewrap 0.11.1 created a distinct network namespace with loopback only; UID/GID and host namespace unchanged; evidence hashes verified |
 | 10B initial | FAIL — copy audit | 2026-12-04 08:44:01–08:44:21 UTC+01:00; pinned sources and 9/9 dependency revisions passed; full copy audit stopped at `Cli/.git/index` hash mismatch |
 | 10BR1 | PASS_WITH_EXPLICIT_GIT_INDEX_EXCEPTION | 2026-12-04 08:50:10–08:50:42; 54,300 regular files; all 9 index entries/flags match logically despite different raw hashes; all 54,291 other regular files match SHA-256; no prior project artifacts; original preserved |
-| 10C–10E | PENDING | Offline build, audit and comparison |
+| 10C | BUILD PASS; WRAPPER FAIL | 2026-12-04 08:57:50–09:03:41 UTC+01:00; strict isolated clean build succeeded (292.99 s, 48 modules); input/output integrity checks passed; post-build axiom parser incorrectly required report to start at column 1 |
+| 10CR1 | PENDING | Reuse successful offline build; repair parser for Lake info prefix, verify preserved logs and register 96 artifact hashes without rebuilding |
+| 10D–10E | PENDING | Offline audit and comparison |
 | 11 | PENDING | Final report |
 | 12 | PENDING | Archival |
 
