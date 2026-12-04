@@ -55,13 +55,23 @@ theorem grid_raw_convolution (a b : ℕ → GridComplex) (j m : ℕ) :
   | succ m ih =>
     rw [gridConvolution, grid_raw_add, ih, grid_raw_mul, Finset.sum_range_succ]
 
+/-- Keep the real scalar embedding explicit, avoiding elaborator cast insertion
+    through division in subsequent coordinate and norm proofs. -/
+private theorem grid_scale_ofReal (n : ℕ) :
+    (1 / ((10^n : ℝ) : ℂ)) = Complex.ofReal (1 / (10^n : ℝ)) := by
+  rw [Complex.ofReal_div, Complex.ofReal_one]
+
 theorem grid_encode_cast (a : RatComplex) :
     gridVal (gridEncode a) = rcEmbed (rcRound a) := by
+  unfold gridVal
+  rw [grid_scale_ofReal 18]
   apply Complex.ext
-  · simp [gridVal, gridRaw, gridEncode, rcEmbed, rcRound, rcRoundScalar,
-      Complex.mul_re, div_eq_mul_inv, mul_comm]
-  · simp [gridVal, gridRaw, gridEncode, rcEmbed, rcRound, rcRoundScalar,
-      Complex.mul_im, div_eq_mul_inv, mul_comm]
+  · rw [Complex.re_ofReal_mul]
+    simp [gridRaw, gridEncode, rcEmbed, rcRound, rcRoundScalar,
+      div_eq_mul_inv, mul_comm]
+  · rw [Complex.im_ofReal_mul]
+    simp [gridRaw, gridEncode, rcEmbed, rcRound, rcRoundScalar,
+      div_eq_mul_inv, mul_comm]
 
 theorem grid_raw_norm (a : GridComplex) :
     ‖gridRaw a‖ ≤ (gridL1 a : ℝ) := by
@@ -74,7 +84,8 @@ theorem grid_raw_norm (a : GridComplex) :
 
 theorem grid_val_norm (a : GridComplex) :
     ‖gridVal a‖ ≤ (gridL1 a : ℝ) / 10^18 := by
-  rw [gridVal, norm_mul, Complex.norm_of_nonneg (by norm_num : (0 : ℝ) ≤ 1 / 10^18)]
+  rw [gridVal, norm_mul, grid_scale_ofReal 18,
+    Complex.norm_of_nonneg (by norm_num : (0 : ℝ) ≤ 1 / 10^18)]
   calc
     _ ≤ (1 / (10^18 : ℝ)) * (gridL1 a : ℝ) :=
       mul_le_mul_of_nonneg_left (grid_raw_norm a) (by norm_num)
@@ -85,7 +96,7 @@ theorem grid_val_mul (a b : GridComplex) :
       ((1 / (10^36 : ℝ)) : ℂ) * (gridRaw a * gridRaw b) := by
   have h : ((1 / (10^18 : ℝ)) : ℂ) * ((1 / (10^18 : ℝ)) : ℂ) =
       ((1 / (10^36 : ℝ)) : ℂ) := by
-    rw [← Complex.ofReal_mul]
+    rw [grid_scale_ofReal 18, grid_scale_ofReal 36, ← Complex.ofReal_mul]
     congr 1
     norm_num
   calc
@@ -121,7 +132,7 @@ theorem grid_residual_bound (a b : ℕ → GridComplex) (j : ℕ)
     (h : gridL1 (gridResidual a b j) ≤ (10^28 : ℤ)) :
     ‖(if j < 1 then (1 : ℂ) else 0) -
         ∑ i ∈ range (j+1), gridVal (a i) * gridVal (b (j-i))‖ ≤ 1 / 10^8 := by
-  rw [← grid_residual_cast, norm_mul,
+  rw [← grid_residual_cast, norm_mul, grid_scale_ofReal 36,
     Complex.norm_of_nonneg (by norm_num : (0 : ℝ) ≤ 1 / 10^36)]
   have hc : (gridL1 (gridResidual a b j) : ℝ) ≤ 10^28 := by exact_mod_cast h
   calc
@@ -173,11 +184,15 @@ theorem calibration_grid_table_certificate (a b : ℕ → GridComplex)
   apply calibration_height14_certificate
     (fun j => gridVal (a j)) (fun j => gridVal (b j)) _ _ _ z hz
   · intro j hj
+    change ‖(emThreeSeries 128 (calibrationCenter 14) calibrationRadius).coeff j -
+      gridVal (a j)‖ ≤ (1 / 1000000000 : ℝ)
     rw [ha j hj]
     exact (calibration_grid_coeff_enclosure j).trans (by norm_num)
   · exact grid_inverse_budget b hU
   · intro j hj
-    exact grid_residual_bound a b j (hr j hj)
+    have hb := grid_residual_bound a b j (hr j hj)
+    have he : (10 : ℝ)^8 = 100000000 := by norm_num
+    simpa only [he] using hb
 
 #print axioms grid_raw_add
 #print axioms grid_raw_sub
