@@ -60,3 +60,5 @@ import IRHR.PoleCorrection
 import IRHR.BernoulliCorrection
 
 import IRHR.GridCertificate
+
+import IRHR.IntegerLogData
