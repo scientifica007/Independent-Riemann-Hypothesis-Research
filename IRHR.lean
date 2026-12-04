@@ -80,3 +80,5 @@ import IRHR.DirichletSumTable
 import IRHR.PoleFast
 
 import IRHR.PoleGridTable
+
+import IRHR.BernoulliInteger
