@@ -13,7 +13,7 @@ def bernoulliCorrectionDenom : ℤ :=
 
 theorem bernoulli_correction_denom_pos : 0 < bernoulliCorrectionDenom := by
   unfold bernoulliCorrectionDenom
-  positivity
+  exact mul_pos (by norm_num) bernoulli_denom_pos
 
 theorem bernoulli_correction_integer_decode (j : ℕ) :
     calibrationBernoulliCorrectionRat j =
