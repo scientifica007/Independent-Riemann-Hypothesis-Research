@@ -35,7 +35,10 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 10ER1 | PASS | 2026-12-04 09:58:25–09:58:59; exact qualified names 355/355; all byte comparisons and final integrity checks passed; both exits zero |
 | 10 overall | PASS | Offline reproducibility with pinned precompiled dependencies |
 | 11 | COMPLETE | [Final scientific report](final-report.md) and exact reconstructed comparison JSON; external archive remains pending |
-| 12 | PENDING | Archival |
+| 12A | PASS | 2026-12-04 10:11:54–10:19:02 UTC+01:00; four local gzip/tar archives created and compared against sources; 14 prior stage manifests and seven final file checksums passed |
+| 12B | PENDING | Operator uploads private archive folder |
+| 12C | PENDING | Verify uploaded copies against registered local sizes and SHA-256 |
+| 12D | PENDING | Register verified archival completion |
 
 Earlier dependency acquisition failed with HTTP/1.1 curl 56, HTTP/2 curl 92 and clone exit 128. Targeted shallow fetch and a change of network connection enabled acquisition. No TLS weakening or substituted revision reported.
 
