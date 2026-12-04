@@ -66,3 +66,5 @@ import IRHR.IntegerLogData
 import IRHR.LogTable
 
 import IRHR.IntegerTaylor
+
+import IRHR.IntegerExponential
