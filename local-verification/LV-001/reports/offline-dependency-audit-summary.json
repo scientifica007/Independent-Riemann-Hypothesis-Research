@@ -1,0 +1,42 @@
+{
+  "verification_id": "LV-001-10D2",
+  "reference": "FV-014-21",
+  "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+  "status": "PASS",
+  "network_namespace": "net:[4026533931]",
+  "diagnostic": "PASS",
+  "extraction": "PASS",
+  "original_validator": "PASS",
+  "audited_roots": 355,
+  "project_roots": 795,
+  "project_module_reachable_records": 54098,
+  "audited_proof_reachable_kernel_declarations": 53918,
+  "edge_occurrences": 2046743,
+  "audited_unresolved": 0,
+  "outside_unresolved": 19,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "files": {
+    "irhr-dependency-graph.jsonl": {
+      "bytes": 152538031,
+      "sha256": "02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac"
+    },
+    "irhr-dependency-summary.json": {
+      "bytes": 216869,
+      "sha256": "c6e703ea8f9361d25da338b4347d12146c00422ba9bcb2ec139c36514b8b67e2"
+    },
+    "irhr-dependency-diagnostic.json": {
+      "bytes": 37151,
+      "sha256": "5bdb9f36714b6651d60d60d429b0065516bdbf3b1f60cc380d598d4df65e0447"
+    }
+  },
+  "wall_seconds": {
+    "diagnostic": 1.925,
+    "extraction": 33.269,
+    "validation": 5.522
+  },
+  "three_environment_comparison": "PENDING"
+}

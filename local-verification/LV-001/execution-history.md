@@ -30,7 +30,7 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 10C | BUILD PASS; WRAPPER FAIL | 2026-12-04 08:57:50–09:03:41 UTC+01:00; strict isolated clean build succeeded (292.99 s, 48 modules); input/output integrity checks passed; post-build axiom parser incorrectly required report to start at column 1 |
 | 10CR1 | PASS | 2026-12-04 09:13:57–09:14:26 UTC+01:00; preserved build logs verified; 355/355 axiom profiles and 96/96 project artifact hashes identical; no rebuild |
 | 10D1 | PASS | 2026-12-04 09:23:41–09:30:52 UTC+01:00; 47/47 strict source checks, 355/355 axiom profiles, original CI validator passed inside isolated namespace; raw report and normalized TSV match 07 bytewise; all inputs preserved |
-| 10D2 | PENDING | Extract and validate dependency graph under Bubblewrap |
+| 10D2 | PASS | 2026-12-04 09:37:14–09:38:59 UTC+01:00; original diagnostic, extractor and validator succeeded under Bubblewrap; all three output SHA-256 fingerprints equal local/CI references; 355 roots, closure 53,918, zero unresolved inside |
 | 10E | PENDING | Final three-environment comparison |
 | 11 | PENDING | Final report |
 | 12 | PENDING | Archival |

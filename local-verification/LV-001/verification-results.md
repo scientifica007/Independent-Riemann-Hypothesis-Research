@@ -62,3 +62,15 @@ Clean IRHR build under Bubblewrap 0.11.1, isolated network and PID namespaces, c
 ## Offline explicit axiom audit (10D1) — PASS
 
 47/47 original strict source commands and original CI validator succeeded under Bubblewrap (network namespace net:[4026533931], host net:[4026531833], loopback only). 355 expected distinct reports, no missing/unexpected/duplicate names or forbidden axioms. Raw report SHA-256 `2a9ac0da092bd9bfde15feeda01ba8767b37391e0436c3c2c56a4363300566c5` and normalized TSV SHA-256 `cfabfc09f377657e816439c5adf900b1ba36c4621dc741946fd25d04ad9b8995` match stage 07; raw cmp passed. All 96 project artifacts, original repository and dependency inputs preserved. Audit 369.627 s; whole stage 431 s. Both verification and logging exits zero; all ten evidence files verified. [Offline axiom audit summary](reports/offline-axiom-audit-summary.json) reconstructed from full printed JSON with independently verified SHA-256 matching local original. 10D2 and 10E pending.
+
+## Offline dependency graph audit (10D2) — PASS
+
+Original diagnostic, extractor and validator ran under Bubblewrap, loopback-only distinct network namespace; all exits zero. 355 audited roots, 795 project roots, 54,098 reachable records, 53,918 audited kernel declarations, 2,046,743 edge occurrences, zero unresolved inside closure and 19 outside. Exactly the three allowed axioms. All three generated artifact hashes and sizes match 09B reference records:
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| irhr-dependency-graph.jsonl | 152538031 | `02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac` |
+| irhr-dependency-summary.json | 216869 | `c6e703ea8f9361d25da338b4347d12146c00422ba9bcb2ec139c36514b8b67e2` |
+| irhr-dependency-diagnostic.json | 37151 | `5bdb9f36714b6651d60d60d429b0065516bdbf3b1f60cc380d598d4df65e0447` |
+
+All 96 project artifacts and dependency inputs preserved under registered index exception. Diagnostic/extraction/validation 1.925/33.269/5.522 s; total stage 105 s. All ten evidence files verified. [Offline dependency audit summary](reports/offline-dependency-audit-summary.json) reconstructed from complete printed JSON with matching SHA-256. Direct three-environment comparison (10E), final report and archival remain pending.
