@@ -25,10 +25,14 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 09BR1 | PASS | 2026-12-04 02:08:20–02:08:22; corrected log marker, unchanged criteria; all three extracted CI files match local SHA-256, normalized comparisons pass |
 | 10A | PREFLIGHT COMPLETE — isolation unavailable via unshare | 2026-12-04 08:36:03–08:36:05 UTC+01:00; pinned reference, tools, 9 dependencies, 96 project artifacts and prior evidence passed; unprivileged network namespace probe rejected at uid_map |
 | 10AR1 | PASS — isolation capability | 2026-12-04 08:40:11 UTC+01:00; Bubblewrap 0.11.1 created a distinct network namespace with loopback only; UID/GID and host namespace unchanged; evidence hashes verified |
-| 10B–10E | PENDING | Separate workspace, offline build, audit and comparison |
+| 10B initial | FAIL — copy audit | 2026-12-04 08:44:01–08:44:21 UTC+01:00; pinned sources and 9/9 dependency revisions passed; full copy audit stopped at `Cli/.git/index` hash mismatch |
+| 10BR1 | PENDING | Reuse workspace; compare Git index staged entries and flags, record raw index differences and require exact hashes for all other regular files |
+| 10C–10E | PENDING | Offline build, audit and comparison |
 | 11 | PENDING | Final report |
 | 12 | PENDING | Archival |
 
 Earlier dependency acquisition failed with HTTP/1.1 curl 56, HTTP/2 curl 92 and clone exit 128. Targeted shallow fetch and a change of network connection enabled acquisition. No TLS weakening or substituted revision reported.
 
 The initial 09B attempt exited 1 before ZIP extraction or comparison. The saved 08E log contains the stage PASS marker, whereas the overall PASS marker was printed outside the tee pipeline. This is a wrapper error, not a mathematical or artifact mismatch. The failed log remains preserved; retry created a new evidence directory and verified the failed log fingerprint. No comparison criteria were changed.
+
+10B copied 5.1 GiB of dependencies in 16.20 s. The index mismatch may reflect filesystem-dependent cache metadata; this interpretation remains unconfirmed. No completed copy audit or offline build is claimed. The failed attempt is retained; its log hash has not yet been supplied. The retry will check clean worktrees and logical index equivalence without rewriting indexes or recopying dependencies.
