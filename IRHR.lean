@@ -72,3 +72,5 @@ import IRHR.IntegerExponential
 import IRHR.ExponentialTable
 
 import IRHR.IntegerDirichlet
+
+import IRHR.DirichletTail
