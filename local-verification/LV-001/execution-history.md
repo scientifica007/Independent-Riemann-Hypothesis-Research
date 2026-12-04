@@ -31,7 +31,8 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 10CR1 | PASS | 2026-12-04 09:13:57–09:14:26 UTC+01:00; preserved build logs verified; 355/355 axiom profiles and 96/96 project artifact hashes identical; no rebuild |
 | 10D1 | PASS | 2026-12-04 09:23:41–09:30:52 UTC+01:00; 47/47 strict source checks, 355/355 axiom profiles, original CI validator passed inside isolated namespace; raw report and normalized TSV match 07 bytewise; all inputs preserved |
 | 10D2 | PASS | 2026-12-04 09:37:14–09:38:59 UTC+01:00; original diagnostic, extractor and validator succeeded under Bubblewrap; all three output SHA-256 fingerprints equal local/CI references; 355 roots, closure 53,918, zero unresolved inside |
-| 10E | PENDING | Final three-environment comparison |
+| 10E initial | BYTE COMPARISONS PASS; WRAPPER FAIL | 2026-12-04 09:51:10–09:51:12 UTC+01:00; all 15 graph/report copies, CI ZIP members, 96 compilation artifacts, raw axiom report and four normalized tables matched; sorted graph multiset matched; root-name comparison failed because reference names were unqualified and graph keys qualified |
+| 10ER1 | PENDING | Preserve failed log; repeat comparisons with exactly one IRHR. prefix on reference names; retain all acceptance criteria and complete final integrity checks |
 | 11 | PENDING | Final report |
 | 12 | PENDING | Archival |
 
