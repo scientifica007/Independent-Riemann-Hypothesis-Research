@@ -1344,9 +1344,7 @@ theorem calibration_log_table_eq (n : ℕ) (hl : 1 ≤ n) (hu : n ≤ 128) :
   unfold calibrationLogTable calibrationLogInteger
   dsimp only
   rw [h2, hn]
-  first
-  | rfl
-  | norm_num
+  rfl
 
 #print axioms log_table_block_01
 #print axioms log_table_block_02
