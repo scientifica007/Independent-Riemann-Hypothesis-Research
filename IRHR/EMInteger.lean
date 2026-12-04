@@ -60,7 +60,8 @@ theorem em_floor_cancel (p q : ℤ) (hq : 0 < q) :
       (p : ℚ)/(q.toNat : ℚ) := by
     rw [hqQ]
     push_cast
-    field_simp [hq'] <;> ring
+    field_simp [hq']
+    ring
   rw [h, Rat.floor_intCast_div_natCast, hqN]
 
 def emIntegerGrid (j : ℕ) : GridComplex :=
