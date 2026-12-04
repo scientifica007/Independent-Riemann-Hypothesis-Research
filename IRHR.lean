@@ -82,3 +82,5 @@ import IRHR.PoleFast
 import IRHR.PoleGridTable
 
 import IRHR.BernoulliInteger
+
+import IRHR.BernoulliCorrectionTable
