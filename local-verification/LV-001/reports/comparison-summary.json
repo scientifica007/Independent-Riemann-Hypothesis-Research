@@ -1,0 +1,69 @@
+{
+  "verification_id": "LV-001-09B",
+  "reference": "FV-014-21",
+  "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2",
+  "ci_run_id": 47193522414,
+  "ci_artifacts": {
+    "graph": {
+      "artifact_id": 15768274114,
+      "zip_sha256": "7b7b082aacd09bfa67b84fe7447677d949c6849c19630c42c73e5078c57f2b00",
+      "zip_bytes": 11825774,
+      "members": {
+        "irhr-dependency-graph.jsonl": {
+          "bytes": 152538031,
+          "sha256": "02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac"
+        }
+      },
+      "integrity": "PASS"
+    },
+    "validation": {
+      "artifact_id": 15769761317,
+      "zip_sha256": "f22358c976fd1b8ad16c364b5c11c47d4a672491dabbde1b556fe0fae4b216e4",
+      "zip_bytes": 14799,
+      "members": {
+        "irhr-dependency-summary.json": {
+          "bytes": 216869,
+          "sha256": "c6e703ea8f9361d25da338b4347d12146c00422ba9bcb2ec139c36514b8b67e2"
+        },
+        "irhr-dependency-diagnostic.json": {
+          "bytes": 37151,
+          "sha256": "5bdb9f36714b6651d60d60d429b0065516bdbf3b1f60cc380d598d4df65e0447"
+        }
+      },
+      "integrity": "PASS"
+    }
+  },
+  "graph_comparison": {
+    "local_bytes": 152538031,
+    "ci_bytes": 152538031,
+    "local_sha256": "02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac",
+    "ci_sha256": "02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac",
+    "raw_identity": true,
+    "local_sorted_record_sha256": "d3e53118e84d76b05833eb5e3038910e2ef279fae24e37c5dfb3535e633b151f",
+    "ci_sorted_record_sha256": "d3e53118e84d76b05833eb5e3038910e2ef279fae24e37c5dfb3535e633b151f",
+    "record_multiset_equal": true
+  },
+  "summary_comparison": {
+    "local_sha256": "c6e703ea8f9361d25da338b4347d12146c00422ba9bcb2ec139c36514b8b67e2",
+    "ci_sha256": "c6e703ea8f9361d25da338b4347d12146c00422ba9bcb2ec139c36514b8b67e2",
+    "raw_identity": true,
+    "normalized_equality": true,
+    "different_fields": [],
+    "direct_entries_local": 355,
+    "direct_entries_ci": 355,
+    "direct_matches": 355,
+    "direct_differences": []
+  },
+  "diagnostic_comparison": {
+    "local_sha256": "5bdb9f36714b6651d60d60d429b0065516bdbf3b1f60cc380d598d4df65e0447",
+    "ci_sha256": "5bdb9f36714b6651d60d60d429b0065516bdbf3b1f60cc380d598d4df65e0447",
+    "raw_identity": true,
+    "normalized_equality": true,
+    "local_unresolved": 19,
+    "ci_unresolved": 19,
+    "provenance_differences": []
+  },
+  "comparison_status": "PASS",
+  "offline_reproducibility": "PENDING",
+  "riemann_hypothesis_proof": "NOT ESTABLISHED"
+}

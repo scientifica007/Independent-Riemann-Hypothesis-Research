@@ -55,5 +55,5 @@
       "reported_zip_sha256": "f22358c976fd1b8ad16c364b5c11c47d4a672491dabbde1b556fe0fae4b216e4"
     }
   ],
-  "raw_artifact_comparison": "PENDING"
+  "raw_artifact_comparison": "PASS (09BR1; see comparison-summary.json)"
 }

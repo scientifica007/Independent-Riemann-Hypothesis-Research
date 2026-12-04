@@ -22,11 +22,11 @@ Times UTC+01:00. Early setup is summarized from the handoff; later results come 
 | 08E | PASS | 01:34:10–01:34:17 independent DFS, exact direct-edge and diagnostic agreement, fingerprints |
 | 09A | PASS | Same-commit CI run/job metadata and logs compared read-only |
 | 09B initial | FAIL — procedural | 2026-12-04 02:02:48; all preflight hashes passed; incorrect grep searched for a terminal-only stage marker outside the saved 08E log; comparison not executed |
-| 09BR1 | PENDING | Retry with actual saved marker `LV-001-08E - RESULT: PASS`; unchanged comparison criteria |
+| 09BR1 | PASS | 2026-12-04 02:08:20–02:08:22; corrected log marker, unchanged criteria; all three extracted CI files match local SHA-256, normalized comparisons pass |
 | 10 | PENDING | Offline reproduction |
 | 11 | PENDING | Final report |
 | 12 | PENDING | Archival |
 
 Earlier dependency acquisition failed with HTTP/1.1 curl 56, HTTP/2 curl 92 and clone exit 128. Targeted shallow fetch and a change of network connection enabled acquisition. No TLS weakening or substituted revision reported.
 
-The initial 09B attempt exited 1 before ZIP extraction or comparison. The saved 08E log contains the stage PASS marker, whereas the overall PASS marker was printed outside the tee pipeline. This is a wrapper error, not a mathematical or artifact mismatch. The failed log remains preserved; retry creates a new evidence directory.
+The initial 09B attempt exited 1 before ZIP extraction or comparison. The saved 08E log contains the stage PASS marker, whereas the overall PASS marker was printed outside the tee pipeline. This is a wrapper error, not a mathematical or artifact mismatch. The failed log remains preserved; retry created a new evidence directory and verified the failed log fingerprint. No comparison criteria were changed.

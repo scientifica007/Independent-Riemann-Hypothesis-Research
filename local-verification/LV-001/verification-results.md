@@ -1,4 +1,4 @@
-# Results through 08E and CI log comparison 09A
+# Results through 09B
 
 ## Build and axioms
 
@@ -23,7 +23,7 @@
 
 Graph SHA-256: `02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac`. Preserved graph matched original byte-for-byte. Schema, footer, post-integrity and both pipeline exits passed. All 19 unresolved names are classified absent. See [extraction summary](reports/extraction-summary.json).
 
-The 17 axioms and 19 unresolved names are module-wide counts, NOT audited-proof-closure counts. Original closure validation is now complete (08D); CI comparison, offline reproduction and RH proof remain unestablished.
+The 17 axioms and 19 unresolved names are module-wide counts, NOT audited-proof-closure counts. Original closure validation is now complete (08D); CI comparison subsequently passed (09A/09B); offline reproduction and RH proof remain unestablished.
 
 ## Audited proof closure (08D)
 
@@ -39,4 +39,18 @@ Sorted raw JSONL record multiset SHA-256: `d3e53118e84d76b05833eb5e3038910e2ef27
 
 ## CI log comparison (09A) — PASS
 
-Read-only inspection of [Lean run 47193522284](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/47193522284) and [dependency audit run 47193522414](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/47193522414) confirmed completed/success, exact pinned head SHA. Lean job log: 710 reports, 355 distinct expected names each appearing twice (build and explicit gate); all have exactly the permitted three axioms. The original explicit gate reports 355 expected names without missing/duplicate/unexpected reports. Dependency extract/validate jobs succeeded. All 14 non-note printed summary fields agree with local reported results (including edge-kind counts, exact unresolved names and axiom set). Raw CI ZIP contents and fingerprints have not been compared; 09B pending. CI artifacts listed as available; see [comparison report](reports/ci-log-comparison.json).
+Read-only inspection of [Lean run 47193522284](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/47193522284) and [dependency audit run 47193522414](https://github.com/scientifica007/Independent-Riemann-Hypothesis-Research/actions/runs/47193522414) confirmed completed/success, exact pinned head SHA. Lean job log: 710 reports, 355 distinct expected names each appearing twice (build and explicit gate); all have exactly the permitted three axioms. The original explicit gate reports 355 expected names without missing/duplicate/unexpected reports. Dependency extract/validate jobs succeeded. All 14 non-note printed summary fields agree with local reported results (including edge-kind counts, exact unresolved names and axiom set). Raw CI ZIP contents and fingerprints were compared subsequently in 09BR1. CI artifacts listed as available; see [comparison report](reports/ci-log-comparison.json).
+
+## CI artifact comparison (09BR1) — PASS
+
+Operator downloaded both artifacts of run 47193522414, verified ZIP SHA-256 against GitHub metadata, extracted only expected files to a fresh evidence directory, and checked every previous evidence fingerprint. All three extracted cloud files have the same sizes and SHA-256 fingerprints as the local originals:
+
+| File | Bytes | Shared SHA-256 |
+|---|---:|---|
+| irhr-dependency-graph.jsonl | 152538031 | `02dae289dec4205c38038fe8036ef6c0e194b2a6f46a3883ab0a5734347435ac` |
+| irhr-dependency-summary.json | 216869 | `c6e703ea8f9361d25da338b4347d12146c00422ba9bcb2ec139c36514b8b67e2` |
+| irhr-dependency-diagnostic.json | 37151 | `5bdb9f36714b6651d60d60d429b0065516bdbf3b1f60cc380d598d4df65e0447` |
+
+Total 152,792,051 bytes. Sorted raw record multiset SHA-256 also identical: `d3e53118e84d76b05833eb5e3038910e2ef279fae24e37c5dfb3535e633b151f`. Full normalized summary and diagnostic comparisons passed; 355/355 direct-dependency entries and 19/19 unresolved provenance entries matched; zero differences. All 2,101,637 graph records (2,046,743 edge occurrences) are covered by the graph hash comparison. Matching hashes give strong evidence of byte identity; no independent proof-kernel audit, full Mathlib rebuild or RH proof is claimed.
+
+Retry 09BR1 ran 2026-12-04 02:08:20–02:08:22 UTC+01:00; Python comparison wall time 1.04 s, max RSS 206,604 KiB; both verification and logging exits zero; all eight recorded evidence files passed SHA-256 verification. Initial procedural failure retained. The full printed [comparison summary](reports/comparison-summary.json) was reconstructed with the original reported SHA-256 `d0188acef4f15d660bb12251a893203ca8595f204bac8bd41d2e07ab6cf4202f`. Raw archives remain local. Stage 09 complete; 10 offline reproduction pending.
