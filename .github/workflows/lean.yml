@@ -104,6 +104,7 @@ jobs:
           lake env lean -DwarningAsError=true IRHR/PoleGridTable.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/BernoulliInteger.lean | tee -a axiom-report.txt
           lake env lean -DwarningAsError=true IRHR/BernoulliCorrectionTable.lean | tee -a axiom-report.txt
+          lake env lean -DwarningAsError=true IRHR/EMInteger.lean | tee -a axiom-report.txt
           python3 - <<'PY'
           import re
           from pathlib import Path
