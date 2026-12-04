@@ -150,56 +150,64 @@ theorem log_table_block_01 (n : ℕ) (hl : 1 ≤ n) (hu : n ≤ 8) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 1 = 0 := by decide
+  · have hk : Nat.log 2 1 = 0 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 0 2 16 = 0 ∧
       logDenominator 2 = 9690758392253408870400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 2 = 1 := by decide
+  · have hk : Nat.log 2 2 = 1 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 0 4 16 = 0 ∧
       logDenominator 4 = 20810745184082965421442151219200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 3 = 1 := by decide
+  · have hk : Nat.log 2 3 = 1 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 1 5 16 = 8520233995689567755175156837161600 ∧
       logDenominator 5 = 21013482603826560080051422119140625
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 4 = 2 := by decide
+  · have hk : Nat.log 2 4 = 2 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 0 8 16 = 0 ∧
       logDenominator 8 = 44690734985512918117896448321175263641600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 5 = 2 := by decide
+  · have hk : Nat.log 2 5 = 2 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 1 9 16 = 384175825886965898795344795051793676981504 ∧
       logDenominator 9 = 1721653274873292859730305796744428723241325
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 6 = 2 := by decide
+  · have hk : Nat.log 2 6 = 2 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 2 10 16 = 18297063182877049238426716683639934733516800 ∧
       logDenominator 10 = 45126110279250000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 7 = 2 := by decide
+  · have hk : Nat.log 2 7 = 2 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 3 11 16 = 484720177639790424911208561810117114415702272 ∧
       logDenominator 11 = 866166016202039495523480749706981071594822175
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 8 = 3 := by decide
+  · have hk : Nat.log 2 8 = 3 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 0 16 16 = 0 ∧
       logDenominator 16 = 95972622598490508550945558927000930812424932556800
@@ -214,56 +222,64 @@ theorem log_table_block_02 (n : ℕ) (hl : 9 ≤ n) (hu : n ≤ 16) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 9 = 3 := by decide
+  · have hk : Nat.log 2 9 = 3 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 1 17 16 = 74033316732414876867759909884154952548944493986816 ∧
       logDenominator 17 = 628556704451032831907168600156262557764266656091525
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 10 = 3 := by decide
+  · have hk : Nat.log 2 10 = 3 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 2 18 16 = 825011304049154363996625845895638234387573838446592 ∧
       logDenominator 18 = 3697222255316045688185989388548272318262262995353600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 11 = 3 := by decide
+  · have hk : Nat.log 2 11 = 3 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 3 19 16 = 6292683249776030629554764676001715346636310502694912 ∧
       logDenominator 19 = 19760117828337745725477254622413846115087077355235575
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 12 = 3 := by decide
+  · have hk : Nat.log 2 12 = 3 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 4 20 16 = 39292643991651296834012227324445548960014565533286400 ∧
       logDenominator 20 = 96907583922534088704000000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 13 = 3 := by decide
+  · have hk : Nat.log 2 13 = 3 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 5 21 16 = 213511987274677608283427799279198639325141540184448000 ∧
       logDenominator 21 = 439770443099682540980582634384181194199532182605391425
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 14 = 3 := by decide
+  · have hk : Nat.log 2 14 = 3 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 6 22 16 = 1040928655337105171643792238404823784172665703556448256 ∧
       logDenominator 22 = 1860077356247182880886844110038522642695397902280294400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 15 = 3 := by decide
+  · have hk : Nat.log 2 15 = 3 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 7 23 16 = 4638431809166940150174560880231786047418278560960550912 ∧
       logDenominator 23 = 7378886274696208769160373818523813417334897746520831475
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 16 = 4 := by decide
+  · have hk : Nat.log 2 16 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 0 32 16 = 0 ∧
       logDenominator 32 = 206099637685933636596359762733954924600461897893230831206400
@@ -278,56 +294,64 @@ theorem log_table_block_03 (n : ℕ) (hl : 17 ≤ n) (hu : n ≤ 24) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 17 = 4 := by decide
+  · have hk : Nat.log 2 17 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 1 33 16 = 32434639782882027724670598659520536097546700909598441212416 ∧
       logDenominator 33 = 535007704973249999128635661047542791836741103184491272124725
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 18 = 4 := by decide
+  · have hk : Nat.log 2 18 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 2 34 16 = 158985337090065739625447864866176334897074220496321687584768 ∧
       logDenominator 34 = 1349815244649361823231777222814624087593418082668189528883200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 19 = 4 := by decide
+  · have hk : Nat.log 2 19 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 3 35 16 = 569754102541050553142554513028912846795281731123385634035200 ∧
       logDenominator 35 = 3315410245701321929497568855327747754170559346675872802734375
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 20 = 4 := by decide
+  · have hk : Nat.log 2 20 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 4 36 16 = 1771698284860715184910593931235051022870906112456650041327616 ∧
       logDenominator 36 = 7939724336312889187400318994608933262119261557997355977932800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 21 = 4 := by decide
+  · have hk : Nat.log 2 21 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 5 37 16 = 5048291254990720216515285178951149742229702069821646239552000 ∧
       logDenominator 37 = 18564418340006836882537630319037305180690654842061461084103025
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 22 = 4 := by decide
+  · have hk : Nat.log 2 22 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 6 38 16 = 13513434380937525439316002662201701726852128607587983452798976 ∧
       logDenominator 38 = 42434529918908579966644301297566148820937824716479484500377600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 23 = 4 := by decide
+  · have hk : Nat.log 2 23 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 7 39 16 = 34452779198797384218426067932802411143889360512399363712163328 ∧
       logDenominator 39 = 94935953844466974131752762009878685095664329464352161751399075
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 24 = 4 := by decide
+  · have hk : Nat.log 2 24 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 8 40 16 = 84380310458756608469035428411305607058014685324556943700787200 ∧
       logDenominator 40 = 208107451840829654214421512192000000000000000000000000000000000
@@ -342,56 +366,64 @@ theorem log_table_block_04 (n : ℕ) (hl : 25 ≤ n) (hu : n ≤ 32) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 25 = 4 := by decide
+  · have hk : Nat.log 2 25 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 9 41 16 = 199683322826916985063025943010101267874443868087115433604471296 ∧
       logDenominator 41 = 447432430045315797475397418351332100786071644023881545965854925
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 26 = 4 := by decide
+  · have hk : Nat.log 2 26 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 10 42 16 = 458513501324354248260410548340705264494591212831636983906304000 ∧
       logDenominator 42 = 944399835430282690746891092852791664412607811394828121826918400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 27 = 4 := by decide
+  · have hk : Nat.log 2 27 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 11 43 16 = 1024843898158419860832711779768093500287261017118568982920193536 ∧
       logDenominator 43 = 1958619271508741377882424275586739670260725311001315098025742975
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 28 = 4 := by decide
+  · have hk : Nat.log 2 28 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 12 44 16 = 2235377266071061283761277112683676680832280806957888074718117888 ∧
       logDenominator 44 = 3994485706555895882770029464632840025266113640000434136625971200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 29 = 4 := by decide
+  · have hk : Nat.log 2 29 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 13 45 16 = 4767810179118615921514111418881138007126871716318832890870899200 ∧
       logDenominator 45 = 8017072802750826160098918698469310641481191851198673248291015625
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 30 = 4 := by decide
+  · have hk : Nat.log 2 30 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 14 46 16 = 9960956462549060474694533835878246986665305825971754256591486976 ∧
       logDenominator 46 = 15846037615361744499366109464847208812329692650405534483926220800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 31 = 4 := by decide
+  · have hk : Nat.log 2 31 = 4 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 15 47 16 = 20413839240774321487299191555855155997406722436030105829822656000 ∧
       logDenominator 47 = 30864659942175697394897848004511900094927172146592967802782121275
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 32 = 5 := by decide
+  · have hk : Nat.log 2 32 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 0 64 16 = 0 ∧
       logDenominator 64 = 442595601789267044203856966796327974948564858972758859905192112947200
@@ -406,56 +438,64 @@ theorem log_table_block_05 (n : ℕ) (hl : 33 ≤ n) (hu : n ≤ 40) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 33 = 5 := by decide
+  · have hk : Nat.log 2 33 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 1 65 16 = 22023830842001724101714450708882271409841620902722451670155409241600 ∧
       logDenominator 65 = 715718027439213365525580927759576584009568268549628555774688720703125
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 34 = 5 := by decide
+  · have hk : Nat.log 2 34 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 2 66 16 = 69652858562509424851812756807691070789675273119709378749952654573568 ∧
       logDenominator 66 = 1148920297984062650544759330649268696049669404698175734086565153996800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 35 = 5 := by decide
+  · have hk : Nat.log 2 35 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 3 67 16 = 164101943067441567809471469511923880019527831335513336116578072846848 ∧
       logDenominator 67 = 1831246400789215326435405311061811229928447471307830808219104932432775
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 36 = 5 := by decide
+  · have hk : Nat.log 2 36 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 4 68 16 = 341418411672684079090674934476627387476038651558197268236053893873664 ∧
       logDenominator 68 = 2898706165705624009025708099973257763373785004957449223041495701913600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 37 = 5 := by decide
+  · have hk : Nat.log 2 37 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 5 69 16 = 661702107048734704651259895163403376223536432417651614164167046848000 ∧
       logDenominator 69 = 4557741746084608759813432556493872205003992808818261372338289634831825
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 38 = 5 := by decide
+  · have hk : Nat.log 2 38 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 6 70 16 = 1223537618587821311614990829678193289709996721140603319488704256409600 ∧
       logDenominator 70 = 7119789289055251135579837972570415982750000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 39 = 5 := by decide
+  · have hk : Nat.log 2 39 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 7 71 16 = 2186349144686271718205342021185449575175906695333152093408048324971008 ∧
       logDenominator 71 = 11051893994605303586426219151441969415655906161486229493201111963612675
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 40 = 5 := by decide
+  · have hk : Nat.log 2 40 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 8 72 16 = 3804693095928031817180796809295308516060944891443905072609579570823168 ∧
       logDenominator 72 = 17050428181859582141578192670906484335124412021634325589845736842854400
@@ -470,56 +510,64 @@ theorem log_table_block_06 (n : ℕ) (hl : 41 ≤ n) (hu : n ≤ 48) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 41 = 5 := by decide
+  · have hk : Nat.log 2 41 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 9 73 16 = 6480391481014913505813662198231909155581064468123521700569380160751104 ∧
       logDenominator 73 = 26147884872483387122597313556125248599234171169559267208430917823047725
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 42 = 5 := by decide
+  · have hk : Nat.log 2 42 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 10 74 16 = 10841122920433970056709594463854347862237700254853739575878610845696000 ∧
       logDenominator 74 = 39866784819795986413452857854801635977518866619739010289099598934835200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 43 = 5 := by decide
+  · have hk : Nat.log 2 43 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 11 75 16 = 17857964343401759168770595019471880156673434101122638563663462241497600 ∧
       logDenominator 75 = 60440363211832890773900477262257913135812259497470222413539886474609375
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 44 = 5 := by decide
+  · have hk : Nat.log 2 44 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 12 76 16 = 29019879361384338790515132021802622136188308698788203186180380791144448 ∧
       logDenominator 76 = 91127459111422941485269022468908486791298458603329929092030345825484800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 45 = 5 := by decide
+  · have hk : Nat.log 2 45 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 13 77 16 = 46590916271475835873064743950495560224422819766422621366207956944383488 ∧
       logDenominator 77 = 136659674111877224082402712818299218807764258356639218637306865109226025
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 46 = 5 := by decide
+  · have hk : Nat.log 2 46 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 14 78 16 = 73986779957571923874243241182630340746475376821554534817475325585260544 ∧
       logDenominator 78 = 203873408488275562223978053995050090706680463221580866274580554684825600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 47 = 5 := by decide
+  · have hk : Nat.log 2 47 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 15 79 16 = 116322660475338368815582837724332573566052327434222386494681683706944000 ∧
       logDenominator 79 = 302599168560871033840165762220543981730196133172914363768137512465426075
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 48 = 5 := by decide
+  · have hk : Nat.log 2 48 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 16 80 16 = 181205336923343195099191896845953409487799924078351609442297116727705600 ∧
       logDenominator 80 = 446907349855129181178964483211752636416000000000000000000000000000000000
@@ -534,56 +582,64 @@ theorem log_table_block_07 (n : ℕ) (hl : 49 ≤ n) (hu : n ≤ 56) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 49 = 5 := by decide
+  · have hk : Nat.log 2 49 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 17 81 16 = 279871783099690133206684371843823804340631154595973664066942910279013888 ∧
       logDenominator 81 = 656845888231782591081110032947308418807276590502414004166247027737081925
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 50 = 5 := by decide
+  · have hk : Nat.log 2 50 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 18 82 16 = 428816670549109359676308462013972371584435923810949433154031807845367808 ∧
       logDenominator 82 = 960853827107219574074495638210900805455576801697762541450633817777766400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 51 = 5 := by decide
+  · have hk : Nat.log 2 51 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 19 83 16 = 652106152338942819696662791066310710175432153512415965486371131279081984 ∧
       logDenominator 83 = 1399100024032788807487467129081008303906113454745774862563237484758465975
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 52 = 5 := by decide
+  · have hk : Nat.log 2 52 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 20 84 16 = 984650246481277092298564098328378088289649614000428200010827004116992000 ∧
       logDenominator 84 = 2028083203760423122396389528738219770476778800007461463393859150230323200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 53 = 5 := by decide
+  · have hk : Nat.log 2 53 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 21 85 16 = 1476807814694407713243599167504468833545030372933596095902528022406233600 ∧
       logDenominator 85 = 2926945241405781507059785538149357576688130647370242513716220855712890625
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 54 = 5 := by decide
+  · have hk : Nat.log 2 54 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 22 86 16 = 2200835513047783964656684210548958024001976336969974967981106907555299328 ∧
       logDenominator 86 = 4206102858222694398063494998420769047517819501995038679505800121863372800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 55 = 5 := by decide
+  · have hk : Nat.log 2 55 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 23 87 16 = 3259876957181687957537339044016558715377305530349745483155443699122416128 ∧
       logDenominator 87 = 6019005380785860842903557561237415751343771978041995124656276171053444275
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 56 = 5 := by decide
+  · have hk : Nat.log 2 56 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 24 88 16 = 4800436125998549312883230535084849068606238063486309265071360373816295424 ∧
       logDenominator 88 = 8578092736998512806239163219777218278058885890410691021305271044118937600
@@ -598,56 +654,64 @@ theorem log_table_block_08 (n : ℕ) (hl : 57 ≤ n) (hu : n ≤ 64) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 57 = 5 := by decide
+  · have hk : Nat.log 2 57 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 25 89 16 = 7029609861169409592079290322189198656069258242982813222091346252258240000 ∧
       logDenominator 89 = 12176377569208441625465476245281299107491527652270165111790281397584495325
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 58 = 5 := by decide
+  · have hk : Nat.log 2 58 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 26 90 16 = 10238794396425178743844005673297322325936264472188388387589824511056281600 ∧
       logDenominator 90 = 17216532748732928597303057967444287232413250000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 59 = 5 := by decide
+  · have hk : Nat.log 2 59 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 27 91 16 = 14836164121733997976743215340366740005080301204100442616481818984775520768 ∧
       logDenominator 91 = 24249961997339385747547727645095468901898258064987638328167915940618076175
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 60 = 5 := by decide
+  · have hk : Nat.log 2 60 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 28 92 16 = 21390991121764031767169629207531251122769018310193475975904614496964968448 ∧
       logDenominator 92 = 34029106664582259917142666441137411742919515751611665872931678006437478400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 61 = 5 := by decide
+  · have hk : Nat.log 2 61 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 29 93 16 = 30693887929720400120099324984492812064138514895320154924882663659121380864 ∧
       logDenominator 93 = 47577246678166359950113651867247077935075047523416593765976514995082459225
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 62 = 5 := by decide
+  · have hk : Nat.log 2 62 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 30 94 16 = 43838385962463590252270053549818626160920066836649378305253624499929088000 ∧
       logDenominator 94 = 66281352526902935698539327220078735675265749935689457268265094344815411200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 63 = 5 := by decide
+  · have hk : Nat.log 2 63 = 5 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 31 95 16 = 62331001139019913767361656644148236349260162372832654654003901017625049600 ∧
       logDenominator 95 = 92015219052963637399846942268376453384231204889880376867949962615966796875
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 64 = 6 := by decide
+  · have hk : Nat.log 2 64 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 0 128 16 = 0 ∧
       logDenominator 128 = 950466817519170519333076014725993272646996675711425729093522892852681087385600
@@ -662,56 +726,64 @@ theorem log_table_block_09 (n : ℕ) (hl : 65 ≤ n) (hu : n ≤ 72) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 65 = 6 := by decide
+  · have hk : Nat.log 2 65 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 1 129 16 = 18756763587488806969061267597585031590224069067538023827420392390325516045824 ∧
       logDenominator 129 = 1209787017459994396849448879040082110477890377420860626946523976930508740522325
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 66 = 6 := by decide
+  · have hk : Nat.log 2 66 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 2 130 16 = 47295816599516774096239271662626686209732787158411463644129030965084081356800 ∧
       logDenominator 130 = 1536992760504526016449231968064359989564246132250000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 67 = 6 := by decide
+  · have hk : Nat.log 2 67 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 3 131 16 = 89288177584682391076400491529480375449139172039290762449388721921445445171712 ∧
       logDenominator 131 = 1949117701687402066766709396432903787534446146889919472594417254602046112303175
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 68 = 6 := by decide
+  · have hk : Nat.log 2 68 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 4 132 16 = 149578374799445775715152718402317255156438096254509837377762006470929693016064 ∧
       logDenominator 132 = 2467287552776061906652408954664729747924947242395226764381294884694729844326400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 69 = 6 := by decide
+  · have hk : Nat.log 2 69 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 5 133 16 = 234521061943193077607994553980721722054824253132807415521079781212098069952000 ∧
       logDenominator 133 = 3117660139419555501392756441533970266316371393504861712045231671165723459182225
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 70 = 6 := by decide
+  · have hk : Nat.log 2 70 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 6 134 16 = 352406239342357728066323160299387073362649938473916890996279233153958888341504 ∧
       logDenominator 134 = 3932571701153694208271015033757593133534109154660515835001151843595529171763200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 71 = 6 := by decide
+  · have hk : Nat.log 2 71 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 7 135 16 = 513994724988781994773588343860190909921904073316841068658444758756578233868800 ∧
       logDenominator 135 = 4951932586330764707236627644093046773376891589574071158538572490215301513671875
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 72 = 6 := by decide
+  · have hk : Nat.log 2 72 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 8 136 16 = 733190456193221388117163131072028752793752996037198353895195541140420817846272 ∧
       logDenominator 136 = 6224924091209605941018912556313720284134256610013721142271916845321738308812800
@@ -726,56 +798,64 @@ theorem log_table_block_10 (n : ℕ) (hl : 73 ≤ n) (hu : n ≤ 80) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 73 = 6 := by decide
+  · have hk : Nat.log 2 73 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 9 137 16 = 1027882193450965151554683497638968518319524129919939651896149136678124543450624 ∧
       logDenominator 137 = 7812058417831435466951840812767912288708311607553854365936857451038493139660525
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 74 = 6 := by decide
+  · have hk : Nat.log 2 74 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 10 138 16 = 1420994454734303317328690167461603038468036481349163947978353920646529941504000 ∧
       logDenominator 138 = 9787675871523665336176905945821426772447778331646806500886516515089235417497600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 75 = 6 := by decide
+  · have hk : Nat.log 2 75 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 11 139 16 = 1941796281862118516000791282740047499810385248813765557771967806325369147165184 ∧
       logDenominator 139 = 12242967828318799307347712651190518565780037202597492866963031238519731810716575
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 76 = 6 := by decide
+  · have hk : Nat.log 2 76 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 12 140 16 = 2627527028630207118639105278403873191835544620783061537456512111347615190220800 ∧
       logDenominator 140 = 15289631075451697182191133044584440851513475072000000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 77 = 6 := by decide
+  · have hk : Nat.log 2 77 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 13 141 16 = 3525411115708588891869292719183527214841468480545093368590033725844955666744832 ∧
       logDenominator 141 = 19064279331632754235175869598227747901383529288716974001971724524709674889672425
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 78 = 6 := by decide
+  · have hk : Nat.log 2 78 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 14 142 16 = 4695149037032554604930835896743022538218806351801662032890752369469029754077184 ∧
       logDenominator 142 = 23733761632844289665926060386186064941037173676414125213824715117275390568038400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 79 = 6 := by decide
+  · have hk : Nat.log 2 79 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 15 143 16 = 6211990319106130183253363839830342210353415885141205823073851144357509045056000 ∧
       logDenominator 143 = 29501565458650624599895078584400947364133169646270035125901758703503795034800475
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 80 = 6 := by decide
+  · have hk : Nat.log 2 80 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 16 144 16 = 8170516209163943712219486607572249441356024525804921252693324816497611179556864 ∧
       logDenominator 144 = 36615515711941822881151989674165120446847826862074336439701674712540969644851200
@@ -790,56 +870,64 @@ theorem log_table_block_11 (n : ℕ) (hl : 81 ≤ n) (hu : n ≤ 88) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 81 = 6 := by decide
+  · have hk : Nat.log 2 81 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 17 145 16 = 10689286284524398687262386647857200201418345918316153395374550637649385993612800 ∧
       logDenominator 145 = 45377019810004677872878960256148163129736567665505698904511518776416778564453125
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 82 = 6 := by decide
+  · have hk : Nat.log 2 82 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 18 146 16 = 13916534738118029197869192505698759423431823883729080096145896184708607237947392 ∧
       logDenominator 146 = 56152155193444638997431502150507701606790287909461561696968003762626746961100800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 83 = 6 := by decide
+  · have hk : Nat.log 2 83 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 19 147 16 = 18037139748792325069197142672093386848907131809143286246258761355836485422815744 ∧
       logDenominator 147 = 69384949667685832797205275821481127350674934883597528554219357056010378620678775
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 84 = 6 := by decide
+  · have hk : Nat.log 2 84 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 20 148 16 = 23281134197589955760505486795838539087859217986423838370849772024087611179008000 ∧
       logDenominator 148 = 85613268498846507518920179462054871545370261677382558623545141355916809574809600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 85 = 6 := by decide
+  · have hk : Nat.log 2 85 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 21 149 16 = 29934079340647837821766594616788427985513864594504644468356429406546747334956544 ∧
       logDenominator 149 = 105487796641896224912391661195288693648156300519039866498821599807104848862885825
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 86 = 6 := by decide
+  · have hk : Nat.log 2 86 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 22 150 16 = 38349686414022334509368925067546104232271877808166444758081492138681523031244800 ∧
       logDenominator 150 = 129794691676591893045521340100094676017761230468750000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 87 = 6 := by decide
+  · have hk : Nat.log 2 87 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 23 151 16 = 48965146299686267843033770814528805835563480607670306609720735779685646428733952 ∧
       logDenominator 151 = 159482585036275500209392923248615099501032932573973491201512830487106291228066675
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 88 = 6 := by decide
+  · have hk : Nat.log 2 88 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 24 152 16 = 62319716395505550195923343513382310520987221979423823757623867327396005285986304 ∧
       logDenominator 152 = 195694728325569376851676058632925563792737428538255941074134654780013669672550400
@@ -854,56 +942,64 @@ theorem log_table_block_12 (n : ℕ) (hl : 89 ≤ n) (hu : n ≤ 96) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 89 = 6 := by decide
+  · have hk : Nat.log 2 89 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 25 153 16 = 79077219118371318779022100284803091408670238097530214020566568978553311789760000 ∧
       logDenominator 153 = 239807220689988233397305054442211909826161129118101101727905353810304994692493725
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 90 = 6 := by decide
+  · have hk : Nat.log 2 90 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 26 154 16 = 100053230838331486364538341278996137078547215686443758841227007305551585921204224 ∧
       logDenominator 154 = 293474415496265261300591630328137567560847800259730074259113335580204622623539200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 91 = 6 := by decide
+  · have hk : Nat.log 2 91 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 27 155 16 = 126247886759639994943157941697372569585418463570231191911082496775357387074316800 ∧
       logDenominator 155 = 358682793657639064560031036819371348279859636202261550285271368920803070068359375
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 92 = 6 := by decide
+  · have hk : Nat.log 2 92 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 28 156 16 = 158885400127059840303838168814218838381723985358926577460774926337823048059584512 ∧
       logDenominator 156 = 437814810990596169593999384465231142733513059129410311034336419244432769731788800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 93 = 6 := by decide
+  · have hk : Nat.log 2 93 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 29 157 16 = 199461597545635409197489528327267175246513069474022570437844990961046842190308864 ∧
       logDenominator 157 = 533724482839286182030615765871253925014855083054538214854265836730161335619872025
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 94 = 6 := by decide
+  · have hk : Nat.log 2 94 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 30 158 16 = 249801011262645054298457271602441733446854421077334370592864954725770264051712000 ∧
       logDenominator 158 = 649826766382866237808610619978074370430406943821663952696398971434898661415321600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 95 = 6 := by decide
+  · have hk : Nat.log 2 95 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 31 159 16 = 312125349879650932381705435521670146027594599053496942825946875175302864820539904 ∧
       logDenominator 159 = 790203145891632580058901275290087562357515602423309588221576061885003248324280075
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 96 = 6 := by decide
+  · have hk : Nat.log 2 96 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 32 160 16 = 389135497973210140967588336490787721844898392453901552071815457730295044558028800 ∧
       logDenominator 160 = 959726225984905085509455589270009308124249325568000000000000000000000000000000000
@@ -918,56 +1014,64 @@ theorem log_table_block_13 (n : ℕ) (hl : 97 ≤ n) (hu : n ≤ 104) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 97 = 6 := by decide
+  · have hk : Nat.log 2 97 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 33 161 16 = 484109580398707068220913813990832302498515063241769623806883126974590147706179072 ∧
       logDenominator 161 = 1164206600981874516668485052860262240069549042859182655848709778181234747024735925
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 98 = 6 := by decide
+  · have hk : Nat.log 2 98 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 34 162 16 = 601020077743187314928296492831763229614656826494213490222405077173713442044903424 ∧
       logDenominator 162 = 1410565804233788748237754437443086075001362141517126178473219365593985877173862400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 99 = 6 := by decide
+  · have hk : Nat.log 2 99 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 35 163 16 = 744673505983570159971146090158209277341090128905748493650587991246006557747264000 ∧
       logDenominator 163 = 1707039760744866246706163333063532129261761083706295415956414571745640244499511975
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 100 = 6 := by decide
+  · have hk : Nat.log 2 100 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 36 164 16 = 920876787994015530868622995179034815501355997687787751053152372619805480225603584 ∧
       logDenominator 164 = 2063417881830973178070504116905233455065880372054083695952158322913565041963827200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 101 = 6 := by decide
+  · have hk : Nat.log 2 101 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 37 165 16 = 1136635161050921244933043675583270693284390025188236403049389896362926015101580800 ∧
       logDenominator 165 = 2491323766174027692194262803753571546807610910313628949805744923651218414306640625
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 102 = 6 := by decide
+  · have hk : Nat.log 2 102 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 38 166 16 = 1400387298908076658905595663984942733789007761001339050856114371281089885091397632 ∧
       logDenominator 166 = 3004544423526820979916755624638970599990593171299339514443999864459454910876876800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 103 = 6 := by decide
+  · have hk : Nat.log 2 103 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 39 167 16 = 1722284297735360170356687080946804537053427337524017853903158200348480966253289984 ∧
       logDenominator 167 = 3619416033865027931776707719663352395152233542860009082147602996853239192404490275
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 104 = 6 := by decide
+  · have hk : Nat.log 2 104 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 40 168 16 = 2114520303317712093868153135040056078963522833715431424521324414298068998946816000 ∧
       logDenominator 168 = 4355275516858960764907349087203753029729195636729085770628463108734794505755033600
@@ -982,56 +1086,64 @@ theorem log_table_block_14 (n : ℕ) (hl : 105 ≤ n) (hu : n ≤ 112) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 105 = 6 := by decide
+  · have hk : Nat.log 2 105 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 41 169 16 = 2591723866567542339228305075276609485081075020229449328780037715893665360495435264 ∧
       logDenominator 169 = 5234988637896369746820975413629718758925520062184109718730088978547115925692149325
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 106 = 6 := by decide
+  · have hk : Nat.log 2 106 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 42 170 16 = 3171420633294854681235702252882259786963586597538239405787318729979164269268172800 ∧
       logDenominator 170 = 6285567044510328319071686001562625577642666560915250000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 107 = 6 := by decide
+  · have hk : Nat.log 2 107 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 43 171 16 = 3874579733979328086658004847829637035256506053332239954732838171881454754037320192 ∧
       logDenominator 171 = 7538888541581881795104927342842178233780986022368194804007902466730224570106930175
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 108 = 6 := by decide
+  · have hk : Nat.log 2 108 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 44 172 16 = 4726258276207806706736839276053676459982635703325959110708750656914852962625388544 ∧
       logDenominator 172 = 9032537109839298562342558374838387353129052369149848941366218482858000378127974400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 109 = 6 := by decide
+  · have hk : Nat.log 2 109 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 45 173 16 = 5756360697839326096502460719022560067871440810921194448792552653558616250488768000 ∧
       logDenominator 173 = 10810781689345885748833215748152752068867390785999643907347201101264228158433105225
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 110 = 6 := by decide
+  · have hk : Nat.log 2 110 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 46 174 16 = 7000532460039671053849953946457512082504649776726046146038174786050020585131474944 ∧
       logDenominator 174 = 12925715632461649549738886703784108971788384349485799587495074697909322514641715200
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 111 = 6 := by decide
+  · have hk : Nat.log 2 111 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 47 175 16 = 8501210699911046982217717733759934418794148119258359446095831233756296356565004800 ∧
       logDenominator 175 = 15438582029665456756472442556767481165800985631886277360536041669547557830810546875
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 112 = 6 := by decide
+  · have hk : Nat.log 2 112 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 48 176 16 = 10308858083850352321138373307509003667379926392132035018611643955885661778977226752 ∧
       logDenominator 176 = 18421313883731870851717195391674606455058174630754878972633489183453305063132364800
@@ -1046,56 +1158,64 @@ theorem log_table_block_15 (n : ℕ) (hl : 113 ≤ n) (hu : n ≤ 120) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 113 = 6 := by decide
+  · have hk : Nat.log 2 113 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 49 177 16 = 12483410274807286869020321668733230526656740171157820988519019307952233664769519104 ∧
       logDenominator 177 = 21958322417601805169058797021280124346906042827808955228839625773434879860231783525
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 114 = 6 := by decide
+  · have hk : Nat.log 2 114 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 50 178 16 = 15095972228680857256804626286345955676132308032294802139479358439030653473259520000 ∧
       logDenominator 178 = 26148571721749116694249650625274026993535049931790009655829721306631290408769945600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 115 = 6 := by decide
+  · have hk : Nat.log 2 115 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 51 179 16 = 18230804057429724039983399260632678318225123596497321738284260813525924348873562624 ∧
       logDenominator 179 = 31107983560178676135011217326583309553684573694651351462019561280092012476633743575
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 116 = 6 := by decide
+  · have hk : Nat.log 2 116 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 52 180 16 = 21987643541557101007882182846225229937133454244227914837822234268682959943683276800 ∧
       logDenominator 180 = 36972222553160456881859893885482723182622629953536000000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 117 = 6 := by decide
+  · have hk : Nat.log 2 117 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 53 181 16 = 26484419658751007448967020401797843642517714202343798369076175806869004038027597312 ∧
       logDenominator 181 = 43899919243958738100271607266506117648711763235906473389998418737892926323331899425
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 118 = 6 := by decide
+  · have hk : Nat.log 2 118 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 54 182 16 = 31860419850468042060721139238380328483977383762720411068457041559101391799964401664 ∧
       logDenominator 182 = 52076396853907750399223001217400066865719025354245074631878657280715857599030886400
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 119 = 6 := by decide
+  · have hk : Nat.log 2 119 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 55 183 16 = 38279983323531552505096021115491023242271972694616013408059866283222895908273472000 ∧
       logDenominator 183 = 61717976967747721965255917689538742126831983760532460038577267520579106848280523475
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 120 = 6 := by decide
+  · have hk : Nat.log 2 120 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 56 184 16 = 45936803648501435134549321965396560235128107302153081374536001639976015370915938304 ∧
       logDenominator 184 = 73076950118238223922949711065460946238962839856664482108160424340025723598353203200
@@ -1110,56 +1230,64 @@ theorem log_table_block_16 (n : ℕ) (hl : 121 ≤ n) (hu : n ≤ 128) :
       (logTablePair n).1 ∧
     logDenominator ((n : ℤ)+2^Nat.log 2 n) = (logTablePair n).2 := by
   interval_cases n
-  · have hk : Nat.log 2 121 = 6 := by decide
+  · have hk : Nat.log 2 121 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 57 185 16 = 55058936461997497437004656040970688922291787274223836512375988682250692442978188800 ∧
       logDenominator 185 = 86447309423269875731960080187010137274352157684329250287744333036243915557861328125
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 122 = 6 := by decide
+  · have hk : Nat.log 2 122 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 58 186 16 = 65914622422619132469930536540036167481274587944704464426012188526647011452620111872 ∧
       logDenominator 186 = 102171359258224576616551163126477766641355270209360032204293304703966381597314252800
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 123 = 6 := by decide
+  · have hk : Nat.log 2 123 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 59 187 16 = 78819051953941462237041039998860294993403685717692099227960264124990717185511156224 ∧
       logDenominator 187 = 120647326632487767804758099635908614496703063258826533844887183275924152803249001775
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 124 = 6 := by decide
+  · have hk : Nat.log 2 124 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 60 188 16 = 94142217009103301862122134878319853046400860166771627019898111106329893639553024000 ∧
       logDenominator 188 = 142338120718847534495808662690040382135147436041350161089594039434668369130396057600
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 125 = 6 := by decide
+  · have hk : Nat.log 2 125 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 61 189 16 = 112318016420872935763988948686826523379889831441187620786532700285721119349243241984 ∧
       logDenominator 189 = 167781406123805437010187212335269849211831600570800769559793042626917404304086312825
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 126 = 6 := by decide
+  · have hk : Nat.log 2 126 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 62 190 16 = 133854805709514639561779233745498892448075415593483005309904475163560353811188940800 ∧
       logDenominator 190 = 197601178283377457254772546224138461150870773552355750000000000000000000000000000000
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 127 = 6 := by decide
+  · have hk : Nat.log 2 127 = 6 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 63 191 16 = 159347609903371655272866029891402133197622897157062975584047061962350600763693650432 ∧
       logDenominator 191 = 232521055156262979188372277784808565523669290939188858232183170519881845749686893675
     constructor
     · norm_num [logNumeratorPartial, logWeight]
     · norm_num [logDenominator]
-  · have hk : Nat.log 2 128 = 7 := by decide
+  · have hk : Nat.log 2 128 = 7 :=
+      Nat.log_eq_of_pow_le_of_lt_pow (by norm_num) (by norm_num)
     rw [hk]
     change logNumeratorPartial 0 256 16 = 0 ∧
       logDenominator 256 = 2041111948589018616791448607165077753567431037400645519994818275114788708119435070668800
@@ -1214,6 +1342,7 @@ theorem calibration_log_table_eq (n : ℕ) (hl : 1 ≤ n) (hu : n ≤ 128) :
     (logTablePair n).1 (logTablePair n).2 h.1 h.2
   rw [← calibration_log_integer_eq]
   unfold calibrationLogTable calibrationLogInteger
+  dsimp only
   rw [h2, hn]
 
 #print axioms log_table_block_01
