@@ -64,3 +64,5 @@ import IRHR.GridCertificate
 import IRHR.IntegerLogData
 
 import IRHR.LogTable
+
+import IRHR.IntegerTaylor
