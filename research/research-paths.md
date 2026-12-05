@@ -522,3 +522,6 @@ RP-016 / D-240: actual log-scale small-value packet and simultaneous nonvanishin
 
 
 RP-016 / D-242: stable plateau absorption reaches actual largest-prime signed integral on D-231 little-o near-one sequences. Actual weighted 019D Type-II obstacle persists; suspend further scalar-integrating-factor/sector refinements as primary under approved stop gate, retain auxiliaries. Reopen only with independent signed estimate or genuinely new selected-zero mechanism. Cumulative HA-003 D-236–242 audit recommended. No promotion.
+
+
+RP-016 / D-243: R2 scoped second pass complete. Maintain scalar/sector/weighted detector suspensions. Recommend D-244 screening of independent actual arithmetic input on fixed beta>=3/4, compare 015K–N, 016B/C, 017J and 019D/D-242; no primary promotion without demonstrated gain.

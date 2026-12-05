@@ -205,3 +205,6 @@ HA-003 / D-241: compose D-238 log-phase cancellation and 019A weighted Mobius di
 
 
 HA-003 / D-242: combine D-241 rough cofactor approximation, fixed smooth plateau, signed-kernel absolute local log control, D-231 and D-226 complex right convolution/Cauchy. Stable largest-prime integrated localization, not merely at the zero. Remaining weighted Type-II gate unchanged. Pragmatic suspension of further primary scalar refinements; cumulative review recommended.
+
+
+HA-003-R2 / D-243: cumulative dependency and inference audit: no incompatible joint constraint found; exact gcd family relation links primitive and ordinary squares, D-239/240 witnesses not selected zeros, D-242 stability not signed exclusion. Retain scopes and suspensions; actual offline script/log evidence.

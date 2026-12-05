@@ -506,3 +506,6 @@ Current checkpoint (2026-12-05): [HA-003 section 21](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 22](research/historical-audit-003.md#22-seventeenth-scoped-checkpoint--stable-plateau-absorption-and-the-largest-prime-forcing-gate-d-242), D-242 stable plateau absorption and largest-prime integrated forcing near one. Weighted Type-II gate OPEN; further scalar refinement suspended as primary, cumulative audit recommended. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003-R2](research/historical-audit-003-r2.md), D-243 scoped cumulative second review of D-236–242, reproducible evidence correction, no new exclusion. R2 scoped second pass COMPLETE; HA-003 OPEN, M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.

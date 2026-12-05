@@ -1,0 +1,5 @@
+D-239 finite reduced-ratio diagonal identities and positivity: 9/9 PASS
+D-240 finite cutoff/normalization/adjacent-correlation/injectivity: 27/27 PASS
+D-236--242 listed exact rational margins: PASS
+D-242 epsilon = 1/109951162777600
+LIMIT: finite identities and arithmetic margins only; no analytic proof or Lean validation.

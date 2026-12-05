@@ -204,3 +204,6 @@ HA-003 / D-241: independent long rough-cofactor sector deletion in D-227 for fix
 
 
 HA-003 / D-242: signed-kernel plateau stability |log|J_2||<=C_chi(W_B1+rL) and independent smooth right anchor resolve D-241's absorption gap along D-231 little-o near-one sequences. Entire residual signed integral contains only p>T^13/16,m<=T^1/16; actual weighted 019D Type-II control remains OPEN. Stop further scalar absorption/sector refinements as primary; no new exclusion.
+
+
+HA-003-R2 / D-243: retain D-236–242 scoped auxiliaries. Actual integer cancellation, weighted existence and conditional local geometry are complementary, not independent exclusion votes for each witness. Stable Type-II forcing and fixed beta>=3/4 anti-compensation OPEN. Recommend fixed-substrip independent-input screening. Reproducible finite evidence in R2.
