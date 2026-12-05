@@ -157,3 +157,6 @@ PS-038 021K/L (D-223/224): compose actual simple pole with truncated Euler summa
 
 
 HA-003 / D-226: compose 014K local selection and extended 020A logarithm budget with averaged Perron (nearly sharp cutoff, small rectangle contour errors) to estimate actual prime prefixes pointwise at beta+2r and approximate further finite Euler-removed value for polynomial cutoff. Cauchy plus 019C then removes right-region forcing; instability/remaining signed integral localized. Conditional actual-zeta paper-level estimate, not a new exclusion. Boundary-layer and subpower cases OPEN; prior suspensions remain.
+
+
+HA-003 / D-227: local Euler-anchored finite contour and positive Fourier kernel turn smoothed actual prime-log polynomial into local mean of log|zeta| even on sigma=beta (integrable singularities). Sliding 020A/B factorization bounds negative mean via actual logarithmic cluster potential; weighted 019C absorbed-error budget unchanged and D-226 partial summation gives smooth endpoint anchor. Necessary disjunction stable smooth boundary-layer forcing versus large local zero concentration. No exclusion, no sharp-cutoff equivalence or new primary route.

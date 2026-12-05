@@ -143,3 +143,82 @@ The integral over [beta+2r,b] is o(1) by the independent endpoint approximations
 The new result narrows the unresolved domain from a fixed horizontal segment to the selected-zero boundary layer for polynomial stable cutoffs, and localizes the instability branch for every permitted cutoff. It supplies a genuinely actual-zero-conditioned arithmetic estimate rather than another generic average, but **does not** exclude the boundary layer or show that U1 is stable. In particular the Perron contour cannot simply be shifted to the left of beta at ordinate t: zeros would obstruct the logarithm, and at rho it is singular. The residual on [beta,beta+2r] and the adaptive subpower-cutoff case remain open. No promotion of suspended scalar ODE or prime-trace route as a primary route; no new 021M, no global zero-free region. The precise next discriminating test is whether the new local Euler approximation and the independently controlled finite arithmetic errors give a strict bound for the remaining boundary-layer forcing or negative prefix, not obtained from the same scalar integral. Success requires a strict incompatible margin at every sufficiently high selected zero, including beta=3/4 and all stability branches. Stop this particular refinement if only the logarithmic singularity at the zero or equivalent necessary conditions are reproduced. Earlier suspensions retained.
 
 Paper-level proofs, no historical novelty claim, prohibited source, numerical zeta experiment, independent expert review, Lean/CI/VA/LV operation, new archive or formal acceptance. No charter, priority, toolchain, or trust-boundary change. Formalization is appropriate only if the local Perron/branch lemma becomes a load-bearing component of a genuinely exclusionary chain; exact Mellin kernel, uniform estimates and branch compatibility must then pass the formal gate. HA-003 remains OPEN, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RP-016 EXPLORING, RH OPEN.
+
+
+## 7. Third scoped checkpoint — positive-kernel absorption and the local clustering alternative (D-227)
+
+2026-12-05, parent 9eb6114a9c902d87a094c3a7f9b9f6e71af37d1f. Test the D-226 remaining boundary layer, without claiming a logarithm through a zero or reopening the suspended sharp-cutoff scalar strategy. This checkpoint gives a different, smoothly weighted absorption scheme and a quantitative sufficient condition for stability of its full polynomial endpoint. It does NOT establish stability of the original sharp cutoff, or exclude all selected zeros.
+
+### A. Smooth actual prime prefix as a local logarithmic mean
+
+Keep the actual locally rightmost zero rho=beta+it (014K), beta>=3/4, T<=t<=2T, L=log T, ell=log L, r=32 log(ell)/ell. Set z=L^(5/2)ell^2, w=L^4 ell^2, b=1+ell^(-1/2), Y=T^(15/16), B0=log w, B1=L/32. Work for sufficiently large T, so B0<B1, beta+2r<b and r tends to zero. Use a NEW fixed even real smooth autocorrelation taper phi of a nonnegative smooth function supported strictly inside [-1/2,1/2], normalized by phi(0)=1. Thus 0<=phi<=1, phi supported inside [-1,1], phi'(0)=0, and its inverse angular Fourier transform k is nonnegative, Schwartz and has integral one. Define k_B(u)=B k(Bu) and
+ P_B(s)=sum_(n>=2) [Lambda(n)/log n] n^-s phi(log n/B),
+ B0<=B<=B1.
+This is a finite polynomial in the genuine integer coefficients. No change to the previously fixed 015I taper.
+
+For clarity prove the required local convolution rather than using the Euler logarithm in the critical strip. The genus-one xi Hadamard derivative (014, 015) and gamma factor, on 3/4<=sigma<=2 and v comparable to T, give
+ zeta'/zeta(sigma+iv)=sum_(|gamma-v|<=1) 1/(sigma+iv-rho')+O(L)
+ away from zeros. Subtract the Hadamard derivative at 2+iv: the distant differences are O((gamma-v)^(-2)), summable to O(L) by the unconditional unit-interval count; near terms at the right anchor are O(L); the gamma and rational-factor differences are bounded by the classical fixed-strip Stirling estimates, and zeta'/zeta(2+iv)=O(1). This proves the stated local formula using the existing classical inputs, without a new source theorem. Choose H_+,H_- in [T^(1/20), T^(1/20)+1] so that t+H_+,t-H_- each have ordinate distance >=c/L from every zero for a fixed sufficiently small absolute c. Such choices follow by deleting intervals of total length <1 using the same count in a length-three window. Then on each horizontal segment beta<=Re s<=2 at those heights, |zeta'/zeta|=O(L^2), and the logarithm continued from the Euler anchor at 2 has magnitude O(L^2).
+
+For beta<sigma<=b, shift the convolution contour in the variable z' from Re z'=2 to Re z'=sigma in the rectangle t-H_-<=Im z'<=t+H_+. The Euler-anchored branch of log zeta is holomorphic on this entire rectangle by 014K (the vertical range is inside t^0.1). The integrand is log zeta(z') k_B((z'-s)/i), s=sigma+it. On the full Re z'=2 line absolute Euler-log convergence and the Fourier inversion identity for the entire kernel give exactly P_B(s) after integrating dz'/i: indeed for each n, the integral of k_B(u) exp(-iu log n) on the horizontal line Im u=-(2-sigma) equals phi(log n/B), by contour translation. Termwise integration on the right line is legitimate by absolute convergence and rapid real-direction kernel decay. Integration by parts in the compact Fourier integral gives
+ |k_B(u+iy)| <= C_N B (1+B|u|)^(-N) (1+B|y|)^N exp(B|y|)
+ for real u,y, any fixed N. Here |y|<=5/4 and B<=L/32. With N=80, the tails on Re z'=2 and both horizontal side integrals are O(T^-2) uniformly (even after the O(L^2) bound for the logarithm). The real kernel is nonnegative. Taking real parts gives
+ Re P_B(sigma+it)=int_(-H_-)^(H_+) k_B(u) log|zeta(sigma+i(t+u))| du + O(T^-2).
+The error is uniform even as sigma decreases to beta; the contours on the horizontal sides avoid zero ordinates by construction. At sigma=beta pass to the limit by local factorization on the finite compact vertical segment: each zero contributes an integrable log distance, dominated for the negative part by a constant plus log^+(1/|t+u-gamma|), and the regular factors are bounded on compact subsegments. P_B is continuous. This justifies the convolution at the actual zero, with log modulus interpreted as an integrable function, not a holomorphic log across it.
+
+### B. Quantitative bound by a truncated logarithmic zero-cluster potential
+
+Extend 020A B-C and 020B A to centers rho_v=beta+iv with |v-t|<=T^(1/20)+2. They need not themselves be zeros. D-226's uniform right-region log bound on |Im s-t|<=t^0.1/2 gives the right anchor at c_v=rho_v+2r and the subharmonic majorant on the rectangle centered at v of half-height L. These rectangles are inside the rightmost window. Thus on |s-rho_v|<=8r, |zeta(s)|<=exp(C rL), |zeta(c_v)|>=exp(-o(rL)). Jensen and the disk Blaschke/Harnack proof of 020B A apply without needing rho_v to be a zero. Choose R_v in [4r,5r] avoiding zeros about c_v. With zeros lambda in that disk counted with multiplicity, N_v<=C0 r L, and for |s-c_v|<=3r,
+ log|zeta(s)|>=-C3 r L + sum_lambda log(|s-lambda|/(8r)).
+All constants uniform in v and beta. For beta<=sigma<=beta+2r, |u|<=r/2 the point sigma+i(v+u) lies in this inner disk. Integration in u gives int_(-r/2)^(r/2) log^-|zeta(sigma+i(v+u))|du <= C r^2 L, since each log-distance negative part has integral O(r) uniformly in lambda. Cover the part r/2<|u|<=H_± by successive intervals of length r (clipped endpoints allowed) and use the preceding local integral bound and k_B(u)<=C_N B(1+B|u|)^(-N). The negative contribution there is O_N(r L (Br)^(1-N))=o(rL), uniformly B>=B0 since B0*r tends to infinity. This sliding-center argument is essential; a single unit-interval O(L) bound would lose too much at B~ell.
+
+At v=t use the fixed factorization with N_t<=C0 rL. By selection all its zeros satisfy Re lambda<=beta, so for sigma>=beta we have |sigma+it-lambda|>=d_lambda=|rho-lambda|. For beta<=sigma<=beta+2r define the nonnegative potential
+ W_B(rho)=sum_(|lambda-rho|<=r) log^+(r/max(B^-1,|lambda-rho|)),
+ with actual multiplicities (the term for lambda=rho is log(rB) for large T). All these zeros belong to the factorization disk. For any lambda in that disk,
+ int_(|u|<=r/2) k_B(u) log(8r/|sigma+i(t+u)-lambda|)du
+ <= C_phi+log^+(r/max(B^-1,d_lambda)).
+To prove it, scale y=Bu, d=B d_lambda and v'=B(Im lambda-t). If d<=2, bound the distance below by |y-v'|/B, use mass <=1 and int k(y)log^+(1/|y-v'|)dy<=2||k||_infty. This costs at most log^+(8rB)+O(1), as required for d<=2. If d>2, on |y|<=d/2 the scaled distance is >=d/2 by the reverse triangle inequality. On its complement bound the logarithm above by log^+(16rB/d)+log^+(d/(2|y-v'|)); the latter's integral is O(1) since log d times the Schwartz tail mass is bounded and the unit logarithmic singularity is integrable against bounded k. The same argument covers d>Br (the main logarithmic term then costs only an absolute constant). This proves the inequality including repeated zeros, with no spacing or simplicity assumption. Sum it, absorb C_phi N_t in O(rL), and use A and the negative tail estimate. Obtain
+ Re P_B(sigma+it)>=-W_B(rho)-C_phi' r L
+ uniformly beta<=sigma<=beta+2r. On beta+2r<=sigma<=b the D-226 log bound throughout the integration window and positive kernel give Re P_B>=-o(rL), so the displayed inequality holds on the entire segment [beta,b].
+
+The potential is monotone in B and has the exact layer-cake form
+ W_B(rho)=int_(1/B)^r N_rho(u) du/u,
+ N_rho(u)=#{lambda:|lambda-rho|<=u}, counted with multiplicity.
+Endpoint conventions are immaterial. This is a quantitative cluster cost, not a new assertion about global density or an estimate of a sharp prime prefix. The actual kernel and zeros enter the bound; it is not an independence assumption for prime phases.
+
+### C. Weighted first-prime absorption and elimination of the instability branch under a cluster bound
+
+For p>z let theta_B(p)=phi(log p/B). Set
+ V_B(s)=sum_(p>z) theta_B(p)p^-s + sum_(p>z,k>=2) p^(-ks)/k,
+ J_B=exp(-V_B), P^abs_B=-V_B',
+ C^sm_(B,Y)(s)=sum_(z<p<=Y) (1-theta_B(p))(log p)p^-s B_(Y/p)(s).
+Here B_x is the rough Dirichlet polynomial of 019A, F_z=zeta E_z unchanged. The new theta is in [0,1] and vanishes for p>exp B<=U1=T^(1/32). The exact log-divisor identity at cutoff Y now splits first powers fractionally, keeping all proper powers absorbed. The proof of 019C B goes through with each first-prime absolute error multiplied by theta<=1, so
+ (J_B F_z)'=-J_B C^sm_(B,Y)+O(|J_B| T^(-9/2240+o(1)))
+ on 3/4<=sigma<=2,T<=t<=2T, uniformly B0<=B<=B1. In particular no extra claim of a Type II estimate is made for the weighted remainder. Since the proper-power series is absolutely bounded at sigma>=3/4 and the discarded small first powers have absolute sum O(z^(1/4))=o(rL), |V_B-P_B|=o(rL) uniformly on [beta,b]. Section B yields
+ sup_(beta<=sigma<=b) log|J_B(sigma+it)| <= W_B(rho)+O(rL).
+Thus if W_B1(rho)<=(1/256-eta)L for any fixed eta>0, the ENTIRE smooth family is stable for sufficiently large T. In particular it is sufficient for stability of the full endpoint B1. This does not prove the corresponding sharp cutoff stable.
+
+For the endpoint establish the needed right-hand value independently. Let A(x;s)=sum_(2<=n<=x) [Lambda(n)/log n] n^-s. D-226 B gives A(x;s)=log zeta(s)+o(1) uniformly exp(ell^2)<=x<=exp(B1) for beta+2r<=sigma<=2, |Im s-t|<=1: the error there is bounded by O(L^2 exp(-r ell^2))+O(T^-1/80+exp(-3ell^2/4)), which tends to zero. The same prior result, plus absolute proper-power bound, gives A(x;s)=o(rL) for 1<=x<=exp(B1). Partial summation gives
+ P_B1(s)=-int_0^B1 A(exp u;s) phi'(u/B1) du/B1.
+The weight has total mass one (not necessarily nonnegative; its absolute mass is bounded). Its absolute mass on 0<=u<=ell^2 is O(ell^4/B1^2), since phi'(0)=0 and phi is smooth. Multiplying by the uniform O(rL) budget costs o(1). Hence P_B1(s)=log zeta(s)+o(1) uniformly in the right region. The difference V_B1-log E_z-P_B1 tends to zero uniformly there: the omitted taper on small first powers p<=z costs O((log z/B1)^2 z^(1/4)); the full proper-power sum minus the tapered one tends to zero by absolute dominated convergence at sigma>=3/4. Consequently
+ J_B1(s) F_z(s)=exp(log zeta(s)+log E_z(s)-V_B1(s))=1+o(1)
+ on the proven local zero-free right region. Only finite small-prime logarithms and absolutely convergent proper powers are used in addition to the local branch of log zeta.
+
+If the endpoint is stable, namely sup_[beta,b]|J_B1|<=T^(1/256), integrate the weighted ODE between the actual zero and beta+2r. Its error is O(T^(-1/8960+o(1))) using the strict margin of 019C, and the right endpoint just proved is 1+o(1). Therefore
+ Re int_beta^(beta+2r) J_B1(s) C^sm_(B1,Y)(s) d sigma=-1+o(1).
+If the endpoint is NOT stable, B's estimate implies W_B1(rho)>=(1/256-o(1))L. In that case it is not necessary to find a stable subpower adaptive cutoff to formulate the remaining alternative: the geometric concentration condition is already necessary. The family starts stable at B0 by the absolute 019B polylog budget and varies continuously in B; a first-crossing adaptive B remains possible, but is not claimed to supply another independent contradiction.
+
+### D. Explicit concentration scale and precise research disposition
+
+The new necessary disjunction at every sufficiently high selected actual zero is:
+ (I) stable SMOOTH full endpoint B1 with the signed boundary-layer integral above; OR
+ (II) logarithmic cluster potential W_B1(rho)>=(1/256-o(1))L.
+These are not asserted mutually exclusive. In case II, N_rho(r)>= (1/256-o(1)) L/ell since log(rB1)=(1+o(1))ell. More sharply, use N_rho(r)<=C0 rL from the sliding-center factorization and choose a0=1/[1024 max(C0,1)], d=r exp(-a0/r). Then 1/B1<d<r eventually, and
+ int_d^r N_rho(u)du/u <= C0 rL log(r/d) <= L/1024.
+The remaining integral is >=(3/1024-o(1))L and at most N_rho(d) log(d B1). Since log(d B1)=(1+o(1))ell,
+ N_rho(d)>=(3/1024-o(1)) L/ell.
+In particular a simple isolated zero, or any local configuration having W_B1=o(L), cannot generate this smooth instability. This is stronger than an undifferentiated adaptive negative prefix obligation, but it does not rule out high multiplicity or clustering. The unconditional density/selection and the prior local O(rL) count do not contradict this lower count; the radius d, though o(r), is still much larger than 1/L. No numerical threshold, explicit C0 or uniform exclusion of such clusters claimed.
+
+The change to positive smooth absorption is deliberate and limited to this screening checkpoint. It trades the original adaptive instability branch for a geometric alternative and keeps the actual weighted forcing remainder in the stable branch. The new local convolution and potential bound use the classical analytic geometry independently of the scalar forcing identity; the final integral is a derived necessary condition, not itself an independent estimate. Neither alternative is excluded, and no connection asserting equivalence to sharp instability or RH is made. Do NOT promote the scalar ODE route as primary, do not launch further taper variations alone. Next discriminator: seek an independent arithmetic upper bound for the stable smooth boundary-layer integral's compensation or an independent exclusion of the high logarithmic concentration in II at actual selected zeros. If only the same zero-factor identity, ordinary height-average sparsity or an equivalent nonvanishing requirement results, stop this refinement under the existing gate.
+
+Paper-level derivation using existing pre-cutoff Hadamard/Stirling, local counting, elementary Fourier inversion/contour integration, 014K, 020A/B, D-226 and 019C. No new external mathematical source or prohibited material consulted; no historical novelty, independent expert review, numerical zeta experiment, Lean, CI, VA/LV or archive operation. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN. Formalization only if the new lemma becomes load-bearing for a successful exclusionary chain; no policy, toolchain, trust-boundary or priority changes.

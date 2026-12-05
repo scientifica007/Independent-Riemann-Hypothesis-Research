@@ -156,3 +156,6 @@ HA-002 OPEN: independent arithmetic/analytic contradiction remains absent. Explo
 
 
 HA-003 / D-226: independent conditional sharp-prefix and local finite Euler-product approximation beyond beta+2r, with r=32 log ell/ell. Right-region forcing power in rL is small for fixed polynomial U; instability maximizers lie below beta+2r, and globally stable polynomial cutoffs retain integral -1+o(1) entirely in that shrinking layer. Need independent control IN the boundary layer and of subpower adaptive cutoffs; do not infer stability at U1 or continue the logarithm through the actual zero. No reopening of suspended scalar route without a new independent strict contradiction.
+
+
+HA-003 / D-227: smooth first-prime absorption yields W_B(rho)=int_(1/B)^r N_rho(u)du/u and log|J_B|<=W_B+O(rL). At full B=L/32 either stable smooth boundary-layer forcing or W_B>=(1/256-o(1))L, requiring N_rho(r exp(-a0/r))>=(3/1024-o(1))L/ell. Need independent exclusion of the cluster alternative and of stable actual weighted forcing; neither follows from 014K density or 020A/B count. No inference about sharp stability, no primary reopening.
