@@ -202,3 +202,6 @@ HA-003 / D-240: compose D-239 finite prime weight, 017C disjoint support, sharp 
 
 
 HA-003 / D-241: compose D-238 log-phase cancellation and 019A weighted Mobius divisor budget to delete actual long rough cofactors independently, then exact rectangular factorization and D-227/D-231 stricter stability. Scope distinction between zero-conditioned derivative and integrated forcing; no new independent strict margin. Evidence timing corrections recorded in HA-003 section 21.
+
+
+HA-003 / D-242: combine D-241 rough cofactor approximation, fixed smooth plateau, signed-kernel absolute local log control, D-231 and D-226 complex right convolution/Cauchy. Stable largest-prime integrated localization, not merely at the zero. Remaining weighted Type-II gate unchanged. Pragmatic suspension of further primary scalar refinements; cumulative review recommended.

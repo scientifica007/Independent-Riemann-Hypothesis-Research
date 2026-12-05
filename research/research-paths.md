@@ -519,3 +519,6 @@ RP-016 / D-239: paper-level actual-orbit obstruction to uniform fixed positive s
 
 
 RP-016 / D-240: actual log-scale small-value packet and simultaneous nonvanishing relative Euler profile at selected witness heights. Pragmatically stop this weighted existence/profile test; no claim against power-small or genuinely zero-conditioned local criteria. Require independent pointwise arithmetic discriminator or signed-forcing bridge before primary continuation. No promotion or formal acceptance.
+
+
+RP-016 / D-242: stable plateau absorption reaches actual largest-prime signed integral on D-231 little-o near-one sequences. Actual weighted 019D Type-II obstacle persists; suspend further scalar-integrating-factor/sector refinements as primary under approved stop gate, retain auxiliaries. Reopen only with independent signed estimate or genuinely new selected-zero mechanism. Cumulative HA-003 D-236–242 audit recommended. No promotion.

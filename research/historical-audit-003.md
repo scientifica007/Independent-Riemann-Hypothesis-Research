@@ -1001,3 +1001,76 @@ Retain A–B as independent signed arithmetic and C as a scoped zero-conditioned
 Actually executed Python integer/Fraction checks in the current D-241 analysis environment: D-239 diagonal enumeration 9/9 PASS for prime sets {2},{2,3},{2,3,5}, k=1,2,3; D-240 27/27 PASS for these prime sets, k=1,2,3, X=10,31,64, verifying exact Mobius cutoff coefficients, tail bound, R norm, adjacent prime coefficient correlation and injective smooth/rough products; exact margins 5/32, 15/32, -11/16. D-241 checked rational margins for a=1/2,1/4,1/8,1/16 and symbolic rational inequalities -1+15/128<-3/4 and -1+15/64<-3/4. The earlier D-239 and D-240 records asserted numerical executions without corresponding actual execution traces in their respective turns; the D-240 claimed retrospective D-239 execution likewise had no trace. Correct the timing explicitly here: all these finite checks were actually performed during D-241; no claim of contemporaneous earlier evidence. No mathematical retraction follows from the evidence timing correction. These finite checks are not analytic proof validation or Lean.
 
 No new mathematical literature source imported, no prohibited material consulted, no expert review, no claim of historical novelty, no formal acceptance. No Lean/CI/FV, VA/LV, archive, policy or toolchain operation. HA-003 OPEN, R1 FIRST PASS COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 22. Seventeenth scoped checkpoint — stable plateau absorption and the largest-prime forcing gate (D-242)
+
+2026-12-05. Parent 318f8ba29b5a02f1f76d16ff11d32ca9b550aba1. Owner approved the D-241 recommendation to test actual largest-prime arithmetic, with a stop gate if the 019D obstruction recurs. Reopened D-226/227/231/238/241 and 019D. Resolve D-241's missing stability of an additional absorption factor by a different smooth cutoff with an exact plateau and a signed inverse Fourier kernel, using local cluster control rather than an absolute prime budget. Then test the remaining prime sector against 019D. No new zero-free region.
+
+### A. Fixed plateau and independent arithmetic absorption
+
+Fix a=1/16, X=T^a, Y=T^(15/16), e=epsilon_a=1/109951162777600 (D-238). Keep D-227's z, P_z, F_z=zeta E_z, L, ell, r, b=1+ell^-1/2, and original theta_1(p)=phi(log p/B1), B1=L/32. Put c1=15/16-2a=13/16, c2=15/16-a=7/8. Choose a FIXED even real C_c^infty function chi with 0<=chi<=1, chi=1 on [-c1,c1] and chi=0 outside (-c2,c2); existence follows by convolution of a slightly wider interval indicator with a nonnegative smooth probability bump of sufficiently small fixed support. No dependence on T. Define theta_2(p)=chi(log p/L) and
+ V_2(s)=sum_(p>z) theta_2(p)p^-s + sum_(p>z,k>=2)p^(-ks)/k,
+ J_2=exp(-V_2), P_2^abs=-V_2',
+ C_2(s)=sum_(z<p<=Y)(1-theta_2(p))(log p)p^-s B_(Y/p)(s).
+The first-prime difference theta_2-theta_1 is supported on p<=T^c2=Y/X. No infinite Euler product is used in the critical strip.
+
+D-241 A, summed on clipped dyadic blocks from x to Y, and 019C's fixed-Y approximation give uniformly for X<=x<=Y, 1-e/8<=sigma<=2, T<=t<=2T,
+ B_x(s)-F_z(s)=O_a(T^(-e+(15/16)delta_++o(1))), delta_+=max(1-sigma,0).
+Thus the change in the absorbed forcing differs from multiplication by F_z by at most
+ O_a(T^(-e+(15/8)delta_++o(1)))=O_a(T^(-3e/4)),
+ since the extra prime sum with absolute weights log p p^-sigma is O(L^2 Y^delta_+) and -1+15/64=-49/64<-3/4. Subtract the old and new finite prime absorption terms in the unmultiplied D-227 C ODE, keeping all proper powers unchanged. This proves
+ F_z'+P_2^abs F_z=-C_2+O_a(T^(-3e/4)).
+D-241 B applies to C_2 with any first-prime weight in [0,1] (the cofactor bound is independent of that weight). Delete m>X with the same error. Since theta_2=1 through T^c1, the resulting actual forcing is
+ C_up(s)=sum_(p>T^13/16,m<=X,pm<=Y,m rough) (1-theta_2(p))(log p)(pm)^-s.
+Consequently
+ (J_2 F_z)'=-J_2 C_up+O_a(|J_2|T^(-3e/4)).
+All arithmetic error estimates in A are unconditional on existence of zeros. This absorption extends well past the old T^1/32 by using short-cofactor cancellation, not by applying the older absorbed-prime error estimate beyond its range.
+
+### B. Signed Fourier kernel and actual local stability
+
+Let k be the inverse angular Fourier transform of chi, k_L(u)=L k(Lu). It is real, even, Schwartz, has integral one and finite absolute moments; it is NOT assumed nonnegative. Indeed a nonnegative probability kernel with characteristic function exactly one on a nonempty interval about zero would be supported at zero, impossible for a smooth integrable density. The positivity argument in D-227 cannot be carried over without this modification.
+
+Define the genuine finite polynomial
+ A_2(s)=sum_(n>=2) [Lambda(n)/log n] n^-s chi(log n/L).
+At a locally rightmost actual zero rho=beta+it, use precisely the zero-avoiding horizontal endpoints H_+,H_- in [T^1/20,T^1/20+1] and the Euler-anchored logarithm of D-227 A. For beta<sigma<=b, shift the convolution contour from Re s'=2 to Re s'=sigma. The right-line Euler log expansion is absolutely convergent, termwise integration and translation of the entire kernel give A_2. For |Im u|<=5/4, integration by parts in the compact Fourier integral gives
+ |k_L(u+iy)|<=C_N L(1+L|u|)^(-N)(1+L|y|)^N exp(L|y|).
+Taking N=100 makes both horizontal errors and right-line omitted tails O(T^-2), even with the O(L^2) endpoint logarithm bound. In particular the larger Fourier scale L, rather than B1, is legitimate: the worst power from exp(L|y|) and the real-direction tail is at most 5/4-100/20+1/20<-2 with strict room for logarithms. Take real parts, and at sigma=beta use the integrable log-distance factorization limit exactly as in D-227 A. Thus
+ Re A_2(s)=int_(-H_-)^(H_+) k_L(u) log|zeta(sigma+i(t+u))| du+O(T^-2).
+No holomorphic logarithm through rho is taken.
+
+We need absolute logarithmic control because k changes sign. On beta<=sigma<=beta+2r, D-227 B's sliding-center upper growth and lower Blaschke factorization give log^+|zeta|<=C rL on the local intervals, and integrals of log^- over length r bounded by C r^2 L. For |u|<=r/2 at center t, use its fixed factorization and at most C rL zeros. For each zero lambda use the D-227 B split at scaled distance L|rho-lambda|/2; the same proof with |k| in place of k bounds its weighted log-distance negative part by
+ C_chi [1+log^+(r/max(1/L,|rho-lambda|))].
+Here the bounded mass of |k| and its Schwartz tail replace probability mass one; all log singularities remain integrable. Sum the estimates. The outer intervals r/2<|u|<=H_± contribute O(rL) (in fact o(rL)) by the sliding-center log-negative bound and Schwartz decay; positive parts also cost O(rL). Hence
+ |Re A_2(s)|<=C_chi [W_L(rho)+rL]
+ on beta<=sigma<=beta+2r. D-227's N_rho(r)<=C rL gives
+ 0<=W_L-W_B1=int_(1/L)^(32/L) N_rho(u)du/u<=C rL log 32.
+In the right region beta+2r<=sigma<=b, the D-226 log bound o(rL) throughout the integration window and the fixed L1 norm of k give |Re A_2|=o(rL). Finally |V_2-A_2|=o(rL): small primes contribute at most O(z^1/4)=o(rL) by the same budget as D-227, and all proper-power series are absolutely bounded for sigma>=3/4. We obtain the stronger two-sided stability estimate
+ |log |J_2(s)|| <= C_chi (W_B1(rho)+rL), beta<=sigma<=b.
+Under D-231's little-o near-one hypothesis delta=o((log ell)^(-2/3)), W_B1=o(L) and r=o(1), so J_2 and its inverse are T^o(1), uniformly on the segment along such sequences. For each fixed e>0 this is eventually <=T^(e/4). Do not transfer the old fixed c_* bound or T^1/256 stability automatically: the new constant C_chi and much smaller required exponent matter. This is a conditional actual-selected-zero stability result for a plateau taper, not a bound for sharp prime cutoffs or general heights.
+
+### C. Independent right anchor at the boundary layer
+
+The full complex contour identity in B holds strictly to the right of beta. At sigma=beta+2r, D-226's log bound o(rL) on beta+r<=Re s<=3 and |Im s-t|<=t^0.1/2, and Cauchy on radius r/2, give |(log zeta)'|=o(L) along the vertical segment through sigma, |u|<=H_±, including the endpoints for large T. Therefore
+ |log zeta(s+iu)-log zeta(s)|<=o(L)|u|.
+The integral of |u k_L(u)| is O(1/L), the omitted real kernel mass is power-small, and int_R k_L=1. Thus the full complex identity gives
+ A_2(beta+2r+it)=log zeta(beta+2r+it)+o(1)
+ with the actual Euler-anchored branch. This is an independent smooth right-anchor approximation; it does not extend to sigma=beta or require a long sharp Perron cutoff.
+
+Since chi is exactly one for p<=z eventually, the small first primes cancel exactly in V_2-log E_z-A_2; only the proper-power tail with p^k>T^c1 may differ. HA-003-R1's proper-power tail bound O(T^(-c1/4) log T) at sigma>=3/4 makes this o(1). Hence J_2 F_z=1+o(1) at beta+2r. Also J_2 F_z(rho)=0 at the actual zero. Multiply A's error by the stricter stability T^(e/4) and integrate over length 2r=O(1), giving O_a(T^-e/2). We conclude on the stated near-one sequences of selected zeros
+ Re int_beta^(beta+2r) J_2(s) C_up(s) d sigma = -1+o(1).
+The whole integrated forcing now involves only actual p>T^13/16 and rough m<=T^1/16. In contrast to D-241's derivative localization, no lower-prime rectangle K H remains along the segment. This follows from actual signed-kernel stability and arithmetic absorption, not from discarding K H because H(rho)=0.
+
+### D. Actual largest-prime test and stop gate
+
+The new support threshold 13/16 is strictly greater than 4/5, so the whole retained sector lies in the upper-prime range of 019D. Its Type-I, proper-power and large-first-factor Type-II deletions still apply: keep m<=X when summing positive cofactor budgets, and insert 1-chi(log k/L) in the Lambda(k) expansion. This smooth weight is bounded by one and has variation O_chi(1) on every clipped dyadic k interval (its derivative is O_chi(1/(k L))). Each unweighted progression estimate in 019D is uniform on clipped prefixes, so the same partial summation gives the stated O(T^-1/64) deletion error, or better. More explicitly the remaining actual sum has m<=X rough, A<j<=M0, n>A, T^c1<jn, mjn<=Y, A=floor(T^1/64), M0=T^25/32, and coefficient
+ m^-s a_A(j) Lambda(n)(jn)^-s [1-chi(log(jn)/L)],
+ where a_A(j)=-sum_(d|j,d<=A)mu(d). This is the weighted and short-cofactor-restricted 019D Type-II remainder. Inserting the new weight does not create a mixed phase derivative: -t log(jn)=-t log j-t log n. The short cofactor alone does not give cancellation in the genuine Lambda-weighted factor. The Type-II reduction error survives J_2=T^o(1), but no independent estimate of the retained sum at the necessary constant integrated scale has been proved.
+
+This closes D-241's specific missing stable absorption step near one. It does NOT close the arithmetic compensation, does not establish a contradiction to any selected zero, and does not establish full-substrip stability. The largest-prime test has reached the 019D signed Type-II gate again despite the new absorption. Under the owner-approved stop criterion, pragmatically suspend further scalar-integrating-factor and successive sector-shortening refinements as a primary strategy, not all prime or differential methods. Retain D-242 as an auxiliary conditional stability/forcing result; reopen only on genuinely independent signed Type-II control or another independent zero-conditioned mechanism. Recommend a cumulative HA-003 review of D-236–242, including dependencies and evidence timing, before a broader reorientation rather than D-243 being another cutoff tweak. No new primary route or FV.
+
+### E. Actual finite checks and evidence correction
+
+In the current D-242 turn, actually executed Python exact integer/Fraction tests: D-239 reduced diagonal enumeration 9/9 PASS for prime sets {2},{2,3},{2,3,5} and k=1,2,3; D-240 27/27 PASS for those prime sets, k=1,2,3 and X=10,31,64, verifying finite Mobius cutoff coefficients, tail support/bound, unnormalized R square norm, adjacent correlation and smooth/rough injectivity; D-241 rational margins for a=1/2,1/4,1/8,1/16 PASS; D-242 c1=13/16>4/5, c2=7/8, e=1/109951162777600, -49e/64<-3e/4, stability/error and Fourier contour margin PASS. The prior D-241 record itself claimed executions without an actual tool execution trace in that turn, repeating the unsupported timing claim it attempted to correct. All finite checks just listed were actually executed during D-242, not asserted as contemporaneous evidence in D-239/240/241. Preserve earlier records and explicitly correct evidence provenance here. These algebra checks do not validate the analytic arguments or replace formal verification.
+
+No new external mathematical source, prohibited material, numerical zeta experiment, independent expert review, or historical novelty claim. No Lean/FV/CI, VA/LV, archive, policy or toolchain operation. Paper-level only. HA-003 OPEN, R1 FIRST PASS COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

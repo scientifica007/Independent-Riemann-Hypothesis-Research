@@ -201,3 +201,6 @@ HA-003 / D-240: at actual witness heights, simultaneous Euler-normalized complex
 
 
 HA-003 / D-241: independent long rough-cofactor sector deletion in D-227 for fixed a, delta<=epsilon_a/8. C^sm=F_z K+U+power-small, U genuine primes p>Y/T^a with short rough cofactors. At zero F_z'=-U+power-small; with stricter stability H'+KH=-JU+power-small. Need independent signed control of upper-prime sector and/or pointwise discriminator; lower-prime rectangle vanishes only at zero, not along integration segment. No new uniform exclusion.
+
+
+HA-003 / D-242: signed-kernel plateau stability |log|J_2||<=C_chi(W_B1+rL) and independent smooth right anchor resolve D-241's absorption gap along D-231 little-o near-one sequences. Entire residual signed integral contains only p>T^13/16,m<=T^1/16; actual weighted 019D Type-II control remains OPEN. Stop further scalar absorption/sector refinements as primary; no new exclusion.

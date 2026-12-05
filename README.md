@@ -503,3 +503,6 @@ Current checkpoint (2026-12-05): [HA-003 section 20](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 21](research/historical-audit-003.md#21-sixteenth-scoped-checkpoint--independent-signed-long-cofactor-elimination-in-the-smooth-forcing-d-241), D-241 independent signed long-cofactor deletion and largest-prime derivative localization near one. Stable forcing and independent anti-compensation OPEN; no new uniform zero-free region. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 22](research/historical-audit-003.md#22-seventeenth-scoped-checkpoint--stable-plateau-absorption-and-the-largest-prime-forcing-gate-d-242), D-242 stable plateau absorption and largest-prime integrated forcing near one. Weighted Type-II gate OPEN; further scalar refinement suspended as primary, cumulative audit recommended. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
