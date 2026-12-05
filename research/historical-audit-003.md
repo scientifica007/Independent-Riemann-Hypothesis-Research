@@ -222,3 +222,65 @@ In particular a simple isolated zero, or any local configuration having W_B1=o(L
 The change to positive smooth absorption is deliberate and limited to this screening checkpoint. It trades the original adaptive instability branch for a geometric alternative and keeps the actual weighted forcing remainder in the stable branch. The new local convolution and potential bound use the classical analytic geometry independently of the scalar forcing identity; the final integral is a derived necessary condition, not itself an independent estimate. Neither alternative is excluded, and no connection asserting equivalence to sharp instability or RH is made. Do NOT promote the scalar ODE route as primary, do not launch further taper variations alone. Next discriminator: seek an independent arithmetic upper bound for the stable smooth boundary-layer integral's compensation or an independent exclusion of the high logarithmic concentration in II at actual selected zeros. If only the same zero-factor identity, ordinary height-average sparsity or an equivalent nonvanishing requirement results, stop this refinement under the existing gate.
 
 Paper-level derivation using existing pre-cutoff Hadamard/Stirling, local counting, elementary Fourier inversion/contour integration, 014K, 020A/B, D-226 and 019C. No new external mathematical source or prohibited material consulted; no historical novelty, independent expert review, numerical zeta experiment, Lean, CI, VA/LV or archive operation. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN. Formalization only if the new lemma becomes load-bearing for a successful exclusionary chain; no policy, toolchain, trust-boundary or priority changes.
+
+
+## 8. Fourth scoped checkpoint — two-sided cluster cost and the geometry-only obstruction (D-228)
+
+2026-12-05, parent 6522db09260d2576bb77854320b01ed249b97257. Test the explicit D-227 gate: can the high logarithmic concentration branch be excluded using the retained local geometric information? Obtain a two-sided actual-zeta calibration and construct scoped analytic countermodels, including simple zeros and nonnegative ordinary Dirichlet coefficients. No exclusion of the actual cluster or forcing branch; stop this geometry-only refinement rather than promote another derived constraint.
+
+### A. Two-sided calibration at the selected zero
+
+Keep all D-227 notation and its fixed positive Fourier kernel, actual locally rightmost rho=beta+it, L=log T, ell=log L, r=32 log(ell)/ell, B0=log w<=B<=B1=L/32. In particular Br tends to infinity uniformly. At v=t use the 020B/D-227 disk factorization about c=rho+2r, with radius R in [4r,5r] avoiding zeros on its boundary:
+ zeta(s)=h(s) prod_lambda b_lambda(s),
+ b_lambda(s)=R(s-lambda)/(R^2-conj(lambda-c)(s-c)).
+The N<=C0 rL factors count multiplicity. On |s-c|<=3r, log|h(s)|=O(rL) with both signs, and
+ |s-lambda|/(8r)<=|b_lambda(s)|<=min(1,|s-lambda|/r).
+The upper bound follows from R-|s-c|>=r and the disk property; the lower is 020B A. All zeros within distance r of rho are in this disk, and all disk zeros are on or to the left of beta by 014K.
+
+D-227 B gives the lower bound Re P_B(rho)>=-W_B(rho)-O(rL). For the reverse inequality take s=rho+iu with |u|<=r/2, which lies in the inner disk. For d_lambda=|lambda-rho|<=r,
+ log|b_lambda(s)|<=log(max(d_lambda,B^-1)/r)+log(1+B|u|).
+Discard all factors with d_lambda>r for this upper bound, since their logarithms are nonpositive. Integrate against k_B>=0 as in D-227 A. Its mass on |u|<=r/2 is 1-epsilon_B, where epsilon_B=O_N((Br)^(-N)) for any fixed N, and int_R k_B(u) log(1+B|u|)du is a fixed finite constant. The lost negative mass costs epsilon_B W_B<=epsilon_B N log(Br)=O(rL). On the rest of the finite convolution interval the sliding-center growth bound of D-227 B gives log^+|zeta|<=C rL on the boundary line beta (including all clipped endpoints); the integral of this positive part is O(rL). The negative part can be dropped for an upper bound. The contour error is O(T^-2). Thus
+ Re P_B(rho)=-W_B(rho)+O(rL).
+This is uniform in the entire smooth family. The convolution at a zero is interpreted as an integrable log modulus, not a logarithm holomorphic across it.
+
+Now put s_B=rho+B^-1. It is in the inner disk and strictly to the right of all its zeros. For d_lambda<=r,
+ max(B^-1,d_lambda)<=|s_B-lambda|<=2 max(B^-1,d_lambda),
+ since Re(rho-lambda)>=0. For d_lambda>r the distance is at least r, so its disk factor logarithm is O(1) in absolute value. The two-sided bounds for h and the disk factors therefore give
+ log|zeta(s_B)|=-W_B(rho)+O(rL).
+No small-value estimate at this point is assumed.
+
+Finally let M_B=max_(beta<=sigma<=b) log|J_B(sigma+it)|. The D-227 uniform upper bound M_B<=W_B+O(rL), and its relation V_B-P_B=o(rL) at rho, imply
+ log|J_B(rho)|=W_B(rho)+O(rL),
+ M_B=W_B(rho)+O(rL).
+In particular M_B-log|J_B(rho)|=O(rL). These are two-sided calibrations at logarithmic scale L, not exact equalities at a finite threshold. For any fixed positive margin eta, W_B1<=(1/256-eta)L guarantees stability eventually, and W_B1>=(1/256+eta)L guarantees instability eventually. The intermediate O(rL) transition is not resolved. High W, negative smoothed prime log, a deep actual small value at rho+B^-1, and large smooth integrating factor are the same order-L phenomenon up to the stated sublinear error. None of these equivalences supplies an independent bound for another.
+
+### B. Scoped countermodels to geometry-only elimination, even with simple zeros
+
+Fix beta0=3/4 and kappa0=1/128 (strictly larger than 1/256). For each sufficiently large T, choose the integer q=floor(L^4), a=log q=(4+o(1))ell, and t_T in [T,2T] an odd multiple of pi/a. Put rho_T=beta0+i t_T, and take m an odd positive integer with m=(kappa0+o(1))L/ell. Choose m distinct real offsets eps_j symmetric about 0, including 0, all in [-1/(10 B1),1/(10 B1)]. Define the finite ordinary Dirichlet polynomial
+ f_T(s)=prod_(j=1)^m (1+exp(i a eps_j) q^(beta0-s)).
+The symmetric pairing gives factors 1+2 cos(a eps_j) q^(beta0-s)+q^(2(beta0-s)), and the unpaired offset 0 gives 1+q^(beta0-s). Since a/B1 tends to zero, all coefficients in the powers q^(-s) are real nonnegative, with constant term one. Length q^m=T^(4 kappa0+o(1))=T^(1/32+o(1)). This is a family depending on T, with coefficients not the actual ordinary integer coefficients of zeta; positivity alone is the extra scope of this construction.
+
+The zeros are precisely beta0+i(t_T+eps_j+2 pi k/a), integers k, all simple because the offsets are distinct and their spread is smaller than 2 pi/a. In particular rho_T is a zero and locally rightmost on every window. There are m(1+O(a h)) zeros in an interval of length O(h) as an upper bound, uniformly over centers. Thus each unit interval has O(L) zeros and every radius-r local disk has O(rL), since ar tends to infinity. On the selected t^0.1 window this gives O(T^0.1 L) zeros, compatible with the numerical global-density budget available for that window in 014K; this is NOT a global density theorem or a globally compatible spectral replacement, as the periodic model has too many zeros globally.
+
+For every real v and |s-(beta0+iv)|<=8r, each factor has modulus <=1+exp(8ar), so log^+|f_T(s)|<=m(log 2+8ar)=O(rL). On Re s>=beta0+r the power-series logarithm anchored at the right is holomorphic and has absolute magnitude O(m exp(-ar))=o(rL), uniformly in all v. Indeed ar=(128+o(1))log ell. This includes the lower bound at every anchor beta0+2r+iv. On Re s>=3/2 the same absolute budget is O(1) (in fact o(1)); on any fixed real strip polynomial growth follows from the factor bound. The model therefore has the scales of the rightmost geometry, right logarithmic control, sliding-center growth, right anchor, local zero count and disk-factor estimates used in D-227. It even obeys the local high multiplicity count with each zero simple.
+
+But all m zeros at the central period lie within 1/(10 B1) of rho_T, so the model potential at B1 is at least
+ m log(r B1)=(kappa0+o(1))L > L/256.
+At rho_T+B1^-1 each factor is 1-exp(-a/B1+i a eps_j), whose modulus is between fixed positive constants times a/B1 (uniformly in the offsets, since |a eps_j|<=a/(10B1)). Hence
+ log|f_T(rho_T+B1^-1)|=m(log(a/B1)+O(1))=-(kappa0+o(1))L.
+Thus the geometry-only hypotheses permit both the high cluster cost and the corresponding deep small value. The construction also works with all offsets zero if a multiple-zero model is wanted, but simplicity does not repair the geometric implication. This is an actual counterexample to an implication from the specified local analytic growth/count information (even supplemented by nonnegative ordinary Dirichlet coefficients), NOT a counterexample to RH or to any assertion involving the actual zeta coefficients, Euler product, functional equation, global zero distribution, or all exact arithmetic estimates. No historical novelty claim. Do not claim logical independence from the full IRHR chain.
+
+### C. Finite actual arithmetic interface, not a new exclusion
+
+If further work on the cluster branch is undertaken, A identifies a precise missing microscopic estimate at the strictly-right point s_B1=rho+32/L. For clarity transfer it to a genuine finite ordinary sum with a sufficiently small independent error. The unweighted tail estimate of 017I A (extended to 3/4<=sigma<=2 in 019A) at X=T^(3/4) gives
+ |zeta(s)-D_X(s)| << L T^(139/896) X^(1/2-3/4)
+ = L T^(-29/896)=O(T^-1/32)
+ for T<=Im s<=2T, 3/4<=sigma<=2. Here D_X(s)=sum_(n<=X)n^-s; 29/896>1/32 by 1/896, absorbing the logarithm. Freeze the cutoff in T. Thus the cluster alternative W_B1>=(1/256-o(1))L implies
+ |D_X(rho+32/L)|<=T^(-1/256+o(1)).
+Conversely, an independently proved bound |D_X(rho+32/L)|>=T^(-1/256+eta) at every high selected zero for fixed 0<eta<1/256 would give W_B1<=(1/256-eta/2)L eventually and eliminate smooth instability. This is only a sufficient finite arithmetic interface, not a lower bound proved here. It is much closer to the zero than D-226's region: B1^-1=32/L=o(r). The model of B does not have the actual coefficients 1 or the proven approximation to zeta. An ordinary height average, a new comparison identity, or positivity of coefficients alone will not establish the required pointwise lower bound.
+
+### D. Disposition — stop the geometry-only refinement
+
+The D-227 proposed exclusion W_B1=o(L) cannot be deduced from the specified geometric estimates alone, as B proves. A shows why refining the smooth log/cluster comparison without additional information does not by itself advance exclusion: it recovers the same small-value obstruction. Retain D-226/D-227 and the two-sided calibration as auxiliary capabilities. Suspend further geometry-only cluster elimination and further changes of smoothing aimed merely at reproducing these identities. Do not reopen the previously suspended sharp scalar, packet, trace or comparative routes on this basis; do not create a new primary study or FV solely for these diagnostics. The stable weighted forcing branch and the genuine cluster branch both remain open. The exact actual arithmetic lower bound in C is a screening gate, not a promoted primary strategy: only proceed with genuinely independent arithmetic input (actual coefficients/actual phases or other exact zeta-specific constraints not implied by the geometric hypotheses), or abandon this candidate. Do not interpret the countermodel as an impossibility theorem for actual zeta or as evidence against RH.
+
+Paper-level proofs, no external new mathematical source or prohibited material, no full literature audit or novelty claim, no independent expert review, numerical zeta experiment, Lean/CI/VA/LV operation, archive or new formal acceptance. Scope decisions: use a T-dependent polynomial model only to disprove a geometry-only implication; retain all previously approved suspensions and priorities. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

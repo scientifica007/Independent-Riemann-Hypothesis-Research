@@ -461,3 +461,6 @@ Current checkpoint (2026-12-05): [HA-003 section 6](research/historical-audit-00
 
 
 Current checkpoint (2026-12-05): [HA-003 section 7](research/historical-audit-003.md#7-third-scoped-checkpoint--positive-kernel-absorption-and-the-local-clustering-alternative-d-227), D-227 paper-level smooth positive-kernel absorption and conditional local zero-cluster potential bound. Either stable smooth full endpoint with boundary-layer signed forcing -1+o(1), or high logarithmic zero concentration near selected rho; neither excluded. Sharp-cutoff stability remains OPEN; no primary reopening or formal acceptance. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 8](research/historical-audit-003.md#8-fourth-scoped-checkpoint--two-sided-cluster-cost-and-the-geometry-only-obstruction-d-228), D-228 two-sided actual smooth cluster calibration and scoped simple-zero polynomial countermodel to geometry-only elimination. Both actual branches OPEN; stop further geometry-only/taper refinements without independent arithmetic input. No new primary route/formal acceptance. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.

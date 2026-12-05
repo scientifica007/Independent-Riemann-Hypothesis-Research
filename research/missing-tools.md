@@ -159,3 +159,6 @@ HA-003 / D-226: independent conditional sharp-prefix and local finite Euler-prod
 
 
 HA-003 / D-227: smooth first-prime absorption yields W_B(rho)=int_(1/B)^r N_rho(u)du/u and log|J_B|<=W_B+O(rL). At full B=L/32 either stable smooth boundary-layer forcing or W_B>=(1/256-o(1))L, requiring N_rho(r exp(-a0/r))>=(3/1024-o(1))L/ell. Need independent exclusion of the cluster alternative and of stable actual weighted forcing; neither follows from 014K density or 020A/B count. No inference about sharp stability, no primary reopening.
+
+
+HA-003 / D-228: W_B=-Re P_B(rho)=-log|zeta(rho+1/B)|=max log|J_B|+O(rL) in the sense of pairwise O(rL) errors. Geometry-only bounds do not exclude large W, even for simple-zero nonnegative-coefficient local polynomial models. Actual sufficient lower bound |D_(T^3/4)(rho+32/L)|>=T^(-1/256+eta) remains OPEN; independent error O(T^-1/32). Need genuinely zeta-specific arithmetic input; stop geometry-only/taper refinements. Stable weighted forcing also OPEN. No RH inference from model.

@@ -160,3 +160,6 @@ HA-003 / D-226: compose 014K local selection and extended 020A logarithm budget 
 
 
 HA-003 / D-227: local Euler-anchored finite contour and positive Fourier kernel turn smoothed actual prime-log polynomial into local mean of log|zeta| even on sigma=beta (integrable singularities). Sliding 020A/B factorization bounds negative mean via actual logarithmic cluster potential; weighted 019C absorbed-error budget unchanged and D-226 partial summation gives smooth endpoint anchor. Necessary disjunction stable smooth boundary-layer forcing versus large local zero concentration. No exclusion, no sharp-cutoff equivalence or new primary route.
+
+
+HA-003 / D-228: two-sided disk-factor bounds and positive convolution yield actual cluster cost equal to negative smoothed prime log and negative log modulus at microscopic right point up to O(rL). Sup smooth integrating factor attained at rho up to same log error. Explicit T-dependent simple-zero polynomial with nonnegative coefficients fits specified local geometry but exceeds cluster threshold, proving scope limitation; actual coefficients and global zeta structure not preserved. Retain finite arithmetic interface, suspend geometry-only refinements; no new exclusion.
