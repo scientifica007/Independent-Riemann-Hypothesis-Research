@@ -174,3 +174,6 @@ HA-003 / D-231: Ford growth plus adapted rightmost disks at h=128(1-beta)log ell
 
 
 HA-003 / D-232: actual selected beta, delta=1-beta in [ell^-1,1/4], satisfies max_|v|<=4delta |zeta(rho+iv)|>=exp(-C[delta^(3/2)rL+ell]) by signed finite Mobius convolution, normalized Gaussian, local growth and independent approximation. Need independent bridge from microscopic high-cluster disk to this larger vertical segment or new signed forcing estimate; no such bridge supplied. Andersson fixed-H and Karatsuba critical-line results cannot be silently transferred. No primary promotion.
+
+
+HA-003 / D-233: actual smooth Mobius mollifier Mellin shift at h=O(delta r) gives exp(O(delta^(3/2)rL)) bound, permitting exact bandlimited mean and vertical lower bound on H=K delta r, smaller than D-232 by O(r). Still much larger than 1/L; need independent finer right-margin or microscopic bridge/actual signed forcing input. No pointwise or zero-free inference, no sharp mollifier claim.

@@ -175,3 +175,6 @@ HA-003 / D-231: actual Ford near-one growth and Euler inverse anchor bound local
 
 
 HA-003 / D-232: exact signed finite mollifier cancels first coefficients, Gaussian multiplier suppresses remaining absolute tail, sliding rightmost growth controls exterior to |v|<=4delta, actual approximation preserves mean 1+o(1). Vertical T^(-o(1)) lower bound at selected beta, not at microscopic point or across entire layer. Literature access and statement limits recorded; both actual exclusion branches remain unresolved outside D-231's partial result.
+
+
+HA-003 / D-233: signed Mellin shift bounds long smooth finite Mobius mollifier on actual selected boundary; exact coefficient gap and positive sinc-power bandlimited kernel remove every nonconstant frequency, with tail controlled by selected local growth. Vertical lower bound exp(-O(delta^(3/2)rL)) on half-length K delta r. Retain auxiliary capability; not a microscopic lower bound or exclusion of stable forcing/actual zeros.

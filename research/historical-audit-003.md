@@ -532,3 +532,65 @@ Constants absolute, sufficient-large-T and no explicit onset. This is a vertical
 The result excludes uniform polynomial smallness of actual zeta on the full segment |v|<=4 delta at the selected beta in the stated range. It is NOT a pointwise lower bound at rho+32/L. The D-229 high-cluster disk has radius R0/L, much smaller than 4 delta (delta>=ell^-1). A cluster can have high truncated logarithmic cost while its small-value imprint dissipates well before the segment's endpoints. No independent persistence estimate over this larger vertical scale is established. In the Gaussian proof the frequency suppression requires 1/(4 lambda)=2 delta/A and the tail costs lambda H^2 against G+delta A. These explicit competing budgets explain why the proof at H=4 delta cannot simply be reused at H=O(1/L); this is a limitation of the present parameter scheme, not an impossibility theorem for all mollifiers. The signed stable forcing integral is not estimated by the vertical lower bound. D-231 partial branch exclusion remains unchanged, full fixed-substrip and stable-branch exclusion OPEN. Retain as auxiliary paper-level result; do not promote a new primary route or iterate Gaussian/cosh tuning absent a genuinely independent microscopic-to-vertical bridge or stronger signed arithmetic input.
 
 No new numerical experiment, Lean/CI/VA/LV work, archive or policy/priority/toolchain change, historical novelty claim or independent expert review. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 13. Ninth scoped checkpoint — signed smooth mollifier bound and bandlimited vertical localization (D-233)
+
+2026-12-05, parent 78499f1f2ba87486e4487a693f5ffad55ab43090. Owner approved continuing the short-interval mollifier direction after D-232. The new arithmetic input is a uniform bound for the actual smoothed finite Mobius mollifier on the selected boundary line, obtained by shifting its Mellin representation to the locally zero-free right region. This replaces the absolute coefficient budget of D-232. Combine it with an elementary positive bandlimited kernel to annihilate the remaining frequencies exactly. Neither a new external theorem nor a different zeta model is assumed.
+
+### A. Actual signed mollifier control on the selected boundary
+
+Keep rho=beta+it locally rightmost by 014K, 3/4<=beta<1, T<=t<=2T, L=log T, ell=log L, r=32 log ell/ell, delta=1-beta in [ell^-1,1/4]. Write g=delta^(3/2) r L and h=4 delta r for delta<=1/16, h=r otherwise. Thus h<=16 delta r, h tends uniformly to zero, g tends uniformly to infinity and ell=o(g). By D-231 C for delta<=1/16 and D-226 B/020A for delta>=1/16,
+ sup_(beta+h<=sigma<=beta+1, |v|<=3T^(1/20)) |log zeta(sigma+i(t+v))|=o(g).
+For the first case D-231's bound is o(h sqrt(delta)L)=o(g); the absolute Euler log controls the portion sigma>=1+delta. For the second delta is bounded below and D-226 gives o(rL)=o(g). The disk proof extends uniformly over these heights since the disks and, where needed, rectangles remain in the 014K rightmost window; the branch agrees with the absolutely convergent Euler logarithm on the right. In particular the inverse modulus is at most exp(o(g)) there. Also the D-232 sliding bound gives |zeta(beta+i(t+v))|<=exp(Cg) for |v|<=T^(1/20) with a fixed absolute C. These are conditional on selected-zero geometry but do not assume a lower bound at rho or its boundary line.
+
+Fix a smooth real cutoff psi on [0,infinity), 0<=psi<=1, identically one on [0,1], zero on [2,infinity). Set A=sqrt(delta)L/64, M=exp A (real cutoff), and define the actual finite smoothed mollifier
+ Mpsi_M(s)=sum_(d>=1) mu(d) d^-s psi(d/M).
+For Re w>0 let Psi(w)=int_0^infty psi(x)x^(w-1)dx. Integration by parts gives Psi(w)=-w^-1 int_1^2 psi'(x)x^w dx. On h<=Re w<=1 this implies |Psi(w)|<=C_J (1+|Im w|)^(-J)/|w| for any fixed J, by repeated integration by parts in log x. In particular int_R |Psi(h+iy)|dy=O(1+log(1/h)). Mellin inversion on Re w=1 follows from Fourier inversion of the smooth integrable function e^x psi(e^x), with rapid Fourier decay. Since Re(s+1)>1, the absolutely convergent inverse Euler series and termwise integration give
+ Mpsi_M(s)=(1/(2pi i)) int_(1-i infinity)^(1+i infinity) M^w Psi(w)/zeta(s+w) dw
+ for s=beta+i(t+v), |v|<=T^(1/20).
+
+Truncate at R=T^(1/20) on the line 1, with tails O(M R^-J) by the above rapid decay and uniform absolute Euler bound. Shift the truncated rectangle to Re w=h. Its interior is pole-free for 1/zeta(s+w) by 014K (a pole of zeta would be removable for its reciprocal; in any case the heights are large), and for Psi since Re w>=h>0. The horizontal integrals are O_J(M exp(o(g)) R^-J) uniformly, using the right logarithm estimate above. Choose J=80, so these errors are O(T^-2), since M<=T^(1/128), g=o(L), and R^80=T^4. On the shifted line obtain
+ |Mpsi_M(s)| <= C e^(hA+o(g)) (1+log(1/h))+O(T^-2)
+ <= exp(C1 g)
+ with fixed absolute C1: hA<=g/4, and log(1+log(1/h))=o(g). This is actual signed arithmetic control of the smooth Mobius sum, uniform on the selected vertical boundary segment. No sum of absolute Mobius coefficients is used for this estimate and no use of a logarithm or inverse of zeta at rho itself. It does NOT give a corresponding bound for the unsmoothed sharp mollifier.
+
+Compare the absolute coefficient estimate O(delta^-1 exp(delta A)) for the same cutoff, whose logarithm is of order delta^(3/2)L rather than delta^(3/2)rL. This is a factor-r saving in the exponent of the bound, not a lower bound proving that the actual sharp or smooth sum attains the absolute budget.
+
+### B. Exact cancellation and finite frequency gap
+
+Let X=floor(T^(3/4)), D_X=sum_(n<=X)n^-s. Since M<X eventually, the finite product
+ P(s)=D_X(s) Mpsi_M(s)=1+sum_(M<n<=2MX) a(n)n^-s,
+ |a(n)|<=tau(n),
+ has an exact gap: for every integer 1<n<=M all divisors contribute with psi(d/M)=1 and n/d<=X, so a(n)=sum_(d|n)mu(d)=0. Constant coefficient is one. Frequencies of the remaining terms satisfy log n>A. This is an identity with genuine integer frequencies and Mobius coefficients. No estimates for their signed tail needed in the next step.
+
+### C. A positive bandlimited kernel and its quantitative tails
+
+Choose a sufficiently large fixed K>0 (specified by the inequalities below) and H=K delta r. Set a=2/H, m=floor(A H/8). Uniformly, AH=(K/64)g tends to infinity, so m>=1 and m>=AH/16 for large T. Define sinc(0)=1, sinc(x)=sin(x)/x otherwise, and
+ K_m(v)=c_m sinc(a v)^(2m), c_m=(int_R sinc(a v)^(2m)dv)^-1.
+The kernel is nonnegative with total mass 1. On |av|<=1/sqrt(m), sinc(av)>=1-1/(6m), so its integral is >=c/(a sqrt(m)), and c_m<=C a sqrt(m). The identity sinc(a v)=(1/(2a))int_(-a)^a exp(i v y)dy implies that the angular Fourier transform of the 2mth power is supported on [-2ma,2ma]: convolve the uniform compactly supported frequency density 2m times and apply ordinary Fourier inversion (the power is integrable for m>=1 and the convolution density continuous). Hence K_m has support in FREQUENCY within [-A/2,A/2], because 2ma=4m/H<=A/2. It is not compactly supported in v.
+
+For any U>=H we have aU>=2, and the elementary estimate |sinc(av)|<=1/(a|v|) yields
+ int_|v|>=U K_m(v)dv <= C sqrt(m) (aU)^(1-2m)/(2m-1).
+In particular the tail at H is O(exp(-c0 AH)) with an absolute c0>0, for example c0=(log 2)/16 (using m>=AH/16). At R=T^(1/20) it is O(exp(-c m L)) for an absolute c>0, since H tends to zero and aR>=R eventually. All normalization and tail estimates are uniform over delta in the stated range, no unproved concentration or cancellation theorem.
+
+Exact Fourier support and B give
+ int_R K_m(v) P(rho+iv)dv=1.
+For each n>M, log n>A whereas the kernel Fourier transform vanishes outside [-A/2,A/2]. This is finite termwise integration and exact annihilation, not a conjecture of square-root cancellation. The constant integrates to one.
+
+### D. Shrinking vertical lower bound
+
+For |v|<=R, the uniform actual 017I A/019A tail estimate at X (D-228 C) yields |zeta-D_X|=O(T^-1/32); the small change from floor does not affect the uniform estimate. By A, replacement of P with zeta Mpsi_M on that interval in the normalized mean costs O(T^-1/32 exp(C1 g))=o(1). Outside R retain the polynomial P and use its trivial uniform absolute bound O(T^2) (X<=T, 2M<=T, beta>=3/4). The kernel tail there is O(exp(-c m L)) with m tending uniformly to infinity, so the omitted integral is o(1). On H<|v|<=R, A bounds the actual product by exp((C+C1)g); the normalized tail bound in C gives O(exp((C+C1)g-c0 AH)). Choose K fixed sufficiently large that c0 K/64>C+C1+1. This gives o(1) uniformly. Therefore
+ int_(-H)^H K_m(v) zeta(rho+iv) Mpsi_M(rho+iv) dv=1+o(1).
+Since the kernel mass is at most one and A bounds the mollifier there, it follows that
+ max_(|v|<=K delta r) |zeta(beta+i(t+v))| >= (1/2) exp(-C1 delta^(3/2)r L)
+ >= exp(-C2 delta^(3/2)r L)
+ for sufficiently large T and an absolute C2. In particular it is T^(-o(1)). This improves the guaranteed vertical half-length of D-232 from 4 delta to K delta r, a ratio tending uniformly to zero, with the same order of logarithmic lower bound (ell=o(g)). Constants are existential and not numerically optimized; no explicit finite onset. The change is not just tuning a Gaussian: the long signed smooth mollifier is controlled by Mellin shift and the bandlimited kernel removes the remaining frequencies exactly. The proof relies on the selected rightmost hypothesis, prior actual unweighted approximation and D-231 growth, not an assumption of RH.
+
+### E. Scientific scope and next gate
+
+The new bound is an actual vertical nonflatness theorem at the SAME real part as the selected zero, with a genuinely shrinking interval comparable up to constants to the local right-logarithm margin h. It does not prove that the midpoint or every point on the segment is nonzero. It does not exclude W_B1>=L/256: even the new half-length K delta r is much larger than 1/L uniformly on delta>=ell^-1, and D-229 microscopic smallness need not persist to this length. The D-231 near-one partial elimination of smooth instability remains intact; stable forcing and fixed-substrip exclusion remain OPEN. No claim of new zero-free region, sharp-cutoff stability or historical novelty. A lower bound on an interval is not a pointwise discriminator.
+
+The independent signed mollifier bound in A is retained as a new auxiliary capability. To improve substantially beyond H~delta r with this scheme, one needs genuinely independent control of the right logarithm/inverse at a finer horizontal margin, or a different arithmetic input that controls the product/tail without requiring this margin. The present absolute tail proof does not prohibit all other kernels or signed methods. Do not open another sequence of kernel tuning or claim that the exact mean is itself an exclusion; next test a genuinely different application of A to the stable forcing or a quantitative microscopic-to-vertical bridge, and stop if it yields only previously known geometry. No new primary study or FV.
+
+Paper-level proof using elementary Mellin/Fourier inversion, finite Mobius inversion and existing D-226/D-231/D-232/017I/019A inputs. No new external source/theorem, prohibited material, numerical experiment, independent expert review, Lean/CI/VA/LV operation, archive or priority/toolchain change. No further visual literature audit in this checkpoint. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

@@ -476,3 +476,6 @@ Current checkpoint (2026-12-05): [HA-003 section 11](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 12](research/historical-audit-003.md#12-eighth-scoped-checkpoint--supplied-literature-and-a-vertical-mollified-lower-bound-d-232), D-232 supplied literature comparison and actual signed Gaussian-Mobius vertical lower bound at selected beta. Microscopic cluster and stable forcing not excluded; no primary promotion. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 13](research/historical-audit-003.md#13-ninth-scoped-checkpoint--signed-smooth-mollifier-bound-and-bandlimited-vertical-localization-d-233), D-233 signed actual smooth Mobius bound and exact bandlimited localization improve vertical half-length to O(delta r) with T^(-o(1)) lower bound. Microscopic and stable forcing exclusion OPEN. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
