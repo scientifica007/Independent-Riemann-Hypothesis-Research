@@ -1,6 +1,6 @@
 # VA-002 — Same-kernel replay pilot
 
-**Status: IN PROGRESS. Stages 01–03 PASS; no checker build or replay yet.** 2026-12-05.
+**Status: COMPLETE_PASS_PROVIDER_SHA256 — 2026-12-05.** See [final report](final-report.md) and [public closure summary](closure-summary.json). The remainder of this page preserves the historical stage 01–03 snapshot; statements of pending work below describe that earlier checkpoint.
 
 Immutable baseline: LV-001 / FV-014-21 / `99b412490600cb2eb9a7c70a2e1d61b48dce20a2`. Lean 4.19.0 (6caaee842e94), Lake 5.0.0-6caaee8. LV-001 remains closed; LV-002 not allocated.
 

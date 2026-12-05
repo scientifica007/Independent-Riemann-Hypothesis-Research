@@ -1,0 +1,51 @@
+{
+  "id": "VA-002",
+  "date": "2026-12-05",
+  "status": "COMPLETE_PASS_PROVIDER_SHA256",
+  "provenance": "Reconstructed public summary from operator handover; not original closure JSON or independent execution.",
+  "baseline": {
+    "fv": "FV-014-21",
+    "commit": "99b412490600cb2eb9a7c70a2e1d61b48dce20a2"
+  },
+  "stages": {
+    "10": "PASS",
+    "11": "PASS",
+    "01": "PASS",
+    "02": "PASS",
+    "03": "PASS",
+    "04": "PASS",
+    "05": "PASS",
+    "06": "PASS",
+    "07R1": "PASS",
+    "08": "PASS",
+    "09": "PASS",
+    "12A": "PASS",
+    "12B": "PASS",
+    "07": "FAIL_PRESERVED_LOG_PARSER",
+    "12C": "PASS_PROVIDER_SHA256",
+    "12D": "COMPLETE"
+  },
+  "checker": {
+    "commit": "e11f65c651edd58d68ba260015d2bfde5102cd7f",
+    "sha256": "4265f596843b1f2e9cce8bcd0a3d2015f1f6dbe4ef578b40fc6489317e2eabf9",
+    "same_kernel": true
+  },
+  "archive": {
+    "files": 12,
+    "bytes": 1489138793,
+    "provider_sha256": "PASS",
+    "manifest_independently_rehashed": true,
+    "large_archives_independently_redownloaded": false,
+    "restoration_tested": false
+  },
+  "limits": {
+    "dependency_inventory_difference": 2,
+    "exact_355_root_audit_repeated": false,
+    "external_checker_tested": false,
+    "mathlib_source_rebuild": false,
+    "lean_source_rebuild": false,
+    "rh_proved": false
+  },
+  "next": "VA-003",
+  "lv002_opened": false
+}
