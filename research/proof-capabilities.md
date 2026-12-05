@@ -317,3 +317,5 @@ D-161 (2026-12-04): 015B PAPER-PROVED reduction appended to study 015. Restore u
 015M/N PAPER-PROVED auxiliary research only: exact actual Lambda double Mobius/CRT decomposition and uniform elimination of nonresonant divisor contributions; negligible continuous pair main-term model; Fejer energy localization and upper-range small-set/major-arc elimination using the previously imported classical exponent pair. Actual resonant and minor-arc contributions OPEN. D-175..177 reassess route; no new formal declarations.
 
 D-178: Primary-source Bourgain theorem/application audit PASS for stated 015J/N ranges; see study appendix. No new formal declaration or independent arithmetic cancellation.
+
+016A/B/C PAPER-PROVED: joint boundary-layer necessary signature, completely multiplicative actual-prime phase compatibility model with Euler-product zero, and quantitative mismatch of that model with actual-height phase orbit. Actual aggregate-trace exclusion OPEN; D-179..181. No new formal declarations.
