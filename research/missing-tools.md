@@ -195,3 +195,6 @@ HA-003 / D-238: for each fixed a in (0,1/2], e=a^2/(100*2^ceil(2/a)), independen
 
 
 HA-003 / D-239: actual-orbit positive weight yields short primitive C_X<=-1/2+O((log log X)^-2) and ordinary |D_X|<<1/log log X at actual (possibly different) heights in every dyadic interval for growing X<=sqrt T, beta in [3/4,1]. Uniform fixed margins are false at paper level; quantitative decaying margin above approximation errors or selected-zero-specific discriminator remains OPEN. Do not optimize resonance or treat small values as zeros.
+
+
+HA-003 / D-240: at actual witness heights, simultaneous Euler-normalized complex packet sup_|w|<=e/8 |E_z zeta-1|<<z^-1/4 and modulus asymp 1/log log T on |w|<=1/log z. This is an existential local nonvanishing certificate, not a uniform zero-free region. D-239 log-scale smallness may persist without zeros. Pointwise relative-profile control at selected zeros or independent signed D-227 contradiction remains OPEN; no weight-to-pointwise inference.

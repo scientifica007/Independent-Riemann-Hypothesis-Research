@@ -497,3 +497,6 @@ Current checkpoint (2026-12-05): [HA-003 section 18](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 19](research/historical-audit-003.md#19-fourteenth-scoped-checkpoint--actual-short-scale-small-value-obstruction-d-239), D-239 actual short-scale small-value obstruction to uniform fixed positive primitive/ordinary margins. Decaying or zero-conditioned discriminator OPEN; no new zero-free region. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 20](research/historical-audit-003.md#20-fifteenth-scoped-checkpoint--actual-analytic-small-value-packets-with-a-nonvanishing-euler-profile-d-240), D-240 actual analytic small-value packets with a nonvanishing Euler profile. Existential local certificate, no new uniform zero-free region. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.

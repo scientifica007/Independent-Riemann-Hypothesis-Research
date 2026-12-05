@@ -196,3 +196,6 @@ HA-003 / D-238: fixed-order log-phase differencing selected by block exponent an
 
 
 HA-003 / D-239: combine positive finite prime weights with exact reduced rational diagonal factorization, Poisson kernel positivity and elementary integer-frequency separation; an actual signed constant-scale small-value witness refutes the uniform fixed-margin proposal, including variable growing X<=sqrt T. Ordinary diagonal shares the same weight, not independent exclusion. No zero-conditioned discriminator yet.
+
+
+HA-003 / D-240: compose D-239 finite prime weight, 017C disjoint support, sharp cutoff-tail coefficient control, holomorphic submean, actual low-prime mismatch constraint, and D-238 fixed-a ordinary approximation. Obtain simultaneous actual small-value packet and local nonvanishing at the SAME height. New local comparison, no independent selected-zero exclusion. Stop generic weighted-profile extension.

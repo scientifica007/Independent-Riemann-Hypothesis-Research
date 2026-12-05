@@ -516,3 +516,6 @@ D-224 (2026-12-05): 021L PAPER-PROVED stronger fixed-window precision obstructio
 
 
 RP-016 / D-239: paper-level actual-orbit obstruction to uniform fixed positive short-scale margins; retain auxiliary variable-cutoff weighted estimate, pragmatically suspend the fixed-margin target. Reopen only with a quantitatively smaller error-beating margin or independent selected-zero restriction. No new primary route, no formal acceptance or milestone advance. See HA-003 section 19.
+
+
+RP-016 / D-240: actual log-scale small-value packet and simultaneous nonvanishing relative Euler profile at selected witness heights. Pragmatically stop this weighted existence/profile test; no claim against power-small or genuinely zero-conditioned local criteria. Require independent pointwise arithmetic discriminator or signed-forcing bridge before primary continuation. No promotion or formal acceptance.
