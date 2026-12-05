@@ -181,3 +181,6 @@ HA-003 / D-233: signed Mellin shift bounds long smooth finite Mobius mollifier o
 
 
 HA-003 / D-234: Gamma Mellin decay extends signed smooth Mobius bound to very long exponential cutoff; residue at w=0 gives right-region inverse approximation, while D-228 high cluster forces its failure at microscopic point throughout stated superpolynomial cutoff range. Direct multiplication of scalar forcing adds uncontrolled term, not independent exclusion. Auxiliary limitation only; prior gates unchanged.
+
+
+HA-003-R1 / D-235: review maps independent 017I/019A/C approximation and conditional 014K/020A/B geometry as shared dependencies, not independent evidence from all derived witnesses. D-226 proper-power tail completed; combined existing vertical/microscopic conclusions do not exclude high W. Checked-paper disposition unchanged, full source/expert proof audit incomplete. RH OPEN.

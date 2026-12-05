@@ -180,3 +180,6 @@ HA-003 / D-233: actual smooth Mobius mollifier Mellin shift at h=O(delta r) give
 
 
 HA-003 / D-234: actual exponential mollifier N_M approximates inverse for sigma>=beta+2h at polynomial-or-larger permitted cutoff, but high W forces relative inverse error tending to one at rho+32/L throughout log M<=(1/256-eta)L/h, superpolynomial cutoff range. Direct multiplication of D-227 forcing introduces uncontrolled derivative term, no signed discriminator. Stop this narrow candidate; cumulative audit and genuinely different arithmetic needed. No actual zero exclusion.
+
+
+HA-003-R1 / D-235: first cumulative review confirms the remaining missing independent discriminator. D-228 model is compatible with numerical D-233 vertical bound; D-234 approximation and failure domains disjoint. D-226 proper-power tail explicitly controlled, no new exclusion. Retain all narrow-route suspensions; prioritize actual arithmetic and load-bearing source/application audit, not new FV counts.

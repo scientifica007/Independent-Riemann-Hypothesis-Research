@@ -482,3 +482,6 @@ Current checkpoint (2026-12-05): [HA-003 section 13](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 14](research/historical-audit-003.md#14-tenth-scoped-checkpoint--exponential-mollifier-range-and-the-signed-forcing-transfer-gate-d-234), D-234 actual exponential mollifier bound and conditional superpolynomial-range failure of microscopic inverse approximation. Direct stable forcing transfer lacks independent signed control; stop narrow candidate, retain auxiliaries. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003-R1 first cumulative review](research/historical-audit-003-r1.md), D-235. Exact margin checks, explicit proper-power remainder completion, scoped compatibility test and evidence correction; no retraction-triggering error identified in checked arguments, no full proof certification or new exclusion. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
