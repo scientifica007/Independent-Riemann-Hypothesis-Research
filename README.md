@@ -452,3 +452,6 @@ Current checkpoint (2026-12-05): 021I/J D-221/222 PAPER-PROVED arithmetic lower 
 
 
 Current checkpoint (2026-12-05): 021K/L D-223/224 PAPER-PROVED pole obstruction to 021J and stronger fixed-window recurrence precision lower bound using Ford 2002. Specific polynomial-precision right-to-fixed-seed route suspended, auxiliary results retained; independent actual discriminator OPEN. RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE, RH OPEN. Research-only update.
+
+
+Current checkpoint (2026-12-05): [HA-003](research/historical-audit-003.md), D-225 first scoped dependency review and paper-level quantitative approximate-comparison obstruction. Full earlier audit and independent actual discriminator OPEN; no primary promotion, formal acceptance or new exclusion. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
