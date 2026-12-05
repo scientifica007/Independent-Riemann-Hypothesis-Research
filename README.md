@@ -449,3 +449,6 @@ Current checkpoint (2026-12-05): 021G/H D-219/220 PAPER-PROVED sublinear divisor
 
 
 Current checkpoint (2026-12-05): 021I/J D-221/222 PAPER-PROVED arithmetic lower bound on recurrence precision in polynomial windows, sufficient short-window analytic transfer and conditional rare successful shifts. Narrow long-window strategy suspended; independent short-window abundance/actual discriminator OPEN. RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE, RH OPEN. Research-only update.
+
+
+Current checkpoint (2026-12-05): 021K/L D-223/224 PAPER-PROVED pole obstruction to 021J and stronger fixed-window recurrence precision lower bound using Ford 2002. Specific polynomial-precision right-to-fixed-seed route suspended, auxiliary results retained; independent actual discriminator OPEN. RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE, RH OPEN. Research-only update.

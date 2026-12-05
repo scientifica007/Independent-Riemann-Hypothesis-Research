@@ -360,3 +360,6 @@ HA-002 D-211/212: scoped audit and PAPER-PROVED initial heat velocity at selecte
 
 
 021I/J PAPER-PROVED (D-221/222): actual Dirichlet phase finite differences exclude polynomial precision on right lines/polynomial windows. Pole-canceled Gaussian three-lines gives sufficient sqrt(log T) window transfer to fixed seed, successful-shift density upper bound for strict sector, fixed phase cylinders positive density but insufficient. Independent short-window lower bound OPEN; no formal acceptance or original-zeta exclusion.
+
+
+021K/L PAPER-PROVED (D-223/224): nonvanishing pole-canceled test at s=1 and elementary three-lines exclude 021J sufficient premise; Ford 2002 near-one growth and strip harmonic measure yield fixed-window E>=exp[-C(log tau)^(2/3)(log log tau)^(1/3)], all polynomial precision excluded for fixed windows. Scoped recurrence suspension, no actual zero exclusion or formal acceptance.

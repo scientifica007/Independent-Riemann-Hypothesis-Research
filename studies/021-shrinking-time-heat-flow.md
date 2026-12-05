@@ -354,3 +354,53 @@ For any fixed finite set of distinct primes p_1,...,p_d and fixed positive phase
 ### C. Research gate and scope
 
 021I gives an independent coefficient-level obstruction to polynomial-accuracy recurrence over polynomial windows and larger; 021J supplies a rigorously sufficient much shorter right-side window for transfer to a fixed hypothetical zero and identifies the necessary rarity of shifts meeting that premise if beta>3/4. Neither implies that sufficiently accurate short-window shifts exist in large enough numbers, nor rules out the seed; the density bound on successful shifts already uses Ingham. Fixed tolerance Bohr phase recurrence does not supply the shrinking tolerance, and the two window scales must not be conflated. Exact boundary beta=3/4 requires separate treatment or a lower-sector density estimate; no silent promotion of strict-sector result. Suspend the specific full-line/polynomial-window polynomial-accuracy transfer as a primary strategy; retain the short-window gate only as auxiliary pending independent arithmetic proof of sufficiently many successful shifts or another actual discriminator. No new primary exclusion route. Inputs: existing Ingham (014K), absolute Dirichlet series, Euler summation, finite differences, elementary Fourier/torus approximation, three-lines and Rouche. No new external mathematical source, historical novelty claim, numerical zeta experiment, independent expert review, Lean/CI/VA/LV operation or formal acceptance/archive. Prior priorities and suspensions unchanged. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+## 021K — Pole obstruction to the sufficient short-window transfer (PAPER-PROVED; D-223)
+
+### A. Elementary pole test
+
+Rather than improve the ill-conditioned spectral extraction in 021I, exploit an actual global analytic feature: the simple pole of zeta at 1 with residue one. Fix R>1 and a fixed real center gamma (in particular the fixed seed ordinate of 021J). For tau in [T,2T] define the same pole-canceled function as 021J,
+ F_tau(s)=(s-1)/(s+2) * (s+i tau-1)/(s+i tau+2) * [zeta(s+i tau)-zeta(s)] exp((s-i gamma)^2).
+It is holomorphic in any closed strip l<=Re s<=R with 0<l<1, with the two removable singularities filled in. In particular
+ F_tau(1)=-(1/3) (i tau)/(3+i tau) exp((1-i gamma)^2),
+so its modulus has a fixed strictly positive lower bound for tau>=3 (depending on gamma).
+
+Fix 0<eta<1/2 and choose the LEFT boundary anew at l'=1-eta, not the left boundary l of 021J. Elementary truncated Euler summation at x comparable to 1+|v| gives |zeta(l'+iv)|=O_eta((1+|v|)^eta): indeed the sum through x is O_eta(x^eta), the tail main term x^(1-s)/(s-1) is O_eta(x^eta), and the remainder O_eta((1+|s|)x^(-l')) is O_eta(x^eta). This holds also for bounded v on the fixed pole-free line. The rational factors on l' are bounded and the Gaussian controls the ordinates, so sup_v |F_tau(l'+iv)|=O_(eta,gamma)(T^eta). On R the difference zeta(s+i tau)-zeta(s) is uniformly bounded by absolute convergence. If the 021J right-window premise holds with H=sqrt((a+2)log T) and error <=T^-a, then the Gaussian bounds the exterior and sup_v |F_tau(R+iv)|=O_(R,gamma)(T^-a). Three-lines at s=1 gives
+ |F_tau(1)| <= C T^[eta(R-1-a)/(R-1+eta)].
+Hence for ANY fixed a>R-1 this premise is impossible at all sufficiently large T, independently of a seed zero and of Ingham.
+
+For 021J let b=beta-r<1 and theta_0=(b-l)/(R-l), with 0<l<b. Its sufficient transfer asks a>(1-theta_0)/theta_0=(R-b)/(b-l)>R-1, because R-b-(R-1)(b-l)=R(1-b)+(R-1)l>0. Thus the specific sufficient premise of 021J is eventually empty, not merely rare, even at beta=3/4. The conditional analytic implication of 021J remains valid, but cannot serve as a large-shift recurrence mechanism under its stated premises. This is independent of RH, zero density and arithmetic phase assumptions. Does not rule out fixed contour recurrence in the critical strip by other means, or the case of a moving seed/window center.
+
+## 021L — Fixed-window recurrence obstruction from near-one growth and harmonic measure (PAPER-PROVED; D-224)
+
+### A. Source and pole-canceled uniform strip bounds
+
+Use only the classical pre-cutoff growth bound from Kevin Ford, "Vinogradov's integral and bounds for the Riemann zeta function", Proc. London Math. Soc. 85 (2002), 565-633, DOI 10.1112/S0024611502013655 (published online 14 October 2002; journal abstract directly checked). Its stated bound is |zeta(sigma+it)|<=76.2 |t|^[4.45(1-sigma)^(3/2)] (log|t|)^(2/3) for 1/2<=sigma<=1, |t|>=3. Only this established estimate (the shape with a finite constant B is sufficient) is imported, not any claimed RH proof or post-cutoff source. Reference: https://doi.org/10.1112/S0024611502013655 .
+
+Fix R>1, H>0 and v_0 real, all independent of tau. Define E=E_(R,H)(tau;v_0)=sup_(|v-v_0|<=H)|zeta(R+i(v+tau))-zeta(R+iv)|. For tau>=3 write L=log tau. Use
+ F_tau(s)=(s-1)/(s+2) * (s+i tau-1)/(s+i tau+2) * [zeta(s+i tau)-zeta(s)] exp(s^2).
+As before |F_tau(1)|= (e/3) tau/sqrt(9+tau^2)>=e/(3 sqrt 2). Take 0<eta<=eta_0 with eta_0=min(1/4,(R-1)/2), l=1-eta and d=R-l. The rational factors are uniformly bounded for Re s>=l; in fact each has modulus <=1 there. On the left line l, the Ford estimate and pole cancellation give
+ sup_v |F_tau(l+iv)| <= M=C_R tau^(B eta^(3/2)) (log tau)^(2/3), B=4.45,
+uniformly in eta. To verify uniformity, for |u|>=3 apply Ford at u=v or v+tau, bound 2+|u|<=(2+tau)(2+|v|) and log(2+|u|)<=log(2+tau)+log(2+|v|); the remaining bounded-power/log factors in v are absorbed by exp(-v^2). For |u|<=3 the product (s-1)/(s+2) zeta(s) is bounded on the compact set 1-eta_0<=Re s<=1, |Im s|<=3 after removal of the pole; use the corresponding shifted factor when u=v+tau. Constants are independent of eta. On the right line R absolute convergence bounds |F_tau| by C_R, and on the fixed segment |v-v_0|<=H it is bounded by C_R E. Increase C_R so M>=1 and dominates the whole right boundary too. F_tau is bounded on the strip for each tau, by Euler summation and the Gaussian, so strip maximum principles apply. E>0, since otherwise identity theorem on the right would force equality of the two meromorphic functions with distinct poles.
+
+### B. Quantitative harmonic-measure propagation
+
+Choose a fixed continuous weight w(v), 0<=w<=1, supported in [v_0-H,v_0+H], with positive integral, e.g. the triangular tent. In the strip l<x<R take the harmonic function h(x+iy) with left boundary 0 and right boundary w. Explicitly the strip Poisson kernel gives
+ h(x+iy)=int_R w(u) sin(pi(x-l)/d) / [2d(cosh(pi(y-u)/d)+cos(pi(x-l)/d))] du.
+This formula follows by mapping the strip to a half-plane (or by the elementary strip Poisson formula); it gives 0<=h<=1 and the stated continuous boundary data. At the test point s=1, x-l=eta, y=0. As d is between R-1 and R-1+eta_0, eta/d<=1/3, sin(pi eta/d)>=2 eta/d, and cosh(pi u/d)+cos(pi eta/d) is bounded above uniformly for u in the fixed compact support. Thus
+ h(1)>=c_(R,H,v_0) eta>0,
+with c independent of eta.
+
+When E<1, use boundary log|F_tau|<=log M on the left and log|F_tau|<=log M+w(v)log E on the right. The latter holds outside the segment by w=0, and within it by C_R E<=M E^w. Bounded-above subharmonic strip comparison yields log|F_tau(s)|<=log M+h(s)log E. For example subtract the harmonic majorant and apply the strip maximum principle; equivalently use a harmonic conjugate of h and three-lines for a bounded analytic product, so the comparison does not require a lower bound on |F_tau|. At the pole test point:
+ h(1) log(1/E) <= log M-log|F_tau(1)|
+ <= B eta^(3/2)L+(2/3)log L+C_R'.
+Consequently
+ log(1/E) <= C_(R,H,v_0) [sqrt(eta)L+(log L+1)/eta].
+The inequality is automatic for E>=1. Choose eta=(log L/L)^(2/3) for sufficiently large L (then eta<=eta_0). This gives
+ E_(R,H)(tau;v_0) >= exp[-C_(R,H,v_0) L^(2/3)(log L)^(1/3)].
+In particular for EVERY a>0, tau^a E_(R,H)(tau;v_0)->infinity, even for arbitrarily short but fixed positive H. The constants and onset depend on R,H,v_0; not a uniform result for moving centers or shrinking windows. This is an independent actual analytic obstruction, not a claim about historical novelty or an effective optimized constant.
+
+### C. Disposition
+
+For the fixed seed ordinate gamma of 021J, H(T)=sqrt((a+2)log T) eventually contains a fixed window around gamma. For tau in [T,2T], the lower bound of B is T^(-o(1)) uniformly there and exceeds T^-a for every fixed a>0 at large T. Thus 021L gives a stronger independent obstruction to the very premise of 021J than its conditional density ceiling. Its transfer implication and 021I finite-difference bounds remain valid within scope. No need to seek a positive-density set satisfying the impossible premise. Neither 021K nor 021L rules out fixed-tolerance recurrence in the absolute half-plane, approximation directly on critical-strip zero contours, recurrence with other target functions, or moving-window estimates. Suspend the specific polynomial-precision right-to-fixed-seed recurrence strategy as a primary route, including its 021J short-window version. Retain auxiliary results and require a genuinely different independently controlled actual arithmetic constraint before reopening. No new primary exclusion route; no new actual zero-free region or RH claim. Classical Ford 2002 input checked by journal abstract only, not a new proof of Ford; other ingredients Euler summation, pole cancellation, strip Poisson and three-lines. No prohibited source, numerical zeta experiment, Lean/CI/VA/LV operation, expert review, historical novelty claim or formal acceptance/archive. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN. Next: scoped audit of 021's accumulated comparative and recurrence obstructions before choosing a genuinely different actual zero-conditioned arithmetic discriminator; do not spend the next batch on variants of the impossible recurrence premise.

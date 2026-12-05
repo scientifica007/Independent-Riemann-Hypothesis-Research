@@ -151,3 +151,6 @@ PS-036 021G/H (D-219/220): compose signed divisor cancellation, Poisson mean bou
 
 
 PS-037 021I/J (D-221/222): compose actual Dirichlet Fourier extraction and finite differences of log n for quantitative recurrence obstruction, then Euler summation/pole cancellation/Gaussian three-lines/Rouche for shorter sufficient transfer window. Ingham conditional rarity and finite phase torus recurrence diagnose the fixed-vs-shrinking tolerance gap. No independent short-window recurrence abundance or original-zeta exclusion.
+
+
+PS-038 021K/L (D-223/224): compose actual simple pole with truncated Euler summation and Gaussian three-lines to rule out 021J's premise independently; use pre-cutoff Ford near-one growth and strip Poisson lower harmonic measure to strengthen to every fixed right segment. Distinguish impossible specific recurrence premise from general zero-contour recurrence. No actual zero exclusion or formal acceptance.

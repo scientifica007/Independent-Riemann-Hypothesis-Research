@@ -150,3 +150,6 @@ HA-002 OPEN: independent arithmetic/analytic contradiction remains absent. Explo
 
 
 021I/J OPEN: actual finite-difference phase obstruction excludes polynomial-accuracy recurrence on right lines or polynomial-length windows, but not H=O(sqrt(log T)) windows sufficient for fixed-seed three-lines transfer. Need independent lower bound on shifts satisfying shrinking short-window tolerance (or different actual discriminator); fixed finite phase recurrence only gives fixed tolerance, and successful shifts already constrained by Ingham for strict-sector seed. Boundary beta=3/4 lower-sector issue retained. Narrow long-window route suspended as primary; auxiliaries retained.
+
+
+021K/L: 021J's sufficient polynomial-precision short-window premise is independently impossible at large shifts (elementary pole test), and Ford 2002 plus strip harmonic measure excludes polynomial precision on every fixed positive-length right-line segment. Specific right-to-fixed-seed recurrence route suspended; no need to seek abundance of impossible shifts. Direct contour recurrence, moving-center estimates and independent actual arithmetic discriminator remain OPEN; audit 021 before a genuinely different primary candidate.
