@@ -190,3 +190,6 @@ HA-003 / D-236: actual two-variable signed log-phase Fourier separation controls
 
 
 HA-003 / D-237: repeated exact differences of actual log phase followed by second derivative test and gcd inversion give pointwise harmonic cancellation and elementary Fejer discrepancy, not height averages. Independently remove balanced medium primitive sector near one; no global signed margin or zero exclusion. Auxiliary only, prior gates retained.
+
+
+HA-003 / D-238: fixed-order log-phase differencing selected by block exponent and exact gcd inversion with a clipped long inner variable eliminate all fixed polynomially long primitive sectors near one. Ordinary short approximation shares the same cancellation input; derived short-square witness is not independent exclusion. Retain auxiliary estimates and stop parameter-only refinement.

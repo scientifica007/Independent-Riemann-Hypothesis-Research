@@ -189,3 +189,6 @@ HA-003 / D-236: independent signed sharp product H_Y approximates mixed zeta pro
 
 
 HA-003 / D-237: actual medium primitive rectangles have weighted harmonics O((UV)^(1-beta)T^-1/128) and normalized arc discrepancy O(T^-1/256). Balanced square contribution in D-236 independently power-small for beta>=79/80. At beta=3/4 normalized saving is insufficient for absolute constant scale; other scales/unbalanced and stable forcing OPEN. Stop normalized discrepancy alone, no new primary route.
+
+
+HA-003 / D-238: for each fixed a in (0,1/2], e=a^2/(100*2^ceil(2/a)), independent primitive tail max(m,n)>T^a is O_a(T^-e/2) for 1-beta<=e/4. Remaining short-square compensation at actual zeros =-1/2+power-small. For beta->1 qualitative subpower localization by diagonal choice, no uniform shrinking exponent or polylog cutoff. Need actual short-scale discriminator, not further fixed-power sector optimization. Stable forcing and fixed-substrip exclusion OPEN.
