@@ -216,3 +216,6 @@ HA-003 / D-245: actual nonlinear sum-product discriminant trace=zeta(2s)+O(T^-1)
 
 
 HA-003 / D-246: exact global coherence, divisibility restriction and vector functional equation plus fixed-coefficient recovery fail to distinguish the coherent zero-sector comparison H. All-scale minimum correction zeta(s)C_q does not give an independent absolute lower bound. Actual Dirichlet normalization not preserved. Need truly independent arithmetic-analytic information beyond these compatibilities. Suspend residue-transform primary refinements; recommend owner review for tool-development phase. Fixed-substrip exclusion OPEN.
+
+
+HA-003 / D-247: new auxiliary additive log-phase Fourier transfer handles true prime weights with separate coefficients and bounded-variation Fourier masks. On N>=T^5/8 the extra sum damping gives power-small absolute mixed correlation, but undamped pair scale and original separable product/shift phase remain uncontrolled. Generic arbitrary phase class cannot beat N^3/2 absolute unweighted scale. Need actual coefficient-sensitive arithmetic or a genuine new coupling; no inference of zero exclusion.

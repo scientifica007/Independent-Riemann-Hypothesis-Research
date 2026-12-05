@@ -1,0 +1,4 @@
+D-247 exact convolution and sum/difference mask identities: 72/72 fixtures PASS
+D-247 exact triangular-mask autocorrelation: 378/378 cases PASS
+D-247 exact exponent margins and Frobenius lower-bound arithmetic: PASS
+D-247 Rademacher second/fourth moment fixtures: 32/32 PASS

@@ -1256,3 +1256,56 @@ Recommend owner review before D-247: a tool-development phase rather than anothe
 ### E. Actual reproducible evidence
 
 Created and executed offline Python standard-library [D-246 check](evidence/ha-003-d246-check.py), using exact Fraction arithmetic. [Captured stdout](evidence/ha-003-d246-check.log): 216/216 modulus pairs (projection, pushforward and divisibility restriction), 63/63 minimum correction fixtures, 9/9 real symmetric polynomial root fixtures, rational exponent margins PASS. Script SHA-256 282971ef8e68f98646b63075772fa25439946200098b34114705ebd775a33b2b; Git blob 76df58771bb4db547119485cc752f5300fef8b04. Log SHA-256 baf002bb9be46fa840dfe95abce5a481763e6768788c5ae5daa072913be102e6; Git blob d61bbfc68db903a6ce8d096a1b49b4dc5795531d. Reproduce with python3 research/evidence/ha-003-d246-check.py (assertions enabled). Finite algebra checks only, not asymptotic certification or numeric zeta evaluation. No Lean/FV, VA/LV, fresh archive verification, expert review, toolchain, policy or formal-acceptance change. HA-003 OPEN, R1/R2 scoped passes COMPLETE, RP-016 EXPLORING (residue-transform subroute suspended as primary), M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 27. Independent mathematical tool development: additive mixed-phase bilinear transfer (D-247)
+
+2026-12-05. Parent aa20c3e196be812b50da72dfb4298da0351870d7. Owner approved the tool-development direction after D-246. The fixed-substrip goal is unchanged. Reopened D-246, D-173–178, D-182–185 and relevant path-register entries. This is a standalone arithmetic tool, not a new zero detector. The proposed resource allocation remains indicative; no change to charter, verification gates or accepted declarations.
+
+### A. Exact Fourier transfer to arbitrary separate arithmetic coefficients
+
+Let T be large, T<=t<=2T, N a positive integer, I,J subsets of [N,2N] intersected with the integers, and a,b arbitrary complex sequences supported on I,J. Fix gamma>=0. Set e(x)=exp(2 pi i x) and
+ B_gamma(a,b)=sum_(m in I,n in J) a_m b_n (m+n)^(-gamma-it).
+Define A(alpha)=sum a_m e(m alpha), C(alpha)=sum b_n e(n alpha), and K_gamma(alpha)=sum_(2N<=k<=4N) k^(-gamma-it)e(-k alpha). Exact Fourier orthogonality gives
+ B_gamma=integral_0^1 A(alpha) C(alpha) K_gamma(alpha) d alpha.
+Thus Cauchy-Schwarz and Parseval give
+ |B_gamma| <= ||a||_2 ||b||_2 sup_alpha |K_gamma(alpha)|.
+The phases of the input coefficients are completely arbitrary, including actual prime phases, Möbius weights and additional separate factors of modulus <=1. Unlike log(mn), the log(m+n) phase is not separable. No cancellation of the input coefficient polynomials is presumed.
+
+The same bound holds with an extra factor w(n-m) if w(h)=integral e(h theta) d mu(theta) for a finite complex measure mu on the circle, multiplied by its total variation. Integrate the original bound with a_m e(-m theta), b_n e(n theta); both norms are unchanged. A factor v(m+n) has the same property using equal rather than opposite twists. Products of these masks cost the product of their total variations. The triangular difference weight (1-|h|/H)_+, H a positive integer, has representation by the nonnegative Fejer density H^-1 |sum_(j=0)^(H-1)e(j theta)|^2 of mass 1, hence costs nothing. Any fixed residue condition on m+n or n-m modulo q has a finite character representation of total variation <=1, also at no cost. These are upper bounds on the full N-scale normalization, NOT improvements relative to the number of pairs surviving a very short difference mask.
+
+### B. Power saving for actual prime coefficients on polynomial lengths
+
+Use the full exponent-pair statement of Bourgain (JAMS 30 (2017), Theorem 6; arXiv:1408.5794v2, D-178 source audit) with kappa=13/84 and epsilon>0 fixed. In the range T^(5/8)<=N<=T^(3/4), on the normalized dyadic interval [1/2,1] with scale M=4N, the conjugate phase has the form (t/(2pi)) F(u), F(u)=log u+(2pi alpha M/t)u plus a constant, taking alpha in [-1/2,1/2]. The relative first derivative perturbation is O(N/T)=O(T^-1/4); derivatives of order >=2 are unchanged. The same full exponent-pair admissibility argument and clipped subinterval property as D-176/178 therefore give
+ sup_alpha |sum_(k in L) k^(-it)e(-k alpha)| <<_epsilon T^(13/84+epsilon) sqrt(N)
+ for every subinterval L of [2N,4N]. Here M is much smaller than t/(2pi) and much larger than its square root. Partial summation inserts k^-gamma at cost O_gamma(N^-gamma). This extends the D-178 phase check to the specified range; the imported theorem and its upstream Graham–Kolesnik qualification are not reproved.
+
+An independent elementary comparison covers T^(11/16)<=N<=T: the second derivative test on the same phase has second derivative magnitude comparable to T/N^2 and gives O(sqrt(T)+N/sqrt(T)) uniformly on clipped intervals, also after linear twist. Thus
+ sup |K_gamma| <<_gamma N^-gamma (sqrt(T)+N/sqrt(T)).
+These ranges overlap. For fixed gamma>=0, arbitrary a,b and each mask of variation <=1, both estimates follow from A.
+
+Now take actual von Mangoldt coefficients, possibly multiplied by any separate factors of modulus <=1. Chebyshev gives sum_(N<=n<=2N) Lambda(n)^2 <=log(2N) sum Lambda(n) << N log(2N). For gamma=0 obtain the standalone uniform bound
+ |B_0(Lambda u,Lambda v)| << N^(7/4) T^-1/1344
+ for T^(5/8)<=N<=T and T<=t<=2T, |u_m|,|v_n|<=1, including the stated masks. Proof: use epsilon=1/2688 in the exponent-pair estimate, divide by N^(7/4), then T^(13/84+epsilon) N^-1/4 log(2N) <= T^-1/1344 eventually; exact margin 13/84-5/32=-1/672, absorb the log by T^1/2688. In the elementary range the ratio is O(T^(1/2)N^-3/4 log(2N))=O(T^-1/64 log(2N)). No prime distribution in short intervals, RH, zeta zeros, signed Lambda estimates or prime-pair conjecture used. This beats the chosen relative N^-1/4 benchmark against N^2 on these dyadic lengths. The benchmark concerns this particular new sum, not the required D-173 shifted-prime sum.
+
+A concrete absolute-scale corollary on the entire range is
+ |sum Lambda(m)Lambda(n) (mn)^(-3/4) (m+n)^(-1/4) exp(-it log((m+n)/(mn)))| << T^-1/1344,
+with the same masks. Set a_m=Lambda(m)m^(-3/4+it), b_n=Lambda(n)n^(-3/4+it), gamma=1/4; their norm product is O(N^-1/2 log(2N)). The extra sum weight is essential to the claimed bound. At gamma=0 the corresponding estimate only gives O(N^(1/4) T^-1/1344), not o(1). This is an actual signed pointwise arithmetic estimate, not a conditional zero identity or an average over heights.
+
+### C. Exact scope barrier and separable-phase contrast
+
+For ANY N by N complex matrix U with |U_mn|=1, the squared Frobenius norm is N^2, hence the operator norm is >=sqrt(N). More strongly, take independent random signs b_n in {-1,1}; for X_m=sum_n U_mn b_n, E|X_m|^2=N and E|X_m|^4<=3N^2 by the three pairings of indices (overcounting only diagonal cases). Hölder implies E|X_m| >= (E|X_m|^2)^(3/2)/(E|X_m|^4)^(1/2) >= sqrt(N/3). Therefore some deterministic sign vector b yields sum_m|X_m|>=N^(3/2)/sqrt(3); choose |a_m|=1 with a_m X_m=|X_m|. This proves
+ sup_(|a_m|,|b_n|<=1) |sum a_m b_n U_mn| >= N^(3/2)/sqrt(3).
+For coefficients of size N^-3/4 in each variable a uniform o(1) estimate for all separate phases is impossible, even for the actual additive log-phase matrix. This is a class limitation, not a lower bound for the actual Lambda-weighted correlation. To beat the absolute critical product-weight threshold one must exploit actual coefficient structure, not merely improve an estimate uniform in arbitrary separate coefficients.
+
+For the previous product phase log(mn) the matrix is rank one, and arbitrary unit input coefficients can cancel both separate phases and attain N^2 exactly. The additive Fourier transfer does not apply to the D-173 triangular correlation sum Lambda(n+h)Lambda(n) exp(-it log((n+h)/n)): in the two prime variables m=n+h,n its phase is separable; in variables n,h its arithmetic weight Lambda(n+h) is not a separate coefficient. The triangular mask alone does not fix this. Nor can an arbitrary additional coefficient Lambda(m+n+1) be inserted without a bound on the resulting kernel/multiplier. The D-206/D-242 Type-II gate and D-173 signed shift gate remain open. The extra sum factor, new phase and full dyadic normalization must not be silently removed.
+
+### D. Disposition and next gate
+
+The standalone tool succeeds at its explicit mixed-phase benchmark and provides an elementary reusable transfer identity and sharp-scale class obstruction. The Fourier/exponent-pair ingredients are classical; the application is derived here, no historical novelty claim. It does NOT establish the original anti-compensation bridge. Retain as auxiliary and continue independent-tool development rather than reopen residue-transform or scalar refinements. Proposed next test, subject to owner approval: seek actual arithmetic coefficient-sensitive cancellation for the undamped mixed-phase correlation in C (absolute o(N^(3/2)) before the product weights, or a precise alternative additive/multiplicative coupling with a demonstrable independent implication). Do not assume the arbitrary-coefficient barrier applies to Lambda; do not merely optimize the same norm bound or introduce another detector. If no arithmetic input beyond coefficient majorization is available, stop that candidate and screen a different tool. No fixed-substrip exclusion, no new primary study or formal promotion.
+
+### E. Evidence, source provenance and boundaries
+
+Replayed D-246 local mounted script; SHA-256 of script and stdout matched the recorded files and stdout matched. Created and actually ran offline standard-library [D-247 check](evidence/ha-003-d247-check.py); exact Gaussian-integer finite convolution/sum-difference mask identities 72/72, triangular autocorrelation 378/378, rational exponent margins PASS, exhaustive small-row Rademacher moments 32/32. [Captured stdout](evidence/ha-003-d247-check.log). Script SHA-256 47aae7e6e9fa248a91f245f1623cdf4273b95e179b27c8da6b7c092345d07bde, Git blob 131d66016c84a088484ac42fbca394a3f1359811. Log SHA-256 a4ade9761ddb2b7fc8109e260487742b0b28826a1385ef47561f3ae4c2274ec8, Git blob 3443ac9eda26369b7a758491d33db09357ef9db0. Reproduce with python3 research/evidence/ha-003-d247-check.py (assertions enabled). Finite checks only, not proof of the asymptotic estimates or numerical zeta evaluation.
+
+Source: targeted bibliographic query for Bourgain's exponent pair recovered the pre-cutoff arXiv abstract https://arxiv.org/abs/1408.5794; direct HTML/PDF access failed, no fresh PDF/full-proof audit. Use the already recorded primary-source statement and application D-178, with its existing upstream qualifications. Search output incidentally included metadata/snippets from sites outside the permitted source scope; these were not opened, followed or used as mathematical inputs and are quarantined from the research. Avoid broad discovery results for subsequent source retrieval; use exact permitted source identifiers. No new external theorem, Lean/FV, VA/LV, archive check, expert review, toolchain or formal-acceptance change. HA-003 OPEN, R1/R2 scoped passes COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

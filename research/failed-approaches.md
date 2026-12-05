@@ -138,3 +138,6 @@ HA-003 D-239 (paper-level): uniform fixed positive margin above -1/2 for the ori
 
 
 HA-003 D-246 (paper-level): compatibility of all moduli, vector functional equation, divisibility scaling and recovery of fixed ordinary coefficients do not suffice to force nonvanishing: H=(1-P)R is coherent and zero-sector; W preserves pole residues with prescribed sector zero. No claim under actual Dirichlet-series normalization or full global growth hypotheses. Pragmatically suspend primary residue-transform refinements; reopen on genuinely new independent quantitative input.
+
+
+HA-003 D-247 (paper-level): arbitrary separate bounded phases cannot give o(N^3/2) for any unit-entry N by N matrix (Rademacher moment argument), so coefficient-size-only uniform estimates cannot give o(1) at product weights N^-3/4 each. This does not rule out actual prime weights. Additive log-phase transfer does not bound the previous separable product/prime shift phase, nor an arbitrary third coupled coefficient.

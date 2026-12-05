@@ -217,3 +217,6 @@ HA-003 / D-245: finite sum/product fiber geometry + D-244 actual Hurwitz recurre
 
 
 HA-003 / D-246: compose D-244 sector intertwiners with divisibility restriction, coefficient recovery, all-modulus norm estimate and symmetric polynomial multiplier. Coherent zero-sector comparison H, exact minimum l1/l2 correction and pole-preserving comparison W. Neither satisfies full actual Dirichlet normalization; no new exclusion. Stop residue-transform primary refinement; retain scoped limitations and independent arithmetic inputs.
+
+
+HA-003 / D-247: compose exact additive convolution, Plancherel and D-178 exponent pair/elementary second derivative with actual Lambda square mass. New mixed-phase standalone bound and sum/difference mask stability; extra damping enables absolute saving. Rademacher pairing yields critical-scale generic coefficient limitation. No transfer to separable phase; retain auxiliary, seek actual arithmetic-specific gain.
