@@ -1,0 +1,4 @@
+D-249 exact two-prime Selberg weights, quadratic minimum, majorant and comparison: 84/84 fixtures PASS
+D-249 exact CRT root counts: 370/370 fixtures PASS
+D-249 odd squarefree coprime harmonic lower bound: 6/6 fixtures PASS
+D-249 exact derivative, sieve error and harmonic-union margins: PASS

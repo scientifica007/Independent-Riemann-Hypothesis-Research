@@ -223,3 +223,6 @@ HA-003 / D-247: compose exact additive convolution, Plancherel and D-178 exponen
 
 
 HA-003 / D-248: D-247 transfer plus proper-power support gives uniform pointwise deletion; unique factorization and reciprocal-level inversion with Fejer/second derivative yield exact prime frequency structure and actual height mean-square estimate. Weighted Rademacher lower bound limits support-only approaches. No actual selected-height exclusion, retain auxiliary and stop undamped primary candidate.
+
+
+HA-003 / D-249: logarithmic difference second derivative + simultaneous prime divisibility + explicitly derived Selberg quadratic minimizer + Fejer arc majorant gives pointwise upper-bound angular measure for actual Lambda pairs. Positive density comparison shows insufficiency for D-173 signed gate. Retain auxiliary, recommend tool-phase strategic review.

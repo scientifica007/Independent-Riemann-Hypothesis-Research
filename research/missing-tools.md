@@ -222,3 +222,6 @@ HA-003 / D-247: new auxiliary additive log-phase Fourier transfer handles true p
 
 
 HA-003 / D-248: proper powers removed pointwise and actual prime-pair rational frequency uniqueness established; elementary near-collision estimate gives a power-small exceptional fraction on fixed sublinear dyadic lengths. Exact prime support/magnitudes alone with arbitrary phases still face Rademacher barrier. Need pointwise actual coefficient-sensitive input, not an average-density or generic norm argument. Undamped candidate pragmatically suspended as primary; fixed-substrip exclusion OPEN.
+
+
+HA-003 / D-249: pointwise angular anti-concentration for true shifted Lambda pairs on upper D-173 lengths from first log differences, CRT, exact quadratic sieve and Fejer majorant. Positive upper mass on arcs does not control the signed first harmonic at sqrt(N) scale. Need actual sign-sensitive input; no inference of exclusion. Suspend positive sieve/arc refinements as primary, retain tools.

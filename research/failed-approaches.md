@@ -144,3 +144,6 @@ HA-003 D-247 (paper-level): arbitrary separate bounded phases cannot give o(N^3/
 
 
 HA-003 D-248 (paper-level): exact prime support and weights log p do not suffice for o(N^3/2) uniformly in arbitrary separate phases (weighted Rademacher lower bound). Actual phase mean-square and unique rational frequencies do not exclude exceptional selected heights. Not a refutation of actual pointwise cancellation; suspend the specific undamped candidate under the approved gate.
+
+
+HA-003 D-249 (paper-level): pointwise positive sieve angular domination does not imply signed first Fourier coefficient o(sqrt(N)); abstract density N(1+2N^-1/2 cos(2pi theta)) gives compatible arc bounds and exact sqrt(N) first coefficient. Not an actual prime-pair countermodel. No signed conclusion by replacing actual coefficients with a positive majorant inside cosine integral. Stop primary positive sieve refinements absent new signed input.

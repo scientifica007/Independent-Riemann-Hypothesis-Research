@@ -524,3 +524,6 @@ Current checkpoint (2026-12-05): [HA-003 section 27](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 28](research/historical-audit-003.md#28-arithmetic-specific-cancellation-proper-powers-rational-frequencies-and-the-pointwise-gap-d-248), D-248 prime support, rational frequencies and actual height mean square; no pointwise undamped target, narrow candidate suspended. Independent tool development continues; M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 29](research/historical-audit-003.md#29-arithmetic-phase-rigidity-by-logarithmic-differences-and-a-two-prime-sieve-d-249), D-249 pointwise shifted-prime angular anti-concentration and signed limitation; no new exclusion, positive sieve refinements suspended as primary. Independent tool development active; M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
