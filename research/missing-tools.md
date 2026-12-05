@@ -183,3 +183,6 @@ HA-003 / D-234: actual exponential mollifier N_M approximates inverse for sigma>
 
 
 HA-003-R1 / D-235: first cumulative review confirms the remaining missing independent discriminator. D-228 model is compatible with numerical D-233 vertical bound; D-234 approximation and failure domains disjoint. D-226 proper-power tail explicitly controlled, no new exclusion. Retain all narrow-route suspensions; prioritize actual arithmetic and load-bearing source/application audit, not new FV counts.
+
+
+HA-003 / D-236: independent signed sharp product H_Y approximates mixed zeta product at Y>=T^5/4 with error T^(-1/448+o(1)); primitive product at Y=T^15/8 approximates zeta(s1)zeta(s2)/zeta(s1+s2) with error T^(-1/896+o(1)). At actual zero oriented coprime rational real sum=-1/2+power-small; independent incompatible lower bound OPEN. Do not promote another equivalent product witness or higher-power expansion; auxiliary sharp product-tail tool retained.

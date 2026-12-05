@@ -653,3 +653,73 @@ Paper-level proof from elementary Mellin inversion, classical Gamma estimates al
 ## 15. Cumulative review cross-reference (D-235)
 
 See [HA-003-R1](historical-audit-003-r1.md) for the owner-approved first cumulative review of D-225–234 at fixed parent 897c7cd94950294d222c60f9009d6643146c4ac7. Explicit D-226 proper-power tail completion, D-228/D-233 compatibility test, inventory correction and remaining dependency audit gates. No retraction-triggering error identified in checked arguments; no independent expert/full source proof certification, new exclusion, or FV. Original historical text retained.
+
+
+## 16. Eleventh scoped checkpoint — actual arithmetic rigidity screen via signed hyperbolic product tails (D-236)
+
+2026-12-05, parent cb1a52641d810e644e7754ce5ab4856937a6964d. Owner approved the distinct actual arithmetic screen recommended in D-235. Reopened HA-003-R1, missing-tools, D-178/015J and screened relevant terms in studies 015–021. No previous identical sharp two-variable product-tail estimate found in these checked passages; no historical novelty claim or exhaustive search. The independent input here is simultaneous signed cancellation in both ordinary integer factors under a sharp product constraint, using short Fourier separation in log(mn). This is not a new mollifier, local geometric detector, or generic height moment. Test whether it yields a useful independently controlled primitive correlation at the actual height. The estimate is unconditional relative to the existing D-178 and standard unweighted exponential-sum inputs; the resulting zero witness is NOT an exclusion.
+
+### A. Signed bounds on individual actual integer blocks, including long lengths
+
+Let L=log T, kappa=139/896, Z=floor(T^2). Work uniformly for s_j=sigma_j+i t_j, 3/4<=sigma_j<=2, T/2<=|t_j|<=3T, j=1,2. For shifted heights tau with T/3<=|tau|<=4T and a clipped dyadic interval I in [N,2N], N>=1, n<=Z, write
+ B_I(sigma,tau)=sum_(n in I) n^(-sigma-i tau).
+For N<=cT with a sufficiently small fixed c>0, the audited D-178/015J bound and partial summation, plus the trivial bound, give
+ |B_I| << min(N^(1/4),T^kappa N^(-1/4)) <= T^(kappa/2).
+The exponent pair is applied only to ordinary log phase and the admissible lengths, with conjugation for negative tau. For cT<N<=C T with C a sufficiently large fixed constant, the existing second derivative test on the log phase gives O(sqrt T+N/sqrt T) before weighting, hence O(T^-1/4) after partial summation (constants depend on c,C only).
+
+For N>C T take C sufficiently large that the exact increments Delta_n=-tau log(1+1/n) have magnitude <=pi/2 and comparable to T/N, with constant sign and monotonicity. Put z_n=exp(-i tau log n). In the sum over a clipped interval, use z_n=(z_(n+1)-z_n)/(exp(i Delta_n)-1). Summation by parts costs the endpoint bounds and total variation of (exp(i Delta_n)-1)^-1, both O(N/T): its real part is constant -1/2 and its imaginary part is -cot(Delta_n/2)/2, monotone on the allowed arc. Thus unweighted sum is O(N/T), including singleton intervals. Partial summation yields O(T^-1 N^(1-sigma))<=O(T^-1/2) for N<=Z and sigma>=3/4. These elementary long-length estimates require no prime or divisor-weighted exponent pair. In summary each block has bound O(T^(kappa/2)); any block with N>cT has the stronger O(T^-1/4). All estimates uniform on clipped intervals and shifted heights.
+
+By dyadic summation D_Z(s)=O(L T^(kappa/2)). Euler summation at Z gives
+ zeta(s)-D_Z(s)=O(Z^(1-sigma)/|s-1|+(1+|s|) Z^-sigma)=O(T^-1/2)
+ on the stated region, with floor endpoints harmless. Consequently |zeta(s)|<< L T^(kappa/2) and
+ zeta(s_1) zeta(s_2)-D_Z(s_1)D_Z(s_2)=O(T^(-1/2+kappa/2+o(1))).
+These bounds do not use any zero hypothesis.
+
+### B. Sharp product constraint separated with a uniform short Fourier integral
+
+For real 1<=Y<=T^2 define
+ H_Y(s_1,s_2)=sum_(mn<=Y) m^-s_1 n^-s_2.
+The integer condition implies m,n<=Z. In D_Z(s_1)D_Z(s_2) consider the complementary tail mn>Y. Set epsilon=T^-3/4. Fix smooth step eta(x) in [0,1], zero for x<=-1 and one for x>=1; fix smooth chi(x) in [0,1], one for x<=0 and zero for x>=1. Use W(y)=eta(y/epsilon) chi(y-2 log Z). On the possible y=log(mn/Y) the second factor is one; W is compactly supported, equals the sharp tail indicator except for |y|<=epsilon (including the equality boundary). For j>=1, ||W^(j)||_1 <<_j epsilon^(1-j), and ||W||_1<<L, uniformly in Y. With angular Fourier transform What(u)=int W(y)exp(-iuy)dy, integration by parts gives
+ |What(u)| << min(L, |u|^-1, epsilon^-1 |u|^-2),
+ int_R |What(u)|du << L,
+ int_(|u|>T^(7/8)) |What(u)|du <<_j (epsilon T^(7/8))^(1-j)=T^(-(j-1)/8).
+Fourier inversion and finite summation separate W(log(mn/Y)) into products of actual weighted integer sums at t_1-u and t_2-u, with harmless factor exp(-iu log Y). For |u|<=T^(7/8) the shifted heights remain in [T/3,4T] in absolute value for sufficiently large T. Remote integral contribution is O(T^-2) after taking j=32 and using absolute product mass O(Z^(1/2))=O(T). This bound is independent of Y, dyadic block endpoints and actual heights.
+
+The difference from the SHARP product cutoff has absolute bound
+ sum_(|log(n/Y)|<=epsilon) tau(n)n^(-3/4)
+ << (epsilon Y+1)Y^(-3/4) T^o(1).
+Here tau(n) is the genuine divisor function, used only as an absolute majorant for all pairs with product n. The elementary uniform tau(n)<=C_alpha n^alpha for every fixed alpha>0 follows from a+1<=2^a<=p^(alpha a) for all sufficiently large primes p, and the bounded sup of (a+1)p^(-alpha a) for each of the finitely many smaller primes. Since n<=e^epsilon T^2 in the transition, this yields the displayed uniform subpower factor. For Y>=T^(5/4), the transition error is O(T^(-1/4+o(1))); for all 1<=Y<=T^2 it is at most T^o(1). In particular this is a genuine sharp cutoff result, not an uncontrolled replacement by a smooth product weight.
+
+### C. Independent signed high-product tail elimination
+
+Partition m,n<=Z into O(L^2) pairs of clipped dyadic blocks with base lengths U,V. Only boxes with UV>=e^-epsilon Y/4 can contribute to the smoothed tail. On each such box, if both U,V<=cT, part A bounds the product of separated signed sums by
+ O(T^(2kappa) (UV)^(-1/4)) << T^(2kappa) Y^(-1/4).
+If either block has base length >cT, the stronger long-block bound and the uniform bound for the other give O(T^(-1/4+kappa/2)). These estimates hold under the entire retained Fourier integral. Therefore for T^(5/4)<=Y<=T^2, summing boxes, using the O(L) Fourier mass, and adding the remote and transition errors proves
+ D_Z(s_1) D_Z(s_2)-H_Y(s_1,s_2)=O(T^(-1/448+o(1))),
+ since 2kappa-5/16=-1/448 and -1/4+kappa/2<-1/448.
+Together with A,
+ H_Y(s_1,s_2)=zeta(s_1)zeta(s_2)+O(T^(-1/448+o(1)))  (T^(5/4)<=Y<=T^2).
+For smaller Y the same separation proof, bounding every box by O(T^kappa) and allowing the transition error T^o(1), gives uniformly
+ |H_Y(s_1,s_2)| <= T^(kappa+o(1))  (1<=Y<=T^2).
+All small-oh factors in these estimates are uniform in the stated parameters. For example one can use fixed weakened errors O(T^-1/896) in the first identity. These are signed pointwise bounds on actual product tails and mixed products, not mean-square bounds, not separate divisor coefficient exponent-pair bounds, and not conditional on selected geometry. In particular at s_1=s_2=s the genuine sharp divisor polynomial sum_(n<=Y) tau(n)n^-s approximates zeta(s)^2 with power-small error. At s_1=s,s_2=conj(s), the exact rational phase (m/n)^(-it) and true integer weights are retained. This is an independent arithmetic truncation of a product identity, not a new independent zero-exclusion condition.
+
+### D. Exact coprimality inversion and primitive rational hyperbola
+
+Choose Y0=T^(15/8), G=T^(5/16). Define
+ Q_Y0(s_1,s_2)=sum_(mn<=Y0,gcd(m,n)=1) m^-s_1 n^-s_2.
+Ordinary finite Mobius inversion yields the exact identity
+ Q_Y0=sum_(d<=sqrt(Y0)) mu(d)d^(-s_1-s_2) H_(Y0/d^2)(s_1,s_2).
+For d<=G one has Y0/d^2>=T^(5/4), so C replaces H by zeta(s_1)zeta(s_2) with total error O(T^(-1/448+o(1))) because sum d^(-sigma_1-sigma_2)<=zeta(3/2). For d>G, use C's uniform bound T^(kappa+o(1)) and sum d^(-3/2)<<G^-1/2, giving O(T^(kappa-5/32+o(1)))=O(T^(-1/896+o(1))). Extending the main inverse-Euler sum to infinity costs at most the same bound by A's zeta product estimate. The absolutely convergent series sum mu(d)d^(-s_1-s_2)=1/zeta(s_1+s_2) is valid since Re(s_1+s_2)>=3/2, even when the imaginary parts cancel. Hence
+ Q_Y0(s_1,s_2)=zeta(s_1)zeta(s_2)/zeta(s_1+s_2)+O(T^(-1/896+o(1))).
+This proves an actual signed coprime rational product approximation; a fixed weakened exponent 1/1792 is available. No assumption on the signs of mu or on independence of multiplicative phases. For comparison, the full nonprimitive square product has diagonal sum zeta(2sigma)+small tail; in this coprime product only (1,1) is on the diagonal.
+
+In particular for ANY actual zero rho=beta+it, beta>=3/4, T<=t<=2T, take s_1=rho,s_2=conj(rho). Then
+ 2 Re sum_(m<n,mn<=T^(15/8),gcd(m,n)=1) (mn)^(-beta) exp(i t log(n/m))
+ = -1+O(T^(-1/896+o(1))).
+At arbitrary s with real part beta in the same strip, the right side is instead |zeta(s)|^2/zeta(2beta)-1 plus the same power-small error. This last equality is a necessary witness with genuine reduced rational frequencies, not a new independent lower bound. It uses a symmetric hyperbola rather than the rectangular/strip correlation cutoffs of 018A–D. In particular no claim to have independently bounded the remaining short/medium primitive gaps, or to have removed 018's required signed cancellation. The new uniform arithmetic input is the independent high-product tail bound and absolute summability of the outer coprimality inversion after it.
+
+### E. Discrimination gate and research disposition
+
+The independent arithmetic estimate in C uses both signed factors under a sharp product cutoff and is distinct from D-230's individual dual block estimates, D-229's phase-insensitive extraction, and D-232–234's mollifiers. It supplies an actual two-variable product-tail capability including a power-small primitive truncation, without selected-zero geometry. However the primitive correlation at a zero in D merely has the required total -1/2 real contribution from one orientation; it has no independently proved strictly larger lower bound. Even a valid power-small error in D does not imply nonvanishing. The two-variable product identity is an identity in zeta(s_1)zeta(s_2), so treating its derived vanishing as extra independent evidence would violate the R1 dependency gate. Neither stable forcing nor high W excluded. Do not promote a new primary study or iterate higher powers/primitive witnesses merely to increase the number of conditions. Retain the signed sharp hyperbola tool as auxiliary. Reopen this candidate only with a genuinely independent estimate exploiting actual coprime rational phase coherence, not another equivalent product identity. Next reassess whether another arithmetic mechanism gives an actual strict discriminator; no such mechanism established here.
+
+Paper-level proof from D-178/015J, audited second derivative estimate, elementary geometric telescoping, Euler summation, Fourier inversion and finite divisor algebra. Existing source-proof limitations of R1 unchanged; no new external mathematical source, numerical experiment, independent expert review, Lean/CI/VA/LV operation, archive or policy/priority/toolchain change. No new FV or primary study. HA-003 OPEN, R1 FIRST PASS COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

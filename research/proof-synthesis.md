@@ -184,3 +184,6 @@ HA-003 / D-234: Gamma Mellin decay extends signed smooth Mobius bound to very lo
 
 
 HA-003-R1 / D-235: review maps independent 017I/019A/C approximation and conditional 014K/020A/B geometry as shared dependencies, not independent evidence from all derived witnesses. D-226 proper-power tail completed; combined existing vertical/microscopic conclusions do not exclude high W. Checked-paper disposition unchanged, full source/expert proof audit incomplete. RH OPEN.
+
+
+HA-003 / D-236: actual two-variable signed log-phase Fourier separation controls sharp hyperbolic tails, and finite coprimality inversion transfers the power-small error to primitive rational products. Unconditional arithmetic truncation (given audited inputs), derived zero-conditioned correlation not independent exclusion. R1 source limitations and all prior gates retained.

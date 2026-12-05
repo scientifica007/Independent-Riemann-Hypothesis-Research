@@ -485,3 +485,6 @@ Current checkpoint (2026-12-05): [HA-003 section 14](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003-R1 first cumulative review](research/historical-audit-003-r1.md), D-235. Exact margin checks, explicit proper-power remainder completion, scoped compatibility test and evidence correction; no retraction-triggering error identified in checked arguments, no full proof certification or new exclusion. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 16](research/historical-audit-003.md#16-eleventh-scoped-checkpoint--actual-arithmetic-rigidity-screen-via-signed-hyperbolic-product-tails-d-236), D-236 independent signed sharp hyperbolic product-tail estimates and coprime rational truncation. No independent exclusion from derived correlation. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
