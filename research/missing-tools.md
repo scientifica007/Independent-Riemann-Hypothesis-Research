@@ -213,3 +213,6 @@ HA-003 / D-244: 2023 actual multiplicative-twist prime log savings fail fixed-su
 
 
 HA-003 / D-245: actual nonlinear sum-product discriminant trace=zeta(2s)+O(T^-1), nonzero on fixed substrip, but total signed joint sum=zeta(s)^2. Explicit exact-zero-sector G with true prefix b^-s through half large prime modulus and O(T^-1) 2-norm distance shares signed trace and energy. Need independent unnormalized cross-modulus/analytic constraint or different arithmetic input; no bounded-norm joint detector alone. No new exclusion.
+
+
+HA-003 / D-246: exact global coherence, divisibility restriction and vector functional equation plus fixed-coefficient recovery fail to distinguish the coherent zero-sector comparison H. All-scale minimum correction zeta(s)C_q does not give an independent absolute lower bound. Actual Dirichlet normalization not preserved. Need truly independent arithmetic-analytic information beyond these compatibilities. Suspend residue-transform primary refinements; recommend owner review for tool-development phase. Fixed-substrip exclusion OPEN.

@@ -1,0 +1,4 @@
+D-246 exact projection, pushforward and divisibility restriction: 216/216 pairs PASS
+D-246 exact minimum correction in l1 and l2: 63/63 fixtures PASS
+D-246 symmetric real polynomial multiplier: 9/9 rational root fixtures PASS
+D-246 fixed-substrip exponent margins: PASS

@@ -135,3 +135,6 @@ D-046 literature screen: fixed-polynomial uniform positive residual margins on f
 
 
 HA-003 D-239 (paper-level): uniform fixed positive margin above -1/2 for the oriented primitive square, or uniform fixed positive modulus bound for the ordinary short sum, fails on actual heights for growing X<=sqrt T and beta in [3/4,1]. Finite positive prime weights and exact arithmetic diagonal, not a free-phase countermodel. No refutation of decaying error-beating or zero-conditioned lower bounds; pragmatically stop this narrow target pending further review.
+
+
+HA-003 D-246 (paper-level): compatibility of all moduli, vector functional equation, divisibility scaling and recovery of fixed ordinary coefficients do not suffice to force nonvanishing: H=(1-P)R is coherent and zero-sector; W preserves pole residues with prescribed sector zero. No claim under actual Dirichlet-series normalization or full global growth hypotheses. Pragmatically suspend primary residue-transform refinements; reopen on genuinely new independent quantitative input.

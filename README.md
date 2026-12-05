@@ -515,3 +515,6 @@ Current checkpoint (2026-12-05): [HA-003 section 24](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 25](research/historical-audit-003.md#25-nonlinear-sum-product-sector-mixing-and-a-quantitative-zero-sector-comparison-d-245), D-245 actual signed nonlinear invariant and exact-zero-sector comparison with true short coefficients. No new exclusion; large-modulus bounded-norm joint refinements suspended as primary. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 26](research/historical-audit-003.md#26-global-coherence-and-arithmetic-rigidity-coherent-comparison-and-stop-gate-d-246), D-246 coherent global comparison, exact minimum correction and stop gate. No new exclusion; residue-transform primary refinement suspended, strategic tool-development review recommended. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
