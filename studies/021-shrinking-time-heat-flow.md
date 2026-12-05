@@ -100,3 +100,85 @@ This advances D-212 from instantaneous simple-root motion to an actual finite-ti
 The next gate is a genuinely independent constraint on the boundary exit or regional zero geometry on this shrinking-time interval. Do not assume the direction from D-212 prevents exit, extrapolate positive-time clearing back to zero time, or multiply detector counts. Since the intervening exit remains possible, keep Study 021 exploratory and RP-016 EXPLORING. Prior suspensions and priorities unchanged.
 
 Source: D. H. J. Polymath, arXiv:1904.12438v2 (4 Aug 2019), https://arxiv.org/html/1904.12438v2, introduction, normalization and fundamental-solution framework (Sections 1, 4; read selected passages, not all proof or code). The Gaussian identities are derived directly from the stated kernel. The asymptotic proof and inverse saddle budget here use classical Stirling/digamma, convexity and the functional equation, Borel-Caratheodory, Cauchy, contraction, Gaussian integration and the argument principle. No new external post-cutoff mathematical source, prohibited material, novelty claim, numerical zeta experiment, independent expert review, Lean submission, new acceptance, archive or VA/LV operation. PAPER-PROVED only, not formal verification; M2, 718 accepted declarations, FV-014-42 archive COMPLETE, RH OPEN.
+
+
+## 021C — Conditional moving right-edge clearing and localization of the exit (PAPER-PROVED; D-215)
+
+2026-12-05. Test the boundary-exit obligation of 021B using the actual selected-zero geometry, not a hypothetical uniform prime bound. Let rho=beta+it be an actual locally rightmost zero in the sense of 014K (no zero farther right within ordinate distance t^(1/10)), 3/4<=beta<=1. Write L=log(t/(2pi)), ell=log L, c=tau L. For every fixed epsilon>0 and sufficiently large t, uniformly over such selected zeros,
+ Xi_tau(s)!=0 if 0<=c<=4, |Im s-t|<=2, 2/3<=sigma=Re s<=4, sigma>=beta-c/8+epsilon.
+The conclusion concerns evolved functions at a hypothetical selected zero's height, not global zero-freeness of zeta. We prove it without simplicity of rho.
+
+### A. Local right-edge growth profile on a fixed strip
+
+Use 020A B with r=32 log(ell)/ell=o(1) (the harmless constant change from log t to L does not affect its estimates; equivalently use its original r defined with log t). On beta+r<=B<=2, |v-t|<=log t+2, its logarithm argument gives |log zeta(B+iv)|=o(L) in the branch agreeing with the absolutely convergent Euler logarithm. For B>=2 use absolute convergence. On the reflected line B=1-beta-r the functional equation and fixed-strip Stirling give log|zeta(B+iv)|<=(beta+r-1/2)L+o(L) for the same heights. In the rectangle between 1-beta-r and beta+r and |v-t|<=log t, majorize log|zeta| by the harmonic function
+ (beta+r-B)L/2 + o(L) + C L cos(B-1/2) cosh(v-t)/cosh(log t).
+Choose a uniform nonnegative o(L) covering both vertical-edge errors, and C large enough to dominate the classical polynomial bound on the horizontal edges; the cosine has a uniform positive lower bound on the rectangle. The subharmonic maximum principle yields for |v-t|<=3 and every B in any fixed bounded interval the uniform profile
+ log|zeta(B+iv)| <= L g_beta,r(B)+o(L),
+ g_beta,r(B)=0 for B>=beta+r; (beta+r-B)/2 for 1-beta-r<=B<=beta+r; 1/2-B for B<=1-beta-r.
+The last sector follows directly by reflection, since 1-B>=beta+r, and the gamma modulus. The estimate is upper only at zeros. All errors are uniform in selected rho and bounded B, not a global zero-density assertion.
+
+In addition, in any fixed positive-margin neighborhood to the right of beta (bounded real parts, |v-t|<=3), a holomorphic branch of log zeta with |log zeta|=o(L) exists on a slightly larger neighborhood, with first and second derivatives o(L) by Cauchy's estimates. To see compatibility of branches, use the locally zero-free right rectangle and normalize its logarithm by the Euler logarithm on Re s>=2. The disks of 020A B have the same branch by their common right-hand anchor. Absolute convergence covers the bounded portion farther to the right. This is conditional local logarithmic control only; it does not extend through the initial zero.
+
+### B. Independent Gaussian tail bound in the moving sector
+
+For s=sigma+iv with |v-t|<=2 put L_v=log(v/(2pi)), c_v=tau L_v=c+o(1), d=c_v/4, b=pi/4. Use the exact normalized Gaussian approximation of 021A at v instead of t. For clarity its part A.2 is valid also for 0<tau<=5/L_v: choose K larger in its far-tail proof, using 1/tau>=L_v/5 instead of L_v/4, and the same completion-of-square bound for absolute integrated zeta mass <=O(v^(1/6+epsilon')) with any fixed epsilon'>0. Its error O(v^-3/4) is unchanged. Thus no endpoint loss at c=4 when v differs slightly from t. We use only that approximation, not the late clearing assertion of 021A.
+
+Write B=sigma+u in the integral and x=u-d. Since sigma>=beta-c/8+epsilon, the center sigma+d>=beta+epsilon+o(1). Choose a fixed h=min(epsilon/16,1/16)>0. For B in the middle sector of A,
+ (beta+r-B)/2 -(u-d)^2/c_v
+ = (beta+r-sigma)/2-c_v/16-u^2/c_v
+ <= -epsilon/2+o(1)-u^2/c_v.
+For B in the far-left sector,
+ 1/2-B -(u-d)^2/c_v
+ = 1/2-sigma-(u+d)^2/c_v
+ <= -1/6-(u+d)^2/c_v.
+For B>=beta+r and |x|>h, the profile is o(L), and the centered Gaussian tail is <=O(exp(-h^2/(2tau)+o(L))). The normalized integrals of the other completed Gaussians are bounded by one. The small change L_v-L=O(1/t) is harmless uniformly for 0<c<=4; the formulae use c_v>0 without a lower bound on it. The fixed bounded phase and prefactor in 021A do not alter these bounds. Therefore after restricting to |x|<=h the omitted normalized integral plus the independent gamma approximation error is O(exp(-k_epsilon L)) for some fixed k_epsilon>0, uniformly in this moving sector and every positive tau under consideration. The bounded K is chosen to contain the central interval. This is an actual heat-tail estimate, not a claim of small absolute error relative to zeta at an initial zero.
+
+### C. Central complex saddle with sublinear logarithmic budget
+
+On the complex disk |x|<=4h, the point s+d+x is a fixed distance to the right of beta for large t, and its height differs from t by at most 3. Use A and Cauchy on a slightly larger disk (the fixed margin permits this) for
+ phi(x)=log zeta(s+d+x)+i b x.
+Uniformly |phi|, |phi'|, |phi''|<=a_t L there with a_t->0 (enlarge a_t if needed). The contraction x_*=(tau/2)phi'(x_*) has a solution |x_*|<=tau a_t L/2=o(1) within |x|<=h/4 for large t: on that closed disk the map sends it to itself and has Lipschitz constant <=tau a_t L/2=o(1). With E(x)=-x^2/tau+phi(x) we have E'(x_*)=0 and |exp(E(x_*))|>=exp(-o(L)), since |x_*|^2/tau<=tau a_t^2 L^2/4=o(L).
+As in the directly proved contour deformation of 021B, deform [-h,h] to x_*+[-h,h] within the analytic disk. On the displaced segment E(x_*+y)=E(x_*)-y^2/tau+R(y) for real y, |R(y)|<=a_t L y^2/2. Normalized integration gives exp(E(x_*))(1+O(tau a_t L)+O(exp(-h^2/(2tau))))=exp(E(x_*))(1+o(1)). The connectors have Re(x^2)>=h^2/2 and log amplitude o(L); their contribution O(tau^-1/2 exp(-h^2/(2tau)+o(L))) is exponentially small in L after absorption of tau^-1/2. By B the omitted real tails and gamma error are likewise negligible relative to exp(E(x_*)). The positive nonzero prefactor exp(tau b^2/4) does not affect nonvanishing. Thus G_tau and Xi_tau are nonzero. At tau=0 the assertion follows directly from local rightmost selection, since sigma>=beta+epsilon. This proves the stated moving right-edge clearing theorem. The coefficient 1/8 is a sufficient boundary slope obtained by the profile, not an asserted optimal rate for the actual flow.
+
+### D. Necessary exit localized to a left cap, at an earlier time
+
+Keep the disk of 021B, delta0=1/16, R=2-beta+delta0, D centered at 2+it. Its closure lies in the strip and height window of the theorem, with leftmost real part beta-delta0. For any fixed 0<epsilon<=1/64, it is cleared at c_late=8 delta0+16 epsilon<=3/4 because beta-c_late/8+epsilon=beta-delta0-epsilon. Retain early persistence of 021B after reducing c_* to at most 1/8. The argument principle ensures a boundary zero event between c_* and c_late. Moreover ANY boundary zero for c in [0,4] must have
+ sigma<beta-c/8+epsilon.
+Put h_s=sigma-(beta-delta0)>=0. Then necessarily
+ 0<=h_s<delta0-c/8+epsilon,
+ (v-t)^2=2R h_s-h_s^2<=2R(delta0-c/8+epsilon).
+In particular c<8(delta0+epsilon). For every fixed epsilon the bounds hold uniformly for sufficiently large selected t. Thus along any arbitrarily high sequence of selected hypothetical zeros there is an exit event with
+ c_*<=c_cross<=1/2+o(1)
+ (choose the earliest boundary event after c_* up to 3/4, which exists by the fixed-epsilon clearing; apply the cap inequality for each smaller fixed epsilon). All boundary events with 0<=c<=4 satisfy the same asymptotic upper limit and the stated left-cap constraint with every fixed epsilon. The cap need not be attained at its tip. These are improved actual necessary restrictions on boundary events, not an exclusion of the cap, not tracking a particular zero, and not an inference that the original zero collides with another zero. The time variable tau_cross=c_cross/L still has inverse-log scale.
+
+## 021D — Symmetric local-profile heat model saturating the boundary slope (PAPER-PROVED diagnostic; D-216)
+
+### A. Exact family with real symmetry and a locally rightmost root
+
+Test whether the local growth profile, right-edge selection, reflection, heat equation and local zero-reference scale by themselves prohibit the exit. This is a deliberately non-zeta family. Fix beta in [3/4,1), delta=beta-1/2>0. For each sufficiently large positive integer k choose t tending to infinity solving t log(t/(2pi))/2=2 pi k, possible by continuity and strict eventual monotonicity; put L=log(t/(2pi)) and
+ M_tau(s)=exp(tau L^2/16) cosh((L/2)(s-1/2))-cosh(L delta/2).
+The family depends on t. It is entire, satisfies partial_tau M=(1/4)partial_s^2 M, M_tau(1-s)=M_tau(s), and M_tau(conj(s))=conj(M_tau(s)) for real tau. Initially its zeros are exactly the two lines s=1/2+-delta+4 pi i j/L, j integer, all simple. In particular rho=beta+it is a root and is locally rightmost.
+
+For comparison with A, normalize the initial model by the local exponential gamma-growth proxy (1/2)exp((L/2)(s-1/2)). The normalized function is
+ m_0(s)=1+exp(-L(s-1/2))-2 cosh(L delta/2) exp(-(L/2)(s-1/2)).
+It has |m_0|<=3 exp(L g_beta,0(sigma)) with an immaterial larger absolute constant if desired: each of its terms is bounded by a constant times the specified piecewise exponential, since sigma between 1-beta and beta gives 1/2-sigma<=(beta-sigma)/2, and below 1-beta the inequality reverses. For sigma>=beta+epsilon, m_0=1+O(exp(-epsilon L/2)) uniformly, and its logarithm and fixed derivatives there are o(L) on slightly smaller margins. Thus the initial normalized growth/anchor profile in 021C holds in this model, with an even stronger right anchor. This exponential is a proxy for the local leading horizontal gamma growth, not the actual gamma factor or the arithmetic zeta function.
+
+The Poisson reference scale used in D-212 is also compatible with this model. At the reference a=beta+delta the two lines have widths delta and 3delta, with spacing h=4 pi/L in ordinates, and t is on their lattice. For P_b(u)=b/(b^2+u^2), the sum h sum_(j in Z) P_b(jh)=pi+O(h) by the integrable first derivative bound for this fixed b>0 (compare each cell with its integral). Thus the two-line reference is L/2+O(1). This does not import any arithmetic logarithmic derivative identity for the model. Its initial root motion also follows directly from the equation below, giving horizontal derivative -(L/8)coth(L delta/2), hence in H-coordinate upper imaginary velocity -(L/4)coth(L delta/2), compatible with D-212.
+
+### B. Actual model exit at the limiting cap time
+
+For c=tau L and as long as q(c)=exp(-cL/16) cosh(L delta/2)>1, the right-hand roots of M_tau are exactly
+ s=beta_c+4 pi i j/L,
+ beta_c=1/2+(2/L) arcosh(q(c)).
+For fixed c<8delta bounded away from 8delta, the elementary arcosh large-argument expansion gives beta_c=beta-c/8+o(1), uniformly on compact such c intervals. When q(c)<=1 all roots have real part 1/2 (solve cosh(w)=q with 0<q<=1). This shows the slope of 021C is attained, up to vanishing error, by a symmetric heat solution consistent with the stated local profile.
+
+Keep exactly the disk of 021B, whose leftmost real coordinate is beta-delta0. The root on the right line at ordinate t reaches its leftmost point when
+ c_exit=(16/L) log[cosh(L delta/2)/cosh(L(delta-delta0)/2)]
+       =8delta0+o(1)=1/2+o(1).
+Before that event the root at t lies in D, and after it no root in the model lies in D (both vertical root lines are left of its leftmost point, or on the central line). Here delta>delta0 and the crossing is before q(c)=1 for large L. The model therefore permits early persistence and late clearing, including an exact boundary crossing at the limiting cap time. It is an explicit compatibility example, not a probability argument and not a counterexample to RH.
+
+### C. Scope, missing global constraint, and disposition
+
+The model has no zeta arithmetic, does not reproduce the actual gamma/xi growth at all complex heights, is a family depending on L, and violates the global Ingham density bound in the targeted substrip at tau=0: it places a right-hand line of zeros throughout a dyadic height interval, with order t log t zeros there for fixed beta>=3/4 rather than O(t^(3/5) log^5 t). It is not claimed to satisfy all previous witnesses or be a candidate alternative Riemann function. It does show that the specific local profile, symmetries, local reference scale and heat dynamics allow precisely the exit constrained in 021C, so these ingredients alone cannot prohibit it. A future genuinely different input might exploit the actual global scarcity of off-line zeros together with evolution, rather than local right-edge data alone; no quantitative contradiction of that kind is proved here.
+
+Under the 021B gate, suspend the specific local-boundary-exit exclusion strategy as a primary route. Retain 021A-D and HA-002 as auxiliary results. Do not infer that all heat-flow methods fail, that the actual exit occurs absent an initial zero, or that the density bound alone supplies a contradiction. Reopen the route only with a demonstrated independent constraint beyond the local profile/model, for example a global-to-local heat-flow estimate using actual sparsity and appropriate time uniformity. No new high-height zero-free region for zeta, no new Lambda bound, no historical novelty claim. Inputs: existing 014K/020A/021A-B, classical functional equation, Stirling, subharmonic maximum principle, Cauchy, Gaussian deformation and elementary cosh/Riemann sum algebra. No new external mathematical source, numerical zeta experiment, Lean submission, independent expert review or VA/LV work. Paper-level proofs only, no new acceptance, policy, priority or archive change. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
