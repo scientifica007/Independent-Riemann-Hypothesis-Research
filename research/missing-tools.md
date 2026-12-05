@@ -153,3 +153,6 @@ HA-002 OPEN: independent arithmetic/analytic contradiction remains absent. Explo
 
 
 021K/L: 021J's sufficient polynomial-precision short-window premise is independently impossible at large shifts (elementary pole test), and Ford 2002 plus strip harmonic measure excludes polynomial precision on every fixed positive-length right-line segment. Specific right-to-fixed-seed recurrence route suspended; no need to seek abundance of impossible shifts. Direct contour recurrence, moving-center estimates and independent actual arithmetic discriminator remain OPEN; audit 021 before a genuinely different primary candidate.
+
+
+HA-003 / D-226: independent conditional sharp-prefix and local finite Euler-product approximation beyond beta+2r, with r=32 log ell/ell. Right-region forcing power in rL is small for fixed polynomial U; instability maximizers lie below beta+2r, and globally stable polynomial cutoffs retain integral -1+o(1) entirely in that shrinking layer. Need independent control IN the boundary layer and of subpower adaptive cutoffs; do not infer stability at U1 or continue the logarithm through the actual zero. No reopening of suspended scalar route without a new independent strict contradiction.

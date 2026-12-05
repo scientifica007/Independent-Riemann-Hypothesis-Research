@@ -154,3 +154,6 @@ PS-037 021I/J (D-221/222): compose actual Dirichlet Fourier extraction and finit
 
 
 PS-038 021K/L (D-223/224): compose actual simple pole with truncated Euler summation and Gaussian three-lines to rule out 021J's premise independently; use pre-cutoff Ford near-one growth and strip Poisson lower harmonic measure to strengthen to every fixed right segment. Distinguish impossible specific recurrence premise from general zero-contour recurrence. No actual zero exclusion or formal acceptance.
+
+
+HA-003 / D-226: compose 014K local selection and extended 020A logarithm budget with averaged Perron (nearly sharp cutoff, small rectangle contour errors) to estimate actual prime prefixes pointwise at beta+2r and approximate further finite Euler-removed value for polynomial cutoff. Cauchy plus 019C then removes right-region forcing; instability/remaining signed integral localized. Conditional actual-zeta paper-level estimate, not a new exclusion. Boundary-layer and subpower cases OPEN; prior suspensions remain.

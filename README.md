@@ -455,3 +455,6 @@ Current checkpoint (2026-12-05): 021K/L D-223/224 PAPER-PROVED pole obstruction 
 
 
 Current checkpoint (2026-12-05): [HA-003](research/historical-audit-003.md), D-225 first scoped dependency review and paper-level quantitative approximate-comparison obstruction. Full earlier audit and independent actual discriminator OPEN; no primary promotion, formal acceptance or new exclusion. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 6](research/historical-audit-003.md#6-second-scoped-checkpoint--arithmetic-dependencies-and-right-edge-localization-d-226), D-226 arithmetic dependency audit and paper-level actual selected-zero conditional sharp prime-prefix bound via local Perron, right-region forcing elimination for polynomial cutoff, instability and stable forcing localized to shrinking horizontal boundary layer. Remaining layer and subpower adaptive case OPEN; prior suspensions retained, no new exclusion/formal acceptance. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
