@@ -1,0 +1,4 @@
+D-248 exact prime-pair rational uniqueness and gap: 248/248 blocks PASS
+D-248 exact prime/proper-power support decomposition: 79/79 blocks PASS
+D-248 exact reciprocal-level inversion: 1936/1936 near-pair fixtures PASS
+D-248 exact exponent and exceptional-measure margins: PASS

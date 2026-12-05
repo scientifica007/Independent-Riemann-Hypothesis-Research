@@ -141,3 +141,6 @@ HA-003 D-246 (paper-level): compatibility of all moduli, vector functional equat
 
 
 HA-003 D-247 (paper-level): arbitrary separate bounded phases cannot give o(N^3/2) for any unit-entry N by N matrix (Rademacher moment argument), so coefficient-size-only uniform estimates cannot give o(1) at product weights N^-3/4 each. This does not rule out actual prime weights. Additive log-phase transfer does not bound the previous separable product/prime shift phase, nor an arbitrary third coupled coefficient.
+
+
+HA-003 D-248 (paper-level): exact prime support and weights log p do not suffice for o(N^3/2) uniformly in arbitrary separate phases (weighted Rademacher lower bound). Actual phase mean-square and unique rational frequencies do not exclude exceptional selected heights. Not a refutation of actual pointwise cancellation; suspend the specific undamped candidate under the approved gate.

@@ -220,3 +220,6 @@ HA-003 / D-246: compose D-244 sector intertwiners with divisibility restriction,
 
 
 HA-003 / D-247: compose exact additive convolution, Plancherel and D-178 exponent pair/elementary second derivative with actual Lambda square mass. New mixed-phase standalone bound and sum/difference mask stability; extra damping enables absolute saving. Rademacher pairing yields critical-scale generic coefficient limitation. No transfer to separable phase; retain auxiliary, seek actual arithmetic-specific gain.
+
+
+HA-003 / D-248: D-247 transfer plus proper-power support gives uniform pointwise deletion; unique factorization and reciprocal-level inversion with Fejer/second derivative yield exact prime frequency structure and actual height mean-square estimate. Weighted Rademacher lower bound limits support-only approaches. No actual selected-height exclusion, retain auxiliary and stop undamped primary candidate.
