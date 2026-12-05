@@ -187,3 +187,6 @@ HA-003-R1 / D-235: review maps independent 017I/019A/C approximation and conditi
 
 
 HA-003 / D-236: actual two-variable signed log-phase Fourier separation controls sharp hyperbolic tails, and finite coprimality inversion transfers the power-small error to primitive rational products. Unconditional arithmetic truncation (given audited inputs), derived zero-conditioned correlation not independent exclusion. R1 source limitations and all prior gates retained.
+
+
+HA-003 / D-237: repeated exact differences of actual log phase followed by second derivative test and gcd inversion give pointwise harmonic cancellation and elementary Fejer discrepancy, not height averages. Independently remove balanced medium primitive sector near one; no global signed margin or zero exclusion. Auxiliary only, prior gates retained.

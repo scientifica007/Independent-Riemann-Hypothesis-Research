@@ -186,3 +186,6 @@ HA-003-R1 / D-235: first cumulative review confirms the remaining missing indepe
 
 
 HA-003 / D-236: independent signed sharp product H_Y approximates mixed zeta product at Y>=T^5/4 with error T^(-1/448+o(1)); primitive product at Y=T^15/8 approximates zeta(s1)zeta(s2)/zeta(s1+s2) with error T^(-1/896+o(1)). At actual zero oriented coprime rational real sum=-1/2+power-small; independent incompatible lower bound OPEN. Do not promote another equivalent product witness or higher-power expansion; auxiliary sharp product-tail tool retained.
+
+
+HA-003 / D-237: actual medium primitive rectangles have weighted harmonics O((UV)^(1-beta)T^-1/128) and normalized arc discrepancy O(T^-1/256). Balanced square contribution in D-236 independently power-small for beta>=79/80. At beta=3/4 normalized saving is insufficient for absolute constant scale; other scales/unbalanced and stable forcing OPEN. Stop normalized discrepancy alone, no new primary route.

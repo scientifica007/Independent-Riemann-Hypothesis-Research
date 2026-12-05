@@ -488,3 +488,6 @@ Current checkpoint (2026-12-05): [HA-003-R1 first cumulative review](research/hi
 
 
 Current checkpoint (2026-12-05): [HA-003 section 16](research/historical-audit-003.md#16-eleventh-scoped-checkpoint--actual-arithmetic-rigidity-screen-via-signed-hyperbolic-product-tails-d-236), D-236 independent signed sharp hyperbolic product-tail estimates and coprime rational truncation. No independent exclusion from derived correlation. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 17](research/historical-audit-003.md#17-twelfth-scoped-checkpoint--pointwise-harmonic-cancellation-of-medium-primitive-rational-phases-d-237), D-237 pointwise medium primitive harmonic cancellation and independent near-one balanced-sector removal. Absolute-scale remaining compensation OPEN. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.

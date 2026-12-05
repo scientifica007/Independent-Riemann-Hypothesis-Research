@@ -723,3 +723,65 @@ At arbitrary s with real part beta in the same strip, the right side is instead 
 The independent arithmetic estimate in C uses both signed factors under a sharp product cutoff and is distinct from D-230's individual dual block estimates, D-229's phase-insensitive extraction, and D-232–234's mollifiers. It supplies an actual two-variable product-tail capability including a power-small primitive truncation, without selected-zero geometry. However the primitive correlation at a zero in D merely has the required total -1/2 real contribution from one orientation; it has no independently proved strictly larger lower bound. Even a valid power-small error in D does not imply nonvanishing. The two-variable product identity is an identity in zeta(s_1)zeta(s_2), so treating its derived vanishing as extra independent evidence would violate the R1 dependency gate. Neither stable forcing nor high W excluded. Do not promote a new primary study or iterate higher powers/primitive witnesses merely to increase the number of conditions. Retain the signed sharp hyperbola tool as auxiliary. Reopen this candidate only with a genuinely independent estimate exploiting actual coprime rational phase coherence, not another equivalent product identity. Next reassess whether another arithmetic mechanism gives an actual strict discriminator; no such mechanism established here.
 
 Paper-level proof from D-178/015J, audited second derivative estimate, elementary geometric telescoping, Euler summation, Fourier inversion and finite divisor algebra. Existing source-proof limitations of R1 unchanged; no new external mathematical source, numerical experiment, independent expert review, Lean/CI/VA/LV operation, archive or policy/priority/toolchain change. No new FV or primary study. HA-003 OPEN, R1 FIRST PASS COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 17. Twelfth scoped checkpoint — pointwise harmonic cancellation of medium primitive rational phases (D-237)
+
+2026-12-05, parent 66208a14912962270a8e0e1ddf26cd272699a098. Owner approved the D-236 reduced-rational phase test. Reopened D-236, 018C/D and screened studies 015–018 for prior fifth-derivative/three-difference or angular-discrepancy bounds; no identical result found in the checked passages. Test the actual medium integer sector of D-229/D-230 using elementary repeated finite differences of the real logarithmic phase, rather than the previously used separate Bourgain bound or a new product identity. Establish pointwise cancellation of a growing family of angular harmonics, including an independently negligible balanced medium primitive sector near one. This is not an exclusion of the entire primitive correlation, the stable forcing, or actual zeros.
+
+### A. Three exact differences and a uniform medium-length exponential sum
+
+Write T<=t<=2T. Let T^(1/4)<=U<=T^(9/32), 1<=d<=D=T^(1/64) an integer, 1<=k<=T^(1/64) an integer harmonic, and P=U/d. Thus T^(15/64)<=P<=T^(9/32). On any clipped integer interval J contained in [P,2P], define S=sum_(j in J) exp(i k t log j). The d factor in exp(i k t log(dj)) is constant and has no effect on modulus. We prove
+ |S| << P T^(-1/256)
+ uniformly in these parameters, including clipped short intervals and negative harmonics by conjugation.
+
+Take H=floor(T^(1/32)). For a real phase F on an interval inside [P,3P], and sums with support length at most P+O(1), the shift-average Cauchy-Schwarz argument of 015K gives
+ (|S_F|/P)^2 << 1/H + max_(1<=q<H) |S_(Delta_q F)|/P,
+ where Delta_q F(x)=F(x+q)-F(x), and the new sum is over the integer intersection on which both original terms occur. This follows by zero extension and expansion of the square of the sum of H shifts; the diagonal is O(1/H) after normalization. All clipped intervals and their successive intersections have length <=P+O(1), and H=o(P), so the same inequality can be iterated three times. In particular for F(x)=k t log x,
+ |S|/P << (H^-1 + max_(q1,q2,q3) |S_(Delta_q3 Delta_q2 Delta_q1 F)|/P)^(1/8).
+This bound follows by substituting the three inequalities and using sqrt(a+b)<=sqrt(a)+sqrt(b); the H^-1 contributions at earlier steps are dominated by H^-1/8. Constants are fixed as the number of differences is fixed.
+
+For the third difference G, its second derivative is exactly
+ G''(x)=int_0^q1 int_0^q2 int_0^q3 F^(5)(x+u1+u2+u3) du3 du2 du1.
+Here F^(5)(x)=24 k t/x^5, of constant sign (positive for positive k,t). On all the possible intersections, the arguments lie in [P,3P] for large T. Hence G'' is comparable, with uniform constants, to lambda=k T q1 q2 q3/P^5. Apply the classical unweighted second derivative test already source-checked in 018C B on each clipped intersection:
+ |S_G|/P << sqrt(lambda)+1/(P sqrt(lambda)).
+A singleton or empty interval is harmless (1/P is smaller than the bounds below). Using q_i<=H and k<=T^(1/64), P>=T^(15/64), the first term is <=C T^((1+1/64+3/32-75/64)/2)=C T^(-1/32). Using q_i,k>=1 and P<=T^(9/32), the second is <=C T^(-1/2) P^(3/2)<=C T^(-5/64). Thus the third-difference normalized bound is O(T^-1/32), and H^-1=O(T^-1/32). This proves the claimed T^-1/256 normalized cancellation. All lengths in the test are ordinary lattice intervals; no exponent-pair estimate for weighted primes, no generic height average, no free phase assumption. The estimate is weaker than an optimized exponent-pair calculation but has an explicit elementary proof in this sector. It yields an actual normalized power saving even where T^kappa/sqrt(U) from D-178 is greater than one.
+
+### B. Exact coprimality inversion and angular Fourier bounds on actual rectangles
+
+Let U,V both in [T^(1/4),T^(9/32)], and I,J be arbitrary clipped subintervals of (U,2U], (V,2V]. Define the actual primitive harmonic
+ A_k(I,J;t)=sum_(m in I,n in J,gcd(m,n)=1) exp(i k t log(n/m)).
+For integer k with 1<=|k|<=T^(1/64), exact Mobius inversion gives
+ A_k=sum_(d<=2 min(U,V)) mu(d) [sum_(m in I,d|m) exp(-i k t log m)] [sum_(n in J,d|n) exp(i k t log n)].
+The two d phases cancel exactly. For d<=D, A gives product bound O(U V d^-2 T^-1/128), summable over d. For d>D, absolute counting of multiples gives O(U V sum_(d>D)d^-2)=O(U V T^-1/64); there is no endpoint term summed over arbitrary large d because the count in (0,2U] is at most 2U/d, and analogously for V. Hence
+ |A_k(I,J;t)| << U V T^-1/128
+ uniformly in all clipped rectangles, actual t and the growing harmonic range. This is a new signed arithmetic estimate; it uses exact prime-factor coprimality algebra and the actual differentiable log phases, not independent rational variables.
+
+Two successive partial summations transfer the bound to the weighted primitive harmonic for 3/4<=beta<=1:
+ |sum_(m in I,n in J,gcd(m,n)=1) (mn)^-beta exp(i k t log(n/m))|
+ << (UV)^(1-beta) T^-1/128.
+Indeed the sup and total variation of x^-beta on the first block are O(U^-beta), uniformly in beta; use the clipped-rectangle prefix estimate in each variable, and analogously for n. No weighted-prime exponential theorem. This is absolute-small for sufficiently near-one beta but not uniformly for beta=3/4.
+
+### C. Pointwise angular discrepancy, with an elementary proof
+
+For the FULL rectangles I=(U,2U], J=(V,2V], let W0=sum_(m,n,gcd=1) (mn)^-beta. The unweighted coprime count is UV/zeta(2)+O((U+V)log(2 min(U,V))+min(U,V)+UV/min(U,V)): expand both floor differences by U/d+O(1), V/d+O(1), sum to 2 min(U,V), and extend sum mu(d)/d^2 by its absolute tail. Thus W0 is between fixed positive constants times (UV)^(1-beta), uniformly 3/4<=beta<=1. Let nu be the weighted probability measure on R/(2pi Z) assigning weight (mn)^-beta/W0 to angle t log(n/m) mod 2pi for each coprime pair. B gives |integral exp(i k theta)dnu|<<T^-1/128 for 1<=|k|<=K=floor(T^(1/64)). The same holds for the unweighted normalized measure by B.
+
+For completeness derive a discrepancy estimate without importing a new distribution theorem. Let F_K(theta)=(1/K)|sum_(j=0)^(K-1) exp(i j theta)|^2 be the positive Fejer kernel with mass one against dtheta/(2pi), Fourier coefficients 1-|k|/K for |k|<K. On angular distance |theta|>=epsilon, its normalized tail mass is O(1/(K epsilon)), by F_K<=C/(K theta^2). Take epsilon=T^-1/128. For any circular arc I0 (any endpoint conventions), enlarge it by epsilon at both ends, capping at the whole circle. The convolution of its indicator with F_K is at least 1-O(1/(K epsilon)) on I0. Its integral against nu is the enlarged arc's normalized length plus O(T^-1/128 log(2K)), using the explicit Fourier coefficients of an arc, of magnitude <=1/(pi |k|), and the harmonic bound. The same upper estimate for the complement gives the matching lower bound. Endpoint atoms are covered by the enlargement (or complement convention), no assumption of continuous measure. Consequently uniformly over arcs I0,
+ |nu(I0)-length(I0)/(2pi)| << T^-1/128 log T = O(T^-1/256).
+This is pointwise angular equidistribution of actual primitive rational phases on full medium rectangles, with normalized arithmetic weights. It is not ordinary height-average equidistribution and does not assert that all phases are independent. The constants are uniform in t, U,V,beta. No claim for general tiny clipped rectangles with very small total mass.
+
+### D. Independent elimination of the balanced medium square near one
+
+Define the actual balanced medium contribution of D-236 at s=beta+it:
+ C_med(beta,t)=sum_(T^1/4<m<n<=T^9/32,gcd(m,n)=1) (mn)^-beta cos(t log(n/m)).
+The product restriction mn<=T^15/8 is automatic here. Partition the full square into O(L^2) dyadic rectangles, starting at U,V=T^1/4, clipping at T^9/32. The diagonal m=n contributes zero because m,n>1 and gcd=1; swapping m,n conjugates the term. Thus twice C_med is the real part of the complete primitive square. B with k=1 gives
+ |C_med(beta,t)| << L^2 T^(-1/128+(9/16)(1-beta)).
+In particular for every fixed beta>=79/80, and uniformly for beta in [79/80,1], the exponent is at most -1/1280, since (9/16)(1/80)-1/128=-1/1280. Hence
+ C_med(beta,t)=O(T^-1/2560)
+ uniformly for T<=t<=2T and 79/80<=beta<=1, absorbing L^2 in the strict margin. More generally any fixed positive margin beta>71/72 yields power decay by the displayed formula. This is an actual independent signed removal of a balanced medium sector, including near-one selected zeros eventually covered by D-231. It makes no claim about unbalanced rectangles, polylogarithmic prime blocks, other medium lengths, the rough support of D-230, or the complete weighted forcing of D-227. The relation to D-236 is precise: this sector may be deleted from its oriented necessary sum at beta>=79/80 without changing its constant-scale -1/2 requirement. No lower bound for the remaining sectors follows.
+
+### E. Actual quantitative gap and decision
+
+For beta=3/4 even a balanced rectangle with U=V=T^1/4 has absolute mass of order T^1/8. B only gives a normalized saving T^-1/128, so its unnormalized upper budget is T^(15/128), not o(1); the full square estimate has exponent 17/128. The angular discrepancy bound in C likewise controls only normalized fractions, at a resolution much coarser than the constant-scale weighted cancellation required in D-236. No contradiction follows from the fact that the phases are nearly equidistributed at this resolution; a bias of order T^-1/8 on this rectangle could carry a constant absolute contribution. This is an explicit limitation of the available quantitative bound, NOT a claim that such a bias occurs, or a lower bound on the true signed sum. Higher harmonics do not independently force the first harmonic to have a sign or be smaller than the proved bound. At beta close to one, the newly removed sector does not eliminate the remaining terms; the D-231 stable branch and D-236 primitive witness remain OPEN.
+
+Retain A–D as auxiliary actual arithmetic capabilities. No new primary route or higher-power/moment detector. Stop the narrow idea that normalized angular equidistribution alone can exclude the constant-scale compensation; reopen only with an independent absolute-scale estimate or an actual selected-zero restriction involving other sectors. The near-one sector result is independent of the zero-conditioned identities, unlike merely rewriting D-236; it still does not exclude an actual zero. No claim of historical novelty, full literature audit, independent expert review, new external source, numerical experiment, Lean/CI/VA/LV operation, archive or charter/priority/toolchain change. Paper-level proof using prior 015K shift inequality, 018C second derivative test, elementary integer Mobius inversion, partial summation and Fejer kernel. HA-003 OPEN, R1 FIRST PASS COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
