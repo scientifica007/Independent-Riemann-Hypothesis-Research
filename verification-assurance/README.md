@@ -11,7 +11,7 @@ Reduce identifiable trust assumptions at scientifically justified milestones wit
 | ID | Scope | State |
 |---|---|---|
 | [VA-001](VA-001/compatibility-study.md) | Pinned tool and format feasibility | STATIC ASSESSMENT COMPLETE; runtime untested |
-| VA-002 | Same-kernel replay in fresh environment, initial small controls | PLANNED |
+| [VA-002](VA-002/README.md) | Same-kernel replay in fresh environment, initial small controls | IN PROGRESS — stages 01–03 PASS; build/replay pending |
 | VA-003 | Exact-root export and external checker; independent axiom/coverage gates | PLANNED |
 | VA-004 | Restore archived inputs into a separate workspace; test restore | PLANNED |
 | VA-005 | Clean source-only rebuild of Mathlib/dependencies per stable toolchain tuple | DEFERRED |
