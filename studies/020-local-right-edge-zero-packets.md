@@ -80,3 +80,69 @@ The exact functional equation and reality symmetry of the completed xi function 
 The independent analytic information in 020A-B is the local growth/nonflatness and contour modulus obtained from rightmost selection and a right-hand anchor, including logarithmic-distance averaging rather than an N log N separation cost. It makes the arithmetic witness robust under simultaneous cutoff choices and controls a whole local cluster rather than a single small value. This is distinct from the suspended uniform unsigned-energy/phase-insensitive/primitive-correlation/scalar-ODE exclusion mechanisms; it does not show any of those missing estimates. It still does not provide an independent ARITHMETIC contradiction: the actual polynomials may satisfy the joint packet/derivative conditions. Do not assume their zeros are independent as z,x vary, since all approximate the same analytic function. Do not promote agreement of counts to equality of roots or to RH. Reassess before opening a full new primary route. Candidate discriminating test: an actual arithmetic obstruction to persistence of a local zero packet or to the growing-order normalized derivative constraints, proved independently of zeta zero-freeness. If no such input is found, retain 020A-B as auxiliary analytic results without expanding the detector program. No new high-height zero-free region; RP-016 EXPLORING.
 
 Provenance: existing 014K local-rightmost selection (classical Ingham density input), 016E, 019A/C and classical Euler summation, Borel-Caratheodory, three circles, subharmonic maximum principle, Cauchy, Jensen, Harnack, finite Blaschke factors and Rouche. No new external source consulted, no historical novelty claim, no prohibited material, no numerical zeta experiment or independent expert review. Paper-level proofs only, no Lean submission or new formal acceptance; no change to priorities, charter, toolchain, trust, archive or LV/VA work. M2, 718 accepted, FV-014-42 archive COMPLETE, RH OPEN.
+
+
+## 020C — Quantitative movement of actual cutoff zero packets (PAPER-PROVED; D-209)
+
+2026-12-05. Test the arithmetic persistence idea in 020B by using a single actual coefficient insertion and the full local root multiset, rather than treating cutoffs as independent polynomials. All assumptions and notation of 020A/B remain fixed, including a hypothetical locally rightmost actual zero rho=beta+it, 3/4<=beta<=1, r=32 log(ell)/ell, the common contour |s-rho|=q_T with r/2<=q_T<=r, and the positive common zero count N<=C_0 r L. Take T sufficiently large. This is a zero-conditioned stability/movement result, not a proof of existence of such rho.
+
+### A. Root-polynomial comparison without assuming simple zeros
+
+Use the local coordinate w=(s-rho)/r and Q=q_T/r in [1/2,1]. For each holomorphic f in the normalized approximation family, let P_f(w)=prod_(j=1)^N(w-w_j) where w_j=(lambda_j-rho)/r are the normalized zeros inside the common contour counted with multiplicity. Define the coefficient norm ||P||_1=sum_k |[w^k]P|. All |w_j|<Q<=1. This monic polynomial does not depend on ordering the zeros.
+
+Here is a general finite comparison lemma for this geometry. Let f,g be holomorphic on a neighborhood of the closed contour disk in w, nonzero on |w|=Q and having the same count N there. Suppose sup_(|w|=Q)|g/f-1|<=epsilon<=1/4. Then
+ ||P_g-P_f||_1 <= C 3^N epsilon
+ with an absolute C. No lower bound on distances between distinct roots is required.
+Proof: On a neighborhood of the contour there is the small single-valued branch H=log(g/f) given by the convergent log(1+h) series, |H|<=2 epsilon on the circle (shrink the neighborhood if necessary). For each integer k>=1 the argument principle and integration by parts on the closed contour give
+ S_k(g)-S_k(f)=(1/(2 pi i)) int_(|w|=Q) w^k H'(w) dw
+               =-k/(2 pi i) int_(|w|=Q) w^(k-1) H(w) dw,
+ where S_k is the sum of the kth powers of normalized roots. Thus |S_k(g)-S_k(f)|<=2k epsilon Q^k. Define the reverse root polynomial A_f(u)=u^N P_f(1/u)=prod_j(1-u w_j). Its logarithm on |u|<1 is the convergent series -sum_(k>=1) S_k(f) u^k/k, with value zero at u=0, and similarly for g. On |u|=1/2 the difference of the logarithms has absolute value <=2 epsilon, whereas |A_f(u)|<=(3/2)^N. Therefore |A_g-A_f|<=C epsilon (3/2)^N on that circle. Cauchy coefficient estimates, followed by sum_(j=0)^N 2^j<=2^(N+1), prove the asserted norm bound. Reversal preserves the coefficient norm. This comparison concerns the packet polynomial coefficients, not an individual root matching. The functions may have other zeros outside the contour.
+
+For the actual normalized approximants G_(z,x)=B_(z,x)/E_z, D and zeta in 020A/B, the common modulus lower bound and power-small approximation yield on the contour
+ |g/f-1|=O(T^-eta exp(C r L)), eta=1/2048.
+The constant is uniform in all admissible parameters; the denominator is bounded below by the zeta bound minus the error. Since N=O(rL)=o(L), 3^N=exp(O(rL)). Thus
+ ||P_g-P_f||_1 <= T^(-eta+o(1))
+ for all members of this normalized family. Multiplication by E_z does not change its local roots, so the same diameter bound holds for the root polynomials P_(z,x) of the unnormalized B_(z,x). Here and below the o(1) in the powers can be taken uniformly over selected rho and the parameter family. The bound follows from actual approximation, not a new independent exclusion estimate.
+
+### B. Sharp exponent scale of a single actual insertion
+
+Fix any real 2<=z<=Z=L^(5/2)ell^2 and let the integer n satisfy floor(T)+1<=n<=floor(2T) and gcd(n,Q_z)=1. Both cutoffs n-1,n are admissible (>=Y=T^(27/32)) eventually. Exactly,
+ B_(z,n)(s)-B_(z,n-1)(s)=n^-s.
+On the common contour, |n^-s|<=T^(-beta) exp(O(r L)); also |B_(z,n-1)(s)|>=exp(-C r L) by 020A/B, since |E_z| and its inverse are exp(o(rL)). Apply A with f=B_(z,n-1)(rho+rw), g=B_(z,n)(rho+rw). This gives the upper bound
+ ||P_(z,n)-P_(z,n-1)||_1 <= T^(-beta) exp(C_6 r L).
+
+For the lower bound choose any zero w0 of P_(z,n-1) (N>=1). Define h(w)=B_(z,n)(rho+rw)/P_(z,n)(w). The quotient is holomorphic on |w|<=2, with removable singularities at every packet zero, regardless of multiplicity. It may have further zeros. On |w|=2 every factor |w-w_j|>=1, so |h|<=exp(C_2 r L) there by 020A's growth bound. The maximum principle gives the same bound at w0. At s0=rho+rw0 the exact insertion yields B_(z,n)(s0)=n^-s0!=0; hence h(w0)!=0 and
+ |P_(z,n)(w0)|=|n^-s0|/|h(w0)|>=T^(-beta) exp(-C_7 r L).
+Here n is comparable to T, Re s0 in [beta-r,beta+r], and fixed multiplicative constants are absorbed because rL tends to infinity. Since |w0|<=1 and P_(z,n-1)(w0)=0, evaluation of the difference is bounded by its coefficient norm. Combining,
+ T^(-beta-o(1)) <= ||P_(z,n)-P_(z,n-1)||_1 <= T^(-beta+o(1)).
+This lower estimate is actual arithmetic input (the monomial is never zero) plus the analytic growth bound. It holds at every rough insertion, including when old or new roots are multiple. If gcd(n,Q_z)>1 the change is exactly zero. In particular successive rough cutoff polynomials cannot share an exact root at any complex s, but near-coincidence is entirely compatible with the estimate.
+
+### C. Total variation of the packet along the cutoff path
+
+Let the path consist of P_(z,k) for integers floor(T)<=k<=floor(2T), with z held fixed. Define its length V_z=sum_(floor(T)<n<=floor(2T)) ||P_(z,n)-P_(z,n-1)||_1 and diameter D_z=max_(k,l on path)||P_(z,k)-P_(z,l)||_1. Since every prime in (T,2T] exceeds Z, there are >>T/log T actual rough insertions by the classical PNT, while there are O(T) insertions in total. Apply B and absorb log T into exp(o(L)):
+ V_z=T^(1-beta+o(1)), D_z<=T^(-eta+o(1)).
+In particular the ratio V_z/D_z>=T^(1-beta+eta-o(1)) tends to infinity uniformly for beta in [3/4,1]; the diameter is positive by B. For beta bounded away from 1 the length itself diverges. For beta allowed to approach 1 the length assertion is only the displayed exponent-scale estimate, not necessarily divergence. Also sum of squared coefficient-norm increments <=T^(1-2 beta+o(1))=o(1). These are simultaneous actual constraints on motion, not probabilistic estimates of independent roots. The large total variation alone does not contradict the small diameter: a vector-valued path may repeatedly turn and cancel.
+
+## 020D — Actual cancellation of cutoff motion at z=2 and the persistence stop gate (PAPER-PROVED; D-210)
+
+### A. Independent phase estimate for a member of the actual family
+
+To test the possible inference from long total variation to loss of a packet, use the admissible fixed cutoff z=2. The rough integers are exactly the odd positive integers. For all integers floor(T)<=k<=l<=floor(2T) and all s in |s-rho|<=r, independently of any zero hypothesis except the location of the center, we have the actual bound
+ |B_(2,l)(s)-B_(2,k)(s)| <= C T^(-beta) exp(O(r L)).
+Proof: the difference is sum_(k<n<=l,n odd)n^-s. Write v=Im s, and n=2j+1, theta_j=-v log(2j+1). Along this interval, including the immediately following odd integer for the endpoint identity, consecutive phase increments are
+ Delta_j=theta_(j+1)-theta_j=-v log(1+2/(2j+1)).
+For v in [T-r,2T+r] and n comparable to T within the specified endpoints, these increments are monotone and belong to the fixed compact interval [-5,-1/2] for sufficiently large T. This interval avoids 2 pi Z. Therefore b_j=(exp(i Delta_j)-1)^-1 has bounded supremum and bounded total variation, uniformly: it is a smooth function of the monotone Delta_j on that fixed interval. The exact identity exp(i theta_j)=b_j(exp(i theta_(j+1))-exp(i theta_j)) and summation by parts give O(1) for every unweighted odd-integer prefix (including empty or one-term cases). A second partial summation with (2j+1)^(-Re s), a positive decreasing weight since Re s>=beta-r>0, gives the asserted O(T^(-Re s)) bound. Since Re s>=beta-r, this is T^(-beta+O(r)). No prime exponential sum, sieve cancellation estimate, density hypothesis or zeta nonvanishing is used in this block estimate. It is an elementary first-derivative-type estimate proved directly here.
+
+### B. Actual sharp diameter, and why the variation test does not exclude the packet
+
+For z=2 apply 020C A to any two cutoffs k,l on the path, using the independent block estimate A rather than the general power-small approximation difference. On the contour, the actual denominator is bounded below by exp(-C r L) from 020A/B. Therefore
+ D_2<=T^(-beta+o(1)).
+The lower bound from any odd insertion in 020C B shows D_2>=T^(-beta-o(1)). In conjunction with 020C C we obtain the sharp logarithmic scales
+ D_2=T^(-beta+o(1)), V_2=T^(1-beta+o(1)), V_2/D_2=T^(1+o(1)).
+Thus, at a hypothetical selected actual zero, the packet in this actual arithmetic subfamily would make O(T) nonzero coefficient steps of the same exponent scale as its entire path diameter. The cancellation mechanism for the function increments has been independently demonstrated using the genuine log phases; the root polynomial comparison transfers it even without simple-root assumptions. There is no contradiction between local persistence and accumulated motion. This does not prove that the actual packet exists, that all other z have the same sharp diameter, that its trajectory is a particular geometric curve, or that any uniform nonvanishing claim is false.
+
+### C. Scope and research disposition
+
+020C proves a two-sided, exponent-scale bound for actual packet coefficient movement under single insertion, and 020D proves an actual independent small-block estimate that prevents movement accumulation from serving as a contradiction in a concrete subfamily. Common zero counts and the global diameter bound in 020C A follow from the same uniform approximation and analytic contour, so counting different cutoffs is not counting independent constraints. Nor does exclusion of EXACT shared roots between consecutive polynomials exclude the small root displacements of 020B. The growing-order derivative constraint of 020A has not received an independent arithmetic exclusion estimate either. The z=2 result is a scoped negative diagnostic of this particular movement/variation strategy, not a refutation of all possible packet-based methods or of the still-open derivative constraint.
+
+Under the stop gate of 020B, do NOT promote cutoff-packet persistence or movement to a primary exclusion route; suspend further expansion of this specific detector/variation subroute, retaining 020A-D as useful auxiliary analytic and arithmetic results. Reopen only if an independent quantitative bound on actual local coefficients/derivatives or packet geometry supplies a genuine contradiction, rather than another consequence of uniform approximation. D-193/D-198/D-202/D-206 unchanged. At this stage prioritize a retrospective audit of substantive mathematical dependencies and independent literature on a genuinely different mechanism before committing further detector studies. No new primary mechanism selected, no modification to approved research priorities. RP-016 EXPLORING, M2, 718 accepted formal declarations, FV-014-42 archive COMPLETE, RH OPEN. No new high-height zero-free region. Paper-level proofs only; no external mathematical source consulted (classical PNT already used and the elementary summation estimate proved directly), no historical novelty claim, prohibited material, numerical zeta experiment, Lean submission, independent expert review, policy/toolchain or LV/VA change.
