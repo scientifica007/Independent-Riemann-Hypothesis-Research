@@ -327,3 +327,5 @@ D-178: Primary-source Bourgain theorem/application audit PASS for stated 015J/N 
 017A/B/C PAPER-PROVED: actual small-Euler-factor removal with z=(log T)^2 log log T and rough length T^(5/8) at power-small error; independent local energy requirement at hypothetical zero and exact smooth/rough coefficient factorization for weighted global mean. Local pointwise upper bound OPEN; D-189..191. No new formal declarations.
 
 017D/E PAPER-PROVED: actual-height two-layer rough-prime resonance refutes the D-191 uniform unsigned local energy upper target; lower bound >> (log log T)^(-5/2) at original cutoff, >> (log log T)^(-3) across stated admissible cutoff family. Actual zero-conditioned/signed exclusion OPEN. D-192/193; specific uniform-energy strategy suspended, no new formal declarations.
+
+017F PAPER-PROVED auxiliary capability: exact nilpotent multiplicative Euler exponential on finite coefficient space, weighted logarithmic divisor budget, and sharp operator-norm/signed short-resonator bound O((log log T)^(-5/4)) for actual rough residual G_z. All short coefficient weights included; pointwise exclusion not obtained; D-194. No new formal declarations.
