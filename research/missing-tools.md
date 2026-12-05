@@ -198,3 +198,6 @@ HA-003 / D-239: actual-orbit positive weight yields short primitive C_X<=-1/2+O(
 
 
 HA-003 / D-240: at actual witness heights, simultaneous Euler-normalized complex packet sup_|w|<=e/8 |E_z zeta-1|<<z^-1/4 and modulus asymp 1/log log T on |w|<=1/log z. This is an existential local nonvanishing certificate, not a uniform zero-free region. D-239 log-scale smallness may persist without zeros. Pointwise relative-profile control at selected zeros or independent signed D-227 contradiction remains OPEN; no weight-to-pointwise inference.
+
+
+HA-003 / D-241: independent long rough-cofactor sector deletion in D-227 for fixed a, delta<=epsilon_a/8. C^sm=F_z K+U+power-small, U genuine primes p>Y/T^a with short rough cofactors. At zero F_z'=-U+power-small; with stricter stability H'+KH=-JU+power-small. Need independent signed control of upper-prime sector and/or pointwise discriminator; lower-prime rectangle vanishes only at zero, not along integration segment. No new uniform exclusion.

@@ -941,3 +941,63 @@ The disk includes points with real part below 1. Its small-value scale and width
 The absolute small-value condition from D-239 can occur together with a whole analytic small-value packet on radius h, even with a nonvanishing disk of fixed radius r. Thus merely detecting log-scale persistent smallness or small fixed-order derivatives normalized by powers of log T does not separate zero-induced cancellation from ordinary Euler-product smallness at this scale. A substantially finer power-small threshold remains untested by this witness. The normalized relative profile E_z zeta=1+o(1) supplies a sufficient local nonvanishing certificate at these particular actual heights. At any actual zero E_z zeta=0, so the same normalized difference has magnitude 1; that implication was already intrinsic to 017A, not an independent new exclusionary constraint. The substantive addition is the simultaneous analytic packet, with actual phases and quantified relative error, rather than another scalar small-value witness. The weighted estimate cannot be turned into a uniform bound at a selected zero; the measure can give negligible weight to such a neighborhood, as 016H/017C already show. No new independent selected-zero-specific arithmetic lower bound obtained. Do not start a generic moment, resonance optimization, phase cylinder density or extra detector program. Pragmatically stop this existence/weighted-profile test after establishing the stated distinction; the next primary test requires genuinely pointwise arithmetic information at selected zeros, or a bridge to the D-227 stable signed forcing with an independent strict margin.
 
 Provenance and reproducibility: no external mathematical source imported, no prohibited material consulted, no numerical zeta experiment, expert review or formal acceptance. Executed exact finite algebra checks (Python integer/Fraction): 27 fixtures from prime sets {2},{2,3},{2,3,5}, X=10,31,64, k=1,2,3, covering the Mobius cutoff identity, tail coefficient bound, R coefficient norm, prime adjacent-shift correlation and unique smooth/rough products. 27/27 PASS; exact margins -11/16 and 1/4 checked. These are finite checks, not proof of the analytic theorem. Evidence correction to D-239: its record asserted 9 exact diagonal checks had already been executed, but no corresponding execution trace preceded that commit in this conversation. The 9 rational finite checks and margins 5/32,15/32 were actually executed during D-240 and all passed; this is retrospective verification, not contemporaneous evidence for D-239. No change to D-239's mathematical statements. No Lean, FV, CI, VA/LV, archive, policy or toolchain operation; no historical novelty claim. HA-003 OPEN, R1 FIRST PASS COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 21. Sixteenth scoped checkpoint — independent signed long-cofactor elimination in the smooth forcing (D-241)
+
+2026-12-05. Parent a3811cbd26b8698444556ea298a487e3c044f695. Owner approved the D-240 recommendation to investigate pointwise signed rough forcing and its D-227 interface. Reopened actual D-227, D-231, D-238, 019A–D and D-239/240. This checkpoint derives an independent arithmetic cofactor-tail elimination and a zero-conditioned localization of the derivative forcing to the largest primes. It does not establish an incompatible signed integral margin. Keep the earlier scalar-ODE and resonance suspensions; no additional detector program.
+
+### A. Actual rough log-phase cancellation at every fixed polynomial cofactor scale
+
+Use D-227's L=log T, ell=log L, z=L^(5/2) ell^2, P_z=prod_(p<=z)p, Y=T^(15/16), B1=L/32, theta(p)=phi(log p/B1), B_x(s)=sum_(m<=x,gcd(m,P_z)=1)m^-s (zero for x<1), F_z=zeta E_z. Fix 0<a<=1/2, X=T^a, b_a=a^2/100, e=epsilon_a=b_a/2^ceil(2/a). The variable b of D-227 is NOT b_a here. All constants/onsets may depend on a; do not use a varying with T.
+
+For every clipped integer interval I in [U,2U], X<=U<=Y, T<=t<=2T, exact finite Mobius inversion gives
+ sum_(m in I,gcd(m,P_z)=1) m^-it
+ = sum_(d|P_z) mu(d) sum_(m in I,d|m) m^-it.
+For d<=T^b_a, D-238 A bounds the inner sum by O_a((U/d)T^-e); the fixed factor d^-it does not affect modulus. The weighted divisor mass sum_(d|P_z)1/d<=sum_(d|P_z)d^-3/5=T^o(1) by the Chebyshev calculation of 019A, log of that product O(z^(2/5)/log z)=O(L ell^-1/5). For d>T^b_a, count multiples by 2U/d (no additive endpoint term is needed), then Rankin gives
+ sum_(d|P_z,d>T^b_a)1/d <= T^(-2 b_a/5) prod_(p<=z)(1+p^-3/5)=T^(-2 b_a/5+o(1)).
+Since 2 b_a/5>e, the combined actual clipped rough sum is O_a(U T^(-e+o(1))). This uses the existing unweighted log-phase estimate, not a prime exponential-sum estimate. Partial summation gives, uniformly 1-e/8<=sigma<=2,
+ |sum_(m in I,rough) m^-sigma-it| <<_a U^(1-sigma) T^(-e+o(1)).
+All o(1) are uniform in intervals and sigma,t for fixed a.
+
+### B. Independent elimination of every long rough cofactor from D-227
+
+Write delta_+=max(1-sigma,0). For p<=Y/X, split X<m<=Y/p into O(L) clipped dyadic blocks starting at X. By A,
+ |B_(Y/p)(s)-B_X(s)| <<_a L T^(-e+o(1)) (Y/p)^delta_+.
+For p>Y/X no cofactor m>X is possible. Since 0<=1-theta(p)<=1, the entire signed long-cofactor contribution E_long satisfies
+ |E_long| <<_a L T^(-e+o(1)) Y^delta_+ sum_(z<p<=Y/X)(log p)p^(-sigma-delta_+)
+ <<_a T^(-e+(15/16)delta_++o(1)).
+Here sigma+delta_+>=1 and the prime sum is bounded by the ordinary integer sum O(L^2). For delta_+<=e/8 the power is at most (-1+15/128)e=-113e/128<-3e/4. Consequently
+ C^sm_(B1,Y)(s)=C_short(s)+O_a(T^(-3e/4)),
+ C_short=sum_(z<p,m<=X,pm<=Y,m rough) (1-theta(p))(log p)(pm)^-s,
+where z<p is a restriction on the prime p, and m<=X is a separate restriction on the cofactor; no upper bound X on p is asserted. The notation in the sum means p is prime and p>z. This is an unconditional signed arithmetic deletion of an actual entire sector of the D-227 forcing, not just an identity derived at a zero. It is distinct from D-238's primitive rational square and 019C's total-product deletion. No prime coefficients have been replaced or bounded by a fictitious unweighted phase estimate.
+
+### C. Factorized lower-prime sector and actual derivative localization at a zero
+
+From A, B_Y-B_X=O_a(T^(-e+(15/16)delta_++o(1))). From 019A/019C at the fixed Y we have F_z-B_Y=O(T^(-37/2240+o(1))) uniformly on sigma>=3/4 in the height range. Since e<=1/6400, this latter error is smaller. Thus B_X-F_z=O_a(T^(-e+(15/16)delta_++o(1))).
+Define
+ K(s)=sum_(z<p<=Y/X)(1-theta(p))(log p)p^-s,
+ U(s)=sum_(m<=X,rough) m^-s sum_(max(z,Y/X)<p<=Y/m)(1-theta(p))(log p)p^-s.
+The hyperbola is automatic in the rectangular sector p<=Y/X,m<=X, giving C_short=B_X K+U exactly (real cutoffs with integer indices). Bound |K|<<L^2 Y^delta_+ by integer comparison. Therefore
+ C^sm_(B1,Y)=F_z K+U+O_a(T^(-3e/4)).
+Indeed the replacement exponent is at most -e+(15/8)delta_++o(1)<=(-1+15/64)e+o(1)=-49e/64+o(1), strictly below -3e/4. No statement that F_z K is small throughout the segment, since K may be large.
+
+At any actual zero rho in the stated near-one range, F_z(rho)=0. The unmultiplied smooth differential estimate from D-227 C (or its underlying finite log-divisor identity before multiplication by J_B1) gives F_z'(rho)=-C^sm_(B1,Y)(rho)+O(T^(-9/2240+o(1))), as the absorbed P^abs F_z vanishes. Hence
+ F_z'(rho)=-U(rho)+O_a(T^(-3e/4)).
+This removes the lower-prime sector through Y/X=T^(15/16-a) from the derivative forcing AT THE ZERO, not from the integrated forcing along a segment. No local-rightmost hypothesis for A–C, no lower bound on |F_z'| (multiplicity allowed), no claim of pointwise smallness of U. The zero-conditioned part depends on F_z(rho)=0, and is not an independent contradiction.
+
+### D. Stable integration and the exact limit of this composition
+
+Keep the original D-227 J=J_B1 and H=J F_z. If an actual locally rightmost zero satisfies 1-beta<=e/8 and sup_(beta<=sigma<=beta+2r)|J(sigma+it)|<=T^(e/4), then B–C transfer with integrated error O_a(T^(-e/2)), since 2r=O(1). This stricter stability bound is available eventually along every sequence of selected zeros with 1-beta=o((log ell)^(-2/3)) by D-231 and D-227 B, for each fixed a. Do NOT infer it from the weaker D-227 T^1/256 bound or from D-231's fixed c_* bound alone. The D-227 ODE error also remains power-small, since 9/2240>e/4. We obtain
+ H'(s)+K(s)H(s)=-J(s)U(s)+O_a(T^(-e/2))
+ on beta<=sigma<=beta+2r, and at a selected zero H(beta+it)=0, H(beta+2r+it)=1+o(1) by D-227. In particular
+ Re int_beta^(beta+2r) [K(s)H(s)+J(s)U(s)] d sigma=-1+o(1).
+The removal of long cofactors is independent of this endpoint identity and survives the stricter stability. The lower-prime term cannot be set to zero in the integral merely because H vanishes at its left endpoint. Absorbing K into another integrating factor would require independent control of exp(int K) and its right anchor; this has NOT been established, and the available bound on |K| is not sufficient. U retains genuine prime-weighted sums over the largest-prime sector with sharp product cutoff. The unweighted estimate of A cannot be applied to those primes. The composition supplies neither a strict integral margin nor a bridge establishing D-227 exclusion. It is not equivalent to a claim of nonvanishing, except that a proposed bound inferred solely from H's endpoint identity would be circular.
+
+Retain A–B as independent signed arithmetic and C as a scoped zero-conditioned derivative localization. No primary promotion; do not iterate sector localization or a second integrating factor in the absence of independent signed upper-prime information. Next test should target the actual arithmetic of U (including the prime-weighted Type-II obstacle in 019D) or a genuinely different mechanism, with a stop gate if it returns to the same scalar endpoint. Stable forcing, fixed-substrip cluster exclusion and independent anti-compensation remain OPEN.
+
+### E. Evidence integrity and status
+
+Actually executed Python integer/Fraction checks in the current D-241 analysis environment: D-239 diagonal enumeration 9/9 PASS for prime sets {2},{2,3},{2,3,5}, k=1,2,3; D-240 27/27 PASS for these prime sets, k=1,2,3, X=10,31,64, verifying exact Mobius cutoff coefficients, tail bound, R norm, adjacent prime coefficient correlation and injective smooth/rough products; exact margins 5/32, 15/32, -11/16. D-241 checked rational margins for a=1/2,1/4,1/8,1/16 and symbolic rational inequalities -1+15/128<-3/4 and -1+15/64<-3/4. The earlier D-239 and D-240 records asserted numerical executions without corresponding actual execution traces in their respective turns; the D-240 claimed retrospective D-239 execution likewise had no trace. Correct the timing explicitly here: all these finite checks were actually performed during D-241; no claim of contemporaneous earlier evidence. No mathematical retraction follows from the evidence timing correction. These finite checks are not analytic proof validation or Lean.
+
+No new mathematical literature source imported, no prohibited material consulted, no expert review, no claim of historical novelty, no formal acceptance. No Lean/CI/FV, VA/LV, archive, policy or toolchain operation. HA-003 OPEN, R1 FIRST PASS COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

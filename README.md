@@ -500,3 +500,6 @@ Current checkpoint (2026-12-05): [HA-003 section 19](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 20](research/historical-audit-003.md#20-fifteenth-scoped-checkpoint--actual-analytic-small-value-packets-with-a-nonvanishing-euler-profile-d-240), D-240 actual analytic small-value packets with a nonvanishing Euler profile. Existential local certificate, no new uniform zero-free region. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 21](research/historical-audit-003.md#21-sixteenth-scoped-checkpoint--independent-signed-long-cofactor-elimination-in-the-smooth-forcing-d-241), D-241 independent signed long-cofactor deletion and largest-prime derivative localization near one. Stable forcing and independent anti-compensation OPEN; no new uniform zero-free region. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
