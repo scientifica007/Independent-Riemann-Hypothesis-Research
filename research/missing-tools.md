@@ -168,3 +168,6 @@ HA-003 / D-229: high cluster forces actual microscopic D_X norm <=T^(-1/256+o(1)
 
 
 HA-003 / D-230: signed medium rough band transforms to actual dual integer blocks of length ~t d/N with 1-sigma weight and exact reduced rational coefficient mu(b)R_b(D)/b; error T^(-1/80+o(1)). Individual audited pair reproduces direct scale, no saving. Need independently controlled signed aggregate or new arithmetic mechanism; hypothetical dual prefix bound T^(nu+o(1)) sqrt(M), nu<7/160, sufficient to remove this band only, OPEN. Suspend bare Poisson/individual-pair refinements, both actual exclusion branches OPEN.
+
+
+HA-003 / D-231: Ford growth plus adapted rightmost disks at h=128(1-beta)log ell/ell excludes smooth instability for selected zeros with 1-beta<=c_*(log ell)^(-2/3) (some absolute c_*>0, nonexplicit). Stable signed boundary-layer forcing necessarily holds there and remains OPEN. Need independent forcing exclusion and extension/discriminator for fixed beta>=3/4. Not a zero-free region, no sharp stability inference. Literature access limits recorded; no new primary promotion.

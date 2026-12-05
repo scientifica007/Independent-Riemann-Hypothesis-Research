@@ -416,3 +416,64 @@ A useful quantitative benchmark (NOT proved) is an independent bound on every cl
 This additive-lattice test is distinct from D-229's absolute linear-extraction obstruction. It supplies a genuine signed transform and exact primitive-ratio coefficients for the tested medium rough band with an independent power-small error. However, applying the available arithmetic estimates separately on the dual blocks is no improvement and has not supplied the independent actual-zero-conditioned discriminator required by the gate. Retain the transform as an auxiliary calculation; suspend further bare Poisson-dual/individual exponent-pair optimizations for this candidate. A genuinely independent estimate exploiting the signed rational combination in C or another actual arithmetic mechanism would be needed to reopen it. Do not promote another equivalent detector, assume cancellation of Mobius signs, or claim a pointwise lower bound at rho+32/L. Both D-227 branches OPEN. No new primary study or FV. Prior suspensions and priorities retained.
 
 Paper-level proof using classical elementary Poisson summation, Gaussian Fourier inversion, the explicit stationary-phase argument above and existing audited 017I/019A/D-178 inputs. No new external source or prohibited material, numerical zeta experiment, independent expert review, Lean/CI/VA/LV operation, archive or formal acceptance. No historical novelty claim. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 11. Seventh scoped checkpoint — literature screening and near-one exclusion of smooth instability (D-231)
+
+2026-12-05, parent e8ba7ff318d58186fd0eba59571aa5341c33b8ea. Owner approved the D-230 strategic/literature redirection. Screen specific pre-2026-11-20 sources on short-interval lower bounds, not recent RH solution material. Reuse the already imported Ford growth theorem from D-224 in a different way: combine its actual-zeta near-one growth exponent with 014K local rightmost selection at an adaptive horizontal scale. This yields a PARTIAL exclusion of the D-227 smooth instability branch, not exclusion of any actual zero, and not a uniform result down to beta=3/4.
+
+### A. Scoped source audit and scale mismatch
+
+K. Ramachandra, Some remarks on the mean value of the Riemann zeta-function and other Dirichlet series III, Ann. Acad. Sci. Fenn. A I Math. 5 (1980), 145–158, DOI 10.5186/aasfm.1980.0522. Reopened publisher PDF https://www.acadsci.fi/mathematica/Vol05/vol05pp145-158.pdf, extracted introduction and Theorem 1 passage (pp. 145–146). It treats H>= (log T)^(1/m) with fixed positive integer m and H>=10, subject to its stated assumptions. Both attempted page screenshots failed, so no visual verification or import of a precise formula from the imperfect extraction. Such growing H does not meet the D-229 microscopic radius. R. Balasubramanian and K. Ramachandra, Proof of some conjectures on the mean-value of Titchmarsh series I, Hardy-Ramanujan J. 13 (1990), DOI 10.46298/hrj.1990.118, publisher abstract https://hrj.episciences.org/118: lower means of suitably restricted series, abstract-only review. A. A. Karatsuba, Lower Bounds for the Maximum Modulus of zeta(s) in Small Domains of the Critical Strip, Math. Notes 70 (2001), 724–726, DOI 10.1023/A:1012947514850 (Russian DOI 10.4213/mzm792): indexed journal bibliographic metadata only; direct reopening failed. J. Andersson, On a problem of Ramachandra and approximation of functions by Dirichlet polynomials with bounded coefficients, arXiv:1207.4624 (2012): indexed abstract on bounded-coefficient approximation and density in L2; versioned PDF reopening failed. Do not import a theorem from inaccessible full text or claim these papers exhaust all pre-cutoff lower-bound results. No new load-bearing lower-mean theorem adopted, and no proof audit of these four sources.
+
+Reverified the precise Ford 2002 statement from the publisher abstract, DOI 10.1112/S0024611502013655, PLMS 85 (2002), 565–633, and indexed author preprint first page dated 25 October 2001 (Theorem 1, https://www.ford126.web.illinois.edu/wwwpapers/zetabd.pdf). The direct full PDF reopening failed; the statement is independently visible in the Cambridge/OUP journal abstract. The bound is |zeta(sigma+iv)|<=76.2 v^(4.45(1-sigma)^(3/2))(log v)^(2/3) for v>=3 and 1/2<=sigma<=1. This is the same pre-cutoff imported result as D-224, not a fresh proof audit, and no use of later improvements or of a conditional RH bound. It is the sole literature theorem used in B–D beyond the existing classical inputs. No post-cutoff solution source consulted. The scale mismatch of the other literature motivates but does not logically imply the new partial result.
+
+### B. Near-one count bound at all radii needed in the cluster potential
+
+Let rho=beta+it be any selected locally rightmost actual zero as in 014K, T<=t<=2T, L=log T, ell=log L, r=32 log(ell)/ell, B1=L/32. Write delta=1-beta, and restrict this checkpoint to 0<delta<=1/16. For sufficiently large T, uniformly for v in [T/2,3T] and 1/2<=sigma<=3, Ford and elementary Euler summation give
+ log|zeta(sigma+iv)| <= C L (max(1-sigma,0))^(3/2)+C ell.
+Indeed for sigma>=1 the fixed cutoff floor(T^2) in Euler summation gives O(log T) for |zeta| uniformly, including sigma=1 at high v; the pole term and tail are bounded. This includes log modulus at zeros as minus infinity. For sigma>1, Euler product also gives |zeta(sigma+iv)|>=1/zeta(sigma).
+
+For 1/B1<=u<=r, put v0=delta+u and c=1+v0+it. The disk about rho of radius u lies inside the disk about c of radius 2v0. For large T, the radius-4v0 disk about c lies in Re s>=1/2 (delta<=1/16 and r tends to zero) and heights [T/2,3T]. It is pole-free. On this disk log|zeta|<=C L v0^(3/2)+C ell by the preceding estimate; at c the absolute Euler inverse bound gives log|zeta(c)|>=log(v0)-O(1)>=-C ell (v0>=1/B1 and v0<1). Apply Jensen with outer radius chosen between 3v0 and 4v0 to avoid boundary zeros. The fixed logarithmic radius gap gives the uniform actual count
+ N_rho(u) <= C [L(delta+u)^(3/2)+ell].
+No rightmost selection used for this count, no assumption of zero simplicity, no global zero-free half-plane.
+
+Integrate using (delta+u)^(3/2)<=C(delta^(3/2)+u^(3/2)) to get
+ W_B1(rho) <= C L [delta^(3/2) ell+r^(3/2)]+C ell^2.
+In particular if delta<=ell^-1, W_B1=o(L) uniformly. This is already partial exclusion of smooth instability by D-227, not a new zero-free region.
+
+### C. Adapt the actual rightmost scale to the distance from one
+
+Now assume ell^-1<=delta<=1/16 and define h=128 delta log(ell)/ell=4 delta r. For all sufficiently large T, 1/B1<h<=r/4 and h<=delta/16. Extend the 020A B argument using center 1+delta+iv instead of 2+iv, for |v-t|<=L+2. The local rightmost property guarantees a holomorphic Euler-anchored log zeta on radius R3=2delta-h/4 about this center (Re s>beta throughout, and heights in the rightmost window). Put R2=2delta-h/2, R1=2delta-h. Inner radius delta/2 lies in Re s>=1+delta/2, where the absolute Euler log is O(1+log(1/delta))=O(log ell) uniformly. On R3, Re log zeta<=C(delta^(3/2)L+ell) by B. Borel-Caratheodory on R2 costs O(delta/h), and gives a maximum bound O(ell L) for |log zeta| on R2, including the inner-center value. Three circles between delta/2 and R2 give
+ max_(|s-(1+delta+iv)|<=R1)|log zeta(s)| <= (C log ell)^(1-q) (C ell L)^q,
+ q=log(R1/(delta/2))/log(R2/(delta/2)),
+ 1-q >= h/(4delta log 4) >= h/(6delta).
+The lower bound follows by log(R2/R1)>= (R2-R1)/R2. Since log((C ell L)/(C log ell))>=ell/2 for sufficiently large T (choose fixed uniform constants in the two bounds), the RHS is O(ell L exp(-h ell/(12delta)))=O(L ell^(1-128/12)). Because delta>=ell^-1, h delta^(1/2)L>=128 L log(ell)/ell^(5/2). Thus uniformly
+ |log zeta(sigma+iv)|=o(h delta^(1/2)L) on beta+h<=sigma<=1+delta, |v-t|<=L+2.
+For sigma>=1+delta the absolute Euler bound O(log ell) suffices too. These logs are compatible with the actual Euler branch on the connected right region; the assertion does not hold across rho.
+
+Next use the subharmonic strip barrier as in 020A C, on beta-delta<=sigma<=beta+h, |Im s-t|<=L. The left and horizontal edges have log|zeta|<=C delta^(3/2)L, because delta>=ell^-1 and the least real part is 1-2delta. On the right edge log|zeta|<=epsilon_T h delta^(1/2)L, epsilon_T tends to zero uniformly. The harmonic majorant
+ epsilon_T h delta^(1/2)L + C' delta^(3/2)L [(beta+h-sigma)/(delta+h) + 2 cos(sigma-sigma_c) cosh(Im s-t)/cosh L],
+ sigma_c=(2beta-delta+h)/2,
+ dominates the subharmonic log modulus on the boundary (cosine>=1/2, choose absolute C'). For h<=u<=delta/16, the part of |s-rho|<=8u inside the rectangle therefore has log|zeta|<=C delta^(1/2)u L: linear term O(delta^(1/2)(h+u)L), horizontal term exponentially small. The remaining part is to the right of beta+h and controlled by the preceding logarithmic bound. At c_u=rho+2u, that bound also gives log|zeta(c_u)|>=-o(h delta^(1/2)L). Jensen about c_u with inner radius 3u (contains the rho disk of radius u) and outer radius between 5u and 6u inside the controlled rho disk gives
+ N_rho(u)<=C delta^(1/2) u L, h<=u<=delta/16.
+For 1/B1<=u<h, monotonicity gives N_rho(u)<=C delta^(1/2)h L. The gain relative to B is from actual conditional rightmost selection AND Ford's quantitative growth, not from postulating fewer local zeros.
+
+### D. Integrate and eliminate one branch on a genuine near-one range
+
+Split the cluster integral W_B1=int_(1/B1)^r N_rho(u)du/u into [1/B1,h], [h,min(r,delta/16)], and [delta/16,r] if r>delta/16. From C the first contributes O(delta^(1/2)h L ell)=O(delta^(3/2)L log ell); the middle contributes O(delta^(1/2)r L). In the last interval use B, noting delta<=16u there, hence N_rho(u)<=C(L u^(3/2)+ell). This costs O(L r^(3/2)+ell^2). Therefore uniformly for ell^-1<=delta<=1/16,
+ W_B1(rho)/L <= C [delta^(3/2) log ell+delta^(1/2)r+r^(3/2)+ell^2/L].
+For delta<ell^-1 use B directly, adding at most C ell^(-1/2) to a combined bound.
+
+In particular, for any sequence of actual selected zeros with
+ 1-beta=o((log ell)^(-2/3)),
+ one has W_B1=o(L) uniformly in the stated sense, and D-227/D-228 imply max_[beta,b] log|J_B1|=o(L). More quantitatively, some fixed c_*>0 exists such that for all sufficiently large T and every selected actual zero with
+ 1-beta<=c_* (log ell)^(-2/3),
+ W_B1<=(1/512)L
+ by choosing c_* sufficiently small against the uniform absolute constant and letting the remaining terms tend to zero. No explicit c_* or numerical onset certified. Thus in this near-one subrange smooth endpoint instability is impossible; the stable signed boundary-layer integral of D-227 MUST hold:
+ Re int_beta^(beta+2r) J_B1(s) C^sm_(B1,Y)(s) d sigma = -1+o(1).
+All earlier stable forcing definitions, weights and error budgets are unchanged. Sharp-cutoff stability is not inferred. This is an actual partial branch elimination; it does not exclude the selected zero because the stable forcing branch is still possible. The scale (log ell)^(-2/3) is a triple-logarithmic distance from one, asymptotic and much larger than a classical Vinogradov-Korobov zero-free scale. It is NOT a new zero-free region, and the result cannot be extrapolated to fixed beta=3/4, or even every fixed beta<1. No numerical practical threshold. Ford's actual-zeta input was not among the geometry-only assumptions of D-228 B; that model is not being contradicted.
+
+### E. Research disposition
+
+This is a new partial discriminator for the instability branch within an explicitly restricted near-one sector. Retain it as an auxiliary theorem and focus next on whether actual independent arithmetic information can control the stable forcing in that sector or a genuinely different approach can reach fixed beta>=3/4. No implication for all selected zeros, no promotion of the old scalar ODE strategy, no claim that further optimization of the same scales will yield full exclusion. Stop lower-mean literature imports at the verified statement level until a source meets the required pointwise scale, or a rigorous bridge is supplied; the inaccessible texts remain unaudited. D-230 signed aggregate and high-order actual correlation candidates remain OPEN, no claim of testing them exhaustively. No change to approved resource priorities, charter, toolchain or verification operations. No new primary study/FV. Paper-level proof using previously imported Ford and existing analytic tools; no historical novelty claim, independent expert review, numerical experiment, Lean/CI/VA/LV operation or archive change. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

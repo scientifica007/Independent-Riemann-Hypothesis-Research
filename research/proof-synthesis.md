@@ -169,3 +169,6 @@ HA-003 / D-229: high W transfers to actual microscopic D_X disk norm; average La
 
 
 HA-003 / D-230: exact actual Mobius truncation plus proved smooth Poisson stationary phase yields signed dual medium rough-block identity with power-small error, then exact rational-frequency regrouping. Dual weight changes to 1-sigma; audited separate estimates give the same direct scale and do not exclude compensation. Auxiliary transform, no independent signed aggregate estimate, no new zero exclusion or primary promotion.
+
+
+HA-003 / D-231: actual Ford near-one growth and Euler inverse anchor bound local Jensen counts, then rightmost-scaled log disks and subharmonic barrier give sharper small-scale counts; integration excludes D-227 smooth instability on a triple-logarithmic near-one subrange. This is a partial branch elimination, not exclusion of actual zeros or the fixed substrip. Stable weighted forcing, actual signed aggregate, and global discriminator OPEN.

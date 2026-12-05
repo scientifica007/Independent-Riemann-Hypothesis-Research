@@ -470,3 +470,6 @@ Current checkpoint (2026-12-05): [HA-003 section 9](research/historical-audit-00
 
 
 Current checkpoint (2026-12-05): [HA-003 section 10](research/historical-audit-003.md#10-sixth-scoped-checkpoint--signed-poisson-duality-of-the-actual-medium-rough-block-d-230), D-230 actual signed medium rough-block Poisson transform and exact primitive rational regrouping, independent power-small errors. Available separate dual estimates give no improvement; suspend bare dual refinements. Actual signed aggregate discrimination and both exclusion branches OPEN. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 11](research/historical-audit-003.md#11-seventh-scoped-checkpoint--literature-screening-and-near-one-exclusion-of-smooth-instability-d-231), D-231 pre-cutoff literature screening and actual near-one partial exclusion of smooth instability using Ford growth plus locally rightmost selection. Stable forcing remains OPEN, no new zero-free region or fixed-substrip exclusion. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
