@@ -178,3 +178,6 @@ HA-003 / D-232: exact signed finite mollifier cancels first coefficients, Gaussi
 
 
 HA-003 / D-233: signed Mellin shift bounds long smooth finite Mobius mollifier on actual selected boundary; exact coefficient gap and positive sinc-power bandlimited kernel remove every nonconstant frequency, with tail controlled by selected local growth. Vertical lower bound exp(-O(delta^(3/2)rL)) on half-length K delta r. Retain auxiliary capability; not a microscopic lower bound or exclusion of stable forcing/actual zeros.
+
+
+HA-003 / D-234: Gamma Mellin decay extends signed smooth Mobius bound to very long exponential cutoff; residue at w=0 gives right-region inverse approximation, while D-228 high cluster forces its failure at microscopic point throughout stated superpolynomial cutoff range. Direct multiplication of scalar forcing adds uncontrolled term, not independent exclusion. Auxiliary limitation only; prior gates unchanged.

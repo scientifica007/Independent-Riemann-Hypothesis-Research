@@ -177,3 +177,6 @@ HA-003 / D-232: actual selected beta, delta=1-beta in [ell^-1,1/4], satisfies ma
 
 
 HA-003 / D-233: actual smooth Mobius mollifier Mellin shift at h=O(delta r) gives exp(O(delta^(3/2)rL)) bound, permitting exact bandlimited mean and vertical lower bound on H=K delta r, smaller than D-232 by O(r). Still much larger than 1/L; need independent finer right-margin or microscopic bridge/actual signed forcing input. No pointwise or zero-free inference, no sharp mollifier claim.
+
+
+HA-003 / D-234: actual exponential mollifier N_M approximates inverse for sigma>=beta+2h at polynomial-or-larger permitted cutoff, but high W forces relative inverse error tending to one at rho+32/L throughout log M<=(1/256-eta)L/h, superpolynomial cutoff range. Direct multiplication of D-227 forcing introduces uncontrolled derivative term, no signed discriminator. Stop this narrow candidate; cumulative audit and genuinely different arithmetic needed. No actual zero exclusion.

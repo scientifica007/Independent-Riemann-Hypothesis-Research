@@ -479,3 +479,6 @@ Current checkpoint (2026-12-05): [HA-003 section 12](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 13](research/historical-audit-003.md#13-ninth-scoped-checkpoint--signed-smooth-mollifier-bound-and-bandlimited-vertical-localization-d-233), D-233 signed actual smooth Mobius bound and exact bandlimited localization improve vertical half-length to O(delta r) with T^(-o(1)) lower bound. Microscopic and stable forcing exclusion OPEN. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 14](research/historical-audit-003.md#14-tenth-scoped-checkpoint--exponential-mollifier-range-and-the-signed-forcing-transfer-gate-d-234), D-234 actual exponential mollifier bound and conditional superpolynomial-range failure of microscopic inverse approximation. Direct stable forcing transfer lacks independent signed control; stop narrow candidate, retain auxiliaries. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.

@@ -594,3 +594,57 @@ The new bound is an actual vertical nonflatness theorem at the SAME real part as
 The independent signed mollifier bound in A is retained as a new auxiliary capability. To improve substantially beyond H~delta r with this scheme, one needs genuinely independent control of the right logarithm/inverse at a finer horizontal margin, or a different arithmetic input that controls the product/tail without requiring this margin. The present absolute tail proof does not prohibit all other kernels or signed methods. Do not open another sequence of kernel tuning or claim that the exact mean is itself an exclusion; next test a genuinely different application of A to the stable forcing or a quantitative microscopic-to-vertical bridge, and stop if it yields only previously known geometry. No new primary study or FV.
 
 Paper-level proof using elementary Mellin/Fourier inversion, finite Mobius inversion and existing D-226/D-231/D-232/017I/019A inputs. No new external source/theorem, prohibited material, numerical experiment, independent expert review, Lean/CI/VA/LV operation, archive or priority/toolchain change. No further visual literature audit in this checkpoint. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 14. Tenth scoped checkpoint — exponential mollifier range and the signed forcing transfer gate (D-234)
+
+2026-12-05, parent 125131f69535f308d38a0db7c3b8e18af06d5f54. Owner approved testing D-233's signed mollifier against the D-227 stable forcing itself. Read D-227 C, D-228, D-231–233 and 019C–D. The direct multiplication test produces an additional derivative term, not an independent signed margin. Establish a separate quantitative limitation of inverse approximation on the microscopic high-cluster branch, using an exponentially smoothed actual Mobius series over a superpolynomial range of cutoff lengths. No new exclusion of an actual zero or of the stable forcing branch.
+
+### A. Actual signed bound for long exponential smoothing
+
+Keep rho=beta+it locally rightmost, T<=t<=2T, L=log T, ell=log L, r=32 log ell/ell, delta=1-beta in [ell^-1,1/4], g=delta^(3/2)rL and h=4delta r if delta<=1/16, else h=r, exactly as D-233 A. Write R=T^(1/20). In particular h<=r, h>=4r/ell, ell=o(g), and g=o(L). For every real M>=1 define the absolutely convergent entire-in-s function
+ N_M(s)=sum_(n>=1) mu(n)n^-s exp(-n/M).
+This is not the compact cutoff of D-233; no exact finite coefficient gap is asserted for it. It is chosen solely to exploit Gamma decay and investigate inverse approximation for very long M.
+
+For s=beta+x+i(t+v), 0<=x<=1/2, |v|<=R, Mellin inversion of exp(-y) and absolute Euler-series convergence on Re(s+w)>1 give
+ N_M(s)=(1/(2pi i)) int_(1-i infinity)^(1+i infinity) Gamma(w) M^w /zeta(s+w) dw.
+Use the existing fixed-strip Stirling estimate for Gamma, giving O((1+|y|)^C exp(-pi |y|/2)) on Re w in [-1/4,1], |y|>=1, and Gamma(w)=1/w+O(1) near zero. In particular on Re w=h or -h/2 the L1 norm in y is O(1+log(1/h)). By D-233 A the right-region inverse modulus is <=exp(o(g)) throughout beta+h<=Re(s+w)<=beta+1, |Im(s+w)-t|<=3R; further to the right use absolute Euler convergence. Constants and little-oh are uniform on the stated delta range.
+
+Take 0<=log M<=R/10. Truncate at imaginary parts +-R on Re w=1 and shift to Re w=h. The rectangle contains no pole: Gamma's poles lie at nonpositive integers and 014K excludes zeros in the right region. At the horizontal sides use the right-region inverse bound, and on the truncated-off right-line tails use the absolute inverse Euler bound. Stirling and M<=exp(R/10) give both error contributions O(exp(-R)) for sufficiently large T, uniformly in M. Hence
+ |N_M(beta+x+i(t+v))| <= exp(h log M+o(g)).
+Here the logarithm of the L1 factor O(1+log(1/h)) is absorbed in o(g), since ell=o(g). This permits log M far beyond L. It is an actual signed upper bound conditional on the local rightmost hypothesis, not a global bound for arbitrary heights or a sharp-cutoff estimate.
+
+### B. Actual inverse approximation in the controlled right region
+
+For 2h<=x<=1/2 use the same representation but shift to Re w=-h/2. All points on and inside the contour remain strictly to the right of beta+h, since x-h/2>=3h/2. The only crossed pole of the integrand is w=0, from Gamma, of residue 1/zeta(s). The same horizontal/tail estimates and line integral bound therefore give
+ N_M(s)=1/zeta(s)+O(exp(-(h/2)log M+o(g)))+O(exp(-R)).
+The o(g) notation in these bounds represents a uniform real quantity bounded in absolute value by epsilon_T g with epsilon_T->0, and constants may be absorbed there. If log M>=a L for any fixed a>0, then h L is bounded below by a positive constant times g (indeed hL/g=4/sqrt(delta) in the small-delta case and delta^(-3/2) otherwise). Since |zeta(s)|<=exp(o(g)) in this region, we obtain uniformly
+ zeta(s) N_M(s)=1+o(1), 2h<=x<=1/2, aL<=log M<=R/10.
+At x=0, v=0, zeta(rho) N_M(rho)=0 exactly. This identifies the genuine limitation of the contour-shift argument: one may cross the Gamma pole while keeping the contour to the right of the zeros only at positive horizontal margin. There is no such contour in this proof at the selected zero itself.
+
+### C. Quantified failure of polynomial-length and longer inverse approximation in the high-cluster alternative
+
+Use the D-228 A actual calibration at s_*=rho+32/L,
+ log|zeta(s_*)|=-W_B1(rho)+O(rL).
+Since s_* lies strictly to the right of the selected zero in its window, zeta(s_*)!=0. In combination with A,
+ |zeta(s_*) N_M(s_*)| <= exp(-W_B1(rho)+h log M+O(rL)+o(g))
+ for 0<=log M<=R/10. In particular under the D-227 high-cluster condition W_B1>=(1/256-o(1))L, for any fixed 0<eta<1/256,
+ sup_(1<=M<=exp((1/256-eta)L/h)) |zeta(s_*) N_M(s_*)| <= T^(-eta+o(1)).
+The upper range satisfies (1/256-eta)L/h=o(R) uniformly since h>=4r/ell. Therefore throughout this range
+ |1-zeta(s_*) N_M(s_*)|=1+O(T^(-eta+o(1))).
+Equivalently the relative error of approximating the true inverse 1/zeta(s_*) by N_M(s_*) tends to one, not zero. The conclusion holds for every fixed polynomial cutoff M=T^a and even all M up to the displayed superpolynomial upper limit, since h->0. To attain any fixed relative accuracy strictly smaller than one under this cluster hypothesis, this specific exponential smoothing would need a larger cutoff than exp((1/256-eta)L/h), if such approximation occurs at all. This is a conditional lower bound on the cutoff required for a successful inverse approximation, not a claim that convergence occurs for larger M, nor a lower bound for all mollifiers. It is NOT an exclusion of high W: it shows that an approach based on approximating the inverse with this family fails under high W, despite the valid signed upper estimate. The D-231 near-one sector already excludes the instability branch there; the statement concerns selected zeros satisfying the stated cluster condition wherever compatible with the earlier results. No new geometry-only model.
+
+### D. Test direct transfer to the stable signed forcing
+
+Fix B=B1, retain D-227 notation F_z=zeta E_z, P=J_B F_z, C=C^sm_(B,Y), and error exponent e0=9/2240. D-227 establishes P'=-J_B C+O(|J_B| T^(-e0+o(1))). On the horizontal segment beta<=sigma<=beta+2r let s=sigma+it. Take any fixed a>0, M=T^a, and define the holomorphic factor H_M=N_M/(J_B E_z) there (both denominator factors nonzero on Re s>=beta). Then G_M=zeta N_M=H_M P. The product rule gives
+ G_M'=H_M' P-H_M J_B C+O(|N_M/E_z| T^(-e0+o(1))).
+Here E_z and its inverse have modulus <=exp(o(L)) by the prior small-prime absolute budget. A gives N_M=T^o(1) on the segment. Thus the error remains independently power-small after integration, even without imposing the original stability bound on J_B; this follows from the exact cancellation of J_B in the error multiplier, not from bounding C. The endpoint G_M(rho)=0 and B gives G_M(rho+2r)=1+o(1) since 2r>=2h. Consequently
+ int_beta^(beta+2r) (N_M(s)/E_z(s)) C(s) d sigma
+ = -1+int_beta^(beta+2r) H_M'(s) P(s) d sigma+o(1).
+This test yields no independent estimate of the second integral. Even its smallness would leave a necessary weighted forcing of -1+o(1), not a contradiction, and the weight N_M/E_z cannot simply be replaced by J_B at the microscopic end. A bound on N_M's modulus, or the approximation G_M=1 on the right, gives neither a signed estimate for the original integral nor a uniform approximation to the inverse on the boundary. In particular C's conditional high-cluster failure precludes assuming microscopic inverse approximation based solely on the long signed-mollifier estimate. This algebraic transfer is recorded only to explain why the proposed direct use of D-233 does not meet the D-227/D-233 gate; do not promote the displayed identity as a new detector or an independently exclusionary theorem.
+
+### E. Disposition
+
+The genuinely quantitative result is the conditional superpolynomial-range failure of exponential inverse approximation in C, with right-region approximation and actual signed bound proved in A-B. No independent signed control of the D-227 stable forcing was found. Stop this narrow direct multiplication/inverse-approximation route as a primary candidate, retaining D-232–234 auxiliary capabilities. Neither D-233 vertical nonflatness nor the new inverse-approximation limitation eliminates the actual zero. Do not optimize the mollifier smoothing or cutoff alone in response to this result; next prioritize cumulative mathematical audit of HA-003 and a genuinely different arithmetic input before opening another exclusionary study. Both D-227 branches still OPEN except D-231's restricted instability exclusion. No new primary study or FV, no claim of global impossibility or historical novelty.
+
+Paper-level proof from elementary Mellin inversion, classical Gamma estimates already within the project, and earlier audited D-227–233 inputs. No new external source, further visual literature audit, prohibited material, numerical experiment, independent expert review, Lean/CI/VA/LV operation, archive or charter/priority/toolchain change. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
