@@ -315,3 +315,5 @@ D-161 (2026-12-04): 015B PAPER-PROVED reduction appended to study 015. Restore u
 015J/K/L PAPER-PROVED research capabilities only: shorter-range full rough sieve/Type-I pointwise cancellation by pre-cutoff Bourgain exponent pair; actual signed additive growing-shift necessary witness/sufficient upper-bound interface; sparse fixed ordinary-integer countermodel preserving fixed congruence and pair-correlation main terms but not exact Lambda arithmetic. Missing independent phase-sensitive bound OPEN. See D-172..174. No new formal declarations.
 
 015M/N PAPER-PROVED auxiliary research only: exact actual Lambda double Mobius/CRT decomposition and uniform elimination of nonresonant divisor contributions; negligible continuous pair main-term model; Fejer energy localization and upper-range small-set/major-arc elimination using the previously imported classical exponent pair. Actual resonant and minor-arc contributions OPEN. D-175..177 reassess route; no new formal declarations.
+
+D-178: Primary-source Bourgain theorem/application audit PASS for stated 015J/N ranges; see study appendix. No new formal declaration or independent arithmetic cancellation.
