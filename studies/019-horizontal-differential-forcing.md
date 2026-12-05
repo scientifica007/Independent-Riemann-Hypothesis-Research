@@ -102,3 +102,89 @@ Every contribution is through first powers of genuine primes, but the weight cou
 Next test whether the actual large-prime convolution in D admits a new one-sided or zero-conditioned estimate, in particular after reversing its order of summation. If this reproduces the earlier prime-weighted Type II/coherence bottleneck with no new discriminating input, suspend this particular differential exclusion strategy rather than treat the ODE representation itself as a solution. The specific D-193/D-198/D-202 suspensions stay in force; RP-016 remains EXPLORING.
 
 Paper-level proofs only, no historical novelty claim. Inputs: previously audited D-178/017I/018A, classical Cauchy derivative estimate, finite divisor identities, Chebyshev bounds and variation of constants. No new external source, numerical zeta experiment, independent expert review or Lean submission. Rational power exponents were checked exactly; not a formal certificate. No change to policy, priorities, toolchain, FV acceptance, archive or LV/VA files. M2, 718 accepted, FV-014-42 archive COMPLETE, RH OPEN.
+
+
+## 019C — Larger absorbed cutoff and signed removal of the high-product forcing tail (PAPER-PROVED; D-205)
+
+2026-12-05. Continue the actual arithmetic test of 019B. All parameters of 019A are frozen; write C_(U,x)(s)=sum_(U<p<=x)(log p)p^-s B_(x/p)(s) for 0<x<=X, so the old C_U is C_(U,X). No extra hypotheses about zeros. Two separate improvements are possible, but they must be distinguished from a bound on the whole forcing.
+
+### A. Extend the absorbed first-prime cutoff
+Take U1=T^(1/32) instead of U0=T^(1/64). The variable-cutoff bound of 019A and the same absolutely convergent proper-power budget apply unchanged. The first-prime replacement error now has exponent
+ -19/896+(1/32)(1-d0)=-39/4480<-1/128.
+Thus the entire 019A ODE holds for every z<=U<=U1, with the SAME error O(T^-1/128). In particular at an actual hypothetical zero rho=beta+it, beta in [3/4,1], t in [T,2T], the first-prime contribution through U1 is O(T^(-39/4480+o(1))), the proper-power contribution is O(T^(-19/896+o(1))), and F_z'(rho)=-C_(U1,X)(rho)+O(T^-1/128). A multiple zero remains allowed. The adaptive first-crossing proof of 019B applies verbatim with U1 as the endpoint (w unchanged). All chosen cutoffs have sup|J_U|<=T^(1/256) exp(w^-3/4); the instability alternative now has a negative prefix at w<y<=U1, with the same threshold -L log w/1024. No independent estimate of that prefix.
+
+### B. Remove the entire high-product tail, even after stable integration
+Choose Y=T^(15/16). The proof of 019A's variable-cutoff estimate works at x=Y/d. At b0=3/4 the error is
+ |F_z(s)-B_(Y/d)(s)| << T^(-37/2240+o(1)) d^(3/4-d0), d>=1.
+At b0=95/128,x=Y the power is -659/71680; the same Cauchy radius 1/256 gives F_z'=B_Y'+O(T^-1/128) on 3/4<=sigma<=2,T<=v<=2T.
+For z<=U<=U1 the absorbed first-prime error at Y has worst exponent
+ -37/2240+(1/32)(1-d0)=-9/2240.
+The proper-power error is no larger. Apply the exact log-divisor identity with cutoff Y, extending the proper-power sum with B_(Y/p^k)=0 for p^k>Y. Consequently
+ F_z'(s)+P_U(s)F_z(s)=-C_(U,Y)(s)+O(T^(-9/2240+o(1))).
+All estimates are uniform in U,s. Subtract from the stronger ODE at X in A:
+ C_(U,X)(s)-C_(U,Y)(s)=O(T^(-9/2240+o(1))).
+This is a genuinely independent, actual-height signed bound on the whole part of the prime/cofactor convolution with Y<mp<=X (p>U, m rough); it does not depend on the function being zero. It is not an absolute sum bound, a bound on arbitrary subintervals of that product range, or a separate bound on the large-prime and composite-cofactor parts of the tail.
+For any stable cutoff of 019B with the extended endpoint U1, the error after horizontal integration is
+ |int_beta^b J_U(s)[C_(U,X)(s)-C_(U,Y)(s)] d sigma|
+ << T^(-9/2240+1/256+o(1))=T^(-1/8960+o(1))=O(T^-1/17920),
+ with b=1+ell^-1/2 and s=sigma+it. The strict rational margin is essential: merely rounding the unintegrated exponent to -1/256 would not justify this transfer. Hence at a hypothetical zero the signed witness becomes Re int_beta^b J_U C_(U,Y)=-1+o(1). The same cutoff stability is preserved and the entire required forcing can be confined below T^(15/16).
+
+### C. Additional shortening at the unconditional polylog cutoff
+At U=w=L^4 ell^2, the factor is T^o(1) uniformly by 019B. Choose Y0=T^(27/32) and b0=767/1024=3/4-1/1024. The 019A proof works for this fixed b0 as well, since b0>d0 and kappa-1/2+b0/2>0; all dyadic, partial summation and divisor estimates remain uniform. At x=Y0 the power with this b0 is
+ 139/1120-(27/32)(767/1024-3/5)=-1871/1146880.
+Use Cauchy's estimate on radius 1/2048. At b0=3/4 the variable-cutoff power is even more negative, and the absorbed first-prime mass through w is T^o(1) (indeed w is polylogarithmic); the proper-power mass remains bounded. As in B, subtract the two ODEs. Thus for U=w,
+ C_(w,X)-C_(w,Y0)=O(T^(-1871/1146880+o(1))),
+ and the integrated difference with J_w is O(T^-1/1024) uniformly. The unconditional-at-a-zero witness at U=w therefore already holds with total product cutoff Y0. This is a separate regime, not a claim that the same length works for polynomial U1. These shortenings follow from independent tail/derivative approximation and absorbed-factor estimates, not from assuming a logarithm of F_z or bounding the unabsorbed forcing.
+
+## 019D — Actual upper-prime Type-I elimination and the differential strategy's remaining obligation (PAPER-PROVED; D-206)
+
+### A. Test the shortened polynomial by genuine Vaughan coefficients
+Keep Y=T^(15/16), U<=U1, sigma in [3/4,2], t in [T,2T]. Let P=T^(4/5), A=floor(T^(1/64)), M0=T^(25/32), and r(m)=1_(m rough) including r(1)=1. Since U1<P<Y eventually, split C_(U,Y) into primes U<p<=P and P<p<=Y. The upper part has the following unconditional uniform reduction:
+ sum_(P<p<=Y)(log p)p^-s B_(Y/p)(s)
+ = D_II(s)+O(T^-1/64),
+ where
+ D_II(s)=sum_(m>=1 rough, A<j<=M0, n>A, P<jn, mjn<=Y)
+       m^-s a_A(j) Lambda(n)(jn)^-s,
+ a_A(j)=-sum_(d|j,d<=A)mu(d) (j>A).
+No restriction of n to primes is made within this exact Vaughan remainder. The coefficients are actual, not relaxed signed coefficients. Proof follows with all power margins.
+
+First replace the prime sum above P by sum_(P<k<=Y)Lambda(k)k^-s B_(Y/k)(s). The added proper powers have total absolute mass
+ << Y^(1/4) sum_(k>P, k=p^h,h>=2) (log p)/k
+ << Y^(1/4) P^-1/2 (log(2P))^2.
+Here |B_(Y/k)|<=sum_(m<=Y/k)m^-3/4<< (Y/k)^(1/4) for k<=Y, and the count of proper powers in a dyadic block H<k<=2H is O(sqrt H log(2H)) by counting integer bases and exponents. Dyadic summation proves the last tail bound. Its power is -53/320.
+
+Use the exact Vaughan identity of 015E, now both cutoffs A:
+ Lambda=Lambda_<=A + mu_<=A*log - mu_<=A*Lambda_<=A*1 + (mu_>A*1)*Lambda_>A.
+The first term vanishes on k>P. Fix the outer cofactor m and a dyadic block H<k<=2H with H>=P, clipped by k<=Y/m. For each divisor d in the two Type-I terms, the unweighted inner log-phase sum along k=d l has second derivative estimate O(sqrt T + (H/d)/sqrt T) on every prefix of the inner interval (phase -t log l/(2pi)). The bound includes length less than one by a trivial endpoint estimate. Partial summation with k^-sigma and log l where needed gives weight/variation O(H^-3/4 L) uniformly for 3/4<=sigma<=2. The second Type-I coefficient at d is sum_(uv=d,u<=A,v<=A)mu(u)Lambda(v). Its absolute total is O(A^2 L) and its d^-1 weighted total is O(L^3), by the same positive divisor estimates of 015E. The first Type-I coefficients have smaller budgets. Thus the two terms on the block, before summing m, are O(L^C[ sqrt T A^2 H^-3/4 + H^(1/4)/sqrt T]) for a fixed C. Summing m<=Y/H uses at most O((Y/H)^(1/4)) absolute cofactor mass. Summing dyadic blocks gives
+ << L^(C+1) [sqrt T A^2 Y^(1/4)/P+Y^(1/4)/sqrt T].
+The first exponent is -11/320, and the second is -17/64. The total is power-small.
+
+For the last Vaughan term a_A(j)=(mu_>A*1)(j), which is zero for j<=A, and equals the displayed negative small-divisor sum for j>A by mu*1=epsilon. Remove the portion j>M0. On a dyadic block M<j<=2M with M>=M0, fix n,m; the two product restrictions clip j to an interval. Expand a_A(j) into d<=A and use the same unweighted second derivative estimate on j=d l. Partial summation gives an inner bound
+ << M^-3/4 [A sqrt T+(M/sqrt T)(1+log A)]
+ uniformly in the fixed n,m. The remaining absolute weighted outer sum is bounded by
+ sum_(mn<=Y/M) m^-3/4 Lambda(n)n^-3/4 << (Y/M)^(1/4)L^2,
+ by summing over m first and using sum_(n<=Y/M)Lambda(n)/n<=sum_(n<=Y/M)(log n)/n=O(L^2). Drop all roughness restrictions for this positive upper bound only. Therefore the large-j contribution, summed over dyadic blocks, is
+ << L^C Y^(1/4)[A sqrt T/M0+1/sqrt T].
+Its first exponent is -1/32, the second -17/64. Absorb all fixed logarithmic factors in the strict margins, including the prime-power replacement error; the total discarded is O(T^-1/64). This proves the reduction. It uses unweighted second derivative estimates already applied in 015E, not any new prime exponential-sum theorem.
+
+For the stable U of 019C the integrated error from this upper-prime reduction is O(T^-3/256) using the J_U bound. At any hypothetical zero we obtain the actual shortened signed condition
+ Re int_beta^b J_U(s)[ sum_(U<p<=P)(log p)p^-s B_(Y/p)(s) + D_II(s)] d sigma=-1+o(1).
+Thus the high-product tail, upper-prime Type I, large-first-factor Type II, and upper proper powers are eliminated independently. The remaining lower/medium prime portion and actual Type II are NOT bounded. In particular the second derivative estimate for an unweighted progression cannot be applied to Lambda(n) as if it were constant, and the separated phase exp(-it log(jn)) does not give a mixed-derivative gain. The outer cofactor m is retained in the actual Type II, not dropped from a signed estimate. The exact phase factorization and arithmetic coefficients are the same underlying obstruction as 015E, now in a larger product convolution. No assertion of equivalence of the entire two studies or of the remaining estimates being impossible.
+
+### B. Exact integrating-factor interpretation: the limit of an identity
+A further diagnostic is possible without any conjecture. For each U>=z put
+ H_U(s)=sum_(p>U,k>=2) p^-ks/k,
+ F_U(s)=zeta(s) prod_(p<=U)(1-p^-s).
+The power series for -log(1-p^-s) converges absolutely for each individual prime on Re s>0. Applying it only to the finitely many primes z<p<=U and using absolute convergence of proper powers on Re s>1/2 gives the exact identity there away from the pole:
+ J_U(s) F_z(s)=exp(-H_U(s)) F_U(s).
+This is not an analytic continuation of the full Euler product or a choice of logarithm of zeta. H_U is holomorphic and |H_U|<< U^-1/2/log U on sigma>=3/4 by Chebyshev's dyadic prime tail estimate. It is a small multiplicative correction; we do NOT replace exp(-H_U) F_U by F_U+o(1) without a bound on F_U.
+
+Now do NOT assume a zero. For any beta in [3/4,1], t in [T,2T], U in [w,U1] satisfying the same stability condition on [beta,b], integrate the 019C ODE. The independently controlled error after integration gives
+ Re int_beta^b J_U C_(U,Y) d sigma
+ = Re[exp(-H_U(beta+it)) F_U(beta+it)]-1+o(1).
+The o(1) is uniform over these stable choices. The boundary value at b is 1+o(1) as in 019B. By A the same statement holds with the retained lower-prime plus Type-II polynomial replacing C_(U,Y). Hence a uniform strictly positive margin above -1 for the signed forcing integral is, up to the uniform o(1), precisely a strictly positive real-part margin for the further Euler-removed function with its proper-power correction. More explicitly, a fixed margin eta>0 in either inequality supplies a margin eta/2 in the other for sufficiently large T. This is a scope/equivalence diagnostic for these margin statements on stable segments, not an equivalence with RH, not a claim that pointwise real-part positivity is necessary for zero-freeness, and not a proof that all differential approaches are redundant. At an actual zero the signed witness follows from this exact relation, but there is no independent upper/lower estimate of its retained polynomial from the relation itself.
+
+### C. Research disposition
+The new estimates in 019C-D are genuine arithmetic exclusions of specific contributions, not just a new representation: larger absorbed cutoff, shorter total-product cutoff with stable error transport, and actual upper-prime Type-I/large-first-factor elimination. Nevertheless the specific strategy of using the horizontal scalar integrating factor and bounding the remaining prime forcing by the available estimates has reached the 019B stop gate: negative prime prefix and retained Type-II/coherence estimates remain OPEN, and the signed margin is exactly tied to the further Euler-removed function. No independent zero-conditioned estimate of the remaining part, and no contradiction to a hypothetical zero, have been obtained. Pragmatically SUSPEND this particular differential exclusion route as primary (not all differential or analytic methods). Retain 019A-D as auxiliary results. Reopen only with an independently demonstrated signed estimate for the actual remainder/prefix or another genuine zero-conditioned constraint not obtained by integrating the same scalar identity. Do not continue merely shortening cutoffs, adding equivalent identities or increasing the number of formal declarations. RP-016 remains EXPLORING; the D-193/D-198/D-202 suspensions stand. Next prioritize a new discriminating analytic/arithmetic input at an actual zero rather than another uniform bound on the same prime/Type-II traces; no specific new successful mechanism claimed in this batch.
+
+Paper-level proofs only; no historical novelty claim. Inputs: 019A/B, 015E actual Vaughan identity and unweighted second derivative estimate, earlier D-178/017I, classical Cauchy estimates, Chebyshev bounds and finite divisor algebra. No new external mathematical source or prohibited material consulted. Rational exponent checks executed (not an independent formal proof). No numerical zeta experiment, independent expert review or Lean submission; no change to toolchain, formal acceptance, policy, project priorities, archive or VA/LV files. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN. No new high-height zero-free region.
