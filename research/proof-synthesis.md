@@ -166,3 +166,6 @@ HA-003 / D-228: two-sided disk-factor bounds and positive convolution yield actu
 
 
 HA-003 / D-229: high W transfers to actual microscopic D_X disk norm; average Lagrange interpolation at disjoint actual log n nodes gives dual lower bound for absolute coefficient budget of polynomial-norm normalized extraction. Scoped obstruction, not a signed estimate or RH exclusion. Retain auxiliary results; no primary promotion.
+
+
+HA-003 / D-230: exact actual Mobius truncation plus proved smooth Poisson stationary phase yields signed dual medium rough-block identity with power-small error, then exact rational-frequency regrouping. Dual weight changes to 1-sigma; audited separate estimates give the same direct scale and do not exclude compensation. Auxiliary transform, no independent signed aggregate estimate, no new zero exclusion or primary promotion.

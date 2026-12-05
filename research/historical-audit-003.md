@@ -344,3 +344,75 @@ Reverse triangle inequality using the SUM OF ABSOLUTE coefficient contributions 
 D-228's actual microscopic lower bound remains OPEN. Suspend this narrow phase-insensitive linear constant-extraction candidate under the existing gate; retain A and B-C as auxiliary results. Future actual-coefficient work requires signed arithmetic exploiting n^-it and the all-one coefficients, or an exact independent constraint not implied by microscopic smallness. Do not launch further absolute filter optimizations or detector variants; no reopening of earlier scalar, geometric, comparative, generic-moment or cutoff-packet routes. Both actual exclusion branches remain OPEN. No new primary study or FV.
 
 Paper-level elementary interpolation and earlier audited inputs; no historical novelty claim, independent expert review, external new source, prohibited material, numerical zeta experiment, Lean/CI/VA/LV or archive operation. No charter, priority or toolchain change. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 10. Sixth scoped checkpoint — signed Poisson duality of the actual medium rough block (D-230)
+
+2026-12-05, parent 2fc2f8447034536971f1cf85ad5dbc225af3a4e6. Owner approved screening signed cancellation on the actual integer orbit after D-229. Reopened the 016, 018 and 019 arithmetic interfaces and D-229; no previous explicit Poisson stationary-phase transform of the medium rough block found in the checked 015–019 text. Test an additive lattice transformation, retaining the actual signed divisor coefficients rather than replacing the original phase by free phases or a new local detector. This is an exploratory calculation, not a new exclusionary theorem.
+
+### A. Exact divisor expansion with a power-small independent truncation
+
+Put L=log T, ell=log L, z=L^(5/2)ell^2, Q=prod_(p<=z)p, a0=3/5, kappa=139/896. Take T<=t<=2T, s=sigma+it, 3/4<=sigma<=1 and T^(1/4)<=N<=T^(9/32). Fix a real smooth weight w supported compactly in (1,2), and let
+ S_N(s)=sum_(n>=1,gcd(n,Q)=1) w(n/N)n^-s, D=N^(3/4).
+The finite actual divisor identity and counting multiples of d on (N,2N) give
+ S_N(s)=sum_(d|Q,d<=D) mu(d)d^-s sum_(m>=1) w(dm/N)m^-s + E,
+ |E| <<_w N^(1-sigma) sum_(d|Q,d>D) 1/d
+ <= N^(1-sigma) D^(-(1-a0)) prod_(p<=z)(1+p^-a0)
+ = N^(7/10-sigma) T^o(1)
+ <= T^(-1/80+o(1)).
+Use the 017I/019A divisor budget prod(1+p^-a0)=T^o(1), with the strict exponent 7/10-3/4=-1/20 and N>=T^(1/4). No zero hypothesis, cancellation of Mobius signs or prime exponential-sum estimate in this truncation. The smooth weight is new for this test only, not a replacement of an approved taper elsewhere.
+
+### B. Uniform signed additive duality, with proof of the error
+
+For H=N/d, d<=D, we have N^(1/4)<=H<=N; in particular H tends to infinity and H=o(T). Define
+ chi0(s)=(t/(2 pi))^(1/2-sigma) exp(i(t-t log(t/(2 pi))+pi/4)).
+The actual smooth ordinary integer sum has
+ sum_(m>=1) w(m/H)m^-s
+ = chi0(s) sum_(k>=1) k^(s-1) w(t/(2 pi H k)) + O_w(H^-sigma T^-1/2).
+The formula is uniform in H,t,sigma in the preceding ranges. It is a local finite duality, not an invocation of the zeta functional equation at a zero.
+
+Proof: apply ordinary Poisson summation to the smooth compactly supported function x^-s w(x/H) on x>0, extended by zero to the real line. Use the plus exponential convention for the sum over all integer frequencies. After x=Hy the kth integral is H^(1-s) times
+ int y^-sigma w(y) exp(i t phi_xi(y))dy, phi_xi(y)=-log y+2 pi xi y, xi=kH/t.
+For xi outside the fixed interval [1/(8 pi),1/pi], the phase derivative on [1,2] has absolute size >=c(1+|xi|). Repeated integration by parts yields O_(w,J)(t^-J(1+|xi|)^-J), uniformly also at k=0 and negative k; derivatives of the amplitude are bounded uniformly in sigma. For J>=3, sum these tails over k using 1+t/H to bound the discrete weight sum; after restoring H^(1-s) they are O_w(H^-sigma T^(1-J)).
+
+Inside this interval the unique stationary point y0=1/(2 pi xi) lies in [1/2,4], with phi''=1/y^2>0. The leading term of the integral is
+ (2 pi/t)^(1/2) y0^(1-sigma) w(y0) exp(i t(1-log y0)+i pi/4),
+ with error O_w(T^-3/2) uniform in xi,sigma, including when y0 leaves the support of w. For an explicit justification, on a fixed positive interval [1/4,8] use the smooth increasing Morse coordinate v=sgn(y-y0)sqrt(2(phi_xi(y)-phi_xi(y0))). Its derivative and inverse derivatives on the compact range are uniformly controlled by positive curvature. The transformed amplitude A is smooth, supported away from the endpoints (extend by zero), with uniform derivative/L1 bounds; A(0)=y0^(1-sigma)w(y0). Gaussian Fourier inversion (first regularize by exp(-epsilon v^2), then let epsilon decrease to zero) gives
+ int exp(i t v^2/2) A(v)dv = exp(i pi/4)(2 pi/t)^(1/2)[A(0)+O(t^-1 int |omega|^2 |Ahat(omega)| d omega)].
+Use |exp(-i omega^2/(2t))-1|<=omega^2/(2t); the Fourier integral is uniformly bounded by smooth compact support and repeated integration by parts. This establishes the uniform error without assuming a stationary point strictly inside the support. There are O(t/H) frequencies in the compact xi interval; the sum of their errors after multiplying by H^(1-sigma) is O(H^-sigma T^-1/2). Substitution of y0 in the leading term gives exactly chi0(s) k^(s-1) w(t/(2 pi H k)), proving the formula.
+
+Multiply by mu(d)d^-s and sum the retained divisors. The individual absolute error is O(N^-sigma T^-1/2), and the number of retained divisors is <=D. Hence the total is O(N^(3/4-sigma) T^-1/2)=O(T^-1/2). Combining with A yields the genuinely signed identity
+ S_N(s)=chi0(s) sum_(d|Q,d<=D) mu(d)d^-s sum_(k>=1) k^(s-1) w(t d/(2 pi N k)) + O(T^(-1/80+o(1))).
+All integer log phases and the signed Mobius coefficients are retained. The error is independent of the existence of any actual zero. Constants depend on fixed w, no explicit numerical onset. For each d the dual k range is comparable to t d/N; the entire range lies between constant multiples of T^(23/32) and T^(15/16). More exactly t/N << k << t D/N=t/N^(1/4) (with comparability constants from the support). Thus all dual blocks are well inside the previously audited exponent-pair length range at height t, but they have real-part weight 1-sigma in [0,1/4], rather than sigma. They are not small merely because their lengths are large.
+
+### C. Exact primitive rational regrouping
+
+The dual sum in B permits an exact signed reorganization not based on independent free phases. For coprime positive a,b with k/d=a/b reduced, write d=b g,k=a g. Because Q is squarefree, b|Q, g|Q/b and mu(bg)=mu(b)mu(g). Also d^-s k^(s-1)=(1/(bg))(a/b)^(s-1). Define
+ R_b(D)=sum_(g|Q/b,g<=D/b) mu(g)/g.
+Then the inner dual expression of B is exactly
+ sum_(b|Q,b<=D) [mu(b)R_b(D)/b]
+   sum_(a>=1,gcd(a,b)=1) (a/b)^(s-1) w(t b/(2 pi N a)).
+This groups all identical rational frequencies before estimating anything. In particular a denominator b>D/2 has R_b(D)=1; for every b<=D,
+ R_b(D)=prod_(p|Q/b)(1-1/p)+O((D/b)^(-2/5) T^o(1))
+ by the same absolute Rankin tail as A. For b<=D^(1/2) the latter error is power-small (uniformly in b). This is only an approximation to the denominator coefficient, not an assertion that its error may be dropped from the complete weighted dual sum: that sum has a large absolute mass. For large denominators there is no automatic damping from a partial Mobius sum. The primitive rational phases are exp(it log(a/b)); no claim they are independent or that grouping yields an exclusion. The formulas in B-C are exact signed arithmetic interfaces with independently controlled original truncation/transform errors.
+
+### D. Discrimination test against the available signed estimates
+
+Use the already audited exponent-pair estimate (015J/D-178 and 017I) on each dual integer block M comparable to t d/N, followed by partial summation with its smooth weight. Uniformly in the above sigma range,
+ |sum_k k^(s-1) w(t d/(2 pi N k))| <<_w T^kappa M^(sigma-1/2).
+Multiplication by |chi0| d^-sigma gives T^kappa N^(1/2-sigma)d^-1/2. This is exactly the scale of the corresponding direct exponent-pair estimate on the original d-block. In fact its ratio to the original absolute bound N^(1-sigma)/d is T^kappa sqrt(d/N), which tends to infinity uniformly for d>=1 because N<=T^(9/32)<T^(2kappa). Thus this available signed bound gives no saving over the original absolute bound in this sector even after the dual transformation. It is invalid to apply a long-block estimate with the original sigma weight on the dual block.
+
+For completeness summing those estimates by the 3/5 divisor budget gives
+ sum_(d|Q,d<=D) d^-1/2 <= D^(1/10) prod_(p<=z)(1+p^-3/5)=N^(3/40)T^o(1),
+ |S_N| <= T^(kappa+o(1)) N^(23/40-sigma)+O(T^(-1/80+o(1))).
+At sigma=3/4 this upper bound is T^(kappa-(7/40)alpha+o(1)), N=T^alpha, alpha in [1/4,9/32], strictly growing and worse than N^(1/4). This calculation is a limitation of this particular application of the audited pair, not a lower bound on actual S_N or on all possible exponent-pair or additive-duality methods.
+
+A useful quantitative benchmark (NOT proved) is an independent bound on every clipped dual unweighted integer prefix of size M,
+ |sum_(k in clipped dyadic M) k^it| << T^(nu+o(1)) sqrt(M)
+ uniformly for all retained d, for a fixed nu<7/160. The same partial summation and divisor budget would give |S_N|<=T^(nu-7/160+o(1))+O(T^(-1/80+o(1))) uniformly on sigma>=3/4. This would remove the tested medium rough block with a power saving. It is much stronger than the audited kappa=139/896 estimate, and is not asserted necessary: cancellation across the signed primitive rational denominator classes in C could instead suffice. Nor would removal of this one smooth band alone exclude either actual zero branch; all other relevant scales and signed remainders still require independent control. No assumption of square-root cancellation is adopted.
+
+### E. Disposition
+
+This additive-lattice test is distinct from D-229's absolute linear-extraction obstruction. It supplies a genuine signed transform and exact primitive-ratio coefficients for the tested medium rough band with an independent power-small error. However, applying the available arithmetic estimates separately on the dual blocks is no improvement and has not supplied the independent actual-zero-conditioned discriminator required by the gate. Retain the transform as an auxiliary calculation; suspend further bare Poisson-dual/individual exponent-pair optimizations for this candidate. A genuinely independent estimate exploiting the signed rational combination in C or another actual arithmetic mechanism would be needed to reopen it. Do not promote another equivalent detector, assume cancellation of Mobius signs, or claim a pointwise lower bound at rho+32/L. Both D-227 branches OPEN. No new primary study or FV. Prior suspensions and priorities retained.
+
+Paper-level proof using classical elementary Poisson summation, Gaussian Fourier inversion, the explicit stationary-phase argument above and existing audited 017I/019A/D-178 inputs. No new external source or prohibited material, numerical zeta experiment, independent expert review, Lean/CI/VA/LV operation, archive or formal acceptance. No historical novelty claim. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

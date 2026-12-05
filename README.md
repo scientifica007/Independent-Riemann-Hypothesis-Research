@@ -467,3 +467,6 @@ Current checkpoint (2026-12-05): [HA-003 section 8](research/historical-audit-00
 
 
 Current checkpoint (2026-12-05): [HA-003 section 9](research/historical-audit-003.md#9-fifth-scoped-checkpoint--microscopic-coefficient-extraction-on-actual-integer-frequencies-d-229), D-229 microscopic actual small-value disk and integer-frequency dual obstruction to absolute-coefficient constant extraction. Narrow filter candidate suspended; signed arithmetic discriminator and both exclusion branches OPEN. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 10](research/historical-audit-003.md#10-sixth-scoped-checkpoint--signed-poisson-duality-of-the-actual-medium-rough-block-d-230), D-230 actual signed medium rough-block Poisson transform and exact primitive rational regrouping, independent power-small errors. Available separate dual estimates give no improvement; suspend bare dual refinements. Actual signed aggregate discrimination and both exclusion branches OPEN. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.

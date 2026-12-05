@@ -165,3 +165,6 @@ HA-003 / D-228: W_B=-Re P_B(rho)=-log|zeta(rho+1/B)|=max log|J_B|+O(rL) in the s
 
 
 HA-003 / D-229: high cluster forces actual microscopic D_X norm <=T^(-1/256+o(1)). Actual integer-frequency interpolation shows large absolute coefficient budget for normalized polynomial-norm linear filters (>=T^(1/256-o(1)) on beta in [3/4,7/8], already in T^1/4..T^9/32). Suspend this narrow phase-insensitive extraction; signed actual phases or new exact constraints required. Both branches OPEN.
+
+
+HA-003 / D-230: signed medium rough band transforms to actual dual integer blocks of length ~t d/N with 1-sigma weight and exact reduced rational coefficient mu(b)R_b(D)/b; error T^(-1/80+o(1)). Individual audited pair reproduces direct scale, no saving. Need independently controlled signed aggregate or new arithmetic mechanism; hypothetical dual prefix bound T^(nu+o(1)) sqrt(M), nu<7/160, sufficient to remove this band only, OPEN. Suspend bare Poisson/individual-pair refinements, both actual exclusion branches OPEN.
