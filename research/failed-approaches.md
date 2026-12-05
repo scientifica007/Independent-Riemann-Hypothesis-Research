@@ -132,3 +132,6 @@ D-046 literature screen: fixed-polynomial uniform positive residual margins on f
 
 
 014N extends 014L/M: low-band fixed-prime discrimination alone insufficient even with all actual prime coefficients through exp L, in approximate test model with L<c loglog T (c<4) and poly(L) derivative bounds. Finite reflected all-displaced model, no assertion of exact global or larger-scale matching. D-063.
+
+
+HA-003 D-239 (paper-level): uniform fixed positive margin above -1/2 for the oriented primitive square, or uniform fixed positive modulus bound for the ordinary short sum, fails on actual heights for growing X<=sqrt T and beta in [3/4,1]. Finite positive prime weights and exact arithmetic diagonal, not a free-phase countermodel. No refutation of decaying error-beating or zero-conditioned lower bounds; pragmatically stop this narrow target pending further review.

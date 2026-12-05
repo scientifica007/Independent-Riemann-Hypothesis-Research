@@ -193,3 +193,6 @@ HA-003 / D-237: repeated exact differences of actual log phase followed by secon
 
 
 HA-003 / D-238: fixed-order log-phase differencing selected by block exponent and exact gcd inversion with a clipped long inner variable eliminate all fixed polynomially long primitive sectors near one. Ordinary short approximation shares the same cancellation input; derived short-square witness is not independent exclusion. Retain auxiliary estimates and stop parameter-only refinement.
+
+
+HA-003 / D-239: combine positive finite prime weights with exact reduced rational diagonal factorization, Poisson kernel positivity and elementary integer-frequency separation; an actual signed constant-scale small-value witness refutes the uniform fixed-margin proposal, including variable growing X<=sqrt T. Ordinary diagonal shares the same weight, not independent exclusion. No zero-conditioned discriminator yet.

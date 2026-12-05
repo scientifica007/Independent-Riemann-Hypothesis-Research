@@ -192,3 +192,6 @@ HA-003 / D-237: actual medium primitive rectangles have weighted harmonics O((UV
 
 
 HA-003 / D-238: for each fixed a in (0,1/2], e=a^2/(100*2^ceil(2/a)), independent primitive tail max(m,n)>T^a is O_a(T^-e/2) for 1-beta<=e/4. Remaining short-square compensation at actual zeros =-1/2+power-small. For beta->1 qualitative subpower localization by diagonal choice, no uniform shrinking exponent or polylog cutoff. Need actual short-scale discriminator, not further fixed-power sector optimization. Stable forcing and fixed-substrip exclusion OPEN.
+
+
+HA-003 / D-239: actual-orbit positive weight yields short primitive C_X<=-1/2+O((log log X)^-2) and ordinary |D_X|<<1/log log X at actual (possibly different) heights in every dyadic interval for growing X<=sqrt T, beta in [3/4,1]. Uniform fixed margins are false at paper level; quantitative decaying margin above approximation errors or selected-zero-specific discriminator remains OPEN. Do not optimize resonance or treat small values as zeros.

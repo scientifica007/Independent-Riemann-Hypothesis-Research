@@ -494,3 +494,6 @@ Current checkpoint (2026-12-05): [HA-003 section 17](research/historical-audit-0
 
 
 Current checkpoint (2026-12-05): [HA-003 section 18](research/historical-audit-003.md#18-thirteenth-scoped-checkpoint--near-one-elimination-of-every-polynomially-long-primitive-sector-d-238), D-238 independent near-one deletion of all primitive pairs with max(m,n)>T^a for each fixed a in (0,1/2]. Short-scale compensation OPEN; no new zero-free region. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 19](research/historical-audit-003.md#19-fourteenth-scoped-checkpoint--actual-short-scale-small-value-obstruction-d-239), D-239 actual short-scale small-value obstruction to uniform fixed positive primitive/ordinary margins. Decaying or zero-conditioned discriminator OPEN; no new zero-free region. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
