@@ -162,3 +162,6 @@ HA-003 / D-227: smooth first-prime absorption yields W_B(rho)=int_(1/B)^r N_rho(
 
 
 HA-003 / D-228: W_B=-Re P_B(rho)=-log|zeta(rho+1/B)|=max log|J_B|+O(rL) in the sense of pairwise O(rL) errors. Geometry-only bounds do not exclude large W, even for simple-zero nonnegative-coefficient local polynomial models. Actual sufficient lower bound |D_(T^3/4)(rho+32/L)|>=T^(-1/256+eta) remains OPEN; independent error O(T^-1/32). Need genuinely zeta-specific arithmetic input; stop geometry-only/taper refinements. Stable weighted forcing also OPEN. No RH inference from model.
+
+
+HA-003 / D-229: high cluster forces actual microscopic D_X norm <=T^(-1/256+o(1)). Actual integer-frequency interpolation shows large absolute coefficient budget for normalized polynomial-norm linear filters (>=T^(1/256-o(1)) on beta in [3/4,7/8], already in T^1/4..T^9/32). Suspend this narrow phase-insensitive extraction; signed actual phases or new exact constraints required. Both branches OPEN.

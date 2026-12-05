@@ -464,3 +464,6 @@ Current checkpoint (2026-12-05): [HA-003 section 7](research/historical-audit-00
 
 
 Current checkpoint (2026-12-05): [HA-003 section 8](research/historical-audit-003.md#8-fourth-scoped-checkpoint--two-sided-cluster-cost-and-the-geometry-only-obstruction-d-228), D-228 two-sided actual smooth cluster calibration and scoped simple-zero polynomial countermodel to geometry-only elimination. Both actual branches OPEN; stop further geometry-only/taper refinements without independent arithmetic input. No new primary route/formal acceptance. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 9](research/historical-audit-003.md#9-fifth-scoped-checkpoint--microscopic-coefficient-extraction-on-actual-integer-frequencies-d-229), D-229 microscopic actual small-value disk and integer-frequency dual obstruction to absolute-coefficient constant extraction. Narrow filter candidate suspended; signed arithmetic discriminator and both exclusion branches OPEN. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.

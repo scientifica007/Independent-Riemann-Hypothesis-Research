@@ -163,3 +163,6 @@ HA-003 / D-227: local Euler-anchored finite contour and positive Fourier kernel 
 
 
 HA-003 / D-228: two-sided disk-factor bounds and positive convolution yield actual cluster cost equal to negative smoothed prime log and negative log modulus at microscopic right point up to O(rL). Sup smooth integrating factor attained at rho up to same log error. Explicit T-dependent simple-zero polynomial with nonnegative coefficients fits specified local geometry but exceeds cluster threshold, proving scope limitation; actual coefficients and global zeta structure not preserved. Retain finite arithmetic interface, suspend geometry-only refinements; no new exclusion.
+
+
+HA-003 / D-229: high W transfers to actual microscopic D_X disk norm; average Lagrange interpolation at disjoint actual log n nodes gives dual lower bound for absolute coefficient budget of polynomial-norm normalized extraction. Scoped obstruction, not a signed estimate or RH exclusion. Retain auxiliary results; no primary promotion.

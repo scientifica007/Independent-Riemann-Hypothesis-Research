@@ -284,3 +284,63 @@ Conversely, an independently proved bound |D_X(rho+32/L)|>=T^(-1/256+eta) at eve
 The D-227 proposed exclusion W_B1=o(L) cannot be deduced from the specified geometric estimates alone, as B proves. A shows why refining the smooth log/cluster comparison without additional information does not by itself advance exclusion: it recovers the same small-value obstruction. Retain D-226/D-227 and the two-sided calibration as auxiliary capabilities. Suspend further geometry-only cluster elimination and further changes of smoothing aimed merely at reproducing these identities. Do not reopen the previously suspended sharp scalar, packet, trace or comparative routes on this basis; do not create a new primary study or FV solely for these diagnostics. The stable weighted forcing branch and the genuine cluster branch both remain open. The exact actual arithmetic lower bound in C is a screening gate, not a promoted primary strategy: only proceed with genuinely independent arithmetic input (actual coefficients/actual phases or other exact zeta-specific constraints not implied by the geometric hypotheses), or abandon this candidate. Do not interpret the countermodel as an impossibility theorem for actual zeta or as evidence against RH.
 
 Paper-level proofs, no external new mathematical source or prohibited material, no full literature audit or novelty claim, no independent expert review, numerical zeta experiment, Lean/CI/VA/LV operation, archive or new formal acceptance. Scope decisions: use a T-dependent polynomial model only to disprove a geometry-only implication; retain all previously approved suspensions and priorities. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 9. Fifth scoped checkpoint — microscopic coefficient extraction on actual integer frequencies (D-229)
+
+2026-12-05, parent 6e855ffae4d63d1f85484740af75a4d708907107. Owner approved actual-coefficient discrimination after D-228. Re-read 017I/J, 018A, 019A, 020C/D and HA-003 section 8. Test the precise candidate of linear extraction of the constant coefficient from microscopic data using absolute coefficient majorization. The following obstruction uses the actual integer frequency lattice; it is not a new model of zeta zeros.
+
+### A. Actual microscopic small-value disk
+
+Keep locally rightmost rho=beta+it (014K), beta>=3/4, T<=t<=2T, L=log T, ell=log L, r=32 log(ell)/ell, B1=L/32 and X=T^(3/4). Fix R0>0. In the D-228 A disk factorization, for |u|<=R0/L and d_lambda=|lambda-rho|<=r,
+ |b_lambda(rho+u)| <= |rho+u-lambda|/r <= (1+R0/32) max(d_lambda,B1^-1)/r.
+The remaining factors have modulus <=1, log|h|=O(rL), and there are O(rL) factors. Consequently on the whole complex disk, including its small left portion,
+ log|zeta(rho+u)| <= -W_B1(rho)+O_R0(rL).
+Zeros are permitted, with log modulus minus infinity. No logarithm through a zero is used.
+
+The 017I A unweighted tail proof extends as in 018A/019A to b0=3/4-1/4096: the comparison kappa-1/2+b0/2>0 is strict; all other steps unchanged. On this disk with T/2<=Im s<=3T,
+ |zeta(s)-D_X(s)| << L T^(139/896) X^(1/2-b0)
+ = L T^(-29/896+3/16384)=O(T^-1/32)
+ by the strict margin 29/896-3/16384>1/32. Thus the D-227 high-cluster alternative W_B1>=(1/256-o(1))L implies
+ sup_(|u|<=R0/L) |D_X(rho+u)| <= T^(-1/256+o(1)).
+By Cauchy, |D_X^(j)(rho)|(R0/L)^j/j! satisfies the same bound for every j>=0. This is a necessary microscopic small-data condition on the genuine all-one polynomial, not an independently exclusionary bound.
+
+### B. Integer-frequency approximation lemma
+
+Unconditional, with actual integer frequencies. Fix 0<a<b<3/4, 0<theta<=1, R0>0, A>=0, with a>b beta uniformly by a fixed positive margin on the beta range. Put K=ceil((A+3)L/(theta ell)), Delta=(b-a)L/K, M=floor(T^a). For j=1,...,K choose M distinct integers n_(j,h), h=1,...,M, whose logarithms lie in
+ [aL+(j-3/4)Delta, aL+(j-1/4)Delta].
+The windows are disjoint; Delta/2 tends to infinity, so each integer interval has length at least T^a(exp(Delta/2)-1)>M+1 eventually. For each h the real nodes x_j=log n_(j,h) are in (aL,bL) with |x_i-x_j|>=Delta |i-j|/2.
+
+The Lagrange weights alpha_(j,h)=prod_(i!=j)(-x_i)/(x_j-x_i) for evaluation at 0 satisfy
+ sum_j |alpha_(j,h)| <= (2bL/Delta)^(K-1) 2^(K-1)/(K-1)! <= C_(a,b)^K=T^o(1).
+This follows from the denominator lower bound (Delta/2)^(K-1)(j-1)!(K-j)! and the numerator upper bound (bL)^(K-1).
+
+Interpolate x -> exp(-u x) on [0,bL], using the real-variable remainder separately for real and imaginary parts (Rolle's theorem, with the extrapolation point 0 in the interval). The Kth derivative is bounded by |u|^K exp(|u|bL). Hence
+ |1-sum_j alpha_(j,h) exp(-u x_j)| <= 2 exp(|u|bL)(|u|bL)^K/K!.
+On |u|<=R0 L^-theta the logarithm of this error bound is at most
+ O(L^(1-theta)) + K[(1-theta)ell-log K+O(1)] = -(A+3+o(1))L.
+Average over h. Because the chosen integers are distinct across tuples, the resulting signed real interpolation coefficients c_n, supported on T^a<n<T^b, obey
+ sup_(|u|<=R0 L^-theta) |1-sum_n c_n n^-u| <= T^(-A-2),
+ |c_n| <= M^-1 C_(a,b)^K = T^(-a+o(1))
+ <= T^(-(a-b beta)+o(1)) n^-beta.
+These auxiliary interpolation weights are not coefficients of zeta or a model of actual phases.
+
+### C. Absolute-coefficient extraction obstruction
+
+On the finite-dimensional space spanned by n^-u, 1<=n<=X, with supremum norm on |u|<=R0 L^-theta, let Lambda be any complex linear functional with Lambda(1)=1 and norm <=T^A. The functional may depend on actual t and beta. It includes bounded combinations of local samples or derivatives. Applying Lambda to B gives
+ |1-sum_n c_n Lambda(n^-u)|<=T^-2,
+ whence
+ sum_(T^a<n<T^b) n^-beta |Lambda(n^-u)| >= (1-T^-2) T^(a-b beta-o(1)).
+Choose a=1/4,b=9/32,theta=1. For 3/4<=beta<=7/8, a-b beta>=1/256. Thus
+ sum_(T^(1/4)<n<T^(9/32)) n^-beta |Lambda(n^-u)| >= T^(1/256-o(1)).
+This medium integer band alone forces a growing absolute budget, even if all outside terms could be eliminated independently. It is below T^(2kappa), the 017I crossover. For any fixed upper beta bound strictly below 1, suitable a,b with a>b beta give the same qualitative obstruction. B covers inverse-log-power disks with fixed theta>0, not the larger r disk by this argument.
+
+The exact genuine polynomial has
+ Lambda(D_X(rho+u))=1+sum_(2<=n<=X) n^-rho Lambda(n^-u).
+Reverse triangle inequality using the SUM OF ABSOLUTE coefficient contributions cannot give a strictly positive margin, because that budget is already >=T^(1/256-o(1)). Actual n^-it phases have modulus one. On the high-cluster disk in A, A<1/256 would imply |Lambda(D_X)|<=T^(-1/256+A+o(1)); the tested filter therefore has sufficiently small data norm to be useful in principle, but cannot isolate the constant by this absolute estimate. No claim that the actual signed remainder is large, that all linear information is uninformative, or that nonlinear, phase-sensitive or other arithmetic methods fail. Unlike 017J this is a dual lower bound for the specified proof technique on actual integer frequencies and actual coefficient magnitudes, not a relaxed multiplicative-phase counterexample.
+
+### D. Disposition
+
+D-228's actual microscopic lower bound remains OPEN. Suspend this narrow phase-insensitive linear constant-extraction candidate under the existing gate; retain A and B-C as auxiliary results. Future actual-coefficient work requires signed arithmetic exploiting n^-it and the all-one coefficients, or an exact independent constraint not implied by microscopic smallness. Do not launch further absolute filter optimizations or detector variants; no reopening of earlier scalar, geometric, comparative, generic-moment or cutoff-packet routes. Both actual exclusion branches remain OPEN. No new primary study or FV.
+
+Paper-level elementary interpolation and earlier audited inputs; no historical novelty claim, independent expert review, external new source, prohibited material, numerical zeta experiment, Lean/CI/VA/LV or archive operation. No charter, priority or toolchain change. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
