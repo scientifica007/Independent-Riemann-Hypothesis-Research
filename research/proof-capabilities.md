@@ -357,3 +357,6 @@ HA-002 D-211/212: scoped audit and PAPER-PROVED initial heat velocity at selecte
 
 
 021G/H PAPER-PROVED (D-219/220): Hadamard/Poisson/Dirichlet Fourier sublinear-discrepancy rigidity and smoothed quantitative density lower bound, followed by fixed-function projection of selected actual rare quartets via normally convergent product and order/count control. Arithmetic obstruction to projection even for infinite sparse discrepancy, vanishing averaged real log-derivative budget. Comparative only; no original-zeta exclusion or formal acceptance.
+
+
+021I/J PAPER-PROVED (D-221/222): actual Dirichlet phase finite differences exclude polynomial precision on right lines/polynomial windows. Pole-canceled Gaussian three-lines gives sufficient sqrt(log T) window transfer to fixed seed, successful-shift density upper bound for strict sector, fixed phase cylinders positive density but insufficient. Independent short-window lower bound OPEN; no formal acceptance or original-zeta exclusion.

@@ -147,3 +147,6 @@ HA-002 OPEN: independent arithmetic/analytic contradiction remains absent. Explo
 
 
 021G/H OPEN: sublinear divisor-discrepancy rigidity and quantitative arithmetic Fourier-density bound for two complete normalized Dirichlet functions. Fixed-function projection of all rare selected quartets preserves total counts, but cannot itself admit a normalized Dirichlet series if any projected root exists. Mean absolute log-derivative difference vanishes despite that obstruction. No independent admissible comparison or actual local anti-compensation residual; do not use projected arithmetic admissibility as an assumption. Auxiliary only, prior gates unchanged.
+
+
+021I/J OPEN: actual finite-difference phase obstruction excludes polynomial-accuracy recurrence on right lines or polynomial-length windows, but not H=O(sqrt(log T)) windows sufficient for fixed-seed three-lines transfer. Need independent lower bound on shifts satisfying shrinking short-window tolerance (or different actual discriminator); fixed finite phase recurrence only gives fixed tolerance, and successful shifts already constrained by Ingham for strict-sector seed. Boundary beta=3/4 lower-sector issue retained. Narrow long-window route suspended as primary; auxiliaries retained.

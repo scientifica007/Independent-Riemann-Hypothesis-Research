@@ -148,3 +148,6 @@ PS-035 021E/F (D-217/218): compose polynomial heat conjugation, local expansion,
 
 
 PS-036 021G/H (D-219/220): compose signed divisor cancellation, Poisson mean bound, absolutely convergent Dirichlet Fourier extraction and smoothed explicit-formula identity for quantitative comparative rigidity. Combine with actual Ingham and paired Hadamard product to project the entire selected sparse sector; show arithmetic inadmissibility if nonempty and vanishing average residual. Independent actual local discriminator OPEN; no formal acceptance.
+
+
+PS-037 021I/J (D-221/222): compose actual Dirichlet Fourier extraction and finite differences of log n for quantitative recurrence obstruction, then Euler summation/pole cancellation/Gaussian three-lines/Rouche for shorter sufficient transfer window. Ingham conditional rarity and finite phase torus recurrence diagnose the fixed-vs-shrinking tolerance gap. No independent short-window recurrence abundance or original-zeta exclusion.
