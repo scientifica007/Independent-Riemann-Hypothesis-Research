@@ -319,3 +319,5 @@ D-161 (2026-12-04): 015B PAPER-PROVED reduction appended to study 015. Restore u
 D-178: Primary-source Bourgain theorem/application audit PASS for stated 015J/N ranges; see study appendix. No new formal declaration or independent arithmetic cancellation.
 
 016A/B/C PAPER-PROVED: joint boundary-layer necessary signature, completely multiplicative actual-prime phase compatibility model with Euler-product zero, and quantitative mismatch of that model with actual-height phase orbit. Actual aggregate-trace exclusion OPEN; D-179..181. No new formal declarations.
+
+016D/E PAPER-PROVED: actual integer mod-6 phase interpolation, recursive rational small-prime phase compression at X=t^(5/8) for original Y=t^(2/3) trace with o(1) weighted error, and uniform actual zeta finite approximation/derivative constraints on the same small phases. Functional-equation reflected normalized condition redundant. Joint exclusion OPEN. D-182..184, finite exploratory numerical check only, no new Lean declarations.
