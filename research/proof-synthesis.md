@@ -145,3 +145,6 @@ PS-034 021C/D (D-215/216): compose locally rightmost log control with reflection
 
 
 PS-035 021E/F (D-217/218): compose polynomial heat conjugation, local expansion, Rouche and factored quotient bounds to diagnose bare density plus heat profile insufficiency. Compare actual xi with symmetric rational finite-divisor surgery; combine asymptotic Dirichlet normalization and Hadamard to rule out finite changes within the normalized class. This is a comparative rigidity, not actual zero-conditioned sign or lower bound; infinite compensation OPEN. No formal acceptance or original-zeta exclusion.
+
+
+PS-036 021G/H (D-219/220): compose signed divisor cancellation, Poisson mean bound, absolutely convergent Dirichlet Fourier extraction and smoothed explicit-formula identity for quantitative comparative rigidity. Combine with actual Ingham and paired Hadamard product to project the entire selected sparse sector; show arithmetic inadmissibility if nonempty and vanishing average residual. Independent actual local discriminator OPEN; no formal acceptance.

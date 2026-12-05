@@ -249,3 +249,63 @@ Equivalently for a balanced finite divisor quotient with monic polynomials, expa
 ### D. Research gate
 
 021F identifies a genuinely different arithmetic input unavailable in 021D/E and in the finite rational surgery. The obstruction acts only on a comparison of complete functions and does not establish a uniform lower bound for a local residual after arbitrary infinite compensation. Even the exact normalization at infinity cannot be used by assuming an all-on-line comparison with the same other zeros. Do not promote the finite-surgery rigidity into a primary exclusion route. Next test whether actual arithmetic plus zero-conditioned localization yields a quantitative independent residual (or a rigorous obstruction to obtaining one), controlling the contribution of the rest of the actual infinite divisor. Prior suspensions remain. All of 021E/F are paper-level derivations/diagnostics, no new external source or historical novelty claim, no numerical zeta experiment, no independent expert review, no Lean/VA/LV operation, no new formal acceptance or archive. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.
+
+
+## 021G — Quantitative arithmetic rigidity for sparse infinite divisor differences (PAPER-PROVED; D-219)
+
+### A. Setup and sublinear-discrepancy rigidity
+
+Let X_i (i=1,2) be nonzero entire functions of order at most one with zeros in a common bounded real strip [A_0,B], with N_i(T)=O(T log(2+T)) counting |Im rho|<=T with multiplicity. In a right half-plane assume X_i=C D_i with a common nonzero completion factor C and ordinary Dirichlet series D_i=sum a_(i,n)n^-s, a_(i,1)=1, absolutely convergent at some abscissa. Cancel common zeros including multiplicities; denote the remaining signed multiset Delta with signs epsilon_rho=+1 for X_1 and -1 for X_2, and let N_Delta(T) count both signs and both ordinate directions with multiplicity. No functional symmetry is needed.
+
+For sufficiently large fixed sigma>B, put G=D_1'/D_1-D_2'/D_2. Absolute convergence, the bound sum_(n>=2)|a_(i,n)|n^-sigma<1 at sufficiently large sigma, geometric expansion of the reciprocal in the absolutely convergent Dirichlet algebra, and differentiation on a slightly smaller right half-plane yield G(s)=sum_(n>=2)b_n n^-s absolutely on Re s=sigma. No constant coefficient occurs. Hadamard factorization of X_i gives, after cancellation,
+ Re G(sigma+iv)=K+sum_(rho in Delta) epsilon_rho P_(sigma-beta_rho)(v-gamma_rho),
+ P_b(u)=b/(b^2+u^2).
+Indeed real parts of the canonical correction 1/rho are absolutely summable at large |gamma| since beta is bounded and N_i=O(T log T); absorb them and the real parts of the exponential factors into K, and include any origin zeros as ordinary 1/s terms. The Poisson sum converges absolutely and uniformly on compact v-intervals. All widths are bounded between positive constants for fixed sigma.
+
+Integrate absolute values over [-T,T] and divide by 2T. Each root with |gamma|<=2T contributes at most pi/(2T); each farther root contributes O_sigma(1/gamma^2). Thus
+ (1/(2T)) int_(-T)^T |Re G(sigma+iv)-K| dv
+ <= pi N_Delta(2T)/(2T)+O_sigma(sum_(|gamma|>2T) gamma^-2).
+If N_Delta(T)=o(T), this tends to zero. The Dirichlet expansion has mean zero on the line (termwise average justified by absolute convergence), hence K=0. Multiplication by exp(iv log m) and averaging for any integer m>=2 extracts b_m m^-sigma/2 from Re G, while its absolute mean tends to zero. All b_m vanish. Therefore D_1/D_2 is constant on the right, tends to 1 there, and X_1=X_2 by the identity theorem. This extends 021F to sublinear, possibly infinite divisor discrepancy under the stated zero strip/count hypotheses.
+
+### B. Smoothed signed Fourier identity and quantitative density lower bound
+
+Fix m>=2, lambda=log m>0, and any real nonnegative compactly supported Lipschitz weight W on R. For convenience choose W=1 on [-1,1], 0<=W<=1, supported on [-1-e,1+e] with arbitrary fixed e>0. From the absolute Dirichlet series and the vanishing of the Fourier transform of an integrable weight at nonzero frequency (also directly by integration by parts for piecewise linear W), one obtains
+ lim_(T->infty) (1/T) int_R W(v/T) exp(i lambda v) Re G(sigma+iv) dv
+ = (1/2) b_m m^-sigma int_R W(u) du.
+The constant K has zero limit. For each root with |gamma|<=2(1+e)T, replace W(v/T) in its Poisson integral by W(gamma/T). The absolute replacement error in the UNNORMALIZED integral is bounded uniformly by
+ int_R P_b(u) min(Lip(W)|u|/T,2||W||_infty) du = O_(sigma,W)(log(2+T)/T).
+This follows by splitting at |u|=T and using the bounded positive widths. There are O(T log T) such roots, so the accumulated normalized error is O(log^2 T/T). For |gamma|>2(1+e)T, W(gamma/T)=0 and on the support of W(v/T) the Poisson kernel is O_sigma(gamma^-2); the normalized total is O(sum_(|gamma|>2(1+e)T) gamma^-2)=O(log T/T) by dyadic summation. Thus all replacements have o(1) normalized error, independently of signs and multiplicities. The Fourier transform int_R P_b(u)exp(i lambda u)du=pi exp(-b lambda) follows by the elementary contour integral (or direct Poisson Fourier transform). Consequently
+ lim_(T->infty) (1/T) sum_(rho in Delta) epsilon_rho W(gamma_rho/T) m^(beta_rho) exp(i gamma_rho log m)
+ = (b_m/(2pi)) int_R W(u)du.
+This is a fixed-frequency comparison identity, a classical explicit-formula type consequence, not a claim of historical novelty. It uses an independently small smoothing error, not an assumed cancellation of the actual zeros.
+
+Taking absolute values and using beta<=B gives
+ |b_m| int W/(2pi) <= m^B (1+e) liminf_(U->infty) N_Delta(U)/U.
+Since int W>=2 and e can be arbitrarily small,
+ liminf_(T->infty) N_Delta(T)/T >= |b_m|/(pi m^B).
+For the first integer m with a_(1,m)!=a_(2,m), b_m=-(a_(1,m)-a_(2,m))log m by the quotient/geometric expansion and minimality. This yields an explicit strictly positive density lower bound for any distinct pair in the class. The comparison is of two complete functions, with all ordinates counted, not a lower bound on off-line zeros of one function. It does not provide the missing actual anti-compensation residual.
+
+## 021H — Simultaneous projection of the rare sector and its arithmetic obstruction (PAPER-PROVED diagnostic; D-220)
+
+### A. Fixed-function projection of all targeted off-line quartets
+
+Use the actual xi, z=s-1/2. Consider all actual zeros beta+i gamma with beta>=3/4 and gamma>0, counted with multiplicity, and their reflected quartets z=+-delta+-i gamma, delta=beta-1/2 in [1/4,1/2]. Any finite low-ordinate issues can be left unchanged by restricting gamma>=1; we use that restriction here and do not make a claim about real zeros. Ingham gives O(T^(3/5)log^5 T) such positive-right zeros up to T. For each quartet replace it by a double zero at z=i gamma and a double zero at z=-i gamma (with the same multiplicity factor), via
+ S_(delta,gamma)(z)=(z^2+gamma^2)^2 / [((z-i gamma)^2-delta^2)((z+i gamma)^2-delta^2)].
+Define X_flat(s)=xi(s) prod S_(delta,gamma)(z), product over the selected positive-right multiset only. For compact z, each large-gamma factor is 1+O_K(gamma^-2), since the denominator differs from the numerator by 2delta^2(gamma^2-z^2)+delta^4. The sum of gamma^-2 converges; product converges locally normally away from its prescribed poles, with nonzero limiting tail, and all poles cancel against xi with multiplicity. It defines a single entire symmetric function (real conjugation and reflection), not a family at a moving height. Its zero set is precisely the projected multiset; it retains all unselected zeros, makes no assertion that they are on the line, and removes every selected quartet. Counts with multiplicity and absolute ordinates are unchanged at each height.
+
+For clarity on the order condition: in the centered coordinate xi is an even entire function of order one. Pair nonzero roots a,-a in its Hadamard product, so paired factors are 1-z^2/a^2, with convergent sum |a|^-2; evenness eliminates the linear exponential (a possible origin factor has even degree). Multiplying each paired quartet by S replaces just those quadratic factors, up to nonzero normalization constants whose ratios are 1+O(gamma^-2). Thus X_flat has a convergent paired product with the same N(T)=O(T log T) count and bounded real strip. The sum log(1+r^2/|a|^2) is O(r log(2+r)) by integrating the counting bound or splitting dyadically inside/outside r. The resulting maximum modulus bound, plus any finite origin factor, gives order at most one. These arguments use actual xi's established order/count/symmetries and existing Ingham input, not an assumed RH.
+
+### B. Quantitative comparison and the obstruction
+
+If a selected quartet exists, then X_flat differs from xi (it has removed those off-line roots, adding only critical-line roots). Their unsigned signed-divisor discrepancy count is at most eight times the selected positive-right count, hence
+ N_Delta(T)=O(T^(3/5)log^5 T)=o(T).
+If the quotient D_flat=X_flat/C_xi with the actual common completion factor C_xi admitted an ordinary absolutely convergent Dirichlet series with first coefficient 1, 021G would force X_flat=xi, contradiction. Therefore if the selected multiset is nonempty, D_flat is not such a series even after simultaneous projection of all these possibly infinitely many sparse off-line quartets. Conversely if there are none, D_flat=zeta. This equivalence is diagnostic, not a proof of the existence or arithmetic admissibility of an all-on-line function. It concerns only the selected sector beta>=3/4, gamma>=1.
+
+On a fixed line sigma>1, the real log derivative difference between the two completed functions has Poisson representation as in 021G (regardless of a Dirichlet representation for X_flat). For this specific product its real constant can be taken zero: the logarithmic derivative of each S is exactly the finite signed sum of reciprocals with no constant, and the locally normally converging product permits differentiation away from zeros/poles; the real Poisson sums converge absolutely. Consequently
+ (1/(2T)) int_(-T)^T |Re (X_flat'/X_flat-xi'/xi)(sigma+iv)| dv
+ = O_sigma(T^(-2/5)log^5 T).
+Indeed the near contribution is at most pi N_Delta(2T)/(2T) and the far tail O(sum_(|gamma|>2T) gamma^-2)=O(T^(-7/5)log^5 T). The discrepancy is therefore invisible in this averaged absolute norm asymptotically, yet would be exactly forbidden by arithmetic recurrence if both functions admitted normalized ordinary Dirichlet series. This demonstrates why an averaged small residual is insufficient for the actual pointwise exclusion.
+
+### C. Scope and disposition
+
+The genuinely new ingredient relative to 021F is sparse-infinite comparative rigidity and a quantitative Fourier-density lower bound for complete Dirichlet functions, followed by fixed-function sector projection and a proved average budget. Neither the spectral identity nor the density lower bound constructs an admissible comparison independent of the assumed zero, or bounds the signed contribution of all remaining actual zeros at that zero. Do not infer RH, a new zero-free region, or a lower bound on the count of actual off-line zeros from comparison rigidity. Keep 021G/H as auxiliary; no new primary exclusion route. The next gate requires an independently arithmetic-admissible comparison or a localized actual residual not based on assuming the admissibility of the projected function. Prior suspensions and priorities unchanged. No new external mathematical source, historical novelty claim, numerical zeta experiment, Lean/CI/VA/LV operation, expert review or new formal acceptance/archive. M2, 718 accepted, FV-014-42 archive COMPLETE, RP-016 EXPLORING, RH OPEN.

@@ -144,3 +144,6 @@ HA-002 OPEN: independent arithmetic/analytic contradiction remains absent. Explo
 
 
 021E/F OPEN: bare global sparsity cannot exclude local heat exit even uniformly through the exit interval, as sparse quartic-times-cosh example shows. Finite symmetric zero surgery preserving actual global count and growth violates ordinary normalized Dirichlet-series structure; general finite-divisor rigidity does not control actual infinite compensation. Independent actual quantitative zero-conditioned residual or other discriminator OPEN. Do not assume admissible all-on-line comparison. Narrow bare-count exit augmentation suspended as primary; earlier gates unchanged.
+
+
+021G/H OPEN: sublinear divisor-discrepancy rigidity and quantitative arithmetic Fourier-density bound for two complete normalized Dirichlet functions. Fixed-function projection of all rare selected quartets preserves total counts, but cannot itself admit a normalized Dirichlet series if any projected root exists. Mean absolute log-derivative difference vanishes despite that obstruction. No independent admissible comparison or actual local anti-compensation residual; do not use projected arithmetic admissibility as an assumption. Auxiliary only, prior gates unchanged.

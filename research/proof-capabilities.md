@@ -354,3 +354,6 @@ HA-002 D-211/212: scoped audit and PAPER-PROVED initial heat velocity at selecte
 
 
 021E/F PAPER-PROVED (D-217/218): exact sparse polynomial-cosh heat model, uniform sector count <=1 during exit c=1/4+O(1/L), local profile/reference and moving front compatibility. Rational actual-xi finite zero surgery preserves global counts up to O(1) but algebraic right-axis tail violates normalized Dirichlet series. General finite-divisor rigidity via Hadamard and exponential normalization; no control of infinite compensation or actual zero exclusion. No new formal declarations.
+
+
+021G/H PAPER-PROVED (D-219/220): Hadamard/Poisson/Dirichlet Fourier sublinear-discrepancy rigidity and smoothed quantitative density lower bound, followed by fixed-function projection of selected actual rare quartets via normally convergent product and order/count control. Arithmetic obstruction to projection even for infinite sparse discrepancy, vanishing averaged real log-derivative budget. Comparative only; no original-zeta exclusion or formal acceptance.
