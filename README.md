@@ -512,3 +512,6 @@ Current checkpoint (2026-12-05): [HA-003-R2](research/historical-audit-003-r2.md
 
 
 Current checkpoint (2026-12-05): [HA-003 section 24](research/historical-audit-003.md#24-fixed-substrip-independent-input-screening-and-the-residue-sector-separation-test-d-244), D-244 fixed-substrip arithmetic source screening and actual residue-sector separation. No new exclusion, scalar/Type-II refinement remains suspended; nonlinear cross-sector test proposed. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-05): [HA-003 section 25](research/historical-audit-003.md#25-nonlinear-sum-product-sector-mixing-and-a-quantitative-zero-sector-comparison-d-245), D-245 actual signed nonlinear invariant and exact-zero-sector comparison with true short coefficients. No new exclusion; large-modulus bounded-norm joint refinements suspended as primary. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.

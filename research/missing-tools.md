@@ -210,3 +210,6 @@ HA-003-R2 / D-243: retain D-236–242 scoped auxiliaries. Actual integer cancell
 
 
 HA-003 / D-244: 2023 actual multiplicative-twist prime log savings fail fixed-substrip absolute gate. Rational additive Fourier and Hurwitz functional equations preserve actual unit-invariant zeta sector and complementary sector across moduli. Total actual Fourier energy is uniformly large but does not bound the zeta projection below. Need independent nonlinear cross-sector arithmetic constraint or different input; no mere larger modulus or generic energy.
+
+
+HA-003 / D-245: actual nonlinear sum-product discriminant trace=zeta(2s)+O(T^-1), nonzero on fixed substrip, but total signed joint sum=zeta(s)^2. Explicit exact-zero-sector G with true prefix b^-s through half large prime modulus and O(T^-1) 2-norm distance shares signed trace and energy. Need independent unnormalized cross-modulus/analytic constraint or different arithmetic input; no bounded-norm joint detector alone. No new exclusion.

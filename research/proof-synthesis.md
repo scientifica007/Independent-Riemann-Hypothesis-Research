@@ -211,3 +211,6 @@ HA-003-R2 / D-243: cumulative dependency and inference audit: no incompatible jo
 
 
 HA-003 / D-244: pre-cutoff actual prime twist source screen (log saving insufficient), then finite unit-orbit projection + actual Hurwitz residue coefficients + classical functional equation + compatible modulus maps + large-modulus Euler tail. Exact separation and total-energy limitation, not independent zero exclusion. No promotion; reproducible finite checks retained.
+
+
+HA-003 / D-245: finite sum/product fiber geometry + D-244 actual Hurwitz recurrence + absolutely convergent zeta(2s) gives independent signed nonlinear trace. Explicit zero-sector upper-half correction preserves exact prefix and robust joint invariants. Scoped comparison, not an actual zeta model or coherent all-modulus counterexample. Stop primary bounded-norm quadratic refinements; reproducible exact finite evidence retained.

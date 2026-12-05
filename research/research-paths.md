@@ -528,3 +528,6 @@ RP-016 / D-243: R2 scoped second pass complete. Maintain scalar/sector/weighted 
 
 
 RP-016 / D-244: fixed-substrip source screening fails required absolute error; maintain scalar/sector and Type-II suspensions. New scoped global residue-sector separation test retained; linear Fourier/functional-equation and modulus intertwiners cannot mix complementary information into the actual zeta sector. Recommend nonlinear actual additive/multiplicative cross-sector test only with independent exclusion gate. RH OPEN.
+
+
+RP-016 / D-245: nonlinear mixing itself is insufficient: actual signed discriminant invariant and joint energy have a close exact-zero-sector comparison preserving the actual ordinary prefix. Suspend large-modulus bounded-norm joint-convolution/energy refinements as primary under stop gate. Only test a concrete independent unnormalized coarse/fine coherence/analytic constraint or genuinely different input; if none, reassess rather than extend detector families. RH OPEN.

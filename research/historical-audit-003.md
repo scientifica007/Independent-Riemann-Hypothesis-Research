@@ -1142,3 +1142,73 @@ Elementary Euler summation at floor(T^2), as in D-236 A, plus absolute prefix su
 Executed the mounted R2 script again with exact stdout diff and SHA-256 comparison: R2 replay PASS (original script and log hashes unchanged). Created and actually executed the offline standard-library script [D244 check](evidence/ha-003-d244-check.py) during this turn in the container: exact rational unit projections, formal root-of-unity monomial coefficient comparisons for Fourier commutation, and residue pushforwards q|Q; q,Q from 2 to 32. 31/31 projection/Fourier cases and 56/56 pushforward pairs PASS; fixed-substrip and large-modulus rational margins PASS. [Captured stdout](evidence/ha-003-d244-check.log). Script SHA-256 34448978d62d67b019549eb84c98261577c57a9765f9eda64cd56229f988cd23, Git blob 7099f910d8c856ec8afb89e98be6b481e22cef9b. Stdout SHA-256 514c6efac8a83e1c0369ef5f9ca5e81a42708987333db27bffd344eafe72a4e7, Git blob fe7a6d2ee0cc1aa97989342a873c9a71c828a505. Reproduce with python3 research/evidence/ha-003-d244-check.py (assertions enabled). Finite tests not analytic proof or numerical zeta evaluation; not Lean.
 
 The 2023 literature screen is directly relevant but does not meet the fixed-substrip absolute error gate. Do not resume scalar Type-II/sector optimization on the basis of it. B–C provide a PAPER-LEVEL global structural limitation for this class of linear Fourier operations and unprojected energy, not a new exclusion. No prior identical residue-sector treatment found in checked decision/path registers, not an exhaustive novelty search. Recommend next test of a genuinely cross-sector nonlinear arithmetic constraint, with actual residue coefficients and both additive and multiplicative congruences, only if it yields new independent information beyond the projected zeta identity or a generic positive moment. Do not claim that a pointwise product mixing sectors suffices: its average may be positive with P_q R_q=0. Explicit success gate is an incompatible constraint at actual selected zeros in fixed beta>=3/4; stop if equivalent to zeta nonvanishing or another unsigned energy bound. No new primary study promoted. No full source-proof/expert review, historical novelty claim, FV, Lean/CI, VA/LV, archive, policy, trust or toolchain change. HA-003 OPEN, R1 and R2 scoped passes COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 25. Nonlinear sum-product sector mixing and a quantitative zero-sector comparison (D-245)
+
+2026-12-05. Parent 01467d562c8ee55117a8247a61c70c04d5747632. Owner approved D-244's nonlinear cross-sector test with the explicit independent-exclusion stop gate. Reopened actual HA-003 section 24, including its residue vector and large-modulus estimates; used D-236's distinction between independent truncation and a derived zero-product witness. No new literature theorem, no further prime-sector refinement. Work on the entire fixed substrip 3/4<=sigma<=1, T<=t<=2T. This checkpoint establishes a genuinely mixed, signed nonlinear invariant of actual residue coefficients, then tests its discriminating power by an explicit zero-sector comparison with exact short arithmetic. No existence of a hypothetical off-line zero is assumed for the unconditional estimates.
+
+### A. Joint additive/multiplicative transform, exact fibers and invariant
+
+Take an odd prime q and write residues in F_q. For f,g in V_q define the bilinear map into C^(F_q x F_q), with counting-measure norms,
+ J_q(f,g)(u,v)=sum_(x+y=u,xy=v) f_x g_y.
+This combines the actual additive and multiplicative congruences rather than just another linear Fourier transform. Every fiber is the ordered pair of roots of X^2-uX+v, so has at most two elements. When u^2=4v it has exactly one ordered element (x,x), x=u/2; otherwise a nonempty fiber consists of two swapped ordered pairs. Consequently, by finite Cauchy-Schwarz,
+ ||J_q(f,g)||_2 <= sqrt(2) ||f||_2 ||g||_2.
+For identical inputs the exact identity is
+ ||J_q(f,f)||_2^2=2||f||_2^4-sum_x |f_x|^4.
+Indeed distinct unordered pairs contribute |2 f_x f_y|^2, diagonal pairs contribute |f_x|^4. The additive and multiplicative convolution marginals are obtained by summing over v and u respectively, by exact rearrangement. For c in F_q^*, J_q(U_c f,U_c g)(u,v)=J_q(f,g)(cu,c^2 v). Thus the signed discriminant-zero trace
+ D_q(f,g)=sum_(u^2=4v) J_q(f,g)(u,v)=sum_x f_x g_x
+ is invariant under simultaneous multiplication by units. It is bilinear, NOT a sum of absolute squares, and |D_q(f,g)|<=||f||_2||g||_2. This is a cross-sector operation, since ker P_q is not closed under these quadratic invariants. For instance at q=3 the vector (0,1,-1) in residue order 0,1,2 has P_q f=0, D_q(f,f)=2 and total joint sum zero. This finite example alone is not an actual zeta model.
+
+### B. Actual independent signed trace and joint energy on the fixed substrip
+
+Use exactly R=R_q(s) of D-244, with v_b=b^-s for 1<=b<=q, b=q representing zero. Its unconditional Hurwitz recurrence estimate there gives
+ ||R-v||_2 << T q^(1/2-sigma), ||v||_2 <= sqrt(zeta(3/2)).
+For q>=T^8 this is O(T^-1), and ||R||_2 is uniformly bounded. By bilinear continuity,
+ |D_q(R,R)-D_q(v,v)| <= (||R||_2+||v||_2)||R-v||_2.
+Since sum_(b<=q)b^-2s=zeta(2s)+O(q^(1-2sigma)) by absolute convergence, obtain uniformly
+ D_q(R,R)=zeta(2s)+O(T q^(1/2-sigma)+q^(1-2sigma))=zeta(2s)+O(T^-1).
+The absolute inverse Euler series at Re(2s)>=3/2 proves |zeta(2s)|>=1/zeta(2sigma)>=1/zeta(3/2)>0. Thus the signed invariant has a uniform positive modulus lower bound for all sufficiently large T. No selection, density, nonvanishing of zeta(s), or scalar forcing identity needed. This is an independently controlled nonlinear arithmetic quantity at actual heights. It is not a real-part positivity assertion for zeta(2s).
+
+The exact energy formula and ||R-v||_2=O(T^-1) also give
+ ||J_q(R,R)||_2^2=2 zeta(2sigma)^2-zeta(4sigma)+O(T^-1).
+For the fourth-power term use ||w||_4<=||w||_2, triangle inequality for the 4-norm and bounded norms, then sum the absolutely convergent b^-4sigma tail. The main energy is positive (at least 1). However exact total joint sum is
+ sum_(u,v) J_q(R,R)(u,v)=(sum_b R_b)^2=zeta(s)^2.
+Therefore at an actual zero rho in the substrip,
+ sum_(u^2 != 4v) J_q(R_q(rho),R_q(rho))(u,v)
+ =-zeta(2rho)+O(T^-1).
+This is necessary signed compensation of the independently nonzero diagonal, not itself a contradiction. As in D-236 the full sum is a product identity; the new mixed congruence encoding does not make its vanishing an independent vote. The sum over all joint cells is not an operator with dimension-independent norm; viewed as a bilinear form on inputs its norm is q. A bound on the joint 2-norm alone cannot control the signed off-diagonal at the needed constant scale.
+
+### C. Exact short arithmetic with vanishing invariant sector: quantitative comparison family
+
+To test whether the signed trace plus the actual short multiplicative structure are sufficient, construct an explicit comparison vector for each odd prime q. Freeze q, M=(q-1)/2. For all complex s define the entire-in-s vector G_q(s) by
+ G_0=0,
+ G_b=b^-s (1<=b<=M),
+ G_b=b^-s-c_q(s) (M<b<q),
+ c_q(s)=[sum_(b=1)^(q-1) b^-s]/(q-1-M).
+Thus sum_(b=1)^(q-1) G_b=0 exactly. The two unit orbits for prime q are {0} and F_q^*, so P_q G=0 identically. The first M positive ordinary integer coefficients are EXACTLY n^-s, not freely chosen phases. In particular G_1=1 and G_m G_n=G_(mn) whenever m,n>=1 and mn<=M; all actual log-phase relations inside that prefix are preserved. This does not impose the same relation for arbitrary products modulo q, and G is not asserted to be the actual residue vector or a completed zeta function.
+
+The comparison is small in counting-measure 2-norm, even though the total signed sum has been changed. Relative to the same v as in B,
+ ||G-v||_2^2=q^-2sigma+|sum_(b=1)^(q-1)b^-s|^2/(q-1-M).
+By D-244's exact orbit sum, sum_(b=1)^(q-1) R_b=(1-q^-s)zeta(s), so by Cauchy-Schwarz the numerator before squaring is bounded by
+ |1-q^-s||zeta(s)|+sqrt(q-1)||R-v||_2.
+The elementary Euler-summation bound |zeta(s)|<<T^1/2 on this fixed substrip is the same as D-244 C. Hence
+ ||G-R||_2 << T q^(1/2-sigma)+T^1/2 q^-1/2 = O(T^-1) for q>=T^8.
+This is a uniform comparison of vectors at actual s, independent of zeros, using the exact ordinary prefix and changing only residue 0 and the upper half of residues. It is NOT a comparison in 1-norm or in the total-sum functional. For prime q, ||P_q R||_2=O(T^(-7/2)) by D-244, but simply projecting R would not preserve the exact ordinary prefix; the explicit G construction does preserve it.
+
+By A and bounded norms,
+ ||J_q(G,G)-J_q(R,R)||_2 <= sqrt(2)(||G||_2+||R||_2)||G-R||_2 = O(T^-1),
+ and |D_q(G,G)-D_q(R,R)|=O(T^-1).
+Thus G with EXACT zero invariant sector and exact short arithmetic has the same signed trace zeta(2s)+O(T^-1) and the same joint energy 2 zeta(2sigma)^2-zeta(4sigma)+O(T^-1). Its off-diagonal joint sum is exactly minus its signed diagonal trace. It realizes the finite algebraic compensation without contradicting either bound. This is a comparison family at each large prime q, not a counterexample to RH, not an actual off-line zero, not a single coherent residue family across all moduli, and not a solution of the actual Hurwitz functional equation. In particular it does NOT show that the full simultaneous arithmetic and analytic hypotheses of zeta permit such a zero.
+
+More generally for any bilinear map B_q into a normed space with ||B_q(f,g)||<=C_q ||f||_2||g||_2, the difference B_q(R,R)-B_q(G,G) has norm O(C_q [T q^(1/2-sigma)+T^1/2 q^-1/2]). Thus bounded-norm quadratic tests of these inputs, even signed tests and tests mixing sectors, cannot separate the actual vector from this exact-zero-sector comparison with a fixed positive gap on the large-modulus scale. The precise statement is an approximation limitation for a specified class of tests. It does not forbid an exact identity with arbitrarily small gap, a dimension-growing/singular test, a constraint using exact all-coordinate arithmetic, cross-modulus coherence, or genuinely new analytic information. In particular total-sum and projected-rescaled tests are not claimed uniformly Lipschitz in the counting norm. No claim that every nonlinear operator has this limitation.
+
+### D. Research disposition and stop gate
+
+The D-244 linear separation can genuinely be broken algebraically: the discriminant trace is a signed invariant with a nonzero value even in ker P_q, and its actual value is independently approximated by zeta(2s) over the desired fixed substrip. Yet this mixing supplies no lower bound on P_q R. The explicit comparison G shows the insufficiency of the examined robust quadratic information even when supplemented by exact coefficients through half the modulus. This is distinct from the D-240 weighted small-value packet: it uses no height averaging, and concerns the fixed substrip, but is a finite vector comparison rather than an actual-zeta zero model. No independent strict margin for the off-diagonal contribution or new zero exclusion. Under the owner-approved stop gate, pragmatically suspend further large-modulus bounded-norm joint-convolution/energy refinements as primary. Do not turn this into a sequence of higher-degree detectors or increase the modulus alone. The linear and nonlinear limitations do not justify suspending all global arithmetic-analytic methods.
+
+Recommend a strategic gate before a new candidate: explicitly compare exact coarse/fine-modulus coherence (including bounded moduli) and analytic continuation/functional-equation constraints against the comparison G, which is not coherent and does not preserve those hypotheses. Pursue only a new independent unnormalized constraint or genuinely different arithmetic input, not another bounded-norm statistic, another equivalent projected identity, or an unsupported claim of nonlinear rigidity. This is a candidate to examine, not a theorem of incompatibility; if no specific independently testable constraint emerges, stop the residue-transform route as primary and reassess the wider research strategy rather than create further marginal lemmas. Retain earlier scalar/Type-II and weighted detector suspensions. Fixed beta>=3/4 remains the intermediate objective.
+
+### E. Reproducible finite evidence
+
+Actual execution in this turn: replayed the mounted HA-003-R2 and D-244 Python programs with exact stdout diff, and recomputed both script/log SHA-256 pairs matching the preceding records (PASS). Created and ran the offline standard-library [D-245 check](evidence/ha-003-d245-check.py), using Gaussian rational pairs (exact Fraction arithmetic, no floating point), with [captured stdout](evidence/ha-003-d245-check.log). Odd primes 3 through 31: sum/product fiber structure 10/10 PASS; joint energy, discriminant trace, both marginals, selected unit equivariance, zero-sector correction and norm fixtures 40/40 PASS; bilinear norm inequalities 40/40 PASS; signed finite counterexample and rational margins PASS. Script SHA-256 b312a2b60fd07a793296f4e8e7e12da7ed243483bb3de24038da13c787182249, Git blob 07b69db67a4f956f22a9c16e3c28855f1dd14335. Stdout SHA-256 4ab5b91155285123ec72fcf4e98a6667a4ff8a5befcda9f32a556668c9890735, Git blob 308b62d4ba1de1babfa78152a1002818c865ab6c. Run python3 research/evidence/ha-003-d245-check.py with assertions enabled. These are finite exact tests, not an actual numerical zeta experiment or a validation of the asymptotic proof. No new external mathematical source, prohibited material, independent expert review, historical novelty claim, formal acceptance, Lean/FV/CI operation, VA/LV, archive, policy, trust or toolchain change. HA-003 OPEN, R1/R2 scoped passes COMPLETE, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.

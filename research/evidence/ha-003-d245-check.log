@@ -1,0 +1,5 @@
+D-245 sum/product fiber structure: 10/10 PASS
+D-245 Gaussian-rational joint/marginal/zero-sector fixtures: 40/40 PASS
+D-245 bilinear norm inequality fixtures: 40/40 PASS
+D-245 signed diagonal counterexample and rational margins: PASS
+LIMIT: finite algebra only; no numerical zeta evaluation or Lean validation.
