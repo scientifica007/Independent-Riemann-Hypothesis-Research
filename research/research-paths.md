@@ -525,3 +525,6 @@ RP-016 / D-242: stable plateau absorption reaches actual largest-prime signed in
 
 
 RP-016 / D-243: R2 scoped second pass complete. Maintain scalar/sector/weighted detector suspensions. Recommend D-244 screening of independent actual arithmetic input on fixed beta>=3/4, compare 015K–N, 016B/C, 017J and 019D/D-242; no primary promotion without demonstrated gain.
+
+
+RP-016 / D-244: fixed-substrip source screening fails required absolute error; maintain scalar/sector and Type-II suspensions. New scoped global residue-sector separation test retained; linear Fourier/functional-equation and modulus intertwiners cannot mix complementary information into the actual zeta sector. Recommend nonlinear actual additive/multiplicative cross-sector test only with independent exclusion gate. RH OPEN.

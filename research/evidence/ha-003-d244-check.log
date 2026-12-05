@@ -1,0 +1,4 @@
+D-244 orthogonal unit projections and Fourier commutation: 31/31 PASS
+D-244 coherent residue pushforwards: 56/56 PASS
+D-244 fixed-substrip and large-modulus rational margins: PASS
+LIMIT: finite identities and exponents only; no zeta/prime sum evaluation or Lean validation.

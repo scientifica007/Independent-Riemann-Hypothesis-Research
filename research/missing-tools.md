@@ -207,3 +207,6 @@ HA-003 / D-242: signed-kernel plateau stability |log|J_2||<=C_chi(W_B1+rL) and i
 
 
 HA-003-R2 / D-243: retain D-236–242 scoped auxiliaries. Actual integer cancellation, weighted existence and conditional local geometry are complementary, not independent exclusion votes for each witness. Stable Type-II forcing and fixed beta>=3/4 anti-compensation OPEN. Recommend fixed-substrip independent-input screening. Reproducible finite evidence in R2.
+
+
+HA-003 / D-244: 2023 actual multiplicative-twist prime log savings fail fixed-substrip absolute gate. Rational additive Fourier and Hurwitz functional equations preserve actual unit-invariant zeta sector and complementary sector across moduli. Total actual Fourier energy is uniformly large but does not bound the zeta projection below. Need independent nonlinear cross-sector arithmetic constraint or different input; no mere larger modulus or generic energy.

@@ -208,3 +208,6 @@ HA-003 / D-242: combine D-241 rough cofactor approximation, fixed smooth plateau
 
 
 HA-003-R2 / D-243: cumulative dependency and inference audit: no incompatible joint constraint found; exact gcd family relation links primitive and ordinary squares, D-239/240 witnesses not selected zeros, D-242 stability not signed exclusion. Retain scopes and suspensions; actual offline script/log evidence.
+
+
+HA-003 / D-244: pre-cutoff actual prime twist source screen (log saving insufficient), then finite unit-orbit projection + actual Hurwitz residue coefficients + classical functional equation + compatible modulus maps + large-modulus Euler tail. Exact separation and total-energy limitation, not independent zero exclusion. No promotion; reproducible finite checks retained.
