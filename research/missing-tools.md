@@ -171,3 +171,6 @@ HA-003 / D-230: signed medium rough band transforms to actual dual integer block
 
 
 HA-003 / D-231: Ford growth plus adapted rightmost disks at h=128(1-beta)log ell/ell excludes smooth instability for selected zeros with 1-beta<=c_*(log ell)^(-2/3) (some absolute c_*>0, nonexplicit). Stable signed boundary-layer forcing necessarily holds there and remains OPEN. Need independent forcing exclusion and extension/discriminator for fixed beta>=3/4. Not a zero-free region, no sharp stability inference. Literature access limits recorded; no new primary promotion.
+
+
+HA-003 / D-232: actual selected beta, delta=1-beta in [ell^-1,1/4], satisfies max_|v|<=4delta |zeta(rho+iv)|>=exp(-C[delta^(3/2)rL+ell]) by signed finite Mobius convolution, normalized Gaussian, local growth and independent approximation. Need independent bridge from microscopic high-cluster disk to this larger vertical segment or new signed forcing estimate; no such bridge supplied. Andersson fixed-H and Karatsuba critical-line results cannot be silently transferred. No primary promotion.

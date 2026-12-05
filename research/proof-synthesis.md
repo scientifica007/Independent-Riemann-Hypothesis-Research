@@ -172,3 +172,6 @@ HA-003 / D-230: exact actual Mobius truncation plus proved smooth Poisson statio
 
 
 HA-003 / D-231: actual Ford near-one growth and Euler inverse anchor bound local Jensen counts, then rightmost-scaled log disks and subharmonic barrier give sharper small-scale counts; integration excludes D-227 smooth instability on a triple-logarithmic near-one subrange. This is a partial branch elimination, not exclusion of actual zeros or the fixed substrip. Stable weighted forcing, actual signed aggregate, and global discriminator OPEN.
+
+
+HA-003 / D-232: exact signed finite mollifier cancels first coefficients, Gaussian multiplier suppresses remaining absolute tail, sliding rightmost growth controls exterior to |v|<=4delta, actual approximation preserves mean 1+o(1). Vertical T^(-o(1)) lower bound at selected beta, not at microscopic point or across entire layer. Literature access and statement limits recorded; both actual exclusion branches remain unresolved outside D-231's partial result.

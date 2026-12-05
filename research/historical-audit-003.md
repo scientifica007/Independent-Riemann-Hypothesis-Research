@@ -477,3 +477,58 @@ All earlier stable forcing definitions, weights and error budgets are unchanged.
 ### E. Research disposition
 
 This is a new partial discriminator for the instability branch within an explicitly restricted near-one sector. Retain it as an auxiliary theorem and focus next on whether actual independent arithmetic information can control the stable forcing in that sector or a genuinely different approach can reach fixed beta>=3/4. No implication for all selected zeros, no promotion of the old scalar ODE strategy, no claim that further optimization of the same scales will yield full exclusion. Stop lower-mean literature imports at the verified statement level until a source meets the required pointwise scale, or a rigorous bridge is supplied; the inaccessible texts remain unaudited. D-230 signed aggregate and high-order actual correlation candidates remain OPEN, no claim of testing them exhaustively. No change to approved resource priorities, charter, toolchain or verification operations. No new primary study/FV. Paper-level proof using previously imported Ford and existing analytic tools; no historical novelty claim, independent expert review, numerical experiment, Lean/CI/VA/LV operation or archive change. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
+
+
+## 12. Eighth scoped checkpoint — supplied literature and a vertical mollified lower bound (D-232)
+
+2026-12-05, parent 8104ae74f9a9564c4c378b6d6aa311ea8c811ec6. Owner supplied the six previously requested works in the existing Drive folder 1XmwsRTZX7os4qWPVAXuk0KpB0JshktBS and approved continuation. Read only; no changes to Drive. Test a concrete classical alternative to the absolute microscopic coefficient extraction of D-229: signed Mobius cancellation followed by a localized Gaussian mean, inspired by Karatsuba 2004's cosh kernel and mollifier. Prove an actual vertical lower bound using rightmost conditional growth, but do not claim it excludes the microscopic cluster or stable forcing.
+
+### A. Source inventory and access levels
+
+The folder listing returns 12 PDFs for eight works, including the previously audited two Bourgain versions. The six requested references are present:
+- Karatsuba 2001, Russian original mzm792.pdf, https://drive.google.com/file/d/19e3oOUSOzbHG9b-SqozJxo_lRHlcgBXx/view . Fetch succeeds but the extracted Cyrillic and mathematics are garbled by font encoding. No theorem from this PDF newly imported.
+- Ford 2002, zetabd.pdf, https://drive.google.com/file/d/1maNjs1VPJenExZYGscg3WrVI1UOvGtuW/view . The alternative long-named file has identical Drive SHA-256 b8da5fe8ff4700f5a035e1d52ce11dd8c24b026deabd29dcc48d1e8e8ca23a86. Text extraction is badly garbled; possession is not a visual/proof audit. D-224/D-231 statement-level provenance retained.
+- Andersson 2012, 1207.4624v1.pdf, https://drive.google.com/file/d/1P9EqVbGSwz7FH3zDLYYW-g4_ulna0TQv/view . The other arXiv-named file has identical Drive SHA-256 d0eb158d4fa4670ae574c24497fcb0f5ae8f64cc98c8ea8b24d6948c87bf3656. Read extracted abstract, Sections 1, 2, Theorem 3 statement, 4.2.1 and 5.1. Version dated 19 July 2012.
+- Karatsuba 2004, English im513_eng.pdf, https://drive.google.com/file/d/1mD5feg8EoPcXHWRh1S-AAkRDOsOkuRFQ/view . Russian im513.pdf also present. Read extracted English pp. 1157–1163, theorem, lemmas, proof and bibliography. DOI 10.1070/IM2004v068n06ABEH000513.
+- Balasubramanian–Ramachandra 1990, 13Article1.pdf and hal-01104710.pdf, both present, different sizes and Drive checksums, not asserted byte duplicates. First file extracted title/cover/introduction confirms intended work, DOI 10.46298/hrj.1990.118; no complete theorem/proof audit.
+- Ramachandra 1980, vol05pp145-158.pdf, https://drive.google.com/file/d/1rf9H1hCpg5TrEuD_vvZMQS_qUFoz5nV9/view . Extracted introduction and Theorem 1 partly readable, formulas distorted; no new load-bearing import.
+
+These are connector metadata and text-extraction checks, not independent byte downloads, rendered-page checks or full proof verification. Source access is improved, but Ford and Karatsuba 2001 remain unreadable through the text-extraction channel. No request to buy or upload the same files again. No prohibited or post-cutoff solution source consulted.
+
+### B. Precise literature comparison
+
+Andersson 2012 Theorem 1 (Section 1.4) states for a fixed H>0 and positive increasing Phi that the lim_N min_{|a_n|<=Phi(n)} int_0^H |1+sum_(n=2)^N a_n n^(iv-1)|^2 dv is strictly positive iff sum_(n>=2) log Phi(n)/(n log^2 n) converges. For fixed 3/4<=beta<1 set Phi(n)=n^(1-beta): the series is (1-beta) sum 1/(n log n)=infinity, so the limit of the nonnegative minima is zero. This is an obstruction to a uniform positive lower bound over ALL such coefficients, not a statement about the actual orbit at a locally rightmost zero. Section 1.2 separately describes the universality-based negative result, but no universality theorem is imported here. Theorem 2 uses a log cumulative coefficient integral and Paley-Wiener; the fixed-H result gives no quantitative T-length or shrinking-disk rate. Theorem 7 (Section 5.1, pp. 18–19) gives a positive uniform L1 lower bound on a fixed interval of length d>0 for sigma>=omega(T) with omega increasing <=1 and integral_2^infty (1-omega(t))/(t log t) dt finite. Its examples include omega=1-(log log T)^(-1-epsilon); it does not supply a microscopic shrinking-H lower bound, or cover D-231's whole triple-log near-one sector. No import of the announced forthcoming improvement. D-229 is a different finite T-length, polynomial-norm dual bound, not claimed historically novel or equivalent to Andersson's theorem. Literature statement comparison only.
+
+Karatsuba 2004 defines F(T;H)=max_|v-T|<=H |zeta(1/2+iv)|. The theorem on p.1158 and proof conclusion p.1162 give F(T;H)>=(1/8)T^(-1/[2(cosh H-1)]) for 2<=H<=log log T-c, T sufficiently large. Proof pp.1160–1162 mollifies zeta with M_X(s)=sum_(d<=X) mu(d)d^-s; exact convolution removes coefficients for 1<n<=X, then the weight exp(-z cosh u) makes the remaining frequencies small after Fourier transformation. The stated critical-line result neither reaches our microscopic interval nor is a theorem for beta>=3/4. We borrow only the exact signed mollification idea and independently prove the Gaussian version below; do not transfer the critical-line bound or assume any of Karatsuba's conjectures. No full visual proof audit.
+
+### C. Actual vertical lower bound at the selected real part
+
+Keep actual locally rightmost rho=beta+it, 3/4<=beta<1, T<=t<=2T, L=log T, ell=log L, r=32 log ell/ell. Put delta=1-beta and restrict to ell^-1<=delta<=1/4. We first obtain the uniform actual growth bound
+ log|zeta(beta+i(t+v))|<=G, |v|<=T^(1/20),
+ G=C delta^(3/2) r L
+ with a sufficiently large fixed absolute C. For delta<=1/16 this follows from the D-231 C strip majorant at u=h, h=4 delta r, whose proof extends to centers beta+i(t+v): all disks and centered rectangles of vertical half-height L+O(1) lie inside the 014K rightmost window, and the quantitative right logarithm proof is uniform there. On the line beta its barrier cost is O(h sqrt(delta)L), hence O(delta^(3/2)rL). For delta>=1/16 use D-226's extension of the 020A right logarithm bound and the 020A C strip majorant with sliding centers, as in D-227 B; the cost O(rL) is absorbed by the displayed G since delta>=1/16. No lower bound at rho, no global zero-free half-plane or application of an analytic logarithm through the zero. Uniformity includes zeros on the vertical segment.
+
+Choose A=(4G+10 ell)/delta, M=floor(exp A), X=floor(T^(3/4)), lambda=A/(8 delta), H=4 delta. Then A=o(L) uniformly (A=O(sqrt(delta)rL+ell^2)), M<X eventually, and delta A>=10 ell. The normalized Gaussian
+ K_lambda(v)=sqrt(lambda/pi) exp(-lambda v^2)
+ has integral one and Fourier multiplier exp(-y^2/(4 lambda)) in the angular frequency convention. Form the actual signed mollifier
+ M_M(s)=sum_(d<=M) mu(d)d^-s
+ and P(s)=D_X(s) M_M(s), D_X=sum_(n<=X)n^-s. For n<=M every divisor of n is admissible in the convolution, so P(s)=1+sum_(M<n<=MX) a(n)n^-s with |a(n)|<=tau(n), by exact Mobius inversion. No cancellation conjecture about mu is used.
+
+Integrate P(rho+i v) against K_lambda over R. Finite termwise integration gives a constant 1 plus a sum bounded in absolute value by
+ sum_(n>M) tau(n)n^-beta exp(-log^2(n)/(4 lambda)).
+Since n>M implies log n>A, the Gaussian factor is at most n^(-2 delta); beta+2 delta=1+delta. Thus the error is <=M^(-delta/2) zeta(1+delta/2)^2 << delta^-2 exp(-delta A/2)=o(1) uniformly. This proves the mean is 1+o(1), without requiring anything about the actual signs of the remaining coefficients.
+
+On |v|<=T^(1/20), 017I A with the actual 3/4 cutoff bound (as in D-228 C) gives |D_X-zeta|=O(T^-1/32). The absolute mollifier bound is
+ |M_M(beta+i(t+v))|<=1+int_1^M x^-beta dx <= C delta^-1 exp(delta A)=T^o(1).
+So replacement by zeta M_M in the Gaussian integral on that interval costs O(T^-1/32+o(1)). Outside the interval retain P and bound it absolutely by O(delta^-2 exp(delta(A+log X))); the Gaussian tail there is negligible against this polynomial-size budget. On the remaining tail H<|v|<=T^(1/20) use the independent local upper bound exp G for zeta and the mollifier bound; the normalized Gaussian tail is <=2 exp(-lambda H^2)=2 exp(-2 delta A). The error is O(delta^-1 exp(G-delta A))=o(1). Consequently
+ int_(-H)^H K_lambda(v) zeta(rho+i v) M_M(rho+i v)dv=1+o(1).
+Using the uniform absolute mollifier estimate and Gaussian mass <=1, we obtain the actual vertical nonflatness result
+ max_(|v|<=4 delta) |zeta(beta+i(t+v))| >= c delta exp(-delta A)
+ >= exp(-C' [delta^(3/2) r L+ell]).
+Constants absolute, sufficient-large-T and no explicit onset. This is a vertical lower bound at the SAME real part as rho, obtained by genuine signed convolution of the ordinary coefficients and known growth; unlike 020A it does not require evaluating at a point to the right. The bound is T^(-o(1)) uniformly in the indicated delta range. It is independent of the scalar forcing equation and of the high-cluster assumption, but uses the selected-zero geometry. No extension to delta<ell^-1 asserted.
+
+### D. Discrimination gate and limitations
+
+The result excludes uniform polynomial smallness of actual zeta on the full segment |v|<=4 delta at the selected beta in the stated range. It is NOT a pointwise lower bound at rho+32/L. The D-229 high-cluster disk has radius R0/L, much smaller than 4 delta (delta>=ell^-1). A cluster can have high truncated logarithmic cost while its small-value imprint dissipates well before the segment's endpoints. No independent persistence estimate over this larger vertical scale is established. In the Gaussian proof the frequency suppression requires 1/(4 lambda)=2 delta/A and the tail costs lambda H^2 against G+delta A. These explicit competing budgets explain why the proof at H=4 delta cannot simply be reused at H=O(1/L); this is a limitation of the present parameter scheme, not an impossibility theorem for all mollifiers. The signed stable forcing integral is not estimated by the vertical lower bound. D-231 partial branch exclusion remains unchanged, full fixed-substrip and stable-branch exclusion OPEN. Retain as auxiliary paper-level result; do not promote a new primary route or iterate Gaussian/cosh tuning absent a genuinely independent microscopic-to-vertical bridge or stronger signed arithmetic input.
+
+No new numerical experiment, Lean/CI/VA/LV work, archive or policy/priority/toolchain change, historical novelty claim or independent expert review. HA-003 OPEN, RP-016 EXPLORING, M2, 718 accepted, FV-014-42 archive COMPLETE as recorded, RH OPEN.
