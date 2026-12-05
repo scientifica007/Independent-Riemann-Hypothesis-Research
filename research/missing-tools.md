@@ -119,3 +119,5 @@ RP-016 014D: MT-001/004 remain OPEN. Need independent bound for actual signed re
 
 
 014S: exact integer interval script and coefficient data available; need Lean proof of log and exp enclosures, coefficient recurrence bridge, finite rational budget and residual check, rectangle embedding. FV-014-17 pending.
+
+017G/H OPEN: independent pointwise control of actual smoothed rough terms n>2T at the enlarged cutoff, or zero-conditioned signed information resolving shrinking-scale structure. Macroscopic localization alone no longer the bottleneck for the explicit 017H weight; all n>2T invisible to its full near-full-length bilinear class. D-193 old uniform unsigned-energy strategy remains suspended.

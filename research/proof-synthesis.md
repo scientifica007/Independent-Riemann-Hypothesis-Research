@@ -120,3 +120,5 @@ PS-022 014M: complex cross-packet prime isolation + exact lattice cross-Parseval
 
 
 PS-023 014N: inverse-cosh arithmetic modulation + contour shift + unit-mass centroid sampling gives simultaneous approximate full-band actual-arithmetic compatibility with displaced pairs below c loglog T, c<4. No actual-zero inference. D-063.
+
+PS-024 017G/H (D-195/196): Mellin smoothing enlarges actual Euler removal; compose finite multiplicative operator bound with a short-index Gram estimate and a high-decay compact height weight to control near and far signed interactions even with superpolynomial residual length. Explicit macroscopic localization succeeds, but high frequencies and shrinking-scale zero structure remain unresolved. No pointwise exclusion or formal acceptance.
