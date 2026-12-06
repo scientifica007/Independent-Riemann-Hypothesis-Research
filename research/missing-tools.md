@@ -234,3 +234,6 @@ HA-003 / D-251: natural simultaneous local log-Taylor coefficient approximations
 
 
 HA-003 / D-252: minimal sufficient one-sided frontier in [proof-frontier-d252.md](proof-frontier-d252.md). Actual fixed-line P and signed microscopic B(t)=(1/(2eps)) int_(-eps)^eps P(t+y/log t)dy, eps=1/6. Independent liminf B/log t>=-1/840 OPEN, sufficient with exact detector margin 173/102060; no requirement of uniform complex block cancellation or Type II in this chain. No implication from averages over macroscopic heights. D-253 source/actual arithmetic compatibility screen proposed only.
+
+
+HA-003 / D-253: [source compatibility review](proof-frontier-d253-source-review.md) confirms actual log-twist and polynomial-family logarithmic savings from screened pre-cutoff theorems, including spatial-center averaging at each fixed height. Required signed microscopic D-252 liminf >=-1/840 at 3/4 OPEN. Pointwise near-one calibration not fixed-strip control. No new candidate promoted; owner review recommended.

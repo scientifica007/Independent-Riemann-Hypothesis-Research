@@ -156,3 +156,6 @@ HA-003 D-251 (paper-level): absence of simultaneous small-denominator coefficien
 
 
 HA-003 D-252: do not treat D-173 uniform complex/block and signed shift estimates as necessary for exclusion. Macroscopic mean-square/exceptional-density bounds do not establish the actual all-height microscopic signed average. Smoothed gate trades detector margin for averaging; no claim of strict actual-prime separation, equivalence to RH or solved estimate. Maintain prior scoped suspensions.
+
+
+HA-003 D-253: direct screened prime and polynomial log-saving bounds do not imply D-252 log-scale one-sided lower bound at sigma=3/4. Inverse-theorem exclusions and spatial averaging valid only at stated scopes, no power-saving upgrade or all-grid implication. No inference of impossibility for actual gate. Maintain scoped suspensions; no more speculative candidates without owner review.

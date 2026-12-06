@@ -1,0 +1,4 @@
+D-253 exact source-weight, inverse-resonance, Taylor and near-one margins: PASS
+D-253 exact Abel summation and variation bound: 243/243 fixtures PASS
+D-253 exact sixth-order Taylor brackets: 1679/1679 fixtures PASS
+D-253 exact sliding-window boundary weights: 528/528 fixtures PASS

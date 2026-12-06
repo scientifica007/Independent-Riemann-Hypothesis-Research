@@ -536,3 +536,6 @@ Current checkpoint (2026-12-06): [HA-003 section 31](research/historical-audit-0
 
 
 Current checkpoint (2026-12-06): [D-252 minimal proof frontier](research/proof-frontier-d252.md), scoped consolidation and new sufficient signed microscopic average gate OPEN. D-173 stronger gates optional; no new exclusion. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-06): [D-253 arithmetic-input compatibility review](research/proof-frontier-d253-source-review.md), actual pre-cutoff theorem applications and near-one calibration; [D-252](research/proof-frontier-d252.md) one-sided signed gate OPEN. No new exclusion or primary reopening; owner review recommended. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.

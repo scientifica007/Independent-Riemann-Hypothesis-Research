@@ -235,3 +235,6 @@ HA-003 / D-251: actual coefficient separation and signed local periodic sums giv
 
 
 HA-003 / D-252: [minimal one-sided proof frontier](proof-frontier-d252.md) composes 014K selection, 015I actual right reference and pair comparison, 015A explicit formula, 015D fixed-line transfer. New fixed sinc taper yields signed microscopic height average with retained strict margin; arithmetic lower bound OPEN. Stronger D-173 gates optional; D-247–251 auxiliary not prerequisites. No formal promotion.
+
+
+HA-003 / D-253: exact screened 2023 prime lemma controls the D-252 tapered statistic on shrinking near-one width for fixed K, not at 3/4. 2019/2026 inverse results compatible with actual local log-Taylor families under explicit length/exception qualifications; global signed log saving inadequate. D-252 implication retained, no additional exclusionary dependency.
