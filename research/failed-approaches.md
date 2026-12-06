@@ -153,3 +153,6 @@ HA-003 D-250: all-polynomial-phase centered-prime local bound is false: actual l
 
 
 HA-003 D-251 (paper-level): absence of simultaneous small-denominator coefficient approximation is not a prime-sum bound. Exact local prime mass per residue class and bounded rough-support surrogate still permit order-N aggregate centered correlation for actual log-Taylor phases; not actual P counterexample. Periodic projection estimate misses critical scale, class-centered remainder OPEN. Suspend this local candidate as primary under approved stop gate.
+
+
+HA-003 D-252: do not treat D-173 uniform complex/block and signed shift estimates as necessary for exclusion. Macroscopic mean-square/exceptional-density bounds do not establish the actual all-height microscopic signed average. Smoothed gate trades detector margin for averaging; no claim of strict actual-prime separation, equivalence to RH or solved estimate. Maintain prior scoped suspensions.

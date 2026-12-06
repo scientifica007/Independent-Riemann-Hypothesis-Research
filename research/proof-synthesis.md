@@ -232,3 +232,6 @@ HA-003 / D-250: retain D-247–249 scoped tools and suspensions; elementary loca
 
 
 HA-003 / D-251: actual coefficient separation and signed local periodic sums give exact local residue-mean interface, not actual centered-prime cancellation. Finite nonnegative comparison retains true local prime masses on each class yet has order-N aggregate signed correlation. No exclusion; maintain scoped suspensions, recommend reviewable minimal one-sided frontier.
+
+
+HA-003 / D-252: [minimal one-sided proof frontier](proof-frontier-d252.md) composes 014K selection, 015I actual right reference and pair comparison, 015A explicit formula, 015D fixed-line transfer. New fixed sinc taper yields signed microscopic height average with retained strict margin; arithmetic lower bound OPEN. Stronger D-173 gates optional; D-247–251 auxiliary not prerequisites. No formal promotion.

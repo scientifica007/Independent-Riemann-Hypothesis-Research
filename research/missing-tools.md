@@ -231,3 +231,6 @@ HA-003 / D-250: scoped normalization review. Actual upper-band prime sum reduces
 
 
 HA-003 / D-251: natural simultaneous local log-Taylor coefficient approximations exclude small denominator q<=L^2, but no arithmetic inverse implication. Actual prime class-mean projection retains all residue masses; elementary signed periodic bound insufficient, class-centered remainder uncontrolled. Relaxed exact mass comparison shows insufficiency of these marginals. Local candidate suspended as primary; D-252 proof-frontier consolidation proposed.
+
+
+HA-003 / D-252: minimal sufficient one-sided frontier in [proof-frontier-d252.md](proof-frontier-d252.md). Actual fixed-line P and signed microscopic B(t)=(1/(2eps)) int_(-eps)^eps P(t+y/log t)dy, eps=1/6. Independent liminf B/log t>=-1/840 OPEN, sufficient with exact detector margin 173/102060; no requirement of uniform complex block cancellation or Type II in this chain. No implication from averages over macroscopic heights. D-253 source/actual arithmetic compatibility screen proposed only.

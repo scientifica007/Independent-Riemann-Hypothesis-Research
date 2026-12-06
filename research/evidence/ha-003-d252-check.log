@@ -1,0 +1,4 @@
+D-252 exact margins: original=1/420, smoothing_loss=1/1458, smoothed=173/102060, gate=1/840, gap=103/204120 PASS
+D-252 exact reference disk margins: 251/251 fixtures PASS
+D-252 exact pair comparison: 980/980 fixtures PASS
+D-252 exact sinc Taylor brackets: 201/201 fixtures PASS

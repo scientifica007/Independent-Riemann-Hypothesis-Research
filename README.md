@@ -533,3 +533,6 @@ Current checkpoint (2026-12-06): [HA-003 section 30](research/historical-audit-0
 
 
 Current checkpoint (2026-12-06): [HA-003 section 31](research/historical-audit-003.md#31-local-log-polynomial-arithmetic-simultaneous-rational-nonresonance-and-the-exact-residue-mass-limitation-d-251), D-251 local coefficient separation and exact residue-mass limitation. Both local gates OPEN; narrow candidate suspended as primary. D-252 minimal proof-frontier consolidation proposed. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-06): [D-252 minimal proof frontier](research/proof-frontier-d252.md), scoped consolidation and new sufficient signed microscopic average gate OPEN. D-173 stronger gates optional; no new exclusion. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
