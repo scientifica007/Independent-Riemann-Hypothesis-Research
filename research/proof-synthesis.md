@@ -238,3 +238,6 @@ HA-003 / D-252: [minimal one-sided proof frontier](proof-frontier-d252.md) compo
 
 
 HA-003 / D-253: exact screened 2023 prime lemma controls the D-252 tapered statistic on shrinking near-one width for fixed K, not at 3/4. 2019/2026 inverse results compatible with actual local log-Taylor families under explicit length/exception qualifications; global signed log saving inadequate. D-252 implication retained, no additional exclusionary dependency.
+
+
+HA-003 / D-254: [critical review packet](proof-frontier-d254-review-packet.md). D252 chain retained after scoped internal review; capped damping d=max(delta,1/4) and fixed-threshold ascent give conditional shrinking left buffer with strict margin, same arithmetic H. No unconditional exclusion or external review.

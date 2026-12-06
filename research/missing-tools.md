@@ -237,3 +237,6 @@ HA-003 / D-252: minimal sufficient one-sided frontier in [proof-frontier-d252.md
 
 
 HA-003 / D-253: [source compatibility review](proof-frontier-d253-source-review.md) confirms actual log-twist and polynomial-family logarithmic savings from screened pre-cutoff theorems, including spatial-center averaging at each fixed height. Required signed microscopic D-252 liminf >=-1/840 at 3/4 OPEN. Pointwise near-one calibration not fixed-strip control. No new candidate promoted; owner review recommended.
+
+
+HA-003 / D-254: critical packet prepared, H remains OPEN; same H has conditional moving-boundary consequence, not an independent arithmetic input. Need independent sign-sensitive bound at actual all-height log scale. No new candidate promoted.

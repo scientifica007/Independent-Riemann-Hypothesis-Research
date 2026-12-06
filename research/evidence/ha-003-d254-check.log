@@ -1,0 +1,2 @@
+D-254 exact strength-check margins: loss=1/9216, retained=41453/26127360, gap=10349/26127360 PASS
+D-254 exact capped-damping disk geometry: 260/260 fixtures PASS

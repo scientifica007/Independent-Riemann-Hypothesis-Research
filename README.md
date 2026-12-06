@@ -539,3 +539,6 @@ Current checkpoint (2026-12-06): [D-252 minimal proof frontier](research/proof-f
 
 
 Current checkpoint (2026-12-06): [D-253 arithmetic-input compatibility review](research/proof-frontier-d253-source-review.md), actual pre-cutoff theorem applications and near-one calibration; [D-252](research/proof-frontier-d252.md) one-sided signed gate OPEN. No new exclusion or primary reopening; owner review recommended. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
+
+
+Current checkpoint (2026-12-06): [D-254 critical review packet](research/proof-frontier-d254-review-packet.md), internal audit and conditional strength assessment of D-252; independent H OPEN, no new candidate promoted. Owner review recommended before next research direction. M2, 718 accepted, FV-014-42 archive COMPLETE recorded, RP-016 EXPLORING, RH OPEN.
