@@ -150,3 +150,6 @@ HA-003 D-249 (paper-level): pointwise positive sieve angular domination does not
 
 
 HA-003 D-250: all-polynomial-phase centered-prime local bound is false: actual linear parity phase yields aggregate >>N. This does not refute the prescribed log-Taylor family. Elementary local second derivative bound also does not reach the stronger local benchmark. Do not transfer arbitrary polynomial bounds or count local Taylor reduction as signed cancellation. Maintain earlier scoped suspensions.
+
+
+HA-003 D-251 (paper-level): absence of simultaneous small-denominator coefficient approximation is not a prime-sum bound. Exact local prime mass per residue class and bounded rough-support surrogate still permit order-N aggregate centered correlation for actual log-Taylor phases; not actual P counterexample. Periodic projection estimate misses critical scale, class-centered remainder OPEN. Suspend this local candidate as primary under approved stop gate.

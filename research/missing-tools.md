@@ -228,3 +228,6 @@ HA-003 / D-249: pointwise angular anti-concentration for true shifted Lambda pai
 
 
 HA-003 / D-250: scoped normalization review. Actual upper-band prime sum reduces to centered-prime local degree-five log-Taylor residuals with power-small replacement, ordinary baseline and proper-power error. Need actual-family signed aggregate sum|R_j|<<N^3/4 T^-1/4096 or sufficient alternative; stronger local L^(5/8-1/64) OPEN. Arbitrary polynomial family refuted by parity phase. Smaller lengths remain. D-251 proposed only.
+
+
+HA-003 / D-251: natural simultaneous local log-Taylor coefficient approximations exclude small denominator q<=L^2, but no arithmetic inverse implication. Actual prime class-mean projection retains all residue masses; elementary signed periodic bound insufficient, class-centered remainder uncontrolled. Relaxed exact mass comparison shows insufficiency of these marginals. Local candidate suspended as primary; D-252 proof-frontier consolidation proposed.

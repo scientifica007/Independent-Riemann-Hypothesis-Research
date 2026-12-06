@@ -229,3 +229,6 @@ HA-003 / D-249: logarithmic difference second derivative + simultaneous prime di
 
 
 HA-003 / D-250: retain D-247–249 scoped tools and suspensions; elementary local polynomial-phase reduction at L=N^2/3 with global ordinary baseline and actual centered-prime coefficients yields new standalone proof gate, not a cancellation estimate. Explicit curvature baseline and parity obstruction. No zero exclusion or FV promotion; D-251 subject to approval.
+
+
+HA-003 / D-251: actual coefficient separation and signed local periodic sums give exact local residue-mean interface, not actual centered-prime cancellation. Finite nonnegative comparison retains true local prime masses on each class yet has order-N aggregate signed correlation. No exclusion; maintain scoped suspensions, recommend reviewable minimal one-sided frontier.
