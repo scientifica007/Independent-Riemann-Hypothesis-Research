@@ -1,0 +1,3 @@
+D-250 exact Taylor brackets and curvature: 2599/2599 fixtures PASS
+D-250 exact integer block partitions: 505/505 fixtures PASS
+D-250 exact normalization, Taylor error, benchmark and curvature margins: PASS

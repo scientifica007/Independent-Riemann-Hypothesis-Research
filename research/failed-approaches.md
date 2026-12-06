@@ -147,3 +147,6 @@ HA-003 D-248 (paper-level): exact prime support and weights log p do not suffice
 
 
 HA-003 D-249 (paper-level): pointwise positive sieve angular domination does not imply signed first Fourier coefficient o(sqrt(N)); abstract density N(1+2N^-1/2 cos(2pi theta)) gives compatible arc bounds and exact sqrt(N) first coefficient. Not an actual prime-pair countermodel. No signed conclusion by replacing actual coefficients with a positive majorant inside cosine integral. Stop primary positive sieve refinements absent new signed input.
+
+
+HA-003 D-250: all-polynomial-phase centered-prime local bound is false: actual linear parity phase yields aggregate >>N. This does not refute the prescribed log-Taylor family. Elementary local second derivative bound also does not reach the stronger local benchmark. Do not transfer arbitrary polynomial bounds or count local Taylor reduction as signed cancellation. Maintain earlier scoped suspensions.

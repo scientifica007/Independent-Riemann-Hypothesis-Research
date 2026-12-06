@@ -225,3 +225,6 @@ HA-003 / D-248: proper powers removed pointwise and actual prime-pair rational f
 
 
 HA-003 / D-249: pointwise angular anti-concentration for true shifted Lambda pairs on upper D-173 lengths from first log differences, CRT, exact quadratic sieve and Fejer majorant. Positive upper mass on arcs does not control the signed first harmonic at sqrt(N) scale. Need actual sign-sensitive input; no inference of exclusion. Suspend positive sieve/arc refinements as primary, retain tools.
+
+
+HA-003 / D-250: scoped normalization review. Actual upper-band prime sum reduces to centered-prime local degree-five log-Taylor residuals with power-small replacement, ordinary baseline and proper-power error. Need actual-family signed aggregate sum|R_j|<<N^3/4 T^-1/4096 or sufficient alternative; stronger local L^(5/8-1/64) OPEN. Arbitrary polynomial family refuted by parity phase. Smaller lengths remain. D-251 proposed only.

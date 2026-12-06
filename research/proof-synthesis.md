@@ -226,3 +226,6 @@ HA-003 / D-248: D-247 transfer plus proper-power support gives uniform pointwise
 
 
 HA-003 / D-249: logarithmic difference second derivative + simultaneous prime divisibility + explicitly derived Selberg quadratic minimizer + Fejer arc majorant gives pointwise upper-bound angular measure for actual Lambda pairs. Positive density comparison shows insufficiency for D-173 signed gate. Retain auxiliary, recommend tool-phase strategic review.
+
+
+HA-003 / D-250: retain D-247–249 scoped tools and suspensions; elementary local polynomial-phase reduction at L=N^2/3 with global ordinary baseline and actual centered-prime coefficients yields new standalone proof gate, not a cancellation estimate. Explicit curvature baseline and parity obstruction. No zero exclusion or FV promotion; D-251 subject to approval.
